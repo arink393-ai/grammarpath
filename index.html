@@ -806,6 +806,20 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .st-chip.st-s{background:#D3EFCB}
 .st-tag{display:inline-block;font:700 10px/1.5 var(--sans);color:#fff;border-radius:4px;padding:0 4px;margin-right:4px;vertical-align:2px;letter-spacing:.5px}
 .st-tag-m{background:#C9741F}.st-tag-t{background:#3A75B8}.st-tag-c{background:#7E55B5}
+.rd-pre{margin:0 0 16px;padding:18px 20px;border:2px solid var(--amber-line);border-radius:16px;background:var(--amber-bg)}
+.rd-pre-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rd-pre-h h2{margin:0;font:700 19px var(--sans);color:var(--navy);flex:1;min-width:200px}
+.rd-step{font:700 12px var(--sans);color:#fff;background:var(--amber);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.rd-pre-fold{font:600 13px var(--sans);border:1.5px solid var(--line);background:var(--paper);color:var(--navy);border-radius:99px;padding:5px 12px;cursor:pointer}
+.rd-pre-tip{font-size:13.5px;color:var(--body);margin:8px 0 4px}
+.rd-pre-sub{font:700 15px var(--sans);color:var(--navy);margin:14px 0 0}
+.rd-pre .rd-gloss{background:var(--paper);margin-top:8px}
+.rd-pre .rd-ph,.rd-pre .rv{margin:14px 0 0}
+.rd-pre-go{text-align:center;margin-top:16px}
+.rd-pre-go .btn{font-size:16px;padding:12px 22px}
+.rd-pre-go small{display:block;font-size:12px;color:var(--muted);margin-top:6px}
+.rd-pre-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 14px;border:1.5px solid var(--good-line);background:var(--good-bg);border-radius:12px;font:600 14px var(--sans);color:var(--good)}
+.rd-locked{margin:0 0 14px;padding:22px 18px;border:2px dashed var(--line);border-radius:16px;text-align:center;color:var(--muted);font:600 14.5px/1.7 var(--sans);background:var(--paper)}
 .rd-ph{margin:18px 0 6px;padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:var(--paper)}
 .rd-ph-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:10px}
 .rd-ph-head h3{font:700 17px var(--sans);color:var(--navy);margin:0}
@@ -13702,6 +13716,21 @@ function rdToggleGloss(){ RD_GLOSS = !RD_GLOSS; renderReading(rdCurId, true); }
    第一段與最後一段以外（或標了主題句的段落）沒被標到的句子＝支持論述。st 的句子都是 text 的原文片段（build_readings.py 會檢查）。 */
 let RD_ST = false;
 function rdToggleSt(){ RD_ST = !RD_ST; renderReading(rdCurId, true); }
+/* 📚 先背單字片語再閱讀：每篇每個難度第一次打開，先出現 Step 1（單字＋片語＋玩單字），文章與題目等按「開始閱讀」才出現。
+   按過就記在這台裝置（localStorage eci-rd-pre），之後回來直接看文章，Step 1 收成一條、可展開複習。 */
+const RD_PRE = new Set((()=>{ try{ return JSON.parse(localStorage.getItem("eci-rd-pre") || "[]"); }catch(e){ return []; } })());
+let RD_PRE_OPEN = "";   // 已開始閱讀後又展開複習的 "id|level"
+function rdStartReading(){
+  RD_PRE.add(rdCurId + "|" + RD_LEVEL); RD_PRE_OPEN = "";
+  try{ localStorage.setItem("eci-rd-pre", JSON.stringify([...RD_PRE].slice(-600))); }catch(e){}
+  renderReading(rdCurId, true);
+  rdScrollTo(".rd-article");
+}
+function rdScrollTo(sel){ const el = document.querySelector(sel); if(!el) return;   // 留出頂端固定標題列的高度
+  const top = (document.querySelector("header, .topbar, [role=banner]")?.offsetHeight || 60) + 12;
+  window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - top, behavior:"smooth"}); }
+function rdTogglePre(){ const k = rdCurId + "|" + RD_LEVEL; RD_PRE_OPEN = RD_PRE_OPEN === k ? "" : k; renderReading(rdCurId, true);
+  if(RD_PRE_OPEN) rdScrollTo(".rd-pre"); }
 const RD_ST_K = {m:"主旨", t:"主題", c:"結論"};
 function rdStMark(p, i, lv, fmt = g => rdMarkText(g, lv), pre = "st"){   // 學習單（教師版）用 rdEsc + "wst"
   const st = lv.st, n = lv.text.length, marks = [];
@@ -14305,6 +14334,24 @@ function renderReading(id, keepScroll){
        <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>`
     : `<button class="btn btn-primary" ${done<total?"disabled":""} onclick="rdCheck()">${done<total?`還有 ${total-done} 題未作答`:"對答案 Check answers →"}</button>`;
   const speakBtn = tts.ok ? `<button class="btn btn-ghost" onclick="rdSpeak('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>` : "";
+  /* Step 1 先背單字片語（見 rdStartReading） */
+  const nPh = (lv.ph || []).length, preKey = r.id + "|" + RD_LEVEL;
+  const hasPre = lv.gloss.length > 0 || nPh > 0;
+  const started = !hasPre || RD_PRE.has(preKey);
+  const preOpen = hasPre && (!started || RD_PRE_OPEN === preKey);
+  const rvSec = `<section class="rv">
+      <div class="rv-head"><h3>🎮 玩單字 Play with these words</h3><span>用本篇 ${lv.gloss.length} 個單字，選一種玩法練習（${lv.cefr}）</span></div>
+      <div id="rv-stage"></div>
+    </section>`;
+  const preSec = !hasPre ? "" : preOpen ? `<section class="rd-pre">
+      <div class="rd-pre-h"><span class="rd-step">Step 1</span><h2>先背單字・片語 Words &amp; Phrases first</h2>${started ? `<button class="rd-pre-fold" onclick="rdTogglePre()">收起 ▲</button>` : ""}</div>
+      <p class="rd-pre-tip">讀文章前，先認識這篇（${lv.cefr}）的 <b>${lv.gloss.length} 個單字</b>${nPh ? `和 <b>${nPh} 個片語</b>` : ""}：點 🔊 跟著唸，再挑一個單字遊戲玩，記熟了再開始閱讀，文章會讀得更順。</p>
+      ${lv.gloss.length ? `<div class="rd-pre-sub">📝 單字 Words</div><div class="rd-gloss">${gloss}</div>` : ""}
+      ${rdPhrasesHTML(lv)}
+      ${lv.gloss.length >= 2 ? rvSec : ""}
+      ${started ? "" : `<div class="rd-pre-go"><button class="btn btn-primary" onclick="rdStartReading()">✓ 背好了，開始閱讀 Step 2 →</button><small>按下後出現文章、跟讀錄音和閱讀測驗</small></div>`}
+    </section>`
+    : `<div class="rd-pre-bar"><span>✓ Step 1 單字片語已背過（${lv.gloss.length} 個單字${nPh ? `・${nPh} 個片語` : ""}）</span><button class="rd-pre-fold" onclick="rdTogglePre()">展開複習 ▼</button></div>`;
 
   app.innerHTML = `<div class="view">
     <div class="crumb"><a href="#/reading">News reading</a> › ${r.topic}</div>
@@ -14314,6 +14361,8 @@ function renderReading(id, keepScroll){
         <div class="rd-card-zh">${r.zh}</div>
         <div class="rd-src">改寫自 ${r.src} 等報導的事實 · ${r.date}</div></div></div>
     <div class="rd-lv-tabs">${tabs}</div>
+    ${preSec}
+    ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
     <div class="rd-article">
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
@@ -14327,11 +14376,7 @@ function renderReading(id, keepScroll){
         <button class="btn btn-primary" onclick="location.hash='#/readgame/${r.id}/${RD_LEVEL}'">🎮 聽力更正遊戲 Fix-it Game</button></div>
       ${RD_GLOSS?`<div class="rd-gloss">${gloss}</div>`:""}
     </div>
-    ${rdPhrasesHTML(lv)}
-    <section class="rv">
-      <div class="rv-head"><h3>🎮 玩單字 Play with these words</h3><span>用本篇 ${lv.gloss.length} 個單字，選一種玩法練習（${lv.cefr}）</span></div>
-      <div id="rv-stage"></div>
-    </section>
+    ${preOpen ? "" : rdPhrasesHTML(lv) + rvSec}
     <section class="rv ra">
       <div class="rv-head"><h3>🎤 跟讀錄音 Read Aloud</h3><span>先逐句跟讀練習，再整篇錄音交給老師</span></div>
       <div id="ra-stage"></div>
@@ -14341,7 +14386,7 @@ function renderReading(id, keepScroll){
     <div class="rd-cta">${cta}</div>
     <div class="rd-discuss"><h3>💬 Discussion 討論與寫作</h3>
       <ol>${r.discuss.map(d=>`<li>${d}</li>`).join("")}</ol>
-      <p class="rd-dw-note">✍️ 和老師討論完，用<b>完整的英文句子</b>寫下你的答案（課堂上或回家作業）。按上方「🖨 列印練習卷」會附作答格線。</p></div>
+      <p class="rd-dw-note">✍️ 和老師討論完，用<b>完整的英文句子</b>寫下你的答案（課堂上或回家作業）。按上方「🖨 列印練習卷」會附作答格線。</p></div>`}
     <div class="rd-source"><div class="rd-source-h">📰 資料來源 Source</div>
       改寫自 <b>${r.src}</b> 等媒體之公開報導（${r.date}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載；文中觀點與用字為教學改寫，著作權歸原報導媒體所有。</div>
     ${echoModalHTML()}
