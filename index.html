@@ -13993,9 +13993,10 @@ function rdSheetHTML(r, lv, label){
   ${label?`<div class="day-tag">${rdEsc(label)}</div>`:""}
   <h1>${rdPlain(lv.title)}</h1>
   <div class="meta"><span class="cefr">${rdEsc(lv.cefr)}</span>${rdEsc(r.topic)} · ${rdEsc(r.zh)} · 改寫自 ${rdEsc(r.src)}</div>
+  ${gloss?`<h2>Step 1　Words 先背單字</h2><p class="ws-tip">讀文章前，先把這些單字唸過、記住意思，等一下在文章裡看到會更容易懂。</p><div class="gloss">${gloss}</div>
+  <h2>Step 2　Read 閱讀文章</h2>`:""}
   <div class="article">${paras}</div>
   ${stBox}
-  ${gloss?`<h2>Words 單字</h2><div class="gloss">${gloss}</div>`:""}
   ${cwSec}
   <h2>Comprehension Questions 閱讀測驗</h2>
   ${qs}

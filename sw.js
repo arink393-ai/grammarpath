@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v283-vocab-first-reading";
+const CACHE = "eci-v284-worksheet-words-first";
 const SHELL = [
   "./",
   "./index.html",
