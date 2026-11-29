@@ -1463,7 +1463,8 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .word:disabled{opacity:.28;cursor:default;transform:none}
 .built .word{background:var(--paper);border-color:var(--teal-line)}
 .spot-sent{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:6px}
-.spot-w{border-radius:7px;padding:6px 10px;font:500 17px var(--serif);color:var(--ink);border:1.5px solid transparent}
+.spot-w{border-radius:7px;padding:6px 10px;font:500 17px var(--serif);color:var(--ink);border:1.5px dashed var(--line);background:rgba(255,255,255,.6);margin:2px}
+.qprompt .z{display:block;font-size:14px;color:var(--muted);margin-top:3px;font-family:var(--sans)}
 .spot-w:hover{background:var(--teal-bg);border-color:var(--teal-line)}
 .spot-w.ok{background:var(--good-bg);border-color:var(--good);color:var(--good)}
 .spot-w.bad{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
@@ -2395,7 +2396,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="lesson-notes.js?v=20"></script>
 <script src="ted-data.js?v=1"></script>
 <script src="homework.js?v=20"></script>
-<script src="student-info.js?v=10"></script>
+<script src="student-info.js?v=11"></script>
 <script src="usage.js?v=2"></script>
 <script src="ving-game.js?v=1"></script>
 <script src="offline-content.js?v=19"></script>
@@ -17689,7 +17690,7 @@ function renderQuestion(){
   else if(q.t==="order"){
     S.built = [];
     S.bank = shuffle(q.words.map((w,ix)=>({w,ix})));
-    body = `<div class="qprompt" style="font-size:16px;font-family:var(--sans);color:var(--body)">${S.listen? "🎧 Listen, then tap the words to build the sentence you heard:" : "Tap the words to build the sentence:"}</div>
+    body = `<div class="qprompt" style="font-size:16px;font-family:var(--sans);color:var(--body)">${S.listen? "🎧 Listen, then tap the words to build the sentence you heard: <span class=\"z\">聽完後，依序點單字，拼出你聽到的句子。</span>" : "Tap the words to build the sentence: <span class=\"z\">依正確順序點單字，組成句子（點錯可再點一下拿掉）。</span>"}</div>
       <div class="built" id="builtRow"></div><div class="bank" id="bankRow"></div>
       <div style="display:flex;gap:10px;margin-top:16px">
         <button class="btn btn-ghost" onclick="undoWord()">↩ Undo</button>
@@ -17697,7 +17698,7 @@ function renderQuestion(){
   }
   else if(q.t==="spot"){
     const words = q.sent.split(" ");
-    body = `<div class="qprompt" style="font-size:16px;font-family:var(--sans);color:var(--body)">One word is wrong — tap it:</div>
+    body = `<div class="qprompt" style="font-size:16px;font-family:var(--sans);color:var(--body)">One word is wrong — tap it: <span class="z">句子裡有一個字錯了，請點那個字。</span></div>
       <div class="spot-sent">${words.map((w,ix)=>`<button class="spot-w" data-ix="${ix}" onclick="answerSpot(${ix})">${esc(w)}</button>`).join("")}</div>`;
   }
   const listenNote = q.t==="fill" ? "Hear the full sentence, then type the missing word."
@@ -17720,7 +17721,7 @@ function renderQuestion(){
   if(S.listen) setTimeout(()=>playQ(), 400);
 }
 function paintOrder(){
-  $("#builtRow").innerHTML = S.built.map((b,ix)=>`<button class="word" onclick="removeWord(${ix})">${esc(b.w)}</button>`).join("") || `<span style="color:var(--muted);font-size:13px;align-self:center">Your sentence appears here…</span>`;
+  $("#builtRow").innerHTML = S.built.map((b,ix)=>`<button class="word" onclick="removeWord(${ix})">${esc(b.w)}</button>`).join("") || `<span style="color:var(--muted);font-size:13px;align-self:center">Your sentence appears here… 句子會出現在這裡</span>`;
   $("#bankRow").innerHTML = S.bank.map((b,ix)=> b.used? `<button class="word" disabled>${esc(b.w)}</button>` : `<button class="word" onclick="pickWord(${ix})">${esc(b.w)}</button>`).join("");
 }
 function pickWord(ix){ const b=S.bank[ix]; if(b.used) return; b.used=true; S.built.push(b); paintOrder(); }

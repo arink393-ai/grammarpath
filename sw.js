@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v281-ws-suyang";
+const CACHE = "eci-v282-weekly-qa";
 const SHELL = [
   "./",
   "./index.html",
@@ -84,7 +84,7 @@ const SHELL = [
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=20",
   "./homework.js?v=20",
-  "./student-info.js?v=10",
+  "./student-info.js?v=11",
   "./usage.js?v=2",
   "./ving-game.js?v=1",
   "./offline-content.js?v=19",
