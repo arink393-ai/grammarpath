@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v284-worksheet-words-first";
+const CACHE = "eci-v285-sva-lesson";
 const SHELL = [
   "./",
   "./index.html",
@@ -82,7 +82,7 @@ const SHELL = [
   "./progress-sync.js?v=1",
   "./word-checkin.js?v=1",
   "./curriculum-loader.js?v=15",
-  "./lesson-notes.js?v=20",
+  "./lesson-notes.js?v=21",
   "./homework.js?v=20",
   "./student-info.js?v=11",
   "./usage.js?v=2",

@@ -1,0 +1,66 @@
+# zh
+## 三種連接，三種規則
+兩個主詞連在一起時，動詞要用單數還是複數，<b>先看連接它們的字</b>：是「加起來」、「二選一」，還是「一個主角帶一個附帶」。
+表：先看連接詞
+| 連接方式 | 連接詞 | 動詞跟誰 | 例句 |
+|---|---|---|---|
+| 加起來 | and、both…and | 複數 | Tom <b>and</b> Mary <b>are</b> here. |
+| 二選一／否定 | or、either…or、neither…nor、not only…but also、not…but | 最近的 B（就近原則） | Neither Tom nor <b>his parents are</b> here. |
+| 附帶 | with、as well as、along with、together with、including | 前面的 A | <b>The teacher</b>, as well as the students, <b>is</b> here. |
+> 口訣：and 加起來，or／nor 看最近，with／as well as 看前面。
+
+## and 的例外
+| 情況 | 例句 |
+|---|---|
+| 指同一個人或一個整體 | The singer and songwriter <b>is</b> here.（同一人）／Bread and butter <b>is</b> my breakfast. |
+| 前面有 each／every | <b>Every</b> boy and girl <b>has</b> a locker. |
+註：兩個名詞前各有 the，通常是兩個人：The singer and the songwriter <b>are</b> here.
+
+## 就近原則：換順序，動詞也跟著換
+| 句子 | 最近的主詞 | 動詞 |
+|---|---|---|
+| Neither Tom nor his parents ___ here. | his parents（複數） | are |
+| Neither his parents nor Tom ___ here. | Tom（單數） | is |
+> There be 句型也看最近的名詞：There <b>is</b> a pen and two books on the desk.
+
+## 附帶片語不算主詞
+with、as well as、along with、together with、including 帶出的部分只是補充，常用逗號隔開；把它整段遮起來，剩下的就是真正的主詞。
+| 句子 | 遮掉附帶後 | 動詞 |
+|---|---|---|
+| My brother, along with his friends, ___ basketball. | My brother ___ basketball. | plays |
+| The students, as well as the teacher, ___ excited. | The students ___ excited. | are |
+
+## 判斷三步驟
+| 步驟 | 做法 |
+|---|---|
+| 1 | 找出連接 A 和 B 的字 |
+| 2 | and／both…and → 複數（再檢查 each／every、是不是同一人） |
+| 3 | or／nor／not only…but also → 看 B；with／as well as → 看 A |
+
+# mc
+Q: My cousin and I ___ in the same school. || 我和我表妹在同一所學校。
+A: is | are* | am
+W: A and B 加起來是複數 → are。
+Q: Either Amy or her brothers ___ going to help us. || 不是 Amy 就是她的哥哥們會來幫我們。
+A: is | are* | am
+W: 就近原則：her brothers 是複數 → are。
+Q: The captain, together with his team, ___ ready. || 隊長和他的隊員都準備好了。
+A: is* | are | be
+W: together with 是附帶，動詞跟前面的 the captain → is。
+Q: Not only the students but also the teacher ___ tired. || 不只學生，連老師也很累。
+A: was* | were | are
+W: 就近原則：the teacher 單數 → was。
+
+# err
+S: Tom and Mary [is|are] my best friends. || Tom 和 Mary 是我最好的朋友。
+W: A and B 加起來是複數。
+S: Neither my parents nor my brother [are|is] at home. || 我爸媽和我哥都不在家。
+W: 就近原則：最近的 my brother 是單數。
+S: The teacher, as well as the students, [are|is] excited. || 老師和學生們都很興奮。
+W: as well as 是附帶，動詞跟前面的 the teacher。
+
+# mk
+- A and B 加起來是複數，用 are。
+- neither…nor 用就近原則：看最近的 my brother（單數）。
+- as well as 是附帶片語，動詞跟前面的主詞 the teacher。
+- every 讓主詞一個一個算，用單數 has。

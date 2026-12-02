@@ -43,6 +43,13 @@ test('service worker keeps offline downloads and unrelated caches during upgrade
  let response;events.fetch({request:{method:'GET',mode:'navigate',url:'https://example.test/grammarpath/vocab/?book=jh7'},respondWith:p=>response=p});assert.equal(await(await response).text(),'vocab shell');
 });
 test('offline and service-worker asset lists match the pages (tools/sync_assets.py --check)',()=>{const r=require('node:child_process').spawnSync('python3',['tools/sync_assets.py','--check'],{encoding:'utf8'});assert.equal(r.status,0,r.stdout+r.stderr);});
+test('lesson content files never override the catalog title / zh / number / unit',()=>{
+  const fs=require('node:fs'), html=fs.readFileSync('index.html','utf8'), a=html.indexOf('const DATA = ')+13;
+  let d=0,e=a; for(;e<html.length;e++){ const c=html[e]; if(c==='"'){ e++; while(html[e]!=='"'){ if(html[e]==='\\') e++; e++; } } else if(c==='{') d++; else if(c==='}'){ d--; if(!d){ e++; break; } } }
+  const cat=Object.fromEntries(JSON.parse(html.slice(a,e)).lessons.map(l=>[l.id,l]));
+  for(const lv of ['basic','intermediate','advanced']) for(const l of JSON.parse(fs.readFileSync(`curriculum/${lv}.json`,'utf8')))
+    for(const k of ['title','zh','n','unit']) if(k in l) assert.equal(l[k],cat[l.id][k],`${lv}/${l.id}.${k} differs from DATA.lessons — a rename in index.html would be undone when the lesson loads`);
+});
 test('multiple-choice answers are spread evenly over A–D (tools/balance_lessons.py --check)',()=>{const r=require('node:child_process').spawnSync('python3',['tools/balance_lessons.py','--check'],{encoding:'utf8'});assert.equal(r.status,0,r.stdout+r.stderr);});
 test('lesson notes are rebuilt from tools/notes-src (tools/build_notes.py --check)',()=>{const r=require('node:child_process').spawnSync('python3',['tools/build_notes.py','--check'],{encoding:'utf8'});assert.equal(r.status,0,r.stdout+r.stderr);});
 test('lesson notes mark the wrong words from a ✗/✓ pair',()=>{const w={};const vm=require('node:vm');vm.runInNewContext(require('node:fs').readFileSync('lesson-notes.js','utf8'),{window:w});const d=w.LessonNotes.diffMark;
