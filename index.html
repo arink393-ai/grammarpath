@@ -13922,6 +13922,8 @@ function rdSheetHTML(r, lv, label){
   const stBox   = lv.st ? `<div class="wst-panel"><div class="wst-h">🧭 文章結構（教師版）</div>
     <div class="wst-legend"><span class="wst-chip wst-m">主旨句</span><span class="wst-chip wst-t">主題句</span><span class="wst-chip wst-s">支持論述</span><span class="wst-chip wst-c">結論句</span></div>
     <div class="wst-main"><b>📌 全文主旨：</b>${rdEsc(lv.st.mz)}${lv.st.m ? "" : "（本篇沒有明寫主旨句，需自行歸納）"}${lv.st.c ? "" : "（本篇以事實收尾，沒有另寫結論句）"}</div></div>` : "";
+  /* 片語清單（Step 1，放文章前）：片語・中文・例句；不放原文句子，免得洩漏後面「片語填空」的答案 */
+  const phList  = (lv.ph||[]).map(x=>`<li><b>${rdEsc(x.p)}</b> <span class="ph-zh">${rdEsc(x.zh)}</span>${x.ex?`<div class="ph-ex">e.g. ${rdEsc(x.ex)}</div>`:""}</li>`).join("");
   const gloss   = (lv.gloss||[]).map(g=>`<span class="g"><b>${rdEsc(g[0])}</b> <i>${rdEsc(g[1])}</i> ${rdEsc(g[2])}</span>`).join("");
   const cw = cwForLevel(lv);
   const cwSec = cw ? `<div class="cwp-sec"><h2>Vocabulary Crossword 單字填字</h2>
@@ -13996,7 +13998,9 @@ function rdSheetHTML(r, lv, label){
   ${label?`<div class="day-tag">${rdEsc(label)}</div>`:""}
   <h1>${rdPlain(lv.title)}</h1>
   <div class="meta"><span class="cefr">${rdEsc(lv.cefr)}</span>${rdEsc(r.topic)} · ${rdEsc(r.zh)} · 改寫自 ${rdEsc(r.src)}</div>
-  ${gloss?`<h2>Step 1　Words 先背單字</h2><p class="ws-tip">讀文章前，先把這些單字唸過、記住意思，等一下在文章裡看到會更容易懂。</p><div class="gloss">${gloss}</div>
+  ${gloss||phList?`<h2>Step 1　${gloss&&phList?"Words &amp; Phrases 先背單字・片語":phList?"Phrases 先背片語":"Words 先背單字"}</h2><p class="ws-tip">讀文章前，先把這些${gloss&&phList?"單字和片語":phList?"片語":"單字"}唸過、記住意思，等一下在文章裡看到會更容易懂。</p>
+  ${gloss?`<div class="pre-sub">📝 單字 Words</div><div class="gloss">${gloss}</div>`:""}
+  ${phList?`<div class="pre-sub">🔗 片語 Phrases</div><ul class="ph-list">${phList}</ul>`:""}
   <h2>Step 2　Read 閱讀文章</h2>`:""}
   <div class="article">${paras}</div>
   ${stBox}
@@ -14056,6 +14060,12 @@ function rdOpenWorksheet(sections, docTitle){
 #rd-print-preview .cefr{display:inline-block;border:1px solid #B4623B;color:#79401F;border-radius:99px;padding:1px 9px;font:700 9pt system-ui,sans-serif;margin-right:6px}
 #rd-print-preview .article p{margin:0 0 10px;text-align:justify}
 #rd-print-preview h2{font:700 13pt system-ui,sans-serif;color:#7A5B49;border-bottom:2px solid #EEE0D0;padding-bottom:4px;margin:24px 0 12px}
+#rd-print-preview .pre-sub{font:700 10.5pt system-ui,sans-serif;color:#79401F;margin:10px 0 5px}
+#rd-print-preview ul.ph-list{list-style:none;margin:0;padding:8px 14px;background:#FBF3E8;border:1px solid #F0E2CE;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font:10.5pt system-ui,sans-serif}
+#rd-print-preview ul.ph-list li{break-inside:avoid}
+#rd-print-preview .ph-zh{color:#333}
+#rd-print-preview .ph-ex{font:italic 9.5pt Georgia,'Times New Roman',serif;color:#555;margin-top:1px}
+@media(max-width:600px){#rd-print-preview ul.ph-list{grid-template-columns:1fr}}
 #rd-print-preview .gloss{font:10.5pt system-ui,sans-serif;background:#FBF3E8;border:1px solid #F0E2CE;border-radius:8px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px 18px}
 #rd-print-preview .gloss .g b{color:#111}
 #rd-print-preview .gloss .g i{color:#555;font-style:italic}
