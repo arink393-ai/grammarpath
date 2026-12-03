@@ -14430,7 +14430,7 @@ function rvOpen(mode){
   else if(mode==="anagram"){ RV.order=shuffle(idx.slice()); RV.answered=false; RV.correct=false; RV.scram=RV.order.map(wi=>rvScramble(words[wi].w)); }
   else if(mode==="cross"){ const seen={}, cwords=[]; words.forEach(x=>{ const W=x.w.toUpperCase(); if(/^[A-Z]{3,}$/.test(W) && !seen[W]){ seen[W]=1; cwords.push({w:W, zh:x.zh, pos:x.pos}); } }); RV.cw = cwords.length>=2 ? cwFinalize(cwBuild(cwords)) : null; }
   rvRender(true);
-  if(mode==="listen"||mode==="spell") rvSayCurrent();
+  if(mode==="listen"||mode==="spell"||mode==="flash") rvSayCurrent();   // 閃卡：一出現就唸
 }
 function rvClose(){ RV=null; rvRender(); }
 function rvProgressText(){
@@ -14467,14 +14467,14 @@ function rvSayCurrent(){ if(!RV)return; const wi=RV.mode==="listen"?RV.qs[RV.i].
 /* --- flash --- */
 function rvFlashHTML(){ const c=RV.words[RV.order[RV.i]], n=RV.words.length;
   return `<div class="rv-flash ${RV.flip?"flip":""}" onclick="rvFlip()"><div class="rv-fi">
-      <div class="rv-ff"><div class="rv-fw">${c.w}</div><div class="rv-fbtns"><button class="rv-say" onclick="event.stopPropagation();speak('${rvEsc(c.w)}')">🔊</button><button class="rv-star ${sitIsSaved(c.w)?"on":""}" title="收藏到我的句庫" onclick="event.stopPropagation();rvSaveWord('${rvEsc(c.w)}','${rvEsc(c.zh)}')">${sitIsSaved(c.w)?"★":"☆"}</button></div><div class="rv-chint">點卡片看中文 →</div></div>
+      <div class="rv-ff"><div class="rv-fw">${c.w}</div><div class="rv-fbtns"><button class="rv-say" onclick="event.stopPropagation();speak('${rvEsc(c.w)}')">🔊</button><button class="rv-star ${sitIsSaved(c.w)?"on":""}" title="收藏到我的句庫" onclick="event.stopPropagation();rvSaveWord('${rvEsc(c.w)}','${rvEsc(c.zh)}')">${sitIsSaved(c.w)?"★":"☆"}</button></div><div class="rv-chint">換卡會自動唸 · 點卡片看中文 →</div></div>
       <div class="rv-fb"><div class="rv-fpos">${c.pos}</div><div class="rv-fzh">${c.zh}</div><div class="rv-chint">← 點卡片翻回</div></div>
     </div></div>
     <div class="rv-nav"><button class="btn btn-ghost" onclick="rvFlashNav(-1)" ${RV.i===0?"disabled":""}>← 上一張</button>
       <span>${RV.i+1} / ${n}</span>
       <button class="btn btn-ghost" onclick="rvFlashNav(1)" ${RV.i===n-1?"disabled":""}>下一張 →</button></div>`; }
-function rvFlip(){ if(!RV)return; RV.flip=!RV.flip; rvRender(); }
-function rvFlashNav(d){ if(!RV)return; RV.i=Math.max(0,Math.min(RV.words.length-1,RV.i+d)); RV.flip=false; rvRender(); }
+function rvFlip(){ if(!RV)return; RV.flip=!RV.flip; rvRender(); if(!RV.flip) rvSayCurrent(); }   // 翻回英文面再唸一次
+function rvFlashNav(d){ if(!RV)return; const i=Math.max(0,Math.min(RV.words.length-1,RV.i+d)); if(i===RV.i)return; RV.i=i; RV.flip=false; rvRender(); rvSayCurrent(); }
 /* --- match --- */
 function rvMatchHTML(){
   const left=RV.leftOrder.map(wi=>{const c=RV.words[wi],done=RV.matched[wi],sel=RV.sel===wi;

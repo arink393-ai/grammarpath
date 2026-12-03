@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v287-match-tap-speak";
+const CACHE = "eci-v288-flash-auto-speak";
 const SHELL = [
   "./",
   "./index.html",
