@@ -14478,12 +14478,12 @@ function rvFlashNav(d){ if(!RV)return; RV.i=Math.max(0,Math.min(RV.words.length-
 /* --- match --- */
 function rvMatchHTML(){
   const left=RV.leftOrder.map(wi=>{const c=RV.words[wi],done=RV.matched[wi],sel=RV.sel===wi;
-    return `<button class="rv-m rv-ml ${done?"done":""} ${sel?"sel":""}" ${done?"disabled":""} onclick="rvMatchLeft(${wi})"><span>${c.w}</span><span class="rv-say sm" onclick="event.stopPropagation();speak('${rvEsc(c.w)}')">🔊</span></button>`;}).join("");
+    return `<button class="rv-m rv-ml ${done?"done":""} ${sel?"sel":""}" ${done?"disabled":""} onclick="rvMatchLeft(${wi})"><span>${c.w}</span><span class="rv-say sm" aria-hidden="true">🔊</span></button>`;}).join("");
   const right=RV.rightOrder.map(wi=>{const c=RV.words[wi],done=RV.matched[wi],bad=RV.wrong===wi;
     return `<button class="rv-m rv-mr ${done?"done":""} ${bad?"bad":""}" ${done?"disabled":""} onclick="rvMatchRight(${wi})">${c.zh}</button>`;}).join("");
-  const win=Object.keys(RV.matched).length===RV.words.length?`<div class="rv-win">🎉 全部配對完成！<button class="btn btn-ghost" onclick="rvOpen('match')">再玩一次 ↻</button></div>`:`<p class="rv-tip">先點左邊英文，再點右邊中文配對。</p>`;
+  const win=Object.keys(RV.matched).length===RV.words.length?`<div class="rv-win">🎉 全部配對完成！<button class="btn btn-ghost" onclick="rvOpen('match')">再玩一次 ↻</button></div>`:`<p class="rv-tip">先點左邊英文（會唸出發音），再點右邊中文配對。</p>`;
   return `<div class="rv-match"><div class="rv-col">${left}</div><div class="rv-col">${right}</div></div>${win}`; }
-function rvMatchLeft(wi){ if(!RV||RV.matched[wi])return; RV.sel=wi; RV.wrong=null; rvRender(); }
+function rvMatchLeft(wi){ if(!RV||RV.matched[wi])return; speak(RV.words[wi].w); RV.sel=wi; RV.wrong=null; rvRender(); }   // 點英文就唸出來
 function rvMatchRight(wi){ if(!RV||RV.matched[wi])return; if(RV.sel==null)return;
   if(RV.sel===wi){ RV.matched[wi]=1; RV.sel=null; RV.wrong=null;
     if(Object.keys(RV.matched).length===RV.words.length && !RV.awarded){ RV.awarded=true; rvAward(); }
