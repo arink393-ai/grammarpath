@@ -97,3 +97,17 @@
   - 素養題讓學生把理論套到生活，或判斷某個說法是否站得住。
 - **語音**：常駐的 ideas 文章用 `node tools/gen_audio.mjs --cat=ideas` 只錄這個分類（不會動到其他文章）。
 - **圖示**：`RD_ART` 已有 crystal、pill、magnifier、ticket、curve、pyramid、butterfly、field、halo、plane、anchor、sprout、pie、target、spotlight、note、razor、marshmallow、checklist、lines、snowball、box、grapes、coin、glass、hourglass、stairs、window、camera，可重用或新增。
+
+## 📝 每月複習卷（2026-12-05 起）
+
+每月一份 **B1–B2** 總複習，範圍＝當月的 ⭐ 本週重點（`week` 落在該月的文章）。資料放 `reviews/<YYYY-MM>.json`，寫好後在 index.html 的 `MR_LIST` 加一筆 `{m, label, open, v}`（`open`＝學生開始看得到的日期，通常是當月最後一週重點的週一；**改了 json 要把 `v` 加 1**，不然瀏覽器會用舊檔）。範本：`reviews/2026-11.json`。
+
+題型（比照學測）與資料格式：
+- `mcq`（一、詞彙 10 題；二、文法 10 題）：`{q:"…___…", opts[4], a, why, src?(文章 id), pt?(文法重點)}`。詞彙題的字取自當月文章 B/C 級 gloss。
+- `cloze`（三、綜合測驗 2 篇×5 格）：`passages[{title, text[], items[{opts[4], a, why}]}]`，文中空格寫 `[[1]]…[[5]]`。
+- `bank`（四、文意選填 2 篇×5 格）：`passages[{title, text[], bank[7], ans[5], why[5]}]`，**bank 順序要打亂，答案不可照 A→E 排**。
+- `struct`（五、篇章結構 4 格）：`{title2, text[], opts[5](多一個干擾句), ans[4], why[4]}`。
+- `mixed`（六、混合題）：`{title2, text[], items[]}`，item `t` = `fill`（`blanks[{label, ans[可接受答案]}]`）／`multi`（`opts`, `a[]`）／`short`（`ref`, `keys`）。
+- `trans`（七、翻譯 2 題）：`{zh, ref[], keys, pts}`。`keys` 是「每組任一個字出現就算」的關鍵字組，只做提示，最後以老師批改為準。
+
+出題注意：句子自己寫、不要整句照抄文章；ABCD 答案分布要平均；混合題短文的事實要查證。題號由程式自動連續編。

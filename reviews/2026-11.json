@@ -1,0 +1,629 @@
+{
+ "month": "2026-11",
+ "title": "11 月複習卷 November Review",
+ "level": "B1–B2",
+ "articles": [
+  "us-midterms-2026",
+  "armistice-day",
+  "childrens-rights-day",
+  "thanksgiving-2026"
+ ],
+ "intro": "範圍：11 月四篇本週重點——美國期中選舉、一戰停戰日、世界兒童日、感恩節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "Voters must mark their choices on the ___ and drop it into the box.",
+     "opts": [
+      "ballot",
+      "budget",
+      "banner",
+      "bulletin"
+     ],
+     "a": 0,
+     "src": "us-midterms-2026",
+     "why": "ballot 選票：在選票上圈選後投進票匭。budget 預算、banner 橫幅、bulletin 公告。"
+    },
+    {
+     "q": "During the war, many ___, ordinary people who were not soldiers, lost their homes.",
+     "opts": [
+      "veterans",
+      "officials",
+      "civilians",
+      "colonists"
+     ],
+     "a": 2,
+     "src": "armistice-day",
+     "why": "civilians 平民：句中說明「不是士兵的一般人」。veterans 退伍軍人、officials 官員、colonists 殖民者。"
+    },
+    {
+     "q": "Every year on November 11, people ___ two minutes of silence to remember the soldiers who died.",
+     "opts": [
+      "deserve",
+      "observe",
+      "reserve",
+      "preserve"
+     ],
+     "a": 1,
+     "src": "armistice-day",
+     "why": "observe silence 默哀（遵守、舉行儀式）。deserve 應得、reserve 預訂、preserve 保存——字形相近，要看意思。"
+    },
+    {
+     "q": "The two groups formed an ___ and promised to help each other if either was attacked.",
+     "opts": [
+      "audience",
+      "alliance",
+      "appliance",
+      "allowance"
+     ],
+     "a": 1,
+     "src": "thanksgiving-2026",
+     "why": "alliance 同盟：互相承諾援助。audience 觀眾、appliance 家電、allowance 零用錢。"
+    },
+    {
+     "q": "Almost every country has ___ the treaty, which means it has officially agreed to follow it.",
+     "opts": [
+      "rescued",
+      "rewarded",
+      "rejected",
+      "ratified"
+     ],
+     "a": 3,
+     "src": "childrens-rights-day",
+     "why": "ratify 批准（條約）：正式同意遵守。rejected 拒絕，與後半句意思相反。"
+    },
+    {
+     "q": "Children must be protected from ___, such as being forced to work long hours for very little money.",
+     "opts": [
+      "exploitation",
+      "exploration",
+      "explanation",
+      "exaggeration"
+     ],
+     "a": 0,
+     "src": "childrens-rights-day",
+     "why": "exploitation 剝削：被迫長時間工作卻拿很少錢。exploration 探索、explanation 解釋、exaggeration 誇大。"
+    },
+    {
+     "q": "In 1863, President Lincoln ___ a national day of thanks to bring the divided country together.",
+     "opts": [
+      "complained",
+      "proclaimed",
+      "explained",
+      "retained"
+     ],
+     "a": 1,
+     "src": "thanksgiving-2026",
+     "why": "proclaim 宣布（正式公告）。complain 抱怨、explain 解釋、retain 保留。"
+    },
+    {
+     "q": "Neither party had enough votes, so Congress was stuck in ___ and no new laws were passed for months.",
+     "opts": [
+      "landmark",
+      "shortcut",
+      "gridlock",
+      "spotlight"
+     ],
+     "a": 2,
+     "src": "us-midterms-2026",
+     "why": "gridlock 僵局：卡住、沒有法案能通過。landmark 地標、shortcut 捷徑、spotlight 聚光燈。"
+    },
+    {
+     "q": "Many families ___ the time they spend together at Thanksgiving even more than the food.",
+     "opts": [
+      "abandon",
+      "postpone",
+      "imitate",
+      "cherish"
+     ],
+     "a": 3,
+     "src": "thanksgiving-2026",
+     "why": "cherish 珍惜（文章用 cherished 珍視的）。abandon 拋棄、postpone 延後、imitate 模仿。"
+    },
+    {
+     "q": "Because the president's party usually loses seats, many people see the midterms as a ___ on the government's performance.",
+     "opts": [
+      "verdict",
+      "recipe",
+      "rumor",
+      "souvenir"
+     ],
+     "a": 0,
+     "src": "us-midterms-2026",
+     "why": "verdict 裁決、評判：選民對政府表現打分數。recipe 食譜、rumor 謠言、souvenir 紀念品。"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題右下角標示考的文法重點。",
+   "items": [
+    {
+     "q": "The armistice ___ at dawn, but fighting continued until 11 a.m.",
+     "opts": [
+      "has been signed",
+      "had been signed",
+      "was signing",
+      "signs"
+     ],
+     "a": 1,
+     "pt": "過去完成式被動",
+     "why": "簽約發生在「戰鬥持續到 11 點」之前，且停戰協定是「被簽」→ 過去完成式被動 had been signed。"
+    },
+    {
+     "q": "All 435 House seats are up for election, ___ House members serve two-year terms.",
+     "opts": [
+      "because",
+      "although",
+      "unless",
+      "so that"
+     ],
+     "a": 0,
+     "pt": "連接詞：原因",
+     "why": "後半句說明「為什麼全部改選」→ because。although 雖然、unless 除非、so that 以便。"
+    },
+    {
+     "q": "It was not until 1941 ___ Congress fixed Thanksgiving on the fourth Thursday of November.",
+     "opts": [
+      "when",
+      "that",
+      "which",
+      "since"
+     ],
+     "a": 1,
+     "pt": "It was not until … that …",
+     "why": "固定句型 It was not until + 時間 + that + 子句「直到…才…」。"
+    },
+    {
+     "q": "The convention gives children the right ___ their views on matters that affect them.",
+     "opts": [
+      "express",
+      "expressing",
+      "to express",
+      "expressed"
+     ],
+     "a": 2,
+     "pt": "the right to V",
+     "why": "the right to + 原形動詞「做…的權利」。"
+    },
+    {
+     "q": "___ it was called \"the war to end all wars,\" another world war broke out about twenty years later.",
+     "opts": [
+      "Because",
+      "If",
+      "Once",
+      "Although"
+     ],
+     "a": 3,
+     "pt": "連接詞：讓步",
+     "why": "前後語意相反（號稱終結所有戰爭，卻又爆發大戰）→ Although 雖然。"
+    },
+    {
+     "q": "Taiwan, ___ is not a UN member, made the convention part of its own law in 2014.",
+     "opts": [
+      "which",
+      "that",
+      "where",
+      "what"
+     ],
+     "a": 0,
+     "pt": "非限定關係子句",
+     "why": "逗號後的補充說明（非限定用法）不能用 that，先行詞 Taiwan 在子句中當主詞 → which。"
+    },
+    {
+     "q": "If the Wampanoag ___ the newcomers, many colonists might not have survived their first winter.",
+     "opts": [
+      "did not help",
+      "had not helped",
+      "have not helped",
+      "would not help"
+     ],
+     "a": 1,
+     "pt": "與過去事實相反的假設",
+     "why": "主句是 might not have survived（與過去事實相反）→ if 子句用過去完成式 had not helped。"
+    },
+    {
+     "q": "Results can take days in close races, ___ mail-in ballots are still being counted.",
+     "opts": [
+      "unless",
+      "before",
+      "whether",
+      "as"
+     ],
+     "a": 3,
+     "pt": "連接詞 as（因為）",
+     "why": "as 在這裡表示原因「因為郵寄選票還在計算中」。"
+    },
+    {
+     "q": "Not only ___ the poppy a symbol of remembrance, but it also reminds people of the cost of war.",
+     "opts": [
+      "does",
+      "has",
+      "being",
+      "is"
+     ],
+     "a": 3,
+     "pt": "Not only 倒裝",
+     "why": "Not only 放句首要倒裝。原句是 The poppy is a symbol…，be 動詞直接移到主詞前 → is the poppy。"
+    },
+    {
+     "q": "Millions of children are still out of school, ___ the convention's promise far from reality.",
+     "opts": [
+      "make",
+      "made",
+      "making",
+      "to make"
+     ],
+     "a": 2,
+     "pt": "分詞構句（表結果）",
+     "why": "逗號後用 V-ing 表示前面事實造成的結果：「…，使得承諾離現實很遠」。"
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　Halfway Through a Term",
+     "text": [
+      "Every two years in November, Americans go to the polls to choose members of Congress. These midterm elections are held halfway through a president's term, [[1]] the president's own name is not on the ballot. Still, the results matter a great deal. If the president's party [[2]] control of the House or the Senate, it becomes much harder for the president to pass new laws.",
+      "[[3]], midterms give voters a chance to show whether they are happy with the government. Fewer people usually vote in midterms than in presidential elections, which means a small group of active voters can [[4]] the result. Some states have tried to make voting easier, for example by letting people vote by mail. Supporters say this helps more citizens [[5]] part in democracy."
+     ],
+     "items": [
+      {
+       "opts": [
+        "so",
+        "because",
+        "and",
+        "but"
+       ],
+       "a": 3,
+       "why": "前句說選舉在任期中間舉行，後句說總統本人不在選票上 → 語氣轉折 but。"
+      },
+      {
+       "opts": [
+        "loses",
+        "will lose",
+        "lost",
+        "losing"
+       ],
+       "a": 0,
+       "why": "if 條件句表未來，用現在式代替未來式 → loses。"
+      },
+      {
+       "opts": [
+        "Otherwise",
+        "In addition",
+        "Instead",
+        "Even so"
+       ],
+       "a": 1,
+       "why": "前段講期中選舉影響立法，這裡再補充另一個意義 → In addition 此外。"
+      },
+      {
+       "opts": [
+        "decide",
+        "delay",
+        "describe",
+        "deny"
+       ],
+       "a": 0,
+       "why": "投票的人少，少數積極選民就能「決定」結果 → decide。"
+      },
+      {
+       "opts": [
+        "make",
+        "take",
+        "play",
+        "have"
+       ],
+       "a": 1,
+       "why": "take part in 參與（固定片語）。"
+      }
+     ]
+    },
+    {
+     "title": "Passage B　In Flanders Fields",
+     "text": [
+      "In the spring of 1915, a Canadian doctor named John McCrae was working near the front line in Flanders, Belgium. After a close friend [[1]] in battle, McCrae noticed bright red poppies growing among the soldiers' graves. The flowers seemed to [[2]] even in soil that had been torn apart by war. Deeply moved, he wrote the poem \"In Flanders Fields.\"",
+      "The poem became popular [[3]] it was published, and it soon inspired others. An American teacher, Moina Michael, decided to wear a red poppy every day to remember the dead, and she [[4]] others to do the same. Today, millions of people wear paper poppies in November. For many, the small flower is a [[5]] that peace should never be taken for granted."
+     ],
+     "items": [
+      {
+       "opts": [
+        "killed",
+        "has killed",
+        "was killing",
+        "was killed"
+       ],
+       "a": 3,
+       "why": "朋友是「被殺」→ 被動語態 was killed。"
+      },
+      {
+       "opts": [
+        "fade",
+        "thrive",
+        "shrink",
+        "vanish"
+       ],
+       "a": 1,
+       "why": "連被戰火翻攪的土地都長滿罌粟花 → thrive 茁壯生長。fade 凋謝、shrink 縮小、vanish 消失都與 even 的語氣不符。"
+      },
+      {
+       "opts": [
+        "even though",
+        "as long as",
+        "as soon as",
+        "unless"
+       ],
+       "a": 2,
+       "why": "詩一發表就受歡迎 → as soon as 一…就…。"
+      },
+      {
+       "opts": [
+        "prevented",
+        "encouraged",
+        "blamed",
+        "forbade"
+       ],
+       "a": 1,
+       "why": "encourage sb to V 鼓勵某人去做。prevent／forbid 是阻止、禁止，意思相反。"
+      },
+      {
+       "opts": [
+        "receipt",
+        "rumor",
+        "reminder",
+        "reward"
+       ],
+       "a": 2,
+       "why": "a reminder that … 提醒人們…（本月 Thanksgiving 文章也用到 a reminder of）。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　A Promise to Children",
+     "text": [
+      "The Convention on the Rights of the Child was [[1]] by the United Nations in 1989. It lists the basic rights that every child should [[2]], such as going to school and getting medical care. One of its most important ideas is that children can [[3]] their own opinions, and adults are expected to listen and take those opinions [[4]]. Although almost every country has agreed to the treaty, many children still live in [[5]] conditions, working instead of studying."
+     ],
+     "bank": [
+      "quietly",
+      "express",
+      "dangerous",
+      "adopted",
+      "ancient",
+      "seriously",
+      "enjoy"
+     ],
+     "ans": [
+      3,
+      6,
+      1,
+      5,
+      2
+     ],
+     "why": [
+      "was ___ by the UN：被動語態要過去分詞 → adopted（通過）。",
+      "should + 原形動詞，「享有」權利 → enjoy。",
+      "can + 原形動詞，「表達」意見 → express。",
+      "take … seriously 認真看待（固定用法）→ seriously。",
+      "名詞 conditions 前要形容詞，「危險的」環境 → dangerous。"
+     ]
+    },
+    {
+     "title": "Passage B　Two Sides of Thanksgiving",
+     "text": [
+      "Thanksgiving is one of the most important [[1]] in the United States. Its story is usually [[2]] back to 1621, when English settlers and the Wampanoag people shared a harvest meal. The Wampanoag had helped the newcomers [[3]] their first hard year. Much later, in 1863, President Lincoln made it a national day of thanks to help [[4]] a country divided by war. Today, however, some Native Americans gather on the same day to [[5]] the land and lives their people lost."
+     ],
+     "bank": [
+      "mourn",
+      "traced",
+      "celebrate",
+      "survive",
+      "holidays",
+      "borrowed",
+      "unite"
+     ],
+     "ans": [
+      4,
+      1,
+      3,
+      6,
+      0
+     ],
+     "why": [
+      "one of the most important + 複數名詞 → holidays。",
+      "be traced back to 追溯到 → traced。",
+      "help sb + 原形動詞，幫新移民「撐過」第一年 → survive。",
+      "help + 原形動詞，「團結」分裂的國家 → unite。",
+      "為失去的土地和生命「哀悼」→ mourn。celebrate 慶祝與語意相反。"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Why We Keep Days of Remembrance",
+   "text": [
+    "Around the world, many countries set aside special days to remember important moments in their history. [[1]] In Britain and Canada, for example, people pin red poppies to their coats in early November and fall silent at 11 a.m. on November 11.",
+    "[[2]] In the United States, November 11 is called Veterans Day, and it honors everyone who has served in the military, not only those who died. Parades and speeches are common, and many restaurants offer free meals to veterans.",
+    "Remembrance days can also be painful. [[3]] For many Native Americans, Thanksgiving recalls the loss of land and lives, so since 1970 some have held a National Day of Mourning on the same day.",
+    "[[4]] They give people a chance to stop, look back, and think about what kind of future they want to build."
+   ],
+   "opts": [
+    "Not every country marks the same day in the same way.",
+    "These days often focus on wars, rights, or the founding of a nation.",
+    "The same event can mean very different things to different groups of people.",
+    "In the end, remembrance days are less about the past than about the present.",
+    "Turkey dinners and football games are the most popular parts of the holiday."
+   ],
+   "ans": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "why": [
+    "第一段先說各國有紀念日，(B) 說明這些日子通常紀念什麼，接著用 for example 舉英國、加拿大的例子。",
+    "第二段講美國的退伍軍人節和英國不同 → (A)「不是每個國家都用同樣方式紀念同一天」。",
+    "前句說紀念日也可能令人痛苦，(C) 點出同一件事對不同族群意義不同，再用原住民的感恩節作例子。",
+    "最後一段是結論，(D) 說紀念日與其說關於過去不如說關於現在，下一句 They give people a chance… 接著說明。(E) 只講感恩節吃什麼，和文章主旨無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "Should 16-Year-Olds Vote?",
+   "text": [
+    "In most democracies, people must be 18 to vote. However, a growing number of places have lowered the voting age to 16. In 2007, Austria became the first country in the European Union to let 16-year-olds vote in national elections. Malta later did the same, and Germany and Belgium allowed 16-year-olds to vote in the 2024 European Parliament elections.",
+    "Supporters point to an idea behind the Convention on the Rights of the Child: young people should have a say in decisions that affect them. Issues such as climate change, school costs and housing will shape their future more than anyone else's. Some researchers also believe that people who start voting at 16 are more likely to keep voting later in life, because they cast their first ballot while still living at home and learning about government at school.",
+    "Critics, on the other hand, worry that 16-year-olds are not mature enough and may simply copy their parents' choices. Others argue that 18 already matches other adult responsibilities, such as signing contracts.",
+    "In Taiwan, the voting age for most elections is 20. In 2022, a referendum to lower it to 18 failed because it did not get the required number of \"yes\" votes."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（形容詞），意思是「心智成熟的、夠成熟的」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "mature"
+       ]
+      }
+     ],
+     "why": "第三段 not mature enough「不夠成熟」→ mature。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，下列哪些是「支持」16 歲就能投票的理由？（選出兩個）",
+     "opts": [
+      "Young people will live with the results of today's decisions for a long time.",
+      "Teenagers usually vote differently from their parents.",
+      "Starting to vote early may help people build a lifelong voting habit.",
+      "The age of 18 already matches other adult responsibilities.",
+      "Most countries in the world already allow 16-year-olds to vote."
+     ],
+     "a": [
+      0,
+      2
+     ],
+     "why": "第二段：(A) 氣候、學費、住房會影響年輕人的未來；(C) 16 歲開始投票的人以後較可能持續投票。(B) 文章說的是批評者擔心他們「照抄父母」；(D) 是反對者的理由；(E) 文章只說「越來越多地方」，沒說大多數國家。"
+    },
+    {
+     "t": "fill",
+     "q": "完成表格：文章提到的投票年齡（填數字）。",
+     "blanks": [
+      {
+       "label": "(a) Austria (national elections)",
+       "ans": [
+        "16",
+        "sixteen"
+       ]
+      },
+      {
+       "label": "(b) Taiwan (most elections)",
+       "ans": [
+        "20",
+        "twenty"
+       ]
+      }
+     ],
+     "why": "第一段：奧地利 2007 年起 16 歲可投票；最後一段：台灣多數選舉是 20 歲。"
+    },
+    {
+     "t": "short",
+     "q": "2022 年台灣把投票年齡降到 18 歲的公投，為什麼沒有通過？請用英文簡答（15 字以內）。",
+     "ref": "Because it did not get the required number of \"yes\" votes.",
+     "keys": [
+      [
+       "enough",
+       "required",
+       "needed"
+      ],
+      [
+       "yes"
+      ]
+     ],
+     "why": "最後一段：did not get the required number of \"yes\" votes（同意票沒有達到門檻）。答案要提到「同意票不夠」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "許多國家在每年十一月十一日上午十一點默哀兩分鐘，以紀念在戰爭中失去生命的人。",
+     "ref": [
+      "Every year, many countries observe two minutes of silence at 11 a.m. on November 11 to remember those who lost their lives in war.",
+      "In many countries, people fall silent for two minutes at 11 a.m. on November 11 every year to honor those who died in war."
+     ],
+     "keys": [
+      [
+       "observe two minutes of silence",
+       "two minutes of silence",
+       "fall silent",
+       "two minutes' silence"
+      ],
+      [
+       "remember",
+       "honor",
+       "honour",
+       "in memory of"
+      ],
+      [
+       "lost their lives",
+       "died",
+       "were killed"
+      ]
+     ],
+     "pts": "默哀 observe … silence／fall silent、紀念 remember／honor、失去生命 lose one's life／die"
+    },
+    {
+     "zh": "兒童有權利表達自己的想法，而大人應該認真看待這些意見。",
+     "ref": [
+      "Children have the right to express their own ideas, and adults should take these opinions seriously.",
+      "Children have the right to express their own views, and adults should take those views seriously."
+     ],
+     "keys": [
+      [
+       "have the right to"
+      ],
+      [
+       "express"
+      ],
+      [
+       "seriously"
+      ]
+     ],
+     "pts": "有權利 have the right to + V、表達 express、認真看待 take … seriously"
+    }
+   ]
+  }
+ ]
+}
