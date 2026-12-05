@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v291-home-tmlink";
+const CACHE = "eci-v292-homework-tmlink";
 const SHELL = [
   "./",
   "./index.html",
@@ -83,7 +83,7 @@ const SHELL = [
   "./word-checkin.js?v=1",
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=21",
-  "./homework.js?v=20",
+  "./homework.js?v=21",
   "./student-info.js?v=11",
   "./usage.js?v=2",
   "./ving-game.js?v=1",

@@ -332,6 +332,7 @@ async function renderHomework(){
       <button class="btn btn-navy" id="hw-free-btn" onclick="hwSubmitFree()">📤 交給老師</button>
       <h4 class="hw-free-h">我交過的錄音</h4>${freeList}
     </div>
+    <div class="vf-xlink">⏱️ 想準時交作業？到「<a href="#/timemgmt">時間管理</a>」印<a href="#/timemgmt">月計畫表</a>記下每個截止日，再用<a href="#/timemgmt">每日計畫表</a>安排讀書與做作業的時間。</div>
   </div>`;
   hwGuideAuto();
 }
