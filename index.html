@@ -10397,9 +10397,87 @@ function tmCSSInject(){
   .tm-printall{margin:16px 0 0;font:inherit;font-weight:700;font-size:14px;border:0;border-radius:12px;padding:12px 20px;cursor:pointer;background:#E08862;color:#fff}
   .tm-printall:hover{background:#d2744d}
   .tm-sec-h{margin:30px 0 4px;font-size:20px}
-  .tm-sec-h span{font-size:13px;color:#8a7a66;font-weight:400;margin-left:8px}`;
+  .tm-sec-h span{font-size:13px;color:#8a7a66;font-weight:400;margin-left:8px}
+  .tm-pomo{margin:10px 0 0;border:1px solid var(--line,#e7ddcf);border-radius:18px;padding:22px 20px;background:var(--card,#fff);display:flex;flex-direction:column;align-items:center;gap:16px}
+  .pomo-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .pomo-tabs button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line,#e7ddcf);background:var(--card,#fff);color:var(--ink2,#5b5347);border-radius:999px;padding:7px 14px;cursor:pointer}
+  .pomo-tabs button.on{background:#7A5B49;border-color:#7A5B49;color:#fff}
+  .pomo-ring{position:relative;width:230px;max-width:72vw}
+  .pomo-ring svg{width:100%;height:auto;display:block}
+  .pomo-ring .track{fill:none;stroke:#eee3d4;stroke-width:13}
+  .pomo-ring .prog{fill:none;stroke:#E0624A;stroke-width:13;stroke-linecap:round;transition:stroke-dashoffset .4s linear,stroke .3s}
+  .pomo-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+  .pomo-time{font:700 46px/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink,#3a342c);font-variant-numeric:tabular-nums}
+  .pomo-mode{font-size:13px;color:#8a7a66}
+  .pomo-ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .pomo-ctrl button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line,#e7ddcf);background:var(--card,#fff);color:var(--ink2,#5b5347);border-radius:12px;padding:10px 16px;cursor:pointer}
+  .pomo-ctrl button.primary{background:#E0624A;border-color:#E0624A;color:#fff;min-width:118px}
+  .pomo-ctrl button.primary:hover{background:#cf5339}
+  .pomo-rounds{font-size:14px;color:var(--ink2,#5b5347)}
+  .pomo-rounds b{color:#E0624A;font-size:16px}
+  .pomo-presets{font-size:12.5px;color:#8a7a66;display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:center}
+  .pomo-presets button{font:inherit;font-size:12.5px;font-weight:600;border:1px solid var(--line,#e7ddcf);background:var(--card,#fff);color:var(--ink2,#5b5347);border-radius:8px;padding:4px 11px;cursor:pointer}
+  .pomo-presets button.on{background:#F0E2CE;border-color:#e7d3b6;color:#7A5B49}`;
   document.head.appendChild(st);
 }
+
+/* 番茄鐘 Pomodoro — 模組級狀態，離開頁面仍繼續跑；DOM 不在時安全跳過更新 */
+const PT = { mode:"focus", remaining:25*60, running:false, timer:null, rounds:0,
+  durs:{focus:25, short:5, long:15}, roundsPerLong:4, audio:null };
+const PT_C = 2 * Math.PI * 100;   // 圓周長
+const PT_LABEL = {focus:"專注時間", short:"短休息", long:"長休息"};
+const PT_COLOR = {focus:"#E0624A", short:"#2a8f66", long:"#3b6fb0"};
+function ptFmt(s){ const m=Math.floor(s/60), ss=s%60; return `${String(m).padStart(2,"0")}:${String(ss).padStart(2,"0")}`; }
+function ptBeep(){
+  try{
+    const AC = window.AudioContext || window.webkitAudioContext; if(!AC) return;
+    PT.audio = PT.audio || new AC();
+    const ctx = PT.audio; if(ctx.state==="suspended") ctx.resume();
+    [0,0.3,0.6].forEach(t=>{
+      const o=ctx.createOscillator(), g=ctx.createGain();
+      o.type="sine"; o.frequency.value=880; o.connect(g); g.connect(ctx.destination);
+      const at=ctx.currentTime+t;
+      g.gain.setValueAtTime(0.0001,at); g.gain.exponentialRampToValueAtTime(0.25,at+0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001,at+0.22);
+      o.start(at); o.stop(at+0.24);
+    });
+  }catch(e){}
+}
+function ptRender(){
+  const t=document.getElementById("ptTime"); if(!t) return;   // 不在時間管理頁就跳過
+  t.textContent = ptFmt(PT.remaining);
+  const lbl=document.getElementById("ptModeLbl"); if(lbl) lbl.textContent = PT_LABEL[PT.mode];
+  const prog=document.getElementById("ptProg");
+  if(prog){ const total=PT.durs[PT.mode]*60, frac=total?PT.remaining/total:0;
+    prog.style.strokeDasharray = PT_C;
+    prog.style.strokeDashoffset = PT_C*(1-frac);
+    prog.style.stroke = PT_COLOR[PT.mode]; }
+  const r=document.getElementById("ptRounds"); if(r) r.textContent = PT.rounds;
+  const btn=document.getElementById("ptStart"); if(btn) btn.textContent = PT.running ? "⏸ 暫停 Pause" : "▶ 開始 Start";
+  document.querySelectorAll("#ptCard .pomo-tabs button").forEach(b=>b.classList.toggle("on", b.dataset.m===PT.mode));
+  document.querySelectorAll("#ptCard .pomo-presets button").forEach(b=>b.classList.toggle("on", +b.dataset.f===PT.durs.focus));
+}
+function ptStop(){ if(PT.timer){ clearInterval(PT.timer); PT.timer=null; } PT.running=false; }
+function ptTick(){ if(PT.remaining>0){ PT.remaining--; ptRender(); if(PT.remaining===0) ptComplete(); } }
+function ptComplete(){
+  ptStop(); ptBeep();
+  const wasFocus = PT.mode==="focus";
+  if(wasFocus) PT.rounds++;
+  const nm = wasFocus ? ((PT.rounds % PT.roundsPerLong===0) ? "long" : "short") : "focus";
+  PT.mode = nm; PT.remaining = PT.durs[nm]*60;
+  if(typeof toast==="function") toast(wasFocus ? `完成一個番茄 🍅 休息一下（${PT.durs[nm]} 分）` : "休息結束，開始專注 🍅");
+  ptRender();
+}
+function ptStartPause(){
+  if(PT.running){ ptStop(); ptRender(); return; }
+  ptBeep(); ptStop();   // ptBeep 也順便在使用者手勢中解鎖音訊
+  PT.running=true; PT.timer=setInterval(ptTick,1000); ptRender();
+}
+function ptReset(){ ptStop(); PT.remaining = PT.durs[PT.mode]*60; ptRender(); }
+function ptSwitch(mode){ if(!PT.durs[mode]) return; ptStop(); PT.mode=mode; PT.remaining=PT.durs[mode]*60; ptRender(); }
+function ptSkip(){ const nm = PT.mode==="focus" ? ((( PT.rounds+1) % PT.roundsPerLong===0)?"long":"short") : "focus"; ptSwitch(nm); }
+function ptSetFocus(min){ PT.durs.focus = min; if(PT.mode==="focus" && !PT.running) PT.remaining = min*60; ptRender(); }
+function ptMount(){ ptRender(); }   // 開頁時依目前狀態重繪（計時器若在跑會自己更新）
 
 function renderTimeManage(){
   tmCSSInject();
@@ -10426,6 +10504,35 @@ function renderTimeManage(){
       <p class="lede">時間人人一樣多，差別在怎麼用。這一課帶你認識六個好用的時間管理方法，學會相關英文說法，最後附上一整本可以列印的手帳版型，印下來就能開始規劃。<br>Everyone gets the same 24 hours. Learn six time-management methods, the English words that go with them, and print a whole planner notebook to start today.</p>
     </div>
 
+    <h2 class="tm-sec-h">番茄鐘 <span>Pomodoro Timer</span></h2>
+    <p class="lede" style="font-size:14px;margin:2px 0 0">專注 25 分鐘、休息 5 分鐘，一輪叫一個「番茄」。做四個番茄後休息久一點。開始讀書前按「開始」，手機放旁邊別碰它。</p>
+    <section class="tm-pomo" id="ptCard">
+      <div class="pomo-tabs">
+        <button type="button" data-m="focus" onclick="ptSwitch('focus')">🍅 專注 Focus</button>
+        <button type="button" data-m="short" onclick="ptSwitch('short')">☕ 短休 Short</button>
+        <button type="button" data-m="long" onclick="ptSwitch('long')">🌙 長休 Long</button>
+      </div>
+      <div class="pomo-ring">
+        <svg viewBox="0 0 220 220" aria-hidden="true">
+          <circle class="track" cx="110" cy="110" r="100"></circle>
+          <circle id="ptProg" class="prog" cx="110" cy="110" r="100" transform="rotate(-90 110 110)"></circle>
+        </svg>
+        <div class="pomo-center"><div id="ptTime" class="pomo-time">25:00</div><div id="ptModeLbl" class="pomo-mode">專注時間</div></div>
+      </div>
+      <div class="pomo-ctrl">
+        <button type="button" id="ptStart" class="primary" onclick="ptStartPause()">▶ 開始 Start</button>
+        <button type="button" onclick="ptReset()">↺ 重設</button>
+        <button type="button" onclick="ptSkip()">⏭ 跳過</button>
+      </div>
+      <div class="pomo-rounds">今天完成 <b id="ptRounds">0</b> 個番茄 🍅</div>
+      <div class="pomo-presets">專注時長
+        <button type="button" data-f="25" onclick="ptSetFocus(25)">25</button>
+        <button type="button" data-f="15" onclick="ptSetFocus(15)">15</button>
+        <button type="button" data-f="50" onclick="ptSetFocus(50)">50</button>
+        分鐘
+      </div>
+    </section>
+
     <h2 class="tm-sec-h">六個方法 <span>Six methods</span></h2>
     <div class="tm-method">${methods}</div>
 
@@ -10438,6 +10545,7 @@ function renderTimeManage(){
     <button class="tm-printall" onclick="tmPrintAll()">🖨 列印整本手帳 Print the whole notebook（6 頁）</button>
     <p class="lab-source">手帳版型為極簡自製版，參考常見手帳格式；曼陀羅九宮格（Mandal-Art）為日本今泉浩晃提出、大谷翔平高中時使用的目標設定法。</p>
   </div>`;
+  ptMount();
 }
 
 /* =====================================================
