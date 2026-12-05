@@ -2355,6 +2355,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   <button data-nav="#/lab">🔬 語言探索室 Language Lab</button>
   <button data-nav="#/present">🎤 簡報技巧 Presentation Skills</button>
   <button data-nav="#/philosophy">💭 哲學思辨 Philosophy</button>
+  <button data-nav="#/timemgmt">⏱️ 時間管理 Time Mgmt</button>
   </div></details>
 </nav>
 <div class="nav-backdrop" id="navBackdrop"></div>
@@ -3007,6 +3008,7 @@ async function route(){
   else if(h[0]==="lab") renderLabList();
   else if(h[0]==="present" && h[1]) renderPresent(h[1]);
   else if(h[0]==="present") renderPresentList();
+  else if(h[0]==="timemgmt"||h[0]==="planner") renderTimeManage();
   else if(h[0]==="verbforms") renderVerbForms();
   else if(h[0]==="participles") renderParticiples();
   else if(h[0]==="clauses") renderClauses();
@@ -10129,6 +10131,273 @@ function printReflectSheet(){
   </div>
   <\/body><\/html>`;
   safeOpenPrintDoc(doc, "Reflection 課後反思");
+}
+
+/* =====================================================
+   時間管理 Time Management — 課程 + 可列印手帳版型（Mandala / Action / Monthly / Weekly / Daily / Dotted）
+   版型參考使用者提供的極簡手帳 PDF；列印走站上共用的 printPreview 預覽（同每週閱讀學習單的列印介面）。
+   ===================================================== */
+/* 列印用 CSS：以 .sheet.tmpl 高權重蓋過 PV_THEME 的 .sheet 基礎樣式，保留 PDF 的乾淨黑灰線條風 */
+const TM_PRINT_CSS = `
+#pv-print-preview .pv-doc .sheet.tmpl{max-width:780px;padding:46px 44px;color:#111;font-family:"Helvetica Neue",Arial,system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+#pv-print-preview .pv-doc .sheet.tmpl *{box-sizing:border-box}
+.tmpl .tm-top{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 6px}
+.tmpl .tm-ttl{font-size:25px;font-weight:300;letter-spacing:.22em;margin:0;text-transform:uppercase;white-space:nowrap}
+.tmpl .tm-metae{font-size:11px;letter-spacing:.06em;color:#222;white-space:nowrap}
+.tmpl .tm-metae u{text-decoration:none;border-bottom:1px solid #111;display:inline-block;min-width:92px}
+.tmpl .tm-hr{border:0;border-top:1px solid #111;margin:4px 0 16px}
+.tmpl .tm-lbl{font-size:12.5px;letter-spacing:.02em;color:#111;margin:0 0 6px}
+.tmpl .tm-sub{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9a9a9a;margin:0 0 7px}
+.tmpl .tm-line{border-bottom:1px solid #cfcfcf;height:26px}
+.tmpl .tm-fill{background:#efefef}
+/* Mandala 9x9 */
+.tmpl .tm-mandala{display:grid;grid-template-columns:repeat(9,1fr);width:100%;aspect-ratio:1/1;margin:8px 0 4px;border:1px solid #cfcfcf}
+.tmpl .tm-mc{border:1px solid #d7d7d7;aspect-ratio:1/1}
+.tmpl .tm-mc.theme{background:#e4e4e4}
+.tmpl .tm-mandala .r3{border-top:1.6px solid #333}
+.tmpl .tm-mandala .r6{border-top:1.6px solid #333}
+.tmpl .tm-mandala .c3{border-left:1.6px solid #333}
+.tmpl .tm-mandala .c6{border-left:1.6px solid #333}
+.tmpl .tm-note{font-size:10.5px;color:#777;margin:10px 0 0;line-height:1.6}
+/* table planner */
+.tmpl table.tm-tb{width:100%;border-collapse:collapse;margin:6px 0 0;table-layout:fixed}
+.tmpl table.tm-tb th{font-size:11px;font-weight:400;color:#555;text-align:left;padding:0 6px 7px;border-bottom:1px solid #111}
+.tmpl table.tm-tb td{border-bottom:1px dotted #bdbdbd;height:30px;padding:0 6px;font-size:12px;vertical-align:middle}
+.tmpl table.tm-tb .colL{border-left:1px solid #cfcfcf}
+.tmpl .tm-ck{width:13px;height:13px;border:1px solid #9a9a9a;background:#e4e4e4;display:inline-block;vertical-align:middle;border-radius:2px}
+.tmpl .tm-memo{background:#efefef;border-radius:3px;margin:14px 0 0;padding:12px 14px}
+.tmpl .tm-memo .tm-lbl{margin:0}
+/* checklist dots */
+.tmpl .tm-chk{display:flex;flex-direction:column;gap:9px}
+.tmpl .tm-chk .row{display:flex;align-items:center;gap:9px;font-size:12px}
+.tmpl .tm-chk .bx{width:13px;height:13px;background:#d9d9d9;border-radius:2px;flex:none}
+/* month calendar */
+.tmpl .tm-cal{display:grid;grid-template-columns:repeat(7,1fr);border-left:1px solid #111;border-top:1px solid #111;margin:4px 0 0}
+.tmpl .tm-cal .hd{font-size:10px;color:#444;padding:3px 5px;border-right:1px solid #111;border-bottom:1px solid #111;text-transform:lowercase;letter-spacing:.04em}
+.tmpl .tm-cal .cell{border-right:1px solid #cfcfcf;border-bottom:1px solid #cfcfcf;height:66px;padding:4px 5px}
+.tmpl .tm-cal .cell .d{width:14px;border-bottom:1px solid #b8b8b8;height:11px}
+.tmpl .tm-cal .cell:nth-child(7n){border-right:1px solid #111}
+/* habit tracker */
+.tmpl .tm-habit{margin:14px 0 0}
+.tmpl table.tm-ht{width:100%;border-collapse:collapse;table-layout:fixed}
+.tmpl table.tm-ht td{border:1px solid #cfcfcf;font-size:8px;color:#9a9a9a;text-align:center;height:16px;padding:0}
+.tmpl table.tm-ht td.name{border:0;border-bottom:1px solid #111;width:120px;height:17px}
+/* weekly rows */
+.tmpl .tm-wk .day{border-bottom:1px solid #111;padding:4px 2px 24px}
+.tmpl .tm-wk .day .dn{font-size:11px;color:#444;text-transform:lowercase;letter-spacing:.04em}
+/* daily two-col */
+.tmpl .tm-two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.tmpl .tm-time .row{display:grid;grid-template-columns:54px 1fr;align-items:end;gap:8px;border-bottom:1px solid #cfcfcf;height:25px}
+.tmpl .tm-time .row .t{font-size:11px;color:#333;text-align:right;padding-bottom:3px}
+.tmpl .tm-todo .row{display:flex;align-items:center;gap:8px;border-bottom:1px solid #cfcfcf;height:30px;font-size:12px}
+.tmpl .tm-todo .row .n{width:22px;color:#333}
+.tmpl .tm-todo .row .cb{width:14px;height:14px;border:1px solid #9a9a9a;border-radius:2px;margin-left:auto;flex:none}
+.tmpl .tm-water{display:flex;gap:11px;margin:8px 0 0}
+.tmpl .tm-water i{width:21px;height:21px;border:1px solid #333;border-radius:50%;display:block}
+.tmpl .tm-mx .row{border-bottom:1px solid #cfcfcf;height:30px;font-size:12px;color:#333;padding-bottom:2px;display:flex;align-items:end}
+/* dotted notes */
+.tmpl.tm-dot{background:#fff;background-image:radial-gradient(#c4c4c4 1px,transparent 1.4px);background-size:22px 22px;background-position:14px 64px;min-height:1040px}
+.tmpl .tm-dot-q{text-align:right;font-size:12px;color:#444;line-height:1.9;margin:0 0 10px}
+.tmpl .tm-dot-q b{font-weight:600}
+.tmpl .tm-dot-q i{font-style:italic;color:#777}
+@media print{ .tmpl.tm-dot{min-height:auto} }`;
+
+/* 每個版型 → 一張 .sheet.tmpl（printPreview 會一張一頁 A4） */
+const TM_SHEETS = {
+  mandala: { ic:"🎯", name:"Mandala Chart", zh:"曼陀羅九宮格", blurb:"把大目標寫在正中央，周圍八格寫出支撐它的八個面向——再把每個面向變成一個小九宮格。大谷翔平用的就是這張。", build(){
+    let cells="";
+    for(let r=0;r<9;r++){ for(let c=0;c<9;c++){
+      const theme = (r%3===1 && c%3===1);
+      const cls=["tm-mc"]; if(theme)cls.push("theme");
+      if(r===3)cls.push("r3"); if(r===6)cls.push("r6"); if(c===3)cls.push("c3"); if(c===6)cls.push("c6");
+      cells+=`<div class="${cls.join(" ")}"></div>`;
+    }}
+    return `<section class="sheet tmpl">
+      <div class="tm-top"><h2 class="tm-ttl">Mandala Chart</h2><span class="tm-metae">Theme 主題：<u></u></span></div>
+      <hr class="tm-hr">
+      <div class="tm-mandala">${cells}</div>
+      <p class="tm-note">用法：最中央寫下你的核心目標（例如「考上理想高中」）。中央九宮格外圍的 8 格，寫出達成它需要的 8 個面向（讀書習慣、健康、心態…）。再把這 8 個面向，分別填進外圍 8 個九宮格的中心，往外延伸成具體行動。<br>How to use: write your core goal in the very center. Fill the 8 cells around it with 8 areas that support the goal, then expand each area into its own 3×3 block of concrete actions.</p>
+    </section>`;
+  }},
+  action: { ic:"🚀", name:"Action Planner", zh:"目標行動計畫", blurb:"一個目標、一條期限、一串按優先順序排好的行動。適合搭配 SMART 目標使用。", build(){
+    let rows="";
+    for(let i=0;i<13;i++) rows+=`<tr><td></td><td><span class="tm-ck"></span></td><td class="colL"></td><td class="colL"></td></tr>`;
+    return `<section class="sheet tmpl">
+      <div class="tm-top"><h2 class="tm-ttl">Action Planner</h2><span class="tm-metae">Start Date 開始日：<u></u></span></div>
+      <hr class="tm-hr">
+      <p class="tm-lbl">Goal 目標</p>
+      <div class="tm-line" style="height:30px"></div>
+      <div class="tm-line" style="height:30px;margin-bottom:12px"></div>
+      <p class="tm-lbl">· By when? 何時完成？<span style="display:inline-block;border-bottom:1px solid #cfcfcf;min-width:220px;margin-left:8px"></span></p>
+      <p class="tm-lbl">· How? 怎麼做？<span style="display:inline-block;border-bottom:1px solid #cfcfcf;min-width:250px;margin-left:8px"></span></p>
+      <table class="tm-tb"><colgroup><col style="width:17%"><col style="width:49%"><col style="width:17%"><col style="width:17%"></colgroup>
+        <tr><th>priority 優先</th><th>action plans 行動</th><th>start 開始</th><th>finish 完成</th></tr>
+        ${rows}
+      </table>
+      <p class="tm-lbl" style="margin:14px 0 0">Goal achieved 目標達成 ：</p>
+      <div class="tm-memo" style="min-height:90px"><p class="tm-lbl">Memo 備註</p></div>
+    </section>`;
+  }},
+  monthly: { ic:"📅", name:"Monthly Planner", zh:"月計畫＋習慣追蹤", blurb:"一個月的全貌：本月目標、重點清單、月曆格，加上養成習慣用的每日打卡表。", build(){
+    const days=["mon","tue","wed","thu","fri","sat","sun"];
+    let cal=days.map(d=>`<div class="hd">${d}</div>`).join("");
+    for(let i=0;i<42;i++) cal+=`<div class="cell"><div class="d"></div></div>`;
+    let chk=""; for(let i=0;i<4;i++) chk+=`<div class="row"><span class="bx"></span><span style="flex:1;border-bottom:1px solid #cfcfcf;height:15px"></span></div>`;
+    let ht="";
+    for(let h=0;h<3;h++){
+      let a=""; for(let d=1;d<=16;d++) a+=`<td>${d}</td>`; a+=`<td></td>`;
+      let b=""; for(let d=17;d<=31;d++) b+=`<td>${d}</td>`; b+=`<td></td><td></td>`;
+      ht+=`<tr><td class="name" rowspan="2"></td>${a}</tr><tr>${b}</tr>`;
+    }
+    return `<section class="sheet tmpl">
+      <div class="tm-top"><h2 class="tm-ttl">Monthly Planner</h2><span class="tm-metae">This Month 本月：<u></u></span></div>
+      <hr class="tm-hr">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 12px">
+        <div><p class="tm-lbl">Goal 目標</p><div class="tm-line"></div><div class="tm-line"></div></div>
+        <div><p class="tm-lbl">Checklist 重點清單</p><div class="tm-chk">${chk}</div></div>
+      </div>
+      <div class="tm-cal">${cal}</div>
+      <div class="tm-habit"><p class="tm-sub">Habit Tracker 習慣追蹤</p>
+        <table class="tm-ht">${ht}</table>
+      </div>
+    </section>`;
+  }},
+  weekly: { ic:"🗓️", name:"Weekly Planner", zh:"週計畫", blurb:"一週七天各一欄、本週目標與重點清單，底部留白給每週回顧。", build(){
+    const days=["mon","tue","wed","thu","fri","sat","sun"];
+    let chk=""; for(let i=0;i<4;i++) chk+=`<div class="row"><span class="bx"></span><span style="flex:1;border-bottom:1px solid #cfcfcf;height:15px"></span></div>`;
+    let wk=days.map(d=>`<div class="day"><span class="dn">${d}</span></div>`).join("");
+    return `<section class="sheet tmpl">
+      <div class="tm-top"><h2 class="tm-ttl">Weekly Planner</h2><span class="tm-metae">Month 月：<u></u>　Week 週：<u></u></span></div>
+      <hr class="tm-hr">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0 0 10px">
+        <div><p class="tm-lbl">Goal 目標</p><div class="tm-line"></div><div class="tm-line"></div></div>
+        <div><p class="tm-lbl">Checklist 重點清單</p><div class="tm-chk">${chk}</div></div>
+      </div>
+      <div class="tm-wk">${wk}</div>
+      <div class="tm-memo" style="min-height:80px"><p class="tm-lbl">Memo 備註</p></div>
+    </section>`;
+  }},
+  daily: { ic:"☀️", name:"Daily Planner", zh:"每日計畫", blurb:"把一天切成時間區塊：左邊 timeline、右邊待辦、喝水、三餐與運動。", build(){
+    const hrs=["06:00","07:00","08:00","09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00","19:00","20:00","21:00","22:00","23:00"];
+    let tl=hrs.map(h=>`<div class="row"><span class="t">${h}</span><span></span></div>`).join("");
+    let td=""; for(let i=1;i<=10;i++) td+=`<div class="row"><span class="n">${i}.</span><span class="cb"></span></div>`;
+    let water=""; for(let i=0;i<8;i++) water+=`<i></i>`;
+    const mx=["Breakfast 早","Lunch 午","Dinner 晚","Exercise 運動"].map(m=>`<div class="row">${m}</div>`).join("");
+    return `<section class="sheet tmpl">
+      <div class="tm-top"><h2 class="tm-ttl">Daily Planner</h2><span class="tm-metae">Date 日期：<u></u></span></div>
+      <hr class="tm-hr">
+      <p class="tm-lbl">Today's Goal 今日目標</p>
+      <div class="tm-line" style="margin-bottom:16px"></div>
+      <div class="tm-two">
+        <div class="tm-time"><p class="tm-sub">Timeline 時間軸</p>${tl}</div>
+        <div>
+          <div class="tm-todo"><p class="tm-sub">To-Do List 待辦</p>${td}</div>
+          <p class="tm-sub" style="margin-top:16px">Water 喝水</p><div class="tm-water">${water}</div>
+          <p class="tm-sub" style="margin-top:16px">Meal / Exercise 三餐・運動</p><div class="tm-mx">${mx}</div>
+        </div>
+      </div>
+      <div class="tm-memo" style="min-height:70px"><p class="tm-lbl">Memo 備註</p></div>
+    </section>`;
+  }},
+  dotted: { ic:"📝", name:"Dotted Notes", zh:"點陣筆記頁", blurb:"自由書寫、心智圖、塗鴉都好用的點陣頁，附一句時間管理小語。", build(){
+    return `<section class="sheet tmpl tm-dot">
+      <p class="tm-dot-q">「現在正是把你變得更傑出的時機，<br>今天若無法達成，難道明日能完成嗎？」<br><b>托馬斯・肯皮斯</b> <i>Thomas à Kempis</i></p>
+    </section>`;
+  }}
+};
+const TM_ORDER = ["mandala","action","monthly","weekly","daily","dotted"];
+
+function tmPrint(key){
+  const s = TM_SHEETS[key]; if(!s) return;
+  printPreview({ title:`${s.name} ${s.zh}`, hint:`${s.zh}手帳版型，直接列印或存成 PDF 給學生手寫（A4 直式）`, body:s.build(), css:TM_PRINT_CSS, page:"12mm" });
+}
+function tmPrintAll(){
+  const body = TM_ORDER.map(k=>TM_SHEETS[k].build()).join("");
+  printPreview({ title:"時間管理手帳 Time-Management Notebook", hint:"整本手帳共 6 張版型，一張一頁 A4；可全部列印，也可回上一頁單張列印", body, css:TM_PRINT_CSS, page:"12mm" });
+}
+
+/* 課程內容：方法 + 單字 + 版型 */
+const TM_METHODS = [
+  {ic:"🎯", en:"Set SMART goals", zh:"訂出聰明目標", tip:"Specific 明確、Measurable 可衡量、Achievable 做得到、Relevant 有意義、Time-bound 有期限。", use:"action", useN:"Action Planner"},
+  {ic:"⚖️", en:"Know your priorities", zh:"分辨輕重緩急", tip:"先問兩件事：這件事重要嗎？緊急嗎？重要又緊急的先做，重要不緊急的排進行事曆。", use:"daily", useN:"Daily Planner"},
+  {ic:"⏳", en:"Block your time", zh:"用時間區塊安排一天", tip:"把一天切成區塊，一個區塊只做一件事。先排最難的任務（eat the frog）。", use:"daily", useN:"Daily Planner"},
+  {ic:"🔁", en:"Build small habits", zh:"養成微小習慣", tip:"每天一點點比偶爾很多更有用。用打卡表追蹤連續天數（streak），別斷鏈。", use:"monthly", useN:"Monthly Planner"},
+  {ic:"🗾", en:"Use the Mandala chart", zh:"用曼陀羅九宮格拆解大目標", tip:"把一個大目標拆成 8 個面向、再拆成 64 個行動。看得見全貌，就不會卡住。", use:"mandala", useN:"Mandala Chart"},
+  {ic:"🔎", en:"Review every week", zh:"每週回顧與調整", tip:"週末花 10 分鐘：哪些做到了？哪些要延到下週？計畫是用來改的，不是用來愧疚的。", use:"weekly", useN:"Weekly Planner"}
+];
+const TM_VOCAB = [
+  ["goal","目標"],["priority","優先順序"],["deadline","截止期限"],["schedule","行程表"],["routine","例行公事"],
+  ["habit","習慣"],["focus","專注"],["procrastinate","拖延"],["task","任務"],["progress","進度"],["review","回顧"],["break","休息"]
+];
+
+function tmCSSInject(){
+  if(document.getElementById("tmCSS")) return;
+  const st=document.createElement("style"); st.id="tmCSS";
+  st.textContent=`
+  .tm-method{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:8px 0 0}
+  .tm-m{border:1px solid var(--line,#e7ddcf);border-radius:14px;padding:16px 18px;background:var(--card,#fff)}
+  .tm-m .ic{font-size:26px}
+  .tm-m h3{margin:6px 0 2px;font-size:17px}
+  .tm-m h3 span{display:block;font-size:12px;color:#8a7a66;font-weight:400;letter-spacing:.02em}
+  .tm-m p{margin:6px 0 10px;font-size:13.5px;line-height:1.65;color:var(--ink2,#5b5347)}
+  .tm-m .use{font-size:12px;border:0;background:#F0E2CE;color:#7A5B49;border-radius:999px;padding:5px 12px;cursor:pointer;font-weight:600}
+  .tm-m .use:hover{background:#e7d3b6}
+  .tm-vocab{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+  .tm-vocab span{font-size:13px;border:1px solid #e7ddcf;border-radius:999px;padding:5px 12px;background:var(--card,#fff)}
+  .tm-vocab span b{color:#7A5B49}
+  .tm-vocab span i{color:#8a7a66;font-style:normal;margin-left:6px}
+  .tm-tpls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:8px 0 0}
+  .tm-tpl{border:1px solid var(--line,#e7ddcf);border-radius:14px;padding:18px;background:var(--card,#fff);display:flex;flex-direction:column}
+  .tm-tpl .ic{font-size:30px}
+  .tm-tpl h3{margin:8px 0 2px;font-size:16px}
+  .tm-tpl h3 span{display:block;font-size:12px;color:#8a7a66;font-weight:400}
+  .tm-tpl p{margin:7px 0 14px;font-size:12.5px;line-height:1.6;color:var(--ink2,#5b5347);flex:1}
+  .tm-tpl button{font:inherit;font-weight:600;font-size:13px;border:0;border-radius:10px;padding:9px 14px;cursor:pointer;background:#7A5B49;color:#fff}
+  .tm-tpl button:hover{background:#654a3a}
+  .tm-printall{margin:16px 0 0;font:inherit;font-weight:700;font-size:14px;border:0;border-radius:12px;padding:12px 20px;cursor:pointer;background:#E08862;color:#fff}
+  .tm-printall:hover{background:#d2744d}
+  .tm-sec-h{margin:30px 0 4px;font-size:20px}
+  .tm-sec-h span{font-size:13px;color:#8a7a66;font-weight:400;margin-left:8px}`;
+  document.head.appendChild(st);
+}
+
+function renderTimeManage(){
+  tmCSSInject();
+  const methods = TM_METHODS.map(m=>`
+    <div class="tm-m">
+      <div class="ic">${m.ic}</div>
+      <h3>${m.en}<span>${m.zh}</span></h3>
+      <p>${m.tip}</p>
+      <button class="use" onclick="tmPrint('${m.use}')">🖨 ${m.useN}</button>
+    </div>`).join("");
+  const vocab = TM_VOCAB.map(v=>`<span><b>${v[0]}</b><i>${v[1]}</i></span>`).join("");
+  const tpls = TM_ORDER.map(k=>{ const s=TM_SHEETS[k]; return `
+    <div class="tm-tpl">
+      <div class="ic">${s.ic}</div>
+      <h3>${s.name}<span>${s.zh}</span></h3>
+      <p>${s.blurb}</p>
+      <button onclick="tmPrint('${k}')">🖨 列印 / 存成 PDF</button>
+    </div>`; }).join("");
+  app.innerHTML = `<div class="view lab psec">
+    <div class="crumb"><a href="#/home">Home</a> › 時間管理</div>
+    <div class="lab-hd">
+      <div class="eyebrow" style="color:#B4623B">Time Management · 時間管理</div>
+      <h1 class="display">時間管理<span class="zh-term-lg" style="color:#7A5B49">Time Management</span></h1>
+      <p class="lede">時間人人一樣多，差別在怎麼用。這一課帶你認識六個好用的時間管理方法，學會相關英文說法，最後附上一整本可以列印的手帳版型，印下來就能開始規劃。<br>Everyone gets the same 24 hours. Learn six time-management methods, the English words that go with them, and print a whole planner notebook to start today.</p>
+    </div>
+
+    <h2 class="tm-sec-h">六個方法 <span>Six methods</span></h2>
+    <div class="tm-method">${methods}</div>
+
+    <h2 class="tm-sec-h">實用單字 <span>Words you'll use</span></h2>
+    <div class="tm-vocab">${vocab}</div>
+
+    <h2 class="tm-sec-h">可列印手帳版型 <span>Printable planner templates</span></h2>
+    <p class="lede" style="font-size:14px;margin:2px 0 0">A4 直式、黑白友善，直接列印或存成 PDF。每一張都附中英文說明。</p>
+    <div class="tm-tpls">${tpls}</div>
+    <button class="tm-printall" onclick="tmPrintAll()">🖨 列印整本手帳 Print the whole notebook（6 頁）</button>
+    <p class="lab-source">手帳版型為極簡自製版，參考常見手帳格式；曼陀羅九宮格（Mandal-Art）為日本今泉浩晃提出、大谷翔平高中時使用的目標設定法。</p>
+  </div>`;
 }
 
 /* =====================================================
