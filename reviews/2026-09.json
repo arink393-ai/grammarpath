@@ -1,0 +1,625 @@
+{
+ "month": "2026-09",
+ "title": "9 月複習卷 September Review",
+ "level": "B1–B2",
+ "articles": [
+  "charity-day-2026",
+  "literacy-day-2026",
+  "basketball-wwc-2026",
+  "midautumn-2026"
+ ],
+ "intro": "範圍：9 月四篇本週重點——國際慈善日、國際識字日、美國女籃世界盃五連霸、中秋節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "Many students ___ at the food bank on weekends, giving their time without being paid.",
+     "opts": [
+      "vote",
+      "vomit",
+      "volunteer",
+      "volume"
+     ],
+     "src": "charity-day-2026",
+     "why": "volunteer 當志工：不拿報酬付出時間。volume 音量、vote 投票。",
+     "a": 2
+    },
+    {
+     "q": "After the earthquake, people around the world ___ money and clothes to help the victims.",
+     "opts": [
+      "decorated",
+      "donated",
+      "dominated",
+      "doubted"
+     ],
+     "src": "charity-day-2026",
+     "why": "donate 捐贈。doubt 懷疑、dominate 支配、decorate 裝飾。",
+     "a": 1
+    },
+    {
+     "q": "Mother Teresa was famous for her good ___ among the poor and the sick.",
+     "opts": [
+      "debts",
+      "deeds",
+      "deals",
+      "doubts"
+     ],
+     "src": "charity-day-2026",
+     "why": "good deeds 善行。debt 債務、deal 交易、doubt 懷疑。",
+     "a": 1
+    },
+    {
+     "q": "Before you sign a job ___, make sure you can read and understand every line.",
+     "opts": [
+      "contact",
+      "content",
+      "contrast",
+      "contract"
+     ],
+     "src": "literacy-day-2026",
+     "why": "job contract 工作合約。contrast 對比、contact 聯絡、content 內容——字形相近要小心。",
+     "a": 3
+    },
+    {
+     "q": "The United Nations ___ that around 760 million adults still cannot read a simple sentence.",
+     "opts": [
+      "estimates",
+      "escapes",
+      "examines",
+      "exchanges"
+     ],
+     "src": "literacy-day-2026",
+     "why": "estimate 估計：七億六千萬是推估的數字。",
+     "a": 0
+    },
+    {
+     "q": "For many poor families, books are a ___ they cannot afford.",
+     "opts": [
+      "loyalty",
+      "luxury",
+      "lecture",
+      "liquid"
+     ],
+     "src": "literacy-day-2026",
+     "why": "luxury 奢侈品：負擔不起的東西。文章說閱讀是 a right, not a luxury。",
+     "a": 1
+    },
+    {
+     "q": "The USA won their fifth ___ title, without losing a single World Cup in twenty years.",
+     "opts": [
+      "consecutive",
+      "complicated",
+      "conventional",
+      "comfortable"
+     ],
+     "src": "basketball-wwc-2026",
+     "why": "consecutive 連續的：五連霸。comfortable 舒適的、complicated 複雜的、conventional 傳統的。",
+     "a": 0
+    },
+    {
+     "q": "France led at half-time, but the USA turned the ___ into a comfortable lead in the third quarter.",
+     "opts": [
+      "deficit",
+      "default",
+      "defense",
+      "deposit"
+     ],
+     "src": "basketball-wwc-2026",
+     "why": "deficit 落後的分差：從落後變成領先。deposit 存款、defense 防守、default 預設。",
+     "a": 0
+    },
+    {
+     "q": "The Mid-Autumn Festival is a time for family ___, when relatives come home to eat together.",
+     "opts": [
+      "region",
+      "reaction",
+      "reunion",
+      "religion"
+     ],
+     "src": "midautumn-2026",
+     "why": "family reunion 家人團聚。religion 宗教、reaction 反應、region 地區。",
+     "a": 2
+    },
+    {
+     "q": "According to an old ___, Chang'e flew to the moon and still lives there today.",
+     "opts": [
+      "lesson",
+      "license",
+      "layer",
+      "legend"
+     ],
+     "src": "midautumn-2026",
+     "why": "legend 傳說：嫦娥奔月的故事。lesson 課、license 執照、layer 層。",
+     "a": 3
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題標示考的文法重點。",
+   "items": [
+    {
+     "q": "The date ___ by chance; it is the anniversary of Mother Teresa's death.",
+     "opts": [
+      "has not chosen",
+      "was not chosen",
+      "was not choosing",
+      "did not choose"
+     ],
+     "pt": "過去式被動",
+     "why": "日期是「被選」的 → 被動 was not chosen。",
+     "a": 1
+    },
+    {
+     "q": "Studies suggest that people who give often feel happier and less ___.",
+     "opts": [
+      "stressed",
+      "to stress",
+      "stress",
+      "stressing"
+     ],
+     "pt": "情緒形容詞 -ed",
+     "why": "描述人的感受用 -ed 形容詞：stressed 感到有壓力的。",
+     "a": 0
+    },
+    {
+     "q": "No act of kindness is ___ small to matter.",
+     "opts": [
+      "so",
+      "very",
+      "too",
+      "enough"
+     ],
+     "pt": "too … to …",
+     "why": "too + 形容詞 + to V「太…而不能…」：沒有任何善行小到沒有意義。",
+     "a": 2
+    },
+    {
+     "q": "A person who can read can understand a contract, follow health advice, and ___ part in public life.",
+     "opts": [
+      "take",
+      "to take",
+      "taking",
+      "takes"
+     ],
+     "pt": "平行結構",
+     "why": "can 後面三個動詞並列，都用原形：understand、follow、take。",
+     "a": 0
+    },
+    {
+     "q": "About two-thirds of the adults who cannot read ___ women.",
+     "opts": [
+      "was",
+      "are",
+      "is",
+      "being"
+     ],
+     "pt": "分數的主詞動詞一致",
+     "why": "two-thirds of + 複數名詞（adults）→ 動詞用複數 are。",
+     "a": 1
+    },
+    {
+     "q": "Girls in poorer regions are often ___ at home instead of being sent to school.",
+     "opts": [
+      "to keep",
+      "keep",
+      "keeping",
+      "kept"
+     ],
+     "pt": "被動語態",
+     "why": "be kept at home 被留在家裡（被動 be + 過去分詞）。",
+     "a": 3
+    },
+    {
+     "q": "The USA have won 36 World Cup games in a row, a streak that ___ back to 2006.",
+     "opts": [
+      "gone",
+      "goes",
+      "go",
+      "going"
+     ],
+     "pt": "關係子句的動詞一致",
+     "why": "that 指 a streak（單數）→ 動詞 goes。",
+     "a": 1
+    },
+    {
+     "q": "France led 45–43 at half-time, ___ surprised many fans.",
+     "opts": [
+      "it",
+      "what",
+      "which",
+      "that"
+     ],
+     "pt": "which 指前面整句",
+     "why": "逗號後用 which 代替前面整件事（法國半場領先）。that 不能放在逗號後，it 會變成兩個句子沒有連接詞。",
+     "a": 2
+    },
+    {
+     "q": "Chang'e is said ___ to the moon long ago.",
+     "opts": [
+      "flying",
+      "to fly",
+      "flew",
+      "to have flown"
+     ],
+     "pt": "be said to have p.p.",
+     "why": "據說「過去」發生的事 → be said to have + 過去分詞。",
+     "a": 3
+    },
+    {
+     "q": "Outdoor barbecues have become popular in Taiwan ___ the 1980s.",
+     "opts": [
+      "since",
+      "during",
+      "for",
+      "until"
+     ],
+     "pt": "現在完成式 + since",
+     "why": "現在完成式 + since + 起始時間「自從…以來」。for 後面接一段時間。",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　The Joy of Giving",
+     "text": [
+      "Most people think of charity as something that helps only the [[1]]. But scientists have found that giving can be good for the giver, too. In one well-known experiment, people were given some money and told to spend it [[2]] on themselves or on someone else.",
+      "At the end of the day, those who had spent the money on others reported feeling happier, even though the amount was small. Other studies suggest that people [[3]] volunteer regularly may feel less stressed and more connected to their communities. Of course, nobody should give only to feel good. [[4]], it is nice to know that kindness benefits both sides. As the saying goes, \"It is better to give [[5]] to receive.\""
+     ],
+     "items": [
+      {
+       "opts": [
+        "owner",
+        "receiver",
+        "speaker",
+        "player"
+       ],
+       "why": "前後文對比「受助者 receiver」與「付出者 giver」。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "both",
+        "either",
+        "whether",
+        "neither"
+       ],
+       "why": "either A or B「A 或 B 其中之一」。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "whose",
+        "which",
+        "what",
+        "who"
+       ],
+       "why": "先行詞 people（人），在子句中當主詞 → who。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "Still",
+        "Therefore",
+        "Instead",
+        "Otherwise"
+       ],
+       "why": "前句說不該只為了感覺好而付出，後句說「不過」知道善行雙贏還是很好 → Still（儘管如此）。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "than",
+        "for",
+        "as",
+        "then"
+       ],
+       "why": "比較句 better to A than to B。",
+       "a": 0
+      }
+     ]
+    },
+    {
+     "title": "Passage B　A Dynasty on the Court",
+     "text": [
+      "The United States women's basketball team is one of the most successful teams in sports history. They have not lost a World Cup game [[1]] 2006, and their 2026 victory over France was their fifth title in a row.",
+      "Yet the final was far [[2]] easy. France played with great energy and led at half-time. The turning point came in the third quarter, [[3]] the Americans scored 30 points while allowing only 12. Breanna Stewart, one of the team's leaders, finished with 22 points and 10 rebounds. Fans say every title feels different [[4]] the team changes from year to year. For the rest of the world, the challenge is clear: someone will have to find a way to [[5]] the champions."
+     ],
+     "items": [
+      {
+       "opts": [
+        "for",
+        "since",
+        "after",
+        "from"
+       ],
+       "why": "現在完成式（have not lost）+ since 2006「自 2006 年以來」。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "out",
+        "off",
+        "from",
+        "away"
+       ],
+       "why": "far from + 形容詞「一點也不…」：決賽一點也不輕鬆。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "when",
+        "which",
+        "that",
+        "where"
+       ],
+       "why": "先行詞 the third quarter 是時間 → when。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "until",
+        "although",
+        "unless",
+        "because"
+       ],
+       "why": "隊伍每年都在變，「所以」每座冠軍都特別 → because。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "follow",
+        "join",
+        "beat",
+        "thank"
+       ],
+       "why": "其他國家的挑戰是「擊敗」冠軍 → beat。",
+       "a": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　Reading Opens Doors",
+     "text": [
+      "Being able to read is much more than a school [[1]]. People who can read can follow a doctor's advice, check a bus timetable, and understand the [[2]] before they sign it. Around the world, the literacy [[3]] has risen above 86 percent. However, millions of adults still cannot read, and most of them live in poorer [[4]]. That is why UNESCO reminds us every September that reading is a basic [[5]], not something only the rich should enjoy."
+     ],
+     "bank": [
+      "regions",
+      "hobby",
+      "skill",
+      "rate",
+      "contract",
+      "luxury",
+      "right"
+     ],
+     "why": [
+      "a school ___：學校教的一種「技能」→ skill。hobby 嗜好不合。",
+      "the ___ before they sign it：簽之前要看懂的「合約」→ contract。",
+      "literacy rate 識字率。",
+      "poorer + 複數名詞「較貧窮的地區」→ regions。",
+      "a basic ___, not something only the rich should enjoy：閱讀是基本「權利」→ right。luxury 奢侈品意思相反。"
+     ],
+     "ans": [
+      2,
+      4,
+      3,
+      0,
+      6
+     ]
+    },
+    {
+     "title": "Passage B　Under the Full Moon",
+     "text": [
+      "On the night of the Mid-Autumn Festival, families gather to [[1]] at the full moon. The moon's round shape [[2]] for togetherness, so many people travel long [[3]] to be home. Mooncakes are the most famous festival food, and bakeries now sell them in many [[4]], from red bean to chocolate. In Taiwan, a newer [[5]] has also become popular: having a barbecue with family and neighbors."
+     ],
+     "bank": [
+      "legend",
+      "distances",
+      "flavors",
+      "custom",
+      "look",
+      "stands",
+      "rises"
+     ],
+     "why": [
+      "look at 看：to + 原形動詞 → look。",
+      "stand for 代表；主詞 shape 單數 → stands。",
+      "travel long distances 長途跋涉。",
+      "in many ___：各種「口味」→ flavors。",
+      "a newer ___：較新的「習俗」→ custom。legend 傳說不合烤肉。"
+     ],
+     "ans": [
+      4,
+      5,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Women's Sport Moves Into the Spotlight",
+   "text": [
+    "For a long time, women's sport received only a small share of media attention. [[1]] Matches were rarely shown on television, and many female athletes had to keep other jobs to pay their bills.",
+    "That picture is changing quickly. [[2]] At the 2026 Women's Basketball World Cup in Germany, for example, large and enthusiastic crowds filled the arenas throughout the tournament.",
+    "Money is following the fans. [[3]] This allows more women to train full-time and stay in their sport longer.",
+    "[[4]] Young girls who watch these games now have role models who look like them, and some of them will be the stars of the future."
+   ],
+   "opts": [
+    "Sponsors are investing more, and some leagues now pay better salaries.",
+    "Perhaps the biggest change is the one that is hardest to measure.",
+    "In many countries, newspapers wrote about men's games almost every day but covered women's games only occasionally.",
+    "Stadiums and TV audiences for women's events have been growing in many countries.",
+    "Basketball was invented by a teacher in the United States in 1891."
+   ],
+   "ans": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "why": [
+    "第一句說女子運動很少受媒體關注，(C) 具體說明報紙很少報導女子比賽，下一句再補充很少轉播。",
+    "That picture is changing 之後，(D) 說觀眾人數成長，接著用德國女籃世界盃滿場為例。",
+    "Money is following the fans 之後，(A) 說贊助增加、薪水變好，下一句 This allows… 接著說明影響。",
+    "(B) 說「最大的改變也最難衡量」，下一句說明：小女孩有了榜樣。(E) 講籃球起源，與主題無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "Take a Book, Share a Book",
+   "text": [
+    "In 2009, a man named Todd Bol built a small wooden box that looked like a one-room schoolhouse. He filled it with books and placed it on a post in front of his home in Wisconsin, in the United States. It was a tribute to his mother, a teacher who loved reading. Neighbors were welcome to take a book for free, and to leave one for someone else.",
+    "The idea spread quickly. Today, the movement he started, called Little Free Library, has more than 150,000 registered book boxes in over 100 countries. Its motto is simple: \"Take a book, share a book.\"",
+    "Supporters say these tiny libraries do more than share books. They encourage children to read at home, especially in neighborhoods that are far from a public library, and they give neighbors a reason to stop and talk. Some book boxes even include seeds, toys or food, turning them into small centers of kindness."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（名詞），意思是「標語、座右銘」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "motto"
+       ]
+      }
+     ],
+     "why": "第二段 Its motto is simple: \"Take a book, share a book.\""
+    },
+    {
+     "t": "fill",
+     "q": "完成表格。",
+     "blanks": [
+      {
+       "label": "(a) The first book box was built in the year ___.",
+       "ans": [
+        "2009"
+       ]
+      },
+      {
+       "label": "(b) Todd Bol's mother worked as a ___.",
+       "ans": [
+        "teacher"
+       ]
+      }
+     ],
+     "why": "第一段：2009 年；他的母親是熱愛閱讀的老師。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，小小免費圖書館有哪些好處？（選出兩個）",
+     "opts": [
+      "They help children read more at home.",
+      "They sell books at very low prices.",
+      "They give neighbors a chance to meet and talk.",
+      "They replace public libraries in big cities.",
+      "They are run by the government."
+     ],
+     "a": [
+      0,
+      2
+     ],
+     "why": "第三段：(A) 鼓勵孩子在家閱讀；(C) 讓鄰居有理由停下來聊天。(B) 書是免費的；(D)(E) 文章沒提到。"
+    },
+    {
+     "t": "short",
+     "q": "Todd Bol 為什麼把第一個書箱做成學校的樣子？請用英文簡答（15 字以內）。",
+     "ref": "It was a tribute to his mother, who was a teacher.",
+     "keys": [
+      [
+       "mother",
+       "mom"
+      ],
+      [
+       "teacher",
+       "tribute"
+      ]
+     ],
+     "why": "第一段：為了紀念熱愛閱讀、當老師的母親。答案要提到「紀念當老師的母親」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "閱讀是一種權利，而不是奢侈品。",
+     "ref": [
+      "Reading is a right, not a luxury.",
+      "Reading is a right rather than a luxury."
+     ],
+     "keys": [
+      [
+       "right"
+      ],
+      [
+       "luxury"
+      ],
+      [
+       "not",
+       "rather than"
+      ]
+     ],
+     "pts": "權利 a right、奢侈品 a luxury、而不是 not／rather than"
+    },
+    {
+     "zh": "每年中秋節，許多人會長途跋涉回家和家人團聚。",
+     "ref": [
+      "Every Mid-Autumn Festival, many people travel long distances to go home and get together with their families.",
+      "Every year at the Mid-Autumn Festival, many people travel long distances home to reunite with their families."
+     ],
+     "keys": [
+      [
+       "travel long distances",
+       "long way",
+       "long distance"
+      ],
+      [
+       "family",
+       "families"
+      ],
+      [
+       "reunite",
+       "reunion",
+       "get together",
+       "be with"
+      ]
+     ],
+     "pts": "長途跋涉 travel long distances、團聚 reunite／get together、每年中秋節 every Mid-Autumn Festival"
+    }
+   ]
+  }
+ ]
+}

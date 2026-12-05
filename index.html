@@ -14560,7 +14560,12 @@ async function rdPrintAll(){
    列印：沿用每週閱讀的列印預覽（rdOpenWorksheet），勾「顯示解答」即教師版。
    新增月份：寫 reviews/<月>.json，再在 MR_LIST 加一筆（open＝學生開始看得到的日期，v＝改檔後要換）。 */
 const MR_LIST = [
-  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"2"}
+  {m:"2026-07", label:"7 月",  open:"2026-07-27", v:"1"},
+  {m:"2026-08", label:"8 月",  open:"2026-08-24", v:"1"},
+  {m:"2026-09", label:"9 月",  open:"2026-09-21", v:"1"},
+  {m:"2026-10", label:"10 月", open:"2026-10-26", v:"1"},
+  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"2"},
+  {m:"2026-12", label:"12 月", open:"2026-12-21", v:"1"}
 ];
 let MR = null;            // {m, d, ans:{}, done:false}
 const MR_LET = "ABCDEFGHIJ";

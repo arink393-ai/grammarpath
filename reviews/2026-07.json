@@ -1,0 +1,623 @@
+{
+ "month": "2026-07",
+ "title": "7 月複習卷 July Review",
+ "level": "B1–B2",
+ "articles": [
+  "worldcup-final",
+  "eclipse-2026",
+  "spacex-ipo"
+ ],
+ "intro": "範圍：7 月三篇本週重點——世界盃決賽、歐洲 27 年來首見日全食、SpaceX 史上最大上市案。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "Down 0–2 at half-time, the team made an amazing ___ and won the match 3–2.",
+     "opts": [
+      "setback",
+      "comeback",
+      "drawback",
+      "feedback"
+     ],
+     "src": "worldcup-final",
+     "why": "comeback 逆轉、反敗為勝。setback 挫折、drawback 缺點、feedback 回饋。",
+     "a": 1
+    },
+    {
+     "q": "As the ___ champions, Argentina had won the trophy at the previous World Cup.",
+     "opts": [
+      "offending",
+      "depending",
+      "defending",
+      "pretending"
+     ],
+     "src": "worldcup-final",
+     "why": "defending champion 衛冕冠軍（上一屆的冠軍）。offending 冒犯的、pretending 假裝、depending 依賴。",
+     "a": 2
+    },
+    {
+     "q": "All three host nations were ___ out in the round of 16, so none of them reached the quarter-finals.",
+     "opts": [
+      "knocked",
+      "ruled",
+      "worn",
+      "sold"
+     ],
+     "src": "worldcup-final",
+     "why": "be knocked out 被淘汰。worn out 筋疲力盡、sold out 賣完、ruled out 被排除（可能性）。",
+     "a": 0
+    },
+    {
+     "q": "Messi did not score the goal himself, but he made the pass that led to it, so he got an ___.",
+     "opts": [
+      "arrow",
+      "assist",
+      "award",
+      "alarm"
+     ],
+     "src": "worldcup-final",
+     "why": "assist 助攻：傳出促成進球的那一球。award 獎項、alarm 警報、arrow 箭。",
+     "a": 1
+    },
+    {
+     "q": "Outside the narrow path, people will only see a ___ eclipse, with part of the Sun still showing.",
+     "opts": [
+      "permanent",
+      "perfect",
+      "complete",
+      "partial"
+     ],
+     "src": "eclipse-2026",
+     "why": "partial 部分的：太陽還露出一部分。complete／perfect 完全的與句意相反，permanent 永久的。",
+     "a": 3
+    },
+    {
+     "q": "Total solar eclipses are ___ in Europe; the last one seen from the mainland was in 1999.",
+     "opts": [
+      "rare",
+      "loud",
+      "cheap",
+      "common"
+     ],
+     "src": "eclipse-2026",
+     "why": "rare 罕見的：上一次是 1999 年。common 常見的與句意相反。",
+     "a": 0
+    },
+    {
+     "q": "Never look at the Sun without ___ eclipse glasses that meet safety standards.",
+     "opts": [
+      "borrowed",
+      "certified",
+      "decorated",
+      "broken"
+     ],
+     "src": "eclipse-2026",
+     "why": "certified 經認證的：符合安全標準。borrowed 借來的、decorated 裝飾過的、broken 壞掉的。",
+     "a": 1
+    },
+    {
+     "q": "SpaceX ___ about 75 billion dollars by selling its shares to the public.",
+     "opts": [
+      "wasted",
+      "lowered",
+      "raised",
+      "spent"
+     ],
+     "src": "spacex-ipo",
+     "why": "raise money 募集資金。賣股票是「募到」錢，不是 wasted 浪費或 spent 花掉。",
+     "a": 2
+    },
+    {
+     "q": "Some analysts are ___ about the company because it has lost money for many years.",
+     "opts": [
+      "jealous",
+      "generous",
+      "curious",
+      "cautious"
+     ],
+     "src": "spacex-ipo",
+     "why": "cautious 謹慎的：公司長年虧損，分析師保持保留態度。curious 好奇的、generous 慷慨的、jealous 嫉妒的。",
+     "a": 3
+    },
+    {
+     "q": "Starlink brings in most of the company's ___, the money it earns from selling its services.",
+     "opts": [
+      "revenue",
+      "revenge",
+      "revolution",
+      "review"
+     ],
+     "src": "spacex-ipo",
+     "why": "revenue 營收：賣服務賺到的錢。revenge 報復、review 評論、revolution 革命。",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題標示考的文法重點。",
+   "items": [
+    {
+     "q": "This was the first World Cup ___ by three countries.",
+     "opts": [
+      "to be hosted",
+      "to host",
+      "hosting",
+      "hosts"
+     ],
+     "pt": "the first + to V（被動）",
+     "why": "the first + to V 表示「第一個…的」；世界盃是「被主辦」→ to be hosted。",
+     "a": 0
+    },
+    {
+     "q": "Argentina were behind against England ___ Messi inspired a late comeback.",
+     "opts": [
+      "unless",
+      "so that",
+      "before",
+      "because"
+     ],
+     "pt": "連接詞 before",
+     "why": "先落後、後來才逆轉 → before「在…之前」。",
+     "a": 2
+    },
+    {
+     "q": "Spain reached their first final in sixteen years ___ France 2–0.",
+     "opts": [
+      "defeated",
+      "by defeating",
+      "for defeat",
+      "to defeat"
+     ],
+     "pt": "by + V-ing",
+     "why": "by + V-ing「藉由…」：靠著擊敗法國打進決賽。",
+     "a": 1
+    },
+    {
+     "q": "___ team lifts the trophy, the 2026 World Cup will be remembered as the largest ever.",
+     "opts": [
+      "Whoever",
+      "Whenever",
+      "Whichever",
+      "However"
+     ],
+     "pt": "whichever + 名詞",
+     "why": "whichever + 名詞「不論哪一個…」，後面直接接名詞 team。whoever 不接名詞。",
+     "a": 2
+    },
+    {
+     "q": "Totality will last no more ___ about two and a half minutes.",
+     "opts": [
+      "than",
+      "then",
+      "to",
+      "as"
+     ],
+     "pt": "no more than",
+     "why": "no more than「不超過、只有」。then 是「然後」，常被拼錯。",
+     "a": 0
+    },
+    {
+     "q": "Not only ___ the eclipse cross Iceland, but it will also reach northern Spain.",
+     "opts": [
+      "will",
+      "has",
+      "is",
+      "does"
+     ],
+     "pt": "Not only 倒裝",
+     "why": "Not only 放句首要倒裝。原句 The eclipse will cross Iceland → will the eclipse cross。",
+     "a": 0
+    },
+    {
+     "q": "Millions of visitors are expected ___ to the path of totality.",
+     "opts": [
+      "travel",
+      "traveled",
+      "traveling",
+      "to travel"
+     ],
+     "pt": "be expected to V",
+     "why": "be expected to + 原形動詞「預計會…」。",
+     "a": 3
+    },
+    {
+     "q": "By the close of the first day, the share price ___ to 161 dollars.",
+     "opts": [
+      "rises",
+      "will rise",
+      "has risen",
+      "had risen"
+     ],
+     "pt": "by + 過去時間 → 過去完成式",
+     "why": "by the close of the first day（過去某時間點之前已完成）→ 過去完成式 had risen。",
+     "a": 3
+    },
+    {
+     "q": "SpaceX, ___ was founded in 2002, builds reusable rockets.",
+     "opts": [
+      "that",
+      "which",
+      "what",
+      "who"
+     ],
+     "pt": "非限定關係子句",
+     "why": "逗號後補充說明不能用 that；先行詞是公司（物）→ which。",
+     "a": 1
+    },
+    {
+     "q": "The company is valued at 94 times its revenue, ___ older tech giants trade at much lower multiples.",
+     "opts": [
+      "so that",
+      "whereas",
+      "unless",
+      "because"
+     ],
+     "pt": "連接詞：對比",
+     "why": "whereas「然而、反之」用來對比兩件事：SpaceX 估值很高，老牌科技公司低很多。",
+     "a": 1
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　A Bigger World Cup",
+     "text": [
+      "The 2026 World Cup was different from every tournament before it. For the first time, [[1]] than 32 teams took part: 48 national teams travelled to North America to compete. The matches were [[2]] across 16 stadiums in the United States, Mexico and Canada.",
+      "Some fans complained that a bigger tournament would [[3]] the quality of the games, because more weak teams would qualify. [[4]], many smaller football nations were delighted to finally play on the world's biggest stage. In the end, the final in New Jersey [[5]] the end of the largest World Cup in history."
+     ],
+     "items": [
+      {
+       "opts": [
+        "more",
+        "rather",
+        "fewer",
+        "less"
+       ],
+       "why": "48 隊比 32 隊多 → more than。fewer／less 意思相反，rather than 是「而不是」。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "spreading",
+        "spread",
+        "spreads",
+        "to spread"
+       ],
+       "why": "被動語態 were + 過去分詞：比賽「被分散」在 16 座球場 → spread（三態同形）。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "double",
+        "raise",
+        "lift",
+        "lower"
+       ],
+       "why": "弱隊變多，比賽品質會「降低」→ lower。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "For example",
+        "On the other hand",
+        "As a result",
+        "In other words"
+       ],
+       "why": "前句是有人抱怨，後句是小國很開心 → 對比 On the other hand。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "measured",
+        "managed",
+        "marked",
+        "missed"
+       ],
+       "why": "mark the end of「標誌著…的結束」。",
+       "a": 2
+      }
+     ]
+    },
+    {
+     "title": "Passage B　Protect Your Eyes",
+     "text": [
+      "A solar eclipse happens when the Moon moves between the Earth and the Sun. Although the sky may become dark, looking at the Sun during an eclipse can [[1]] your eyes. The Sun's light is so strong that it can burn the back of the eye in seconds, and the damage often [[2]] no pain at first.",
+      "That is [[3]] experts tell people to wear certified eclipse glasses, which block almost all of the Sun's light. Ordinary sunglasses, no matter how dark they are, are [[4]] safe. The only time it is safe to look with the naked eye is during totality, the brief moment [[5]] the Moon completely covers the Sun."
+     ],
+     "items": [
+      {
+       "opts": [
+        "relax",
+        "protect",
+        "close",
+        "damage"
+       ],
+       "why": "直視太陽會「傷害」眼睛 → damage。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "cause",
+        "causing",
+        "causes",
+        "caused"
+       ],
+       "why": "主詞 the damage 是單數，現在式動詞加 s → causes。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "why",
+        "what",
+        "how",
+        "because"
+       ],
+       "why": "That is why …「這就是為什麼…」，前面說原因，後面說結果。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "still",
+        "not",
+        "also",
+        "very"
+       ],
+       "why": "no matter how dark「不管多暗」都「不」安全 → not。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "when",
+        "where",
+        "which",
+        "what"
+       ],
+       "why": "先行詞 moment 是時間 → 關係副詞 when。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　The Past Meets the Future",
+     "text": [
+      "Lamine Yamal was only a teenager, but he became one of the [[1]] of the tournament. Spain had won the World Cup only [[2]] before, in 2010, and fans hoped the young forward could help them [[3]] the trophy again. On the other side, Argentina had Messi, who was playing in what was likely his [[4]] World Cup. For many fans, the final was a [[5]] between football's past and its future."
+     ],
+     "bank": [
+      "borrow",
+      "twice",
+      "lift",
+      "once",
+      "battle",
+      "last",
+      "stars"
+     ],
+     "why": [
+      "one of the + 複數名詞 → stars（明星球員）。",
+      "only ___ before, in 2010：只有一年 → once（一次）。twice 不合。",
+      "help them + 原形動詞，lift the trophy 捧盃奪冠。",
+      "his ___ World Cup：梅西大概是「最後一屆」→ last。",
+      "a ___ between A and B：A 與 B 的「對決」→ battle。"
+     ],
+     "ans": [
+      6,
+      3,
+      2,
+      5,
+      4
+     ]
+    },
+    {
+     "title": "Passage B　A Record-Breaking IPO",
+     "text": [
+      "When a company sells its [[1]] to the public for the first time, it is called an IPO. SpaceX's IPO broke the [[2]] for the largest ever, raising about 75 billion dollars. However, the company has not always been [[3]]; it has lost more than 41 billion dollars since 2002. Most of its money now comes from Starlink, a [[4]] internet service. Investors who bought shares are betting on what space technology may [[5]] in the future."
+     ],
+     "bank": [
+      "satellite",
+      "cautiously",
+      "sunset",
+      "profitable",
+      "record",
+      "shares",
+      "become"
+     ],
+     "why": [
+      "sells its ___ to the public：賣「股票」→ shares。",
+      "break the record 打破紀錄。",
+      "has not always been + 形容詞，後面說虧損 → profitable（獲利的）。",
+      "a ___ internet service：名詞當形容詞用，「衛星」網路 → satellite。",
+      "may + 原形動詞，太空科技未來可能「變成」什麼 → become。"
+     ],
+     "ans": [
+      5,
+      4,
+      3,
+      0,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Eclipse Chasers",
+   "text": [
+    "Some people travel thousands of kilometers just to stand in the Moon's shadow for a few minutes. [[1]] They plan trips years in advance, study weather maps, and choose places where clear skies are most likely.",
+    "[[2]] When the Moon finally covers the Sun, the temperature drops, birds go quiet, and stars appear in the middle of the day. Many people say the experience is impossible to capture in photos.",
+    "Chasing eclipses is not always easy, though. [[3]] In 2026, for example, the eclipse in Spain happens close to sunset, so a single hill or building could block the view.",
+    "Still, most chasers say the effort is worth it. [[4]]"
+   ],
+   "opts": [
+    "These travelers are known as eclipse chasers.",
+    "Weather and location can ruin years of planning in a moment.",
+    "The reason they go to so much trouble is simple.",
+    "As one of them put it, \"Two minutes of totality can stay with you for a lifetime.\"",
+    "The Moon is about 400 times smaller than the Sun."
+   ],
+   "ans": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "why": [
+    "第一句描述有人跋涉千里，(A) 為這群人命名，下一句 They plan trips… 接著說明他們做什麼。",
+    "(C) 說「理由很簡單」，接著描述日全食時氣溫下降、白天見星星的震撼。",
+    "前句說追日食不容易，(B) 說天氣和地點可能毀掉計畫，再用西班牙日落前、會被山或建築擋住的例子說明。",
+    "結尾說值得，(D) 用追日者的話收尾。(E) 講月亮和太陽大小，與上下文無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "A Lucky Coincidence",
+   "text": [
+    "Total solar eclipses are possible because of a remarkable coincidence. The Sun's diameter is about 400 times larger than the Moon's, but the Sun is also about 400 times farther away from the Earth. As a result, the two look almost exactly the same size in our sky, and the Moon can just cover the Sun.",
+    "This perfect match will not last forever. The Moon is slowly moving away from the Earth, by about 3.8 centimeters every year. In several hundred million years, it will look too small to hide the whole Sun, and total eclipses will no longer happen. People on Earth will only see annular eclipses, in which a bright ring of sunlight remains around the Moon.",
+    "Eclipses have also helped science. In 1919, astronomers photographed stars near the Sun during a total eclipse and found that the Sun's gravity bent their light, just as Albert Einstein had predicted."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（名詞），意思是「巧合」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "coincidence"
+       ]
+      }
+     ],
+     "why": "第一段 a remarkable coincidence「驚人的巧合」。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，下列哪些敘述正確？（選出兩個）",
+     "opts": [
+      "The Sun and the Moon look about the same size from the Earth.",
+      "The Moon is getting closer to the Earth every year.",
+      "Total solar eclipses will continue to happen forever.",
+      "An eclipse in 1919 helped support one of Einstein's ideas.",
+      "Annular eclipses happen only once every hundred years."
+     ],
+     "a": [
+      0,
+      3
+     ],
+     "why": "(A) 第一段：兩者看起來幾乎一樣大；(D) 第三段：1919 年日全食證實了愛因斯坦的預測。(B) 月球是「遠離」地球；(C) 未來不會再有日全食；(E) 文章沒提到。"
+    },
+    {
+     "t": "fill",
+     "q": "完成表格（填數字）。",
+     "blanks": [
+      {
+       "label": "(a) The Sun is about ___ times farther away than the Moon.",
+       "ans": [
+        "400",
+        "four hundred"
+       ]
+      },
+      {
+       "label": "(b) Each year, the Moon moves about ___ cm away.",
+       "ans": [
+        "3.8"
+       ]
+      }
+     ],
+     "why": "第一段：太陽距離約是月球的 400 倍；第二段：月球每年遠離約 3.8 公分。"
+    },
+    {
+     "t": "short",
+     "q": "根據文章，為什麼很久以後地球上不會再有日全食？請用英文簡答（15 字以內）。",
+     "ref": "Because the Moon will look too small to cover the whole Sun.",
+     "keys": [
+      [
+       "small"
+      ],
+      [
+       "cover",
+       "hide",
+       "block"
+      ]
+     ],
+     "why": "第二段：月球越來越遠，看起來會太小、遮不住整個太陽。答案要提到「月亮看起來太小、遮不住太陽」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "這是自 1999 年以來，歐洲本土第一次看得到日全食。",
+     "ref": [
+      "This is the first total solar eclipse visible from mainland Europe since 1999.",
+      "It is the first time since 1999 that a total solar eclipse can be seen from mainland Europe."
+     ],
+     "keys": [
+      [
+       "first"
+      ],
+      [
+       "since 1999"
+      ],
+      [
+       "visible",
+       "be seen",
+       "can see"
+      ]
+     ],
+     "pts": "the first … since 1999、看得到 visible／can be seen、日全食 total solar eclipse"
+    },
+    {
+     "zh": "這家公司募得的資金遠遠多於之前的紀錄。",
+     "ref": [
+      "The company raised far more money than the previous record.",
+      "The money the company raised was much more than the previous record."
+     ],
+     "keys": [
+      [
+       "raised",
+       "raise"
+      ],
+      [
+       "far more",
+       "much more"
+      ],
+      [
+       "previous record",
+       "record"
+      ]
+     ],
+     "pts": "募資 raise money、遠遠多於 far more than、之前的紀錄 the previous record"
+    }
+   ]
+  }
+ ]
+}

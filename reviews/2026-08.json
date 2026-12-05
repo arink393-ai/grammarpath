@@ -1,0 +1,628 @@
+{
+ "month": "2026-08",
+ "title": "8 月複習卷 August Review",
+ "level": "B1–B2",
+ "articles": [
+  "eala-first-title",
+  "europe-heatwave-2026",
+  "water-week-2026",
+  "norway-new-king"
+ ],
+ "intro": "範圍：8 月四篇本週重點——菲律賓首座 WTA 冠軍、歐洲破紀錄熱浪、世界水資源週、挪威新國王。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "Eala ___ the American player in the final and won her first title on the WTA Tour.",
+     "opts": [
+      "defended",
+      "delivered",
+      "defeated",
+      "described"
+     ],
+     "src": "eala-first-title",
+     "why": "defeat 擊敗。defend 防守、deliver 遞送、describe 描述。",
+     "a": 2
+    },
+    {
+     "q": "Before the US Open, she was expected to ___ into the top 20 of the world rankings.",
+     "opts": [
+      "climb",
+      "climate",
+      "clap",
+      "clip"
+     ],
+     "src": "eala-first-title",
+     "why": "climb 攀升（排名往上爬）。climate 氣候、clap 拍手、clip 修剪。",
+     "a": 0
+    },
+    {
+     "q": "She left home as a child to train at a tennis ___ in Spain.",
+     "opts": [
+      "assembly",
+      "agency",
+      "audience",
+      "academy"
+     ],
+     "src": "eala-first-title",
+     "why": "academy（專門的）學校、學院：網球學院。agency 代理機構、assembly 集會、audience 觀眾。",
+     "a": 3
+    },
+    {
+     "q": "Central Europe had to ___ days of extreme heat, with temperatures above 40°C.",
+     "opts": [
+      "enlarge",
+      "endure",
+      "ensure",
+      "entertain"
+     ],
+     "src": "europe-heatwave-2026",
+     "why": "endure 忍受、熬過。ensure 確保、enlarge 擴大、entertain 娛樂。",
+     "a": 1
+    },
+    {
+     "q": "Demand for electricity ___ as millions of air conditioners ran day and night.",
+     "opts": [
+      "slipped",
+      "settled",
+      "shrank",
+      "surged"
+     ],
+     "src": "europe-heatwave-2026",
+     "why": "surge 激增：冷氣日夜開，用電暴增。shrink 縮小、settle 穩定、slip 下滑，意思相反。",
+     "a": 3
+    },
+    {
+     "q": "Scientists say heatwaves are coming with greater ___ — they happen more and more often.",
+     "opts": [
+      "furniture",
+      "frequency",
+      "fragrance",
+      "friendship"
+     ],
+     "src": "europe-heatwave-2026",
+     "why": "frequency 頻率：破折號後說明「越來越常發生」。",
+     "a": 1
+    },
+    {
+     "q": "Many regions are suffering a long ___, and farmers have had no rain for months.",
+     "opts": [
+      "drought",
+      "drift",
+      "draft",
+      "drawer"
+     ],
+     "src": "water-week-2026",
+     "why": "drought 乾旱：幾個月沒下雨。draft 草稿、drawer 抽屜、drift 漂流。",
+     "a": 0
+    },
+    {
+     "q": "Clean water is so ___ that we should never waste a single drop.",
+     "opts": [
+      "precious",
+      "previous",
+      "pretty",
+      "precise"
+     ],
+     "src": "water-week-2026",
+     "why": "precious 珍貴的。previous 先前的、precise 精確的、pretty 漂亮的。",
+     "a": 0
+    },
+    {
+     "q": "When the old king died, his son ___ him and became the new king.",
+     "opts": [
+      "supported",
+      "succeeded",
+      "suggested",
+      "succumbed"
+     ],
+     "src": "norway-new-king",
+     "why": "succeed sb 繼承某人（的王位）。succumb 屈服、suggest 建議、support 支持。",
+     "a": 1
+    },
+    {
+     "q": "In Norway, the king's role is mostly ___: he opens parliament and meets foreign leaders, but he does not make laws.",
+     "opts": [
+      "chemical",
+      "criminal",
+      "ceremonial",
+      "commercial"
+     ],
+     "src": "norway-new-king",
+     "why": "ceremonial 禮儀性的：只負責典禮、象徵性的工作。commercial 商業的、criminal 犯罪的、chemical 化學的。",
+     "a": 2
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題標示考的文法重點。",
+   "items": [
+    {
+     "q": "Eala became the first player from the Philippines ever ___ a WTA Tour singles title.",
+     "opts": [
+      "wins",
+      "to win",
+      "won",
+      "winning"
+     ],
+     "pt": "the first + to V",
+     "why": "the first + to V「第一個做…的人」→ to win。",
+     "a": 1
+    },
+    {
+     "q": "Because of heavy rain, the final had to ___ and finished the next day.",
+     "opts": [
+      "be stopped",
+      "stop",
+      "stopping",
+      "have stopped"
+     ],
+     "pt": "助動詞 + 被動",
+     "why": "比賽是「被中斷」→ had to + be + 過去分詞 → be stopped。",
+     "a": 0
+    },
+    {
+     "q": "She has often talked about ___ hard it was to leave her family as a child.",
+     "opts": [
+      "how",
+      "what",
+      "that",
+      "which"
+     ],
+     "pt": "名詞子句 how + 形容詞",
+     "why": "how + 形容詞 + 主詞 + 動詞「有多麼…」：how hard it was。",
+     "a": 0
+    },
+    {
+     "q": "Vienna ___ 40°C a day before the national record was broken.",
+     "opts": [
+      "had already hit",
+      "will already hit",
+      "has already hit",
+      "already hits"
+     ],
+     "pt": "過去完成式",
+     "why": "兩件過去的事，先發生的（維也納先到 40 度）用過去完成式 had hit。",
+     "a": 0
+    },
+    {
+     "q": "Health officials urged the public ___ plenty of water.",
+     "opts": [
+      "drank",
+      "to drink",
+      "drink",
+      "drinking"
+     ],
+     "pt": "urge sb to V",
+     "why": "urge + 人 + to V「力勸某人做…」。",
+     "a": 1
+    },
+    {
+     "q": "No single hot day can ___ on climate change by itself.",
+     "opts": [
+      "blaming",
+      "be blaming",
+      "blame",
+      "be blamed"
+     ],
+     "pt": "助動詞 + 被動",
+     "why": "某一天的高溫「被歸咎」於氣候變遷 → can be blamed on。",
+     "a": 3
+    },
+    {
+     "q": "Although water covers most of the Earth, ___ than three percent of it is fresh.",
+     "opts": [
+      "few",
+      "little",
+      "fewer",
+      "less"
+     ],
+     "pt": "less than（不可數）",
+     "why": "百分比／不可數量用 less than；fewer 接可數複數名詞。",
+     "a": 3
+    },
+    {
+     "q": "Some regions face longer droughts, ___ others suffer sudden floods.",
+     "opts": [
+      "unless",
+      "because",
+      "while",
+      "so that"
+     ],
+     "pt": "連接詞 while（對比）",
+     "why": "while 在這裡表示對比「而…」：有的地方乾旱，有的地方淹水。",
+     "a": 2
+    },
+    {
+     "q": "The king, ___ had reigned for 35 years, died peacefully in his sleep.",
+     "opts": [
+      "that",
+      "who",
+      "which",
+      "whom"
+     ],
+     "pt": "非限定關係子句（人）",
+     "why": "先行詞是人、在子句中當主詞、逗號後補充說明 → who。that 不能用在逗號後。",
+     "a": 1
+    },
+    {
+     "q": "If she becomes queen, she ___ the first woman to rule Norway in her own right in modern times.",
+     "opts": [
+      "had been",
+      "would have been",
+      "would be",
+      "has been"
+     ],
+     "pt": "假設語氣（未來可能）",
+     "why": "文章原句用 would be 表示對未來的推測。would have been 是與過去事實相反，不合。",
+     "a": 2
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　A Night to Remember",
+     "text": [
+      "Alexandra Eala's first WTA title did not come easily. She lost the first set, and then the weather [[1]] things even harder. Heavy rain and lightning forced officials to stop the final, and the players had to wait [[2]] the next day to finish it.",
+      "When play started again, Eala looked like a different player. She fought back to win the second set and [[3]] did not lose a single game in the third. Back home in the Philippines, thousands of fans stayed [[4]] late to watch every point. For a country that had never had a WTA champion, it was a moment they would [[5]] forget."
+     ],
+     "items": [
+      {
+       "opts": [
+        "made",
+        "let",
+        "had",
+        "got"
+       ],
+       "why": "make + 受詞 + 形容詞「使…變得…」→ made things even harder。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "until",
+        "by",
+        "during",
+        "since"
+       ],
+       "why": "wait until + 時間「一直等到…」。by 是「在…之前完成」，不搭配 wait。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "yet",
+        "then",
+        "still",
+        "than"
+       ],
+       "why": "先贏第二盤，「然後」第三盤一局未失 → then。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "over",
+        "out",
+        "off",
+        "up"
+       ],
+       "why": "stay up late 熬夜。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "always",
+        "never",
+        "often",
+        "ever"
+       ],
+       "why": "一個永遠不會忘記的時刻 → never forget。",
+       "a": 1
+      }
+     ]
+    },
+    {
+     "title": "Passage B　Who Is at Risk?",
+     "text": [
+      "A heatwave is not just uncomfortable; it can be deadly. When the body gets too hot, it tries to cool down by sweating. [[1]], if the air stays hot day and night, the body never gets a chance to rest.",
+      "Some people are in more danger than [[2]]. The elderly often do not feel thirsty even when they need water, and young children [[3]] heat up much faster than adults. People who work outdoors, such as builders and farmers, are also at risk. Doctors advise everyone to drink water regularly, wear light clothes, and [[4]] out of the midday sun. Checking on elderly neighbors, they add, can [[5]] lives."
+     ],
+     "items": [
+      {
+       "opts": [
+        "Besides",
+        "However",
+        "Therefore",
+        "Similarly"
+       ],
+       "why": "前句說身體會流汗降溫，後句說日夜都熱就無法休息 → 語氣轉折 However。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "other",
+        "the other",
+        "another",
+        "others"
+       ],
+       "why": "some people … than others「有些人比其他人更…」，泛指其他人用 others。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "need",
+        "must",
+        "can",
+        "should"
+       ],
+       "why": "can 表示「可能、會」：小孩的體溫可能升得更快。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "stay",
+        "get",
+        "keep",
+        "put"
+       ],
+       "why": "stay out of the sun 避開陽光（本月熱浪文章片語）。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "risk",
+        "waste",
+        "save",
+        "spend"
+       ],
+       "why": "去關心年長鄰居可以「救命」→ save lives。",
+       "a": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　Every Drop Counts",
+     "text": [
+      "Water covers most of our planet, but only a tiny [[1]] of it is fresh water that people can actually use. According to the United Nations, around two billion people still [[2]] safe drinking water. Dirty water spreads [[3]], and young children are the most likely to die from it. Climate change is making the problem [[4]], bringing longer droughts to some places and sudden floods to others. Still, simple changes, such as fixing leaking pipes and learning to [[5]] water, can make a real difference."
+     ],
+     "bank": [
+      "reuse",
+      "plenty",
+      "disease",
+      "part",
+      "worse",
+      "waste",
+      "lack"
+     ],
+     "why": [
+      "a tiny ___ of it：一小「部分」→ part。",
+      "主詞 two billion people 後面要動詞，「缺乏」安全飲水 → lack。",
+      "spread + 名詞，髒水傳播「疾病」→ disease。",
+      "make the problem + 形容詞，氣候變遷讓問題「更糟」→ worse。",
+      "learn to + 原形動詞，學會「再利用」水 → reuse。waste 浪費與語意相反。"
+     ],
+     "ans": [
+      3,
+      6,
+      2,
+      4,
+      0
+     ]
+    },
+    {
+     "title": "Passage B　A King Without Power",
+     "text": [
+      "Norway is a constitutional [[1]], like the United Kingdom and Japan. The king is the head of [[2]], but he does not run the country. Laws are made by politicians who are [[3]] by the people. The king's job is mostly symbolic: he opens parliament, welcomes foreign leaders, and [[4]] the nation at important events. When King Harald V died, the whole country went into [[5]], and many people left flowers outside the palace."
+     ],
+     "bank": [
+      "state",
+      "mourning",
+      "represents",
+      "elected",
+      "monarchy",
+      "governs",
+      "celebration"
+     ],
+     "why": [
+      "constitutional monarchy 君主立憲制。",
+      "head of state 國家元首。",
+      "politicians who are ___ by the people：被人民「選出」→ elected（過去分詞）。",
+      "與 opens、welcomes 並列，現在式第三人稱 → represents（代表）。governs 治理與前句「不治理國家」矛盾。",
+      "go into mourning 進入哀悼。celebration 慶祝不合語意。"
+     ],
+     "ans": [
+      4,
+      0,
+      3,
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Cooling Down Our Cities",
+   "text": [
+    "Cities are often several degrees hotter than the countryside around them. [[1]] Roads, roofs and buildings absorb heat during the day and release it slowly at night, so the city never really cools down.",
+    "[[2]] Some cities are painting roofs white so that they reflect sunlight instead of absorbing it. Others are planting thousands of trees, which provide shade and cool the air around them.",
+    "[[3]] During heatwaves, many towns open \"cooling centers\" in libraries and community halls, where people without air conditioning can rest safely.",
+    "[[4]] Without them, heatwaves like the one Europe faced in 2026 will become even more dangerous."
+   ],
+   "opts": [
+    "Planners are now trying different ways to bring temperatures down.",
+    "Changes like these take time and money, but experts say they are necessary.",
+    "This effect is known as the urban heat island.",
+    "Many people prefer to spend their summer holidays by the sea.",
+    "Helping people get through the hottest days is just as important."
+   ],
+   "ans": [
+    2,
+    0,
+    4,
+    1
+   ],
+   "why": [
+    "第一句說城市比郊外熱，(C) 為這個現象命名（都市熱島效應），下一句解釋原因。",
+    "(A) 說都市規劃者在想辦法降溫，接著舉白屋頂、種樹的例子。",
+    "前段講改造城市，(E) 轉到「幫人度過最熱的日子也一樣重要」，接著說明避暑中心。",
+    "(B) 總結這些改變需要時間與金錢但很必要，下一句 Without them 的 them 指這些改變。(D) 講去海邊度假，與主題無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "The Water You Cannot See",
+   "text": [
+    "When we think about saving water, we usually think about taking shorter showers or turning off the tap. But most of the water we use every day is hidden. Scientists call it our \"water footprint\": the total amount of fresh water used to produce the things we eat, drink and wear.",
+    "The numbers can be surprising. Growing the cotton for a single T-shirt takes about 2,700 liters of water, enough for one person to drink for more than two years. A cup of coffee needs about 140 liters, most of it used to grow the coffee beans. Meat has an even bigger footprint: producing one kilogram of beef uses around 15,000 liters, because cattle eat large amounts of crops that must be watered.",
+    "This does not mean we must stop eating or buying clothes. But small choices, such as wearing clothes longer or eating a little less meat, can save far more water than people expect."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（形容詞），意思是「看不見的、隱藏的」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "hidden"
+       ]
+      }
+     ],
+     "why": "第一段 most of the water we use every day is hidden。"
+    },
+    {
+     "t": "fill",
+     "q": "完成表格（填數字）。",
+     "blanks": [
+      {
+       "label": "(a) One cotton T-shirt: about ___ liters",
+       "ans": [
+        "2700",
+        "2,700"
+       ]
+      },
+      {
+       "label": "(b) One kilogram of beef: about ___ liters",
+       "ans": [
+        "15000",
+        "15,000"
+       ]
+      }
+     ],
+     "why": "第二段：一件 T 恤約 2,700 公升，一公斤牛肉約 15,000 公升。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，下列哪些敘述正確？（選出兩個）",
+     "opts": [
+      "A water footprint includes water used to make the things we buy.",
+      "Taking shorter showers is the only way to save water.",
+      "Most of the water for a cup of coffee is used to grow the beans.",
+      "Beef needs little water because cattle mostly drink rainwater.",
+      "The writer says people should stop buying new clothes."
+     ],
+     "a": [
+      0,
+      2
+     ],
+     "why": "(A) 第一段：水足跡包含生產食物、衣服用的水；(C) 第二段：咖啡的水大多用在種咖啡豆。(B) 文章說大部分的水是看不見的；(D) 牛肉用水最多，因為牛吃大量需要灌溉的作物；(E) 作者說「不代表要停止買衣服」。"
+    },
+    {
+     "t": "short",
+     "q": "為什麼生產牛肉需要這麼多水？請用英文簡答（15 字以內）。",
+     "ref": "Because cattle eat large amounts of crops that must be watered.",
+     "keys": [
+      [
+       "crops",
+       "food",
+       "plants"
+      ],
+      [
+       "water",
+       "watered"
+      ]
+     ],
+     "why": "第二段：牛吃大量需要灌溉的作物。答案要提到「牛吃的作物要用水種」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "她為了追求網球生涯，從小就離開家人到西班牙受訓。",
+     "ref": [
+      "She left her family as a child and trained in Spain in order to chase a career in tennis.",
+      "In order to pursue a tennis career, she left her family and went to train in Spain when she was a child."
+     ],
+     "keys": [
+      [
+       "in order to",
+       "to chase",
+       "to pursue",
+       "so that"
+      ],
+      [
+       "left",
+       "leave"
+      ],
+      [
+       "career"
+      ]
+     ],
+     "pts": "為了 in order to、追求生涯 chase／pursue a career、從小 as a child"
+    },
+    {
+     "zh": "衛生官員呼籲民眾多喝水，並避開中午的太陽。",
+     "ref": [
+      "Health officials urged the public to drink plenty of water and stay out of the midday sun.",
+      "Health officials urged people to drink more water and avoid the midday sun."
+     ],
+     "keys": [
+      [
+       "urged",
+       "asked",
+       "called on"
+      ],
+      [
+       "drink"
+      ],
+      [
+       "stay out of",
+       "avoid"
+      ]
+     ],
+     "pts": "呼籲 urge sb to V、避開 stay out of／avoid、中午的太陽 the midday sun"
+    }
+   ]
+  }
+ ]
+}

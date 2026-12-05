@@ -1,0 +1,625 @@
+{
+ "month": "2026-12",
+ "title": "12 月複習卷 December Review",
+ "level": "B1–B2",
+ "articles": [
+  "world-aids-day-2026",
+  "human-rights-day-2026",
+  "migrants-day-2026"
+ ],
+ "intro": "範圍：12 月本週重點——世界愛滋日、世界人權日、國際移民日。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "World AIDS Day was the first global day ___ to a single health issue.",
+     "opts": [
+      "delivered",
+      "dedicated",
+      "delayed",
+      "decorated"
+     ],
+     "src": "world-aids-day-2026",
+     "why": "be dedicated to 專門用於、致力於。decorated 裝飾的、delivered 遞送的、delayed 延誤的。",
+     "a": 1
+    },
+    {
+     "q": "HIV weakens the body's immune ___, so it becomes harder to fight infections.",
+     "opts": [
+      "sample",
+      "signal",
+      "symbol",
+      "system"
+     ],
+     "src": "world-aids-day-2026",
+     "why": "immune system 免疫系統。symbol 象徵、signal 信號、sample 樣本。",
+     "a": 3
+    },
+    {
+     "q": "Thanks to modern medicine, people with HIV who start treatment early can expect a nearly normal ___.",
+     "opts": [
+      "lifeguard",
+      "lifeline",
+      "lifespan",
+      "lifestyle"
+     ],
+     "src": "world-aids-day-2026",
+     "why": "lifespan 壽命：預期活得跟一般人差不多久。lifestyle 生活方式、lifeguard 救生員、lifeline 命脈。",
+     "a": 2
+    },
+    {
+     "q": "Fear of being judged is a major ___ that stops some people from getting tested.",
+     "opts": [
+      "barrier",
+      "bargain",
+      "battery",
+      "barber"
+     ],
+     "src": "world-aids-day-2026",
+     "why": "barrier 障礙。bargain 便宜貨、barber 理髮師、battery 電池。",
+     "a": 0
+    },
+    {
+     "q": "Forty-eight countries voted for the declaration, none voted against it, and eight ___.",
+     "opts": [
+      "attacked",
+      "abstained",
+      "attended",
+      "applauded"
+     ],
+     "src": "human-rights-day-2026",
+     "why": "abstain 棄權：既不贊成也不反對。attend 出席、attack 攻擊、applaud 鼓掌。",
+     "a": 1
+    },
+    {
+     "q": "The declaration is not a ___ treaty, so countries are not legally forced to follow it.",
+     "opts": [
+      "bending",
+      "blinding",
+      "binding",
+      "boring"
+     ],
+     "src": "human-rights-day-2026",
+     "why": "binding 有約束力的：不具法律強制力。blinding 刺眼的、boring 無聊的、bending 彎曲的。",
+     "a": 2
+    },
+    {
+     "q": "Everyone deserves to be treated with ___, no matter where they come from.",
+     "opts": [
+      "dignity",
+      "dynasty",
+      "density",
+      "diversity"
+     ],
+     "src": "human-rights-day-2026",
+     "why": "dignity 尊嚴。density 密度、diversity 多樣性、dynasty 王朝。",
+     "a": 0
+    },
+    {
+     "q": "Every year, many people ___ to other countries to find better jobs or to escape war.",
+     "opts": [
+      "meditate",
+      "migrate",
+      "motivate",
+      "mitigate"
+     ],
+     "src": "migrants-day-2026",
+     "why": "migrate 遷移、移居。mitigate 減輕、meditate 冥想、motivate 激勵。",
+     "a": 1
+    },
+    {
+     "q": "Migrant workers send ___ home to help their families pay for food and school fees.",
+     "opts": [
+      "receipts",
+      "reminders",
+      "residents",
+      "remittances"
+     ],
+     "src": "migrants-day-2026",
+     "why": "remittances 匯回家鄉的錢（僑匯）。reminder 提醒、resident 居民、receipt 收據。",
+     "a": 3
+    },
+    {
+     "q": "Many workers pay high fees to ___ agencies before they even arrive in Taiwan.",
+     "opts": [
+      "recruitment",
+      "replacement",
+      "retirement",
+      "refreshment"
+     ],
+     "src": "migrants-day-2026",
+     "why": "recruitment agency 仲介（招募機構）。retirement 退休、refreshment 茶點、replacement 替換。",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題標示考的文法重點。",
+   "items": [
+    {
+     "q": "World AIDS Day ___ every December 1 since 1988.",
+     "opts": [
+      "is holding",
+      "has held",
+      "was held",
+      "has been held"
+     ],
+     "pt": "現在完成式被動",
+     "why": "since 1988 一直到現在 → 現在完成式；紀念日是「被舉辦」→ has been held。",
+     "a": 3
+    },
+    {
+     "q": "___, HIV can lead to AIDS, which allows dangerous infections to take hold.",
+     "opts": [
+      "Untreating",
+      "Untreated",
+      "To untreat",
+      "Having untreated"
+     ],
+     "pt": "過去分詞構句",
+     "why": "= If it is untreated「如果沒有被治療」，被動意義用過去分詞 Untreated。",
+     "a": 1
+    },
+    {
+     "q": "People ___ treatment keeps the virus at undetectable levels cannot pass it on to partners.",
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "pt": "所有格關係代名詞 whose",
+     "why": "「他們的」治療 → whose treatment。",
+     "a": 1
+    },
+    {
+     "q": "People who fear ___ may avoid getting tested.",
+     "opts": [
+      "to judge",
+      "be judged",
+      "being judged",
+      "judging"
+     ],
+     "pt": "動名詞被動",
+     "why": "fear + V-ing；害怕「被評斷」→ being judged。",
+     "a": 2
+    },
+    {
+     "q": "The document was an attempt ___ a common standard for all peoples and all nations.",
+     "opts": [
+      "to set",
+      "set",
+      "setting",
+      "for set"
+     ],
+     "pt": "an attempt to V",
+     "why": "an attempt to + 原形動詞「試圖做…」。",
+     "a": 0
+    },
+    {
+     "q": "Chang Peng-chun argued that the declaration should reflect ___ Western ideas but also Confucian values.",
+     "opts": [
+      "both",
+      "neither",
+      "either",
+      "not only"
+     ],
+     "pt": "not only … but also …",
+     "why": "後面有 but also → not only … but also …「不但…而且…」。",
+     "a": 3
+    },
+    {
+     "q": "The declaration is available in over 500 languages, ___ it one of the most translated documents ever.",
+     "opts": [
+      "makes",
+      "making",
+      "to make",
+      "made"
+     ],
+     "pt": "分詞構句（表結果）",
+     "why": "逗號後 V-ing 表示結果：「使它成為…」→ making。",
+     "a": 1
+    },
+    {
+     "q": "As Taiwan's population ages, families ___ rely on migrant caregivers.",
+     "opts": [
+      "increasing",
+      "increased",
+      "increasingly",
+      "increase"
+     ],
+     "pt": "副詞修飾動詞",
+     "why": "修飾動詞 rely 要用副詞 → increasingly（越來越）。",
+     "a": 2
+    },
+    {
+     "q": "Home caregivers are not covered by the main labor law, ___ their working hours can be extremely long.",
+     "opts": [
+      "so",
+      "for",
+      "but",
+      "or"
+     ],
+     "pt": "對等連接詞 so（結果）",
+     "why": "不受勞基法保障，「所以」工時可能很長 → so。",
+     "a": 0
+    },
+    {
+     "q": "If migrants help build our cities, what do we owe ___ in return?",
+     "opts": [
+      "them",
+      "theirs",
+      "they",
+      "their"
+     ],
+     "pt": "受格代名詞",
+     "why": "owe + 人 + 物；作受詞用受格 them。",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　Thirty Articles for Everyone",
+     "text": [
+      "In 1948, only three years after the end of World War II, the United Nations adopted the Universal Declaration of Human Rights. The world had just seen terrible crimes, and many leaders wanted to make sure such things would never happen [[1]].",
+      "The declaration has 30 articles. Some protect [[2]] rights, such as freedom of speech and the right to a fair trial. Others focus on daily needs, like the right to education and the right to work. The declaration is not a law, so no country can be punished for [[3]] it. Still, it has [[4]] many later treaties and national constitutions. Its main idea is simple but powerful: every human being is born with dignity, [[5]] of where they live or who they are."
+     ],
+     "items": [
+      {
+       "opts": [
+        "alone",
+        "ago",
+        "already",
+        "again"
+       ],
+       "why": "never happen again「不再發生」。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "political",
+        "practical",
+        "personal",
+        "physical"
+       ],
+       "why": "言論自由、公平審判屬於「公民與政治」權利 → political。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "to ignore",
+        "ignore",
+        "ignored",
+        "ignoring"
+       ],
+       "why": "介系詞 for 後面接動名詞 → ignoring。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "imagined",
+        "influenced",
+        "interrupted",
+        "imitated"
+       ],
+       "why": "影響了後來的條約和各國憲法 → influenced。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "instead",
+        "regardless",
+        "in spite",
+        "because"
+       ],
+       "why": "regardless of「不論…」。in spite of 是「儘管」，語意不合。",
+       "a": 1
+      }
+     ]
+    },
+    {
+     "title": "Passage B　Facts Over Fear",
+     "text": [
+      "In the early years of the AIDS epidemic, people knew very little about the disease, and fear spread quickly. Some people with HIV lost their jobs or [[1]] by friends and family. Others were afraid to get tested at all.",
+      "Today, doctors understand HIV much better. The virus cannot be [[2]] by hugging, shaking hands, or sharing a cup. With modern medicine, people with HIV can live long and healthy lives, and those whose treatment works well cannot pass the virus [[3]] to their partners. Yet old fears have not completely [[4]]. That is why World AIDS Day focuses on education. Accurate knowledge, experts say, is one of the best ways to [[5]] stigma."
+     ],
+     "items": [
+      {
+       "opts": [
+        "avoided",
+        "avoiding",
+        "were avoided",
+        "had avoided"
+       ],
+       "why": "被朋友家人「疏遠」→ 被動 were avoided（與 lost 並列的過去式）。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "spreads",
+        "spread",
+        "spreading",
+        "to spread"
+       ],
+       "why": "cannot be + 過去分詞（被動）→ spread（三態同形）。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "on",
+        "off",
+        "out",
+        "up"
+       ],
+       "why": "pass … on to「把…傳給」。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "appeared",
+        "developed",
+        "disappeared",
+        "doubled"
+       ],
+       "why": "舊的恐懼還沒有完全「消失」→ disappeared。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "reduce",
+        "increase",
+        "produce",
+        "invite"
+       ],
+       "why": "正確知識能「減少」汙名 → reduce。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　Money Sent Home",
+     "text": [
+      "About 280 million people live outside the country where they were [[1]]. Some leave because of war or poverty; others are [[2]] by better jobs or the chance to study. Many of them send part of their wages back to their families. This money, called remittances, [[3]] up to hundreds of billions of dollars every year. For many families, it pays for food, school [[4]], and medical care. In this way, migrants support two communities at once: the one they live in and the one they [[5]] behind."
+     ],
+     "bank": [
+      "borrowed",
+      "born",
+      "settles",
+      "fees",
+      "adds",
+      "left",
+      "attracted"
+     ],
+     "why": [
+      "the country where they were ___：出生的國家 → born。",
+      "are ___ by better jobs：被更好的工作「吸引」→ attracted（被動）。",
+      "add up to 總計達到；主詞 money 單數 → adds。",
+      "school fees 學費。",
+      "the one they ___ behind：他們「留在」身後的那個社區 → left（leave behind 的過去式）。"
+     ],
+     "ans": [
+      1,
+      6,
+      4,
+      3,
+      5
+     ]
+    },
+    {
+     "title": "Passage B　Rights at Home",
+     "text": [
+      "Taiwan is not a member of the United Nations, but it has still [[1]] to follow international human rights standards. In 2009, it passed a law making two UN covenants part of its own legal [[2]]. In 2020, it also set [[3]] a National Human Rights Commission. Still, there is more work to do. Groups that [[4]] migrant workers say many caregivers work very long hours without enough rest. Human rights, they remind us, must [[5]] to everyone who lives here."
+     ],
+     "bank": [
+      "freedom",
+      "belong",
+      "system",
+      "support",
+      "chosen",
+      "up",
+      "down"
+     ],
+     "why": [
+      "has still ___ to follow：現在完成式 has + 過去分詞，「選擇」遵守 → chosen。",
+      "legal system 法律體系。",
+      "set up 設立、成立。down 不合。",
+      "groups that ___ migrant workers：「支持」移工的團體 → support。",
+      "must + 原形動詞，belong to 屬於 → belong。"
+     ],
+     "ans": [
+      4,
+      2,
+      5,
+      3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Who Cares for Grandma?",
+   "text": [
+    "Taiwan's population is aging quickly. [[1]] Many families have both parents working full-time, and grandparents may need help with eating, bathing and moving around.",
+    "For tens of thousands of families, the answer is a migrant caregiver. [[2]] They often live in the family's home and are on call day and night.",
+    "[[3]] Because home caregivers are not covered by Taiwan's main labor law, there are no clear limits on their working hours, and some get very few days off.",
+    "Labor groups are pushing for better protection. [[4]] After all, the people who care for our grandparents deserve to be cared for, too."
+   ],
+   "opts": [
+    "Most of these workers come from Indonesia, Vietnam and the Philippines.",
+    "Caring for older family members has become a daily challenge.",
+    "They argue that a caregiver's rest is not a luxury but a basic right.",
+    "Many tourists visit Taiwan to enjoy its night markets.",
+    "This arrangement helps families, but it can be hard on the workers."
+   ],
+   "ans": [
+    1,
+    0,
+    4,
+    2
+   ],
+   "why": [
+    "人口老化之後，(B) 說照顧長輩成為日常挑戰，下一句說明父母都要上班、長輩需要協助。",
+    "答案是外籍看護，(A) 說明他們大多來自印尼、越南、菲律賓，下一句 They often live… 接著描述。",
+    "(E) 轉折：這種安排幫了家庭，對移工卻很辛苦，下一句說明不受勞基法保障、工時沒上限。",
+    "勞工團體爭取保障，(C) 說明他們的主張：休息是基本權利。(D) 講觀光夜市，與主題無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "The Story of the Red Ribbon",
+   "text": [
+    "In 1991, a group of artists in New York called Visual AIDS wanted to create a simple symbol to show support for people living with HIV. At the time, many people with the virus faced fear and rejection. The artists chose a loop of red ribbon, a color they connected with love and with blood.",
+    "The ribbon first appeared in public at the Tony Awards, a famous theater event, that same year. Actors and other guests wore it on their clothes, and millions of television viewers noticed. Within months, red ribbons could be seen around the world.",
+    "The artists made an important decision: they did not copyright the design. Anyone could make and wear a red ribbon for free. This helped the symbol spread quickly, and it inspired other awareness ribbons, such as the pink ribbon for breast cancer. Today, the red ribbon is the official symbol of World AIDS Day."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（名詞），意思是「排斥、拒絕」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "rejection"
+       ]
+      }
+     ],
+     "why": "第一段 many people with the virus faced fear and rejection。"
+    },
+    {
+     "t": "fill",
+     "q": "完成表格。",
+     "blanks": [
+      {
+       "label": "(a) Year the red ribbon was created: ___",
+       "ans": [
+        "1991"
+       ]
+      },
+      {
+       "label": "(b) Event where it first appeared in public: the ___ Awards",
+       "ans": [
+        "Tony",
+        "tony"
+       ]
+      }
+     ],
+     "why": "第一段：1991 年；第二段：首次公開出現在東尼獎（Tony Awards）。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，下列哪些敘述正確？（選出兩個）",
+     "opts": [
+      "The red ribbon was designed by doctors at a hospital.",
+      "The artists allowed anyone to use the design for free.",
+      "The red ribbon inspired other ribbons for different causes.",
+      "People had to pay to wear the ribbon at the Tony Awards.",
+      "The color red was chosen because it is the color of the US flag."
+     ],
+     "a": [
+      1,
+      2
+     ],
+     "why": "(B) 第三段：沒有申請版權，任何人都能免費使用；(C) 第三段：啟發了粉紅絲帶等其他絲帶。(A) 是藝術家設計的；(D) 文章沒提到；(E) 紅色代表愛與血。"
+    },
+    {
+     "t": "short",
+     "q": "紅絲帶為什麼能這麼快傳遍全世界？請用英文簡答（15 字以內）。",
+     "ref": "Because the artists did not copyright it, so anyone could make and wear it for free.",
+     "keys": [
+      [
+       "copyright",
+       "free"
+      ],
+      [
+       "anyone",
+       "everyone",
+       "people"
+      ]
+     ],
+     "why": "第三段：藝術家沒有申請版權，任何人都能免費製作、配戴。答案要提到「沒有版權／免費」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "尊嚴屬於每一個人，而不只屬於強國的公民。",
+     "ref": [
+      "Dignity belongs to everyone, not only to citizens of powerful countries.",
+      "Dignity belongs to every person, not just the citizens of powerful nations."
+     ],
+     "keys": [
+      [
+       "dignity"
+      ],
+      [
+       "belongs to",
+       "belong to"
+      ],
+      [
+       "not only",
+       "not just"
+      ]
+     ],
+     "pts": "尊嚴 dignity、屬於 belong to、而不只 not only／not just"
+    },
+    {
+     "zh": "隨著台灣人口老化，許多家庭越來越依賴外籍看護。",
+     "ref": [
+      "As Taiwan's population ages, many families increasingly rely on migrant caregivers.",
+      "As Taiwan's population gets older, more and more families depend on foreign caregivers."
+     ],
+     "keys": [
+      [
+       "as"
+      ],
+      [
+       "ages",
+       "aging",
+       "older",
+       "ageing"
+      ],
+      [
+       "rely on",
+       "depend on"
+      ]
+     ],
+     "pts": "隨著 as、人口老化 the population ages、依賴 rely on／depend on、越來越 increasingly"
+    }
+   ]
+  }
+ ]
+}

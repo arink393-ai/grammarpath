@@ -1,0 +1,628 @@
+{
+ "month": "2026-10",
+ "title": "10 月複習卷 October Review",
+ "level": "B1–B2",
+ "articles": [
+  "animal-day-2026",
+  "teachers-day-2026",
+  "food-day-2026",
+  "un-day-2026",
+  "halloween-2026"
+ ],
+ "intro": "範圍：10 月五篇本週重點——世界動物日、世界教師日、世界糧食日、聯合國日、萬聖節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "sections": [
+  {
+   "type": "mcq",
+   "key": "vocab",
+   "title": "一、詞彙題 Vocabulary",
+   "tip": "選出最適合填入空格的單字。單字都出自本月文章。",
+   "items": [
+    {
+     "q": "Some families ___ their pets when they move house, leaving the animals alone on the street.",
+     "opts": [
+      "attend",
+      "admire",
+      "adopt",
+      "abandon"
+     ],
+     "src": "animal-day-2026",
+     "why": "abandon 遺棄：把寵物丟在街上。adopt 領養與語意相反。",
+     "a": 3
+    },
+    {
+     "q": "Laws in many countries now protect animals from ___, such as being beaten or starved.",
+     "opts": [
+      "currency",
+      "curiosity",
+      "courtesy",
+      "cruelty"
+     ],
+     "src": "animal-day-2026",
+     "why": "cruelty 虐待、殘忍：被打、被餓。curiosity 好奇心、currency 貨幣、courtesy 禮貌。",
+     "a": 3
+    },
+    {
+     "q": "Good teachers ___ their students' curiosity and make them want to learn more.",
+     "opts": [
+      "spark",
+      "split",
+      "spill",
+      "spoil"
+     ],
+     "src": "teachers-day-2026",
+     "why": "spark 激發（好奇心）。spill 灑出、spoil 寵壞／腐壞、split 分開。",
+     "a": 0
+    },
+    {
+     "q": "There is a serious ___ of teachers; tens of millions more are needed around the world.",
+     "opts": [
+      "shortage",
+      "shortcut",
+      "shower",
+      "shelter"
+     ],
+     "src": "teachers-day-2026",
+     "why": "shortage 短缺：還需要數千萬名老師。shortcut 捷徑、shelter 收容所。",
+     "a": 0
+    },
+    {
+     "q": "Few people believe that AI can ___ a real teacher's patience and warmth.",
+     "opts": [
+      "repair",
+      "replace",
+      "repeat",
+      "report"
+     ],
+     "src": "teachers-day-2026",
+     "why": "replace 取代。repair 修理、repeat 重複、report 報導。",
+     "a": 1
+    },
+    {
+     "q": "Milk left out of the fridge on a hot day will quickly ___.",
+     "opts": [
+      "sport",
+      "spoil",
+      "spray",
+      "spare"
+     ],
+     "src": "food-day-2026",
+     "why": "spoil（食物）腐壞。spare 撥出、spray 噴灑。",
+     "a": 1
+    },
+    {
+     "q": "War and ___ between groups have forced millions of people to leave their homes and go hungry.",
+     "opts": [
+      "contest",
+      "conflict",
+      "comfort",
+      "concert"
+     ],
+     "src": "food-day-2026",
+     "why": "conflict 衝突、戰亂。comfort 舒適、concert 音樂會、contest 比賽。",
+     "a": 1
+    },
+    {
+     "q": "The UN helps ___ who have escaped war and have nowhere safe to live.",
+     "opts": [
+      "refugees",
+      "reporters",
+      "relatives",
+      "referees"
+     ],
+     "src": "un-day-2026",
+     "why": "refugees 難民：逃離戰爭、無處可住。referees 裁判、relatives 親戚。",
+     "a": 0
+    },
+    {
+     "q": "The UN cannot force countries to ___ its decisions, so some simply ignore them.",
+     "opts": [
+      "obtain",
+      "offend",
+      "obey",
+      "occupy"
+     ],
+     "src": "un-day-2026",
+     "why": "obey 服從、遵守（決議）。obtain 取得、offend 冒犯、occupy 占領。",
+     "a": 2
+    },
+    {
+     "q": "On Halloween night, children wear ___ so that no one can tell who they are.",
+     "opts": [
+      "diseases",
+      "disasters",
+      "disguises",
+      "discounts"
+     ],
+     "src": "halloween-2026",
+     "why": "disguise 偽裝、喬裝：讓人認不出來。disaster 災難、disease 疾病、discount 折扣。",
+     "a": 2
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "key": "grammar",
+   "title": "二、文法選擇 Grammar",
+   "tip": "選出文法正確的答案。每題標示考的文法重點。",
+   "items": [
+    {
+     "q": "Many species are losing their homes as forests ___ and the climate warms.",
+     "opts": [
+      "are clearing",
+      "are cleared",
+      "cleared",
+      "clear"
+     ],
+     "pt": "現在進行／現在式被動",
+     "why": "森林是「被砍除」→ 被動 are cleared。",
+     "a": 1
+    },
+    {
+     "q": "___ a pet instead of buying one can save an animal's life.",
+     "opts": [
+      "Adopting",
+      "Adopted",
+      "Adopt",
+      "To adopting"
+     ],
+     "pt": "動名詞當主詞",
+     "why": "動名詞 V-ing 當主詞：Adopting a pet「領養寵物」這件事。",
+     "a": 0
+    },
+    {
+     "q": "Animals cannot speak for themselves, so it is up to people ___ for them.",
+     "opts": [
+      "speak",
+      "to speak",
+      "speaking",
+      "spoken"
+     ],
+     "pt": "it is up to sb to V",
+     "why": "it is up to + 人 + to V「由某人負責做…」。",
+     "a": 1
+    },
+    {
+     "q": "Many teachers earn less than ___ with similar training.",
+     "opts": [
+      "another",
+      "other",
+      "others",
+      "the other"
+     ],
+     "pt": "others（其他人）",
+     "why": "泛指「其他人」用代名詞 others。other 後面要接名詞。",
+     "a": 2
+    },
+    {
+     "q": "Tens of millions of new teachers are needed ___ every child can receive a decent education.",
+     "opts": [
+      "so that",
+      "in case of",
+      "even if",
+      "as if"
+     ],
+     "pt": "so that（目的）",
+     "why": "so that + 子句「以便、為了」。in case of 後面接名詞，不接子句。",
+     "a": 0
+    },
+    {
+     "q": "Roughly a third of all food ___ is lost or thrown away.",
+     "opts": [
+      "producing",
+      "produces",
+      "to produce",
+      "produced"
+     ],
+     "pt": "過去分詞修飾名詞",
+     "why": "被生產出來的食物 → 過去分詞 produced 修飾 food（= food that is produced）。",
+     "a": 3
+    },
+    {
+     "q": "There is enough food for everyone, if only we ___ it more wisely.",
+     "opts": [
+      "share",
+      "will share",
+      "shared",
+      "had shared"
+     ],
+     "pt": "if only + 過去式",
+     "why": "if only「要是…就好了」接與現在事實相反的過去式 → shared。",
+     "a": 2
+    },
+    {
+     "q": "Its founders, ___ two world wars in thirty years, hoped the UN could stop a third.",
+     "opts": [
+      "seen",
+      "have seen",
+      "to see",
+      "having seen"
+     ],
+     "pt": "完成式分詞構句",
+     "why": "「已經經歷過」兩次大戰（發生在希望之前）→ having + 過去分詞。",
+     "a": 3
+    },
+    {
+     "q": "Imperfect ___ it is, the UN gives enemies a place to talk.",
+     "opts": [
+      "so",
+      "as",
+      "if",
+      "because"
+     ],
+     "pt": "形容詞 + as + S + be（讓步）",
+     "why": "Imperfect as it is = Although it is imperfect「雖然它不完美」。",
+     "a": 1
+    },
+    {
+     "q": "The jack-o'-lantern comes from a tale about a man ___ could enter neither heaven nor hell.",
+     "opts": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "pt": "關係代名詞 who",
+     "why": "先行詞 a man（人），在子句中當主詞 → who。",
+     "a": 0
+    }
+   ]
+  },
+  {
+   "type": "cloze",
+   "key": "cloze",
+   "title": "三、綜合測驗 Cloze",
+   "tip": "閱讀短文，選出最適合填入各空格的答案。",
+   "passages": [
+    {
+     "title": "Passage A　The Teacher I Remember",
+     "text": [
+      "Ask any adult about a teacher who changed their life, and most will have an answer [[1]] hesitation. Often it is not the teacher who knew the most facts, but the one who noticed them when [[2]] else did. Perhaps it was a teacher who stayed after class to explain a math problem a third time, or one who said, \"You're good at this,\" at exactly the [[3]] moment.",
+      "Such moments rarely appear in test scores, [[4]] they can last a lifetime. That is why World Teachers' Day matters. It reminds us that a good education depends [[5]] people, not just on buildings, books or computers."
+     ],
+     "items": [
+      {
+       "opts": [
+        "without",
+        "within",
+        "despite",
+        "beyond"
+       ],
+       "why": "without hesitation「毫不猶豫」。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "someone",
+        "no one",
+        "everyone",
+        "anyone"
+       ],
+       "why": "老師注意到他們，而「沒有其他人」注意到 → no one else。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "last",
+        "wrong",
+        "right",
+        "late"
+       ],
+       "why": "在「剛好對的」時刻說出鼓勵的話 → the right moment。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "and",
+        "but",
+        "so",
+        "or"
+       ],
+       "why": "很少出現在考試成績裡，「但」影響一輩子 → but。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "in",
+        "with",
+        "at",
+        "on"
+       ],
+       "why": "depend on「取決於」，後面的 not just on 也呼應。",
+       "a": 3
+      }
+     ]
+    },
+    {
+     "title": "Passage B　From Turnips to Pumpkins",
+     "text": [
+      "Carved pumpkins are now a symbol of Halloween, but the tradition did not begin with pumpkins at all. In Ireland, people once carved scary faces into turnips and potatoes and [[1]] candles inside them. The lights were meant to [[2]] away evil spirits on the night when the dead were believed to walk the earth.",
+      "When Irish families moved to America in the 1800s, they brought the custom with them. Turnips were hard to find, [[3]] pumpkins were cheap and everywhere. Pumpkins were also much bigger and easier to carve. [[4]], the pumpkin soon replaced the turnip. Today, carving jack-o'-lanterns is a family activity [[5]] millions of people enjoy every October."
+     ],
+     "items": [
+      {
+       "opts": [
+        "to put",
+        "putting",
+        "put",
+        "puts"
+       ],
+       "why": "與 carved 並列的過去式動詞 → put（三態同形）。",
+       "a": 2
+      },
+      {
+       "opts": [
+        "share",
+        "scale",
+        "score",
+        "scare"
+       ],
+       "why": "scare away 嚇跑（惡靈）。",
+       "a": 3
+      },
+      {
+       "opts": [
+        "because",
+        "but",
+        "or",
+        "so"
+       ],
+       "why": "蕪菁難找，「但」南瓜便宜又到處都有 → 對比 but。",
+       "a": 1
+      },
+      {
+       "opts": [
+        "As a result",
+        "In contrast",
+        "Even so",
+        "For instance"
+       ],
+       "why": "前面說南瓜便宜、大、好刻，「因此」取代了蕪菁 → As a result。",
+       "a": 0
+      },
+      {
+       "opts": [
+        "that",
+        "what",
+        "where",
+        "who"
+       ],
+       "why": "先行詞 a family activity（物），在子句中當 enjoy 的受詞 → that。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bank",
+   "key": "bank",
+   "title": "四、文意選填 Word Bank",
+   "tip": "每篇有 7 個選項，選出最適合填入各空格的字，每個字最多用一次，有 2 個用不到。",
+   "passages": [
+    {
+     "title": "Passage A　Food on Every Table",
+     "text": [
+      "Our planet grows enough food to feed everyone, yet hundreds of millions of people still [[1]] hungry. One reason is waste: about a third of all food is lost or [[2]] away before anyone eats it. Some of it [[3]] on farms, some is damaged during transport, and some is left on plates. Solving the problem will not be easy, because the causes are [[4]]. However, if farmers, shops and families all do their part, food can [[5]] the people who need it most."
+     ],
+     "bank": [
+      "go",
+      "thrown",
+      "tangled",
+      "spoils",
+      "simple",
+      "rises",
+      "reach"
+     ],
+     "why": [
+      "go hungry 挨餓。",
+      "be thrown away 被丟掉（is lost or thrown away）。",
+      "主詞 some of it（單數）+ 現在式，食物在農場「腐壞」→ spoils。",
+      "the causes are + 形容詞，原因「錯綜複雜」→ tangled。simple 與「不容易」矛盾。",
+      "can + 原形動詞，讓食物「送達」最需要的人 → reach。"
+     ],
+     "ans": [
+      0,
+      1,
+      3,
+      2,
+      6
+     ]
+    },
+    {
+     "title": "Passage B　A Place to Talk",
+     "text": [
+      "The United Nations officially came into [[1]] on October 24, 1945, just after the Second World War. Its [[2]] hoped that if countries could talk, they might avoid another terrible war. Today, almost every country is a [[3]] of the UN. Its agencies help refugees, fight diseases and [[4]] action on climate change. The UN is far from perfect, but its supporters point [[5]] one important fact: there has been no third world war."
+     ],
+     "bank": [
+      "founders",
+      "to",
+      "member",
+      "being",
+      "coordinate",
+      "enemies",
+      "obey"
+     ],
+     "why": [
+      "come into being 誕生、成立。",
+      "Its ___ hoped：「創立者」希望… → founders。",
+      "a ___ of the UN：聯合國的「成員」→ member。",
+      "與 help、fight 並列的原形動詞，「協調」氣候行動 → coordinate。",
+      "point to 指出（作為證據）。"
+     ],
+     "ans": [
+      3,
+      0,
+      2,
+      4,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "struct",
+   "key": "struct",
+   "title": "五、篇章結構 Discourse Structure",
+   "tip": "從 (A)–(E) 選出最適合填入各空格的句子，使文章前後連貫。有一個選項用不到。",
+   "title2": "Adopt, Don't Shop",
+   "text": [
+    "Every year, millions of cats and dogs end up in animal shelters. [[1]] Others were born on the street, or were given up because their families moved or could no longer care for them.",
+    "Many animal lovers believe the best way to get a pet is to adopt one from a shelter. [[2]] It also makes space for another animal that needs help.",
+    "[[3]] A pet may live for ten or fifteen years and needs food, exercise, visits to the vet, and plenty of attention every day.",
+    "So before bringing a pet home, ask yourself whether you are ready for the responsibility. [[4]]"
+   ],
+   "opts": [
+    "Adopting an animal, however, is a long-term promise, not a quick decision.",
+    "If the answer is yes, a shelter animal may become the best friend you have ever had.",
+    "Some were abandoned by owners who no longer wanted them.",
+    "Adoption gives a homeless animal a second chance at a happy life.",
+    "Pet shops usually sell animals at very high prices."
+   ],
+   "ans": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "why": [
+    "第一句說很多貓狗進了收容所，(C) 說明其中一些是被遺棄的，下一句 Others… 接著說其他來源。",
+    "(D) 說領養給流浪動物第二次機會，下一句 It also… 再補充另一個好處。",
+    "(A) 用 however 轉折：領養是長期承諾，下一句說明寵物要照顧十幾年。",
+    "最後問自己準備好了沒，(B) If the answer is yes 呼應這個問題作結。(E) 講寵物店價格，與段落無關。"
+   ]
+  },
+  {
+   "type": "mixed",
+   "key": "mixed",
+   "title": "六、混合題 Mixed Questions",
+   "tip": "閱讀短文，依各題指示作答（填充、多選、簡答）。",
+   "title2": "The Power of One \"No\"",
+   "text": [
+    "The United Nations has 193 member states, but on questions of war and peace, the most powerful body is the Security Council. It has 15 members. Ten of them are elected by the General Assembly and serve two-year terms, while five are permanent: China, France, Russia, the United Kingdom and the United States.",
+    "These five permanent members have a special power called the veto. If any one of them votes \"no\" on an important decision, the decision cannot pass, even if all the other members support it.",
+    "Supporters say the veto keeps the world's strongest countries inside the UN. Without it, they argue, these powers might simply leave, as several countries left the League of Nations, the UN's weaker predecessor. Critics reply that the veto allows a single country to block help for people in danger, especially when that country or its friends are involved in a conflict. Many countries have called for reform, but changing the rules would require the agreement of the five permanent members themselves."
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "請從文章中找出一個英文單字（名詞），意思是「否決權」。",
+     "blanks": [
+      {
+       "label": "答",
+       "ans": [
+        "veto"
+       ]
+      }
+     ],
+     "why": "第二段 a special power called the veto。"
+    },
+    {
+     "t": "fill",
+     "q": "完成表格（填數字）。",
+     "blanks": [
+      {
+       "label": "(a) Members of the Security Council in total: ___",
+       "ans": [
+        "15",
+        "fifteen"
+       ]
+      },
+      {
+       "label": "(b) Length of an elected member's term: ___ years",
+       "ans": [
+        "2",
+        "two"
+       ]
+      }
+     ],
+     "why": "第一段：安理會共 15 個成員；選出的成員任期兩年。"
+    },
+    {
+     "t": "multi",
+     "q": "根據文章，下列哪些敘述正確？（選出兩個）",
+     "opts": [
+      "One permanent member's \"no\" vote can stop a decision.",
+      "All 193 member states sit on the Security Council.",
+      "Supporters believe the veto keeps powerful countries in the UN.",
+      "The League of Nations was stronger than the UN.",
+      "Changing the veto rules is easy."
+     ],
+     "a": [
+      0,
+      2
+     ],
+     "why": "(A) 第二段：任一常任理事國反對，決議就不能通過；(C) 第三段：支持者認為否決權讓強國留在聯合國。(B) 安理會只有 15 國；(D) 國際聯盟是較弱的前身；(E) 改規則需要五個常任理事國自己同意，並不容易。"
+    },
+    {
+     "t": "short",
+     "q": "批評者為什麼反對否決權？請用英文簡答（15 字以內）。",
+     "ref": "Because one country can block help for people in danger.",
+     "keys": [
+      [
+       "one country",
+       "single country",
+       "a country"
+      ],
+      [
+       "block",
+       "stop"
+      ]
+     ],
+     "why": "第三段：一個國家就能擋下對危難中人們的援助。答案要提到「單一國家可以阻擋」。"
+    }
+   ]
+  },
+  {
+   "type": "trans",
+   "key": "trans",
+   "title": "七、翻譯題 Translation",
+   "tip": "把中文翻成英文完整句子。重點字詞都在本月文章出現過。",
+   "items": [
+    {
+     "zh": "領養寵物而不是購買，可以為動物帶來改變。",
+     "ref": [
+      "Adopting a pet instead of buying one can make a difference for animals.",
+      "Adopting pets rather than buying them can make a difference to animals."
+     ],
+     "keys": [
+      [
+       "adopting",
+       "adopt"
+      ],
+      [
+       "instead of",
+       "rather than"
+      ],
+      [
+       "make a difference"
+      ]
+     ],
+     "pts": "動名詞當主詞 Adopting…、而不是 instead of／rather than、帶來改變 make a difference"
+    },
+    {
+     "zh": "聯合國雖然不完美，但至少讓敵對的國家必須坐下來談。",
+     "ref": [
+      "Although the UN is not perfect, it at least makes enemy countries sit down and talk.",
+      "Imperfect as it is, the UN at least gives enemies a place where they must talk."
+     ],
+     "keys": [
+      [
+       "although",
+       "though",
+       "imperfect as",
+       "not perfect",
+       "far from perfect"
+      ],
+      [
+       "at least"
+      ],
+      [
+       "talk"
+      ]
+     ],
+     "pts": "雖然 although／Imperfect as it is、至少 at least、使…談 make … talk"
+    }
+   ]
+  }
+ ]
+}
