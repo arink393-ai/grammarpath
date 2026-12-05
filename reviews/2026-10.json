@@ -9,8 +9,180 @@
   "un-day-2026",
   "halloween-2026"
  ],
- "intro": "範圍：10 月五篇本週重點——世界動物日、世界教師日、世界糧食日、聯合國日、萬聖節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：10 月五篇本週重點——世界動物日、世界教師日、世界糧食日、聯合國日、萬聖節。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "M",
+         "We're thinking about getting a dog."
+        ]
+       ],
+       "opts": [
+        "The pet shop is closed on Christmas.",
+        "I'm afraid of the dark.",
+        "Have you thought about adopting one from a shelter?",
+        "Dogs are animals, too."
+       ],
+       "why": "對方想養狗 → 建議去收容所領養。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Happy Teachers' Day, Mr. Lin! This card is for you."
+        ]
+       ],
+       "opts": [
+        "Teachers work very hard.",
+        "You're welcome. See you tomorrow.",
+        "No, it's not my birthday.",
+        "Thank you so much. That's very kind of you."
+       ],
+       "why": "收到卡片 → 道謝。You're welcome 是回應別人道謝，角色相反。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "M",
+         "What are you going to dress up as for Halloween?"
+        ]
+       ],
+       "opts": [
+        "Pumpkins are orange.",
+        "A witch, with a big black hat.",
+        "On October thirty-first.",
+        "I'll buy candy at the store."
+       ],
+       "why": "What … dress up as 問扮成什麼 → 女巫。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Why shouldn't we throw away food?"
+        ]
+       ],
+       "opts": [
+        "Because millions of people don't have enough to eat.",
+        "It's World Animal Day.",
+        "Because the fridge is full.",
+        "Food usually tastes good."
+       ],
+       "why": "Why 問原因 → 還有數百萬人吃不飽。",
+       "a": 0
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "I can't finish this sandwich. Should I throw it away?"
+        ],
+        [
+         "M",
+         "Don't do that. Put it in the fridge and eat it tomorrow."
+        ],
+        [
+         "W",
+         "Good idea. I hate wasting food."
+        ]
+       ],
+       "q": "What will the woman probably do with the sandwich?",
+       "opts": [
+        "Keep it for tomorrow.",
+        "Feed it to a dog.",
+        "Throw it away.",
+        "Give it to the man."
+       ],
+       "why": "男生建議冰起來明天吃，女生說好主意。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Did you know the first jack-o'-lanterns weren't made from pumpkins?"
+        ],
+        [
+         "W",
+         "Really? What were they made from?"
+        ],
+        [
+         "M",
+         "Turnips and potatoes, in Ireland. Pumpkins came later, in America."
+        ],
+        [
+         "W",
+         "Interesting! I'll tell my little brother when we carve ours tonight."
+        ]
+       ],
+       "q": "What were the first jack-o'-lanterns made from?",
+       "opts": [
+        "Apples.",
+        "Turnips and potatoes.",
+        "Pumpkins.",
+        "Paper."
+       ],
+       "why": "Turnips and potatoes, in Ireland。南瓜是後來在美國才用的。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "The United Nations was founded on October the twenty-fourth, 1945, just after the Second World War. Today it has one hundred and ninety-three member states. Its agencies help refugees, fight diseases, and protect children around the world."
+        ]
+       ],
+       "q": "How many member states does the UN have today?",
+       "opts": [
+        "24.",
+        "1945.",
+        "145.",
+        "193."
+       ],
+       "why": "Today it has 193 member states。24 是日期、1945 是成立年。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Good afternoon. Our animal shelter has more than fifty dogs and cats waiting for a home. If you can't adopt, you can still help. We need volunteers to walk the dogs on weekends, and we always welcome donations of pet food."
+        ]
+       ],
+       "q": "What does the shelter need on weekends?",
+       "opts": [
+        "Families to sell their pets.",
+        "Money for a new building.",
+        "People to walk the dogs.",
+        "Doctors for the cats."
+       ],
+       "why": "We need volunteers to walk the dogs on weekends。",
+       "a": 2
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",

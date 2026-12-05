@@ -1064,6 +1064,12 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .mr-score{margin:12px 0;padding:12px 16px;border-radius:12px;background:var(--good-bg);border:1.5px solid var(--good-line);color:var(--good);font:600 15px var(--sans)}
 .mr-score small{display:block;font:400 12px var(--sans);color:var(--muted);margin-top:2px}
 .mr-sec-h{margin-top:28px}
+.mr-part{font:700 15px var(--sans);color:var(--navy);margin:16px 0 2px}
+.mr-play{padding:5px 12px;font-size:13px}
+.mr-play.on{border-color:var(--teal);background:var(--teal-bg);color:var(--teal)}
+.mr-script{margin-top:8px;font:400 13.5px/1.6 var(--sans);color:var(--body)}
+.mr-script summary{cursor:pointer;color:var(--teal);font-weight:600}
+.mr-script p{margin:4px 0}
 .mr-tip{font-size:13.5px;color:var(--muted);margin:-4px 0 10px}
 .mr-gap{display:inline-block;min-width:60px;border-bottom:2px solid var(--navy);color:transparent}
 @media(min-width:640px){.mr-opts4{display:grid;grid-template-columns:1fr 1fr}}
@@ -14668,12 +14674,12 @@ async function rdPrintAll(){
    列印：沿用每週閱讀的列印預覽（rdOpenWorksheet），勾「顯示解答」即教師版。
    新增月份：寫 reviews/<月>.json，再在 MR_LIST 加一筆（open＝學生開始看得到的日期，v＝改檔後要換）。 */
 const MR_LIST = [
-  {m:"2026-07", label:"7 月",  open:"2026-07-27", v:"1"},
-  {m:"2026-08", label:"8 月",  open:"2026-08-24", v:"1"},
-  {m:"2026-09", label:"9 月",  open:"2026-09-21", v:"1"},
-  {m:"2026-10", label:"10 月", open:"2026-10-26", v:"1"},
-  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"2"},
-  {m:"2026-12", label:"12 月", open:"2026-12-21", v:"1"}
+  {m:"2026-07", label:"7 月",  open:"2026-07-27", v:"2"},
+  {m:"2026-08", label:"8 月",  open:"2026-08-24", v:"2"},
+  {m:"2026-09", label:"9 月",  open:"2026-09-21", v:"2"},
+  {m:"2026-10", label:"10 月", open:"2026-10-26", v:"2"},
+  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"3"},
+  {m:"2026-12", label:"12 月", open:"2026-12-21", v:"2"}
 ];
 let MR = null;            // {m, d, ans:{}, done:false}
 const MR_LET = "ABCDEFGHIJ";
@@ -14695,6 +14701,7 @@ function mrIndex(d){
     else if(s.type==="bank") s.passages.forEach(p=>{ p.ns = p.ans.map(()=>++n); });
     else if(s.type==="struct") s.ns = s.ans.map(()=>++n);
     else if(s.type==="trans") s.items.forEach((it,i)=>{ it.n = "t"+(i+1); });
+    else if(s.type==="listen"){ let k = 0; s.parts.forEach(pt=>pt.items.forEach(it=>{ it.n = "L"+(++k); })); }
   });
   d.total = n;
 }
@@ -14711,6 +14718,7 @@ function mrAllItems(d){   // [{n, ok:fn}] for scoring/progress
   const out = [];
   d.sections.forEach(s=>{
     if(s.type==="mcq") s.items.forEach(it=>out.push({n:it.n, ok:a=>mrItemOk("mcq",it,a)}));
+    else if(s.type==="listen") s.parts.forEach(pt=>pt.items.forEach(it=>out.push({n:it.n, ok:a=>mrItemOk("mcq",it,a)})));
     else if(s.type==="cloze") s.passages.forEach(p=>p.items.forEach(it=>out.push({n:it.n, ok:a=>mrItemOk("cloze",it,a)})));
     else if(s.type==="bank") s.passages.forEach(p=>p.ns.forEach((n,i)=>out.push({n, ok:a=>a===p.ans[i]})));
     else if(s.type==="struct") s.ns.forEach((n,i)=>out.push({n, ok:a=>a===s.ans[i]}));
@@ -14730,6 +14738,7 @@ function mrFb(ok, why, extra){ return `<div class="rd-why ${ok?"ok":"no"}">${ok?
 function mrSrcName(id){ const r = rdById(id); return r ? `${r.week ? r.week+" " : ""}${r.zh}` : ""; }
 
 function renderReview(m){
+  if(typeof mrStopAudio==="function") mrStopAudio();
   const meta = MR_LIST.find(x=>x.m===m);
   if(!meta || !mrOpenOk(meta)){ toast("這個月的複習卷還沒開放"); location.hash = "#/reading"; return; }
   if(!MR || MR.m!==m || !MR.d){
@@ -14744,7 +14753,7 @@ function renderReview(m){
   const optBtn = (n, oi, txt, it) => {
     let cls = "rd-opt"; const picked = A[n]===oi;
     if(done){ if(oi===it.a) cls+=" right"; else if(picked) cls+=" wrong"; } else if(picked) cls+=" picked";
-    return `<button class="${cls}" ${done?"disabled":""} onclick="mrPick(${n},${oi})"><span class="rd-let">${MR_LET[oi]}</span>${esc(txt)}</button>`;
+    return `<button class="${cls}" ${done?"disabled":""} onclick="mrPick('${n}',${oi})"><span class="rd-let">${MR_LET[oi]}</span>${esc(txt)}</button>`;
   };
   const sel = (n, k, opts, ok, labels) => {
     const v = A[n];
@@ -14752,6 +14761,11 @@ function renderReview(m){
       <option value="">(${n}) ▾</option>${opts.map((o,i)=>`<option value="${i}" ${v===i?"selected":""}>(${n}) ${MR_LET[i]}${labels?" "+esc(o):""}</option>`).join("")}</select>`;
   };
   const secs = d.sections.map(s=>{
+    if(s.type==="listen") return mrSecHead(s) + s.parts.map(pt=>`<h3 class="mr-part">${esc(pt.name)}</h3><p class="mr-tip">${esc(pt.tip)}</p>`
+      + pt.items.map(it=>`<div class="rd-q mr-q"><div class="rd-q-h"><button class="btn btn-ghost mr-play" onclick="mrPlay('${it.n}')" id="mr-play-${it.n}">▶ 播放</button><span class="rd-qn">聽 ${it.n.slice(1)}</span></div>
+        ${it.q ? `<div class="rd-q-text">${esc(it.q)}</div>` : ""}
+        <div class="rd-opts">${it.opts.map((o,oi)=>optBtn(it.n, oi, o, it)).join("")}</div>
+        ${done ? mrFb(A[it.n]===it.a, it.why, "正確答案："+MR_LET[it.a]) + `<details class="mr-script"><summary>看聽力稿</summary>${it.say.map(([w,t])=>`<p><b>${{W:"W",M:"M"}[w]||w}:</b> ${esc(t)}</p>`).join("")}${it.q?`<p><b>Q:</b> ${esc(it.q)}</p>`:""}</details>` : ""}</div>`).join("")).join("");
     if(s.type==="mcq") return mrSecHead(s) + s.items.map(it=>`<div class="rd-q mr-q"><div class="rd-q-h">${it.pt?`<span class="rd-qt">${esc(it.pt)}</span>`:""}<span class="rd-qn">${it.n}</span></div>
       <div class="rd-q-text">${esc(it.q).replace(/_{3,}/, '<span class="mr-gap">______</span>')}</div>
       <div class="rd-opts mr-opts4">${it.opts.map((o,oi)=>optBtn(it.n, oi, o, it)).join("")}</div>
@@ -14815,7 +14829,30 @@ function renderReview(m){
       : `<button class="btn btn-primary" onclick="mrSubmit()">交卷・對答案 Check answers →</button><span class="mr-prog">已作答 ${answered} / ${items.length} 題</span>`}</div>
   </div>`;
 }
-function mrRe(){ const y = window.scrollY; renderReview(MR.m); window.scrollTo(0, y); }
+/* 🎧 聽力：每一句一個 Kokoro MP3（audio/review/<月>/<題號>-<句>.mp3，問題是最後一句），依序播放、句間停一下；
+   檔案讀不到就改用瀏覽器語音。產生：tools/gen_review_audio.mjs */
+let MR_PLAYER = null;
+function mrStopAudio(){ if(MR_PLAYER){ MR_PLAYER.stop = true; try{ MR_PLAYER.el && MR_PLAYER.el.pause(); }catch(e){} clearTimeout(MR_PLAYER.t); document.querySelectorAll(".mr-play.on").forEach(b=>{ b.classList.remove("on"); b.textContent="▶ 再聽一次"; }); MR_PLAYER = null; } }
+function mrListenItem(n){ for(const s of MR.d.sections) if(s.type==="listen") for(const pt of s.parts) for(const it of pt.items) if(it.n===n) return it; return null; }
+function mrPlay(n){
+  const wasMe = MR_PLAYER && MR_PLAYER.n===n; mrStopAudio(); tts.stop(); if(wasMe) return;
+  const it = mrListenItem(n); if(!it) return;
+  const lines = it.say.map(x=>x[1]).concat(it.q ? ["Question: "+it.q] : []);
+  const btn = document.getElementById("mr-play-"+n); if(btn){ btn.classList.add("on"); btn.textContent = "⏸ 播放中…"; }
+  const P = MR_PLAYER = {n, stop:false, el:null, t:null};
+  const end = ()=>{ if(MR_PLAYER===P){ MR_PLAYER = null; if(btn){ btn.classList.remove("on"); btn.textContent = "▶ 再聽一次"; } } };
+  const who = it.say.map(x=>x[0]).concat(it.q ? ["N"] : []);
+  const fallback = i=>{ if(P.stop) return; speakSeq(lines.slice(i).map((t,k)=>({t, v: who[i+k]==="W" ? 1 : 0})), 0.95); end(); };   // 瀏覽器語音：女聲音調較高
+  const next = i=>{
+    if(P.stop) return; if(i>=lines.length){ end(); return; }
+    const a = new Audio(`audio/review/${MR.m}/${n}-${i+1}.mp3`); P.el = a;
+    a.onended = ()=>{ P.t = setTimeout(()=>next(i+1), i===it.say.length-1 && it.q ? 900 : 450); };
+    a.onerror = ()=>fallback(i);
+    a.play().catch(()=>fallback(i));
+  };
+  next(0);
+}
+function mrRe(){ const y = window.scrollY; mrStopAudio(); renderReview(MR.m); window.scrollTo(0, y); }
 function mrPick(n, oi){ if(!MR || MR.done) return; MR.ans[n] = oi; mrSave(); mrRe(); }
 function mrSet(n, v){ if(!MR || MR.done) return; if(v==null) delete MR.ans[n]; else MR.ans[n] = v; mrSave(); mrRe(); }
 function mrSetArr(n, i, v){ if(!MR || MR.done) return; const a = Array.isArray(MR.ans[n]) ? MR.ans[n] : []; a[i] = v; MR.ans[n] = a; mrSave(); }
@@ -14837,6 +14874,12 @@ function mrSheetHTML(d){
   const keys = [];
   const parts = d.sections.map(s=>{
     const h = `<h2>${rdEsc(s.title)}</h2>${s.tip?`<p class="ws-tip">${rdEsc(s.tip)}</p>`:""}`;
+    if(s.type==="listen"){
+      const all = s.parts.flatMap(pt=>pt.items);
+      keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}（含聽力稿，可由老師朗讀）</b>${all.map(it=>`<div class="ak"><b>聽 ${it.n.slice(1)}. (${MR_LET[it.a]})</b> ${it.say.map(([w,t])=>`${w}: ${rdEsc(t)}`).join(" ／ ")}${it.q?` ／ Q: ${rdEsc(it.q)}`:""}<br>${rdEsc(it.why)}</div>`).join("")}</div>`);
+      return `<h2>${rdEsc(s.title)}</h2><p class="ws-tip">請依老師播放的音檔作答（線上複習卷頁面每題都有 ▶ 播放；教師版解答附聽力稿，也可以由老師朗讀）。</p>`
+        + s.parts.map(pt=>`<div class="mrp-pass"><h3>${rdEsc(pt.name)}</h3><p class="ws-tip">${rdEsc(pt.tip)}</p>${pt.items.map(it=>`<div class="q"><div class="qh"><span class="qn">聽 ${it.n.slice(1)}.</span> ${it.q?rdEsc(it.q):""}</div><div class="rd-ws-options">${it.opts.map((o,oi)=>`<div class="rd-ws-option${oi===it.a?" opt-ok":""}">(${MR_LET[oi]}) ${rdEsc(o)}</div>`).join("")}</div></div>`).join("")}</div>`).join("");
+    }
     if(s.type==="mcq"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.items.map(it=>`<div class="ak"><b>${it.n}. (${MR_LET[it.a]})</b> ${rdEsc(it.why)}</div>`).join("")}</div>`);
       return h + s.items.map(it=>`<div class="q"><div class="qh"><span class="qn">${it.n}.</span> ${rdEsc(it.q).replace(/_{3,}/,"________")}${it.pt?`<span class="qtag">${rdEsc(it.pt)}</span>`:""}</div>${O(it.opts, it.a)}</div>`).join(""); }
     if(s.type==="cloze"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.passages.map(p=>p.items.map(it=>`<div class="ak"><b>${it.n}. (${MR_LET[it.a]})</b> ${rdEsc(it.why)}</div>`).join("")).join("")}</div>`);

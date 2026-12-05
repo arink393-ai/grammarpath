@@ -8,8 +8,184 @@
   "basketball-wwc-2026",
   "midautumn-2026"
  ],
- "intro": "範圍：9 月四篇本週重點——國際慈善日、國際識字日、美國女籃世界盃五連霸、中秋節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：9 月四篇本週重點——國際慈善日、國際識字日、美國女籃世界盃五連霸、中秋節。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "I'm going to volunteer at the food bank this Saturday. Want to join me?"
+        ]
+       ],
+       "opts": [
+        "No, I'm not hungry right now.",
+        "Sure, what time should we meet?",
+        "I gave you the money already.",
+        "I don't have a bank account."
+       ],
+       "why": "邀請一起當志工 → 答應並問時間。food bank 不是銀行。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Why is September the eighth a special day?"
+        ]
+       ],
+       "opts": [
+        "Because I can read very fast.",
+        "It's International Literacy Day.",
+        "UNESCO is in Paris.",
+        "It's on a Tuesday this year."
+       ],
+       "why": "問 9 月 8 日為什麼特別 → 國際識字日。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Did the USA win the women's basketball World Cup again?"
+        ]
+       ],
+       "opts": [
+        "Yes, that's their fifth title in a row.",
+        "France played very well in the first half.",
+        "Yes, the final was in Berlin.",
+        "No, I don't like basketball shoes."
+       ],
+       "why": "問「有沒有再度奪冠」→ 是，五連霸。D 只說地點，沒有回答。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "What flavor of mooncake do you like best?"
+        ]
+       ],
+       "opts": [
+        "The moon is very round tonight.",
+        "I bought them at nine.",
+        "We'll have a barbecue tonight.",
+        "Red bean. It's the traditional one."
+       ],
+       "why": "問最喜歡的口味 → 紅豆。",
+       "a": 3
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "M",
+         "Are you coming to our barbecue for the Mid-Autumn Festival?"
+        ],
+        [
+         "W",
+         "I'd love to, but I'm visiting my grandparents in Tainan."
+        ],
+        [
+         "M",
+         "Oh, a family reunion. That's what the festival is all about."
+        ],
+        [
+         "W",
+         "Exactly. Save me a mooncake, though!"
+        ]
+       ],
+       "q": "Where will the woman go for the festival?",
+       "opts": [
+        "To the man's barbecue.",
+        "To a basketball game.",
+        "To her grandparents' home.",
+        "To a bakery."
+       ],
+       "why": "女生說要去台南看祖父母。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "I read that about seven hundred and sixty million adults still can't read."
+        ],
+        [
+         "M",
+         "That's shocking. Why so many?"
+        ],
+        [
+         "W",
+         "In poorer regions, many children leave school early to work, especially girls."
+        ],
+        [
+         "M",
+         "So reading is a right that not everyone has."
+        ]
+       ],
+       "q": "According to the woman, why do many children leave school early?",
+       "opts": [
+        "They have to work.",
+        "They move to other countries.",
+        "They don't like reading.",
+        "Their schools are too big."
+       ],
+       "why": "many children leave school early to work。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Attention, students. Our school will hold a book drive next week. Please bring old books that are still in good condition. We'll send them to small schools in the mountains that don't have libraries. Bring your books to the library before Friday."
+        ]
+       ],
+       "q": "Where will the books go?",
+       "opts": [
+        "Back to the students.",
+        "To a bookstore.",
+        "To small schools in the mountains.",
+        "To the city library."
+       ],
+       "why": "We'll send them to small schools in the mountains。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Charity isn't only about giving money. You can give your time by volunteering, give blood at a hospital, or simply check on a lonely neighbor. Studies show that people who help others often feel happier, too."
+        ]
+       ],
+       "q": "What is the speaker's main point?",
+       "opts": [
+        "Hospitals need more doctors.",
+        "Giving money is the only real charity.",
+        "Lonely people should move.",
+        "There are many ways to help others."
+       ],
+       "why": "第一句就點出：慈善不只是捐錢，接著舉了很多方式。",
+       "a": 3
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",

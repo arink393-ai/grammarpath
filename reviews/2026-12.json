@@ -7,8 +7,184 @@
   "human-rights-day-2026",
   "migrants-day-2026"
  ],
- "intro": "範圍：12 月本週重點——世界愛滋日、世界人權日、國際移民日。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：12 月本週重點——世界愛滋日、世界人權日、國際移民日。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "M",
+         "What does the red ribbon stand for?"
+        ]
+       ],
+       "opts": [
+        "Support for people living with HIV.",
+        "It's made of soft cloth.",
+        "Put it on the table, please.",
+        "I bought it at the market yesterday."
+       ],
+       "why": "stand for 代表 → 支持愛滋感染者。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Can you get HIV by shaking hands?"
+        ]
+       ],
+       "opts": [
+        "I'll shake hands with the teacher.",
+        "No, it doesn't spread that way.",
+        "Yes, wash your hands before dinner.",
+        "Hands have five fingers."
+       ],
+       "why": "握手不會傳染愛滋。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "When is Human Rights Day?"
+        ]
+       ],
+       "opts": [
+        "For about a week.",
+        "Everyone has human rights.",
+        "It started in Paris.",
+        "It's on December the tenth."
+       ],
+       "why": "When 問日期 → 12 月 10 日。B 是地點、D 是時間長度。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "W",
+         "My aunt works as a caregiver in Taichung. She's from Indonesia."
+        ]
+       ],
+       "opts": [
+        "Taichung is in Indonesia.",
+        "My uncle likes to drive.",
+        "She must miss her family a lot.",
+        "I'll take care of the bill."
+       ],
+       "why": "聽到阿姨從印尼來台當看護 → 回應她一定很想家。",
+       "a": 2
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "Who wrote the Universal Declaration of Human Rights?"
+        ],
+        [
+         "M",
+         "A committee led by Eleanor Roosevelt."
+        ],
+        [
+         "W",
+         "Was everyone on the committee from the West?"
+        ],
+        [
+         "M",
+         "No. It also included a Chinese scholar, Chang Peng-chun, and a philosopher from Lebanon."
+        ]
+       ],
+       "q": "Who led the committee?",
+       "opts": [
+        "Eleanor Roosevelt.",
+        "A philosopher from Lebanon.",
+        "Chang Peng-chun.",
+        "The President of the United States."
+       ],
+       "why": "A committee led by Eleanor Roosevelt。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "My family hired a caregiver from Vietnam for my grandfather."
+        ],
+        [
+         "W",
+         "How is it going?"
+        ],
+        [
+         "M",
+         "Great. She's very patient, but she works really long hours."
+        ],
+        [
+         "W",
+         "I hope she gets enough rest. Everyone needs days off."
+        ]
+       ],
+       "q": "What is the woman worried about?",
+       "opts": [
+        "The caregiver is going home.",
+        "The man works too hard.",
+        "The caregiver may not get enough rest.",
+        "The grandfather is not patient."
+       ],
+       "why": "女生說希望看護有足夠休息，每個人都需要休假。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Many migrant workers send part of their wages to their families back home. This money is called remittances. It helps pay for food, school fees and medical care."
+        ]
+       ],
+       "q": "What are remittances?",
+       "opts": [
+        "Fees paid to agencies.",
+        "Money that migrants send home.",
+        "A kind of school.",
+        "Medicine for workers."
+       ],
+       "why": "This money is called remittances：移工寄回家的錢。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "In the 1980s, people knew very little about HIV, and many were afraid. Today, medicine can control the virus so well that people with HIV can live long lives. But experts say fear and stigma still stop some people from getting tested."
+        ]
+       ],
+       "q": "According to the speaker, what still stops some people from getting tested?",
+       "opts": [
+        "A lack of doctors.",
+        "Long hours at work.",
+        "The cost of medicine.",
+        "Fear and stigma."
+       ],
+       "why": "最後一句：fear and stigma still stop some people from getting tested。",
+       "a": 3
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",

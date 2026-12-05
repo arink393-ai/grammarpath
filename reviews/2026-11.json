@@ -8,8 +8,184 @@
   "childrens-rights-day",
   "thanksgiving-2026"
  ],
- "intro": "範圍：11 月四篇本週重點——美國期中選舉、一戰停戰日、世界兒童日、感恩節。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：11 月四篇本週重點——美國期中選舉、一戰停戰日、世界兒童日、感恩節。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "Are you old enough to vote?"
+        ]
+       ],
+       "opts": [
+        "Yes, I voted for the best singer.",
+        "I don't have a ballot box.",
+        "Not yet. I'm only sixteen.",
+        "The election is in November."
+       ],
+       "why": "問「到投票年齡了嗎」→ 還沒，才 16 歲。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Why do people wear red poppies in November?"
+        ]
+       ],
+       "opts": [
+        "Because poppies are cheap.",
+        "They're a kind of food.",
+        "To celebrate Halloween.",
+        "To remember the soldiers who died in war."
+       ],
+       "why": "紅罌粟花用來紀念戰爭中犧牲的士兵。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "W",
+         "What do you usually eat at Thanksgiving?"
+        ]
+       ],
+       "opts": [
+        "Turkey, potatoes and pumpkin pie.",
+        "With my whole family.",
+        "I'm thankful for my friends.",
+        "On the fourth Thursday of November."
+       ],
+       "why": "What … eat 問吃什麼 → 火雞等食物。B 是時間、C 是和誰。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Do children have the right to say what they think?"
+        ]
+       ],
+       "opts": [
+        "No, children can't write yet.",
+        "Yes, and adults should take their views seriously.",
+        "I'll be eighteen next year.",
+        "The UN is in New York."
+       ],
+       "why": "兒童權利公約：兒童有權表達意見，大人要認真看待。",
+       "a": 1
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "M",
+         "Why are the midterm elections so important this year?"
+        ],
+        [
+         "W",
+         "Because the president's party has only a small majority in Congress."
+        ],
+        [
+         "M",
+         "So if they lose a few seats, they could lose control?"
+        ],
+        [
+         "W",
+         "Exactly. Then it would be much harder to pass new laws."
+        ]
+       ],
+       "q": "What could happen if the president's party loses a few seats?",
+       "opts": [
+        "The president would lose his job.",
+        "There would be no more elections.",
+        "Congress would pass more laws.",
+        "It could lose control of Congress."
+       ],
+       "why": "男生問「掉幾席就可能失去控制權？」女生說 Exactly。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "W",
+         "At eleven o'clock, the whole school will be silent for two minutes."
+        ],
+        [
+         "M",
+         "Why is that?"
+        ],
+        [
+         "W",
+         "It's Armistice Day. The First World War ended at that exact hour in 1918."
+        ],
+        [
+         "M",
+         "I see. I'll remind my classmates."
+        ]
+       ],
+       "q": "Why will the school be silent at eleven o'clock?",
+       "opts": [
+        "Because the teacher is sick.",
+        "To remember the end of the First World War.",
+        "To listen to a concert.",
+        "Because a test is starting."
+       ],
+       "why": "停戰紀念日：一戰在 1918 年 11 點整結束。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Thanksgiving is one of the busiest travel times in the United States. Tens of millions of people travel home to be with their families. Many families eat turkey, watch American football, and talk about what they are thankful for."
+        ]
+       ],
+       "q": "What is the talk mainly about?",
+       "opts": [
+        "Why travel is expensive.",
+        "The history of football.",
+        "How Americans spend Thanksgiving.",
+        "How to cook a turkey."
+       ],
+       "why": "整段說明美國人怎麼過感恩節：返鄉、吃火雞、看球、說感謝。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "The Convention on the Rights of the Child was adopted in 1989. It says every child has the right to education, health care, protection from violence, and even rest and play. Almost every country in the world has agreed to it."
+        ]
+       ],
+       "q": "Which right is NOT mentioned?",
+       "opts": [
+        "The right to drive a car.",
+        "The right to play.",
+        "The right to health care.",
+        "The right to education."
+       ],
+       "why": "提到教育、醫療、免於暴力、休息與遊戲；沒有提到開車。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",

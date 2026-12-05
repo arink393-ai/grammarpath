@@ -7,8 +7,184 @@
   "eclipse-2026",
   "spacex-ipo"
  ],
- "intro": "範圍：7 月三篇本週重點——世界盃決賽、歐洲 27 年來首見日全食、SpaceX 史上最大上市案。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：7 月三篇本週重點——世界盃決賽、歐洲 27 年來首見日全食、SpaceX 史上最大上市案。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "Did you stay up to watch the World Cup semi-final last night?"
+        ]
+       ],
+       "opts": [
+        "It starts at seven o'clock tomorrow.",
+        "Yes, it was so exciting that I couldn't sleep afterward.",
+        "No, I've never been to New Jersey.",
+        "Yes, I play football every weekend."
+       ],
+       "why": "問「昨晚有沒有熬夜看比賽」→ 回答看了、很刺激。其他選項答非所問。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "How long will the total eclipse last in Spain?"
+        ]
+       ],
+       "opts": [
+        "In northern Spain.",
+        "About twenty-seven years ago.",
+        "Only about two minutes.",
+        "With special glasses."
+       ],
+       "why": "How long 問「多久」→ 時間長度。In northern Spain 回答的是地點。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Why is everyone buying special glasses this week?"
+        ]
+       ],
+       "opts": [
+        "To watch the eclipse safely.",
+        "I wear glasses to read.",
+        "Because the Sun sets late in Spain.",
+        "They're on sale at the stadium."
+       ],
+       "why": "Why 問原因 → 為了安全觀看日食。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Would you buy shares in SpaceX?"
+        ]
+       ],
+       "opts": [
+        "Yes, I always share my lunch with friends.",
+        "It was founded in 2002.",
+        "I bought a new rocket last year.",
+        "Maybe, but I'd need to learn more about the risks first."
+       ],
+       "why": "問「會不會買股票」→ 表達意願與考量。share 午餐是同字陷阱。",
+       "a": 3
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "Are you going to Spain for the eclipse in August?"
+        ],
+        [
+         "M",
+         "I wanted to, but all the hotels near the path of totality are already full."
+        ],
+        [
+         "W",
+         "Oh no. Maybe you can watch it online instead."
+        ],
+        [
+         "M",
+         "That's probably what I'll do."
+        ]
+       ],
+       "q": "Why isn't the man going to Spain?",
+       "opts": [
+        "He has to work in August.",
+        "The eclipse was canceled.",
+        "He doesn't like traveling.",
+        "The hotels are already full."
+       ],
+       "why": "男生說全食帶附近的旅館都客滿了。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "M",
+         "The final is on Sunday. Who do you think will win?"
+        ],
+        [
+         "W",
+         "I'm supporting Spain. Their young forward has been amazing."
+        ],
+        [
+         "M",
+         "Really? I think Argentina have more experience. They're the defending champions."
+        ],
+        [
+         "W",
+         "Well, let's watch it together and see."
+        ]
+       ],
+       "q": "What will the speakers probably do on Sunday?",
+       "opts": [
+        "Buy tickets for the semi-final.",
+        "Play football in the park.",
+        "Watch the final together.",
+        "Fly to New Jersey."
+       ],
+       "why": "最後女生說 let's watch it together。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Good morning, everyone. This is a reminder from the science club. On Wednesday afternoon, we will watch the partial eclipse from the school playground. Please do not look at the Sun with your eyes or with sunglasses. We will give every student a pair of certified eclipse glasses. If it rains, we will watch a live video in the library instead."
+        ]
+       ],
+       "q": "What will happen if it rains?",
+       "opts": [
+        "The event will be canceled.",
+        "Students will watch a video in the library.",
+        "Students will use their sunglasses.",
+        "They will meet again on Thursday."
+       ],
+       "why": "最後一句：下雨就改在圖書館看直播。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "SpaceX was founded in 2002 to build rockets that can be used again and again. For many years, the company lost money. Today, most of its profit comes from Starlink, its satellite internet service. In June, its shares were sold to the public for the first time."
+        ]
+       ],
+       "q": "Which part of SpaceX makes money today?",
+       "opts": [
+        "Its satellite internet service.",
+        "Space tourism.",
+        "Its rocket factory.",
+        "Selling electric cars."
+       ],
+       "why": "most of its profit comes from Starlink, its satellite internet service。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",

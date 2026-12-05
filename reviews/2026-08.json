@@ -8,8 +8,184 @@
   "water-week-2026",
   "norway-new-king"
  ],
- "intro": "範圍：8 月四篇本週重點——菲律賓首座 WTA 冠軍、歐洲破紀錄熱浪、世界水資源週、挪威新國王。題型比照學測：詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：8 月四篇本週重點——菲律賓首座 WTA 冠軍、歐洲破紀錄熱浪、世界水資源週、挪威新國王。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
+  {
+   "type": "listen",
+   "key": "listen",
+   "title": "聽力測驗 Listening",
+   "tip": "按 ▶ 播放，聽完再作答。第一部分：聽一句話，選出最適當的回應；第二部分：聽一段對話或短文，回答問題。",
+   "parts": [
+    {
+     "name": "第一部分　基本問答",
+     "tip": "聽一句話，選出最適當的回應。",
+     "items": [
+      {
+       "say": [
+        [
+         "M",
+         "Did you hear that Alexandra Eala won her first WTA title?"
+        ]
+       ],
+       "opts": [
+        "Tennis balls are usually yellow.",
+        "The rain stopped at night.",
+        "Yes! She's the first player from the Philippines to do it.",
+        "No, I don't play tennis on Mondays."
+       ],
+       "why": "問「有沒有聽說她奪冠」→ 回應有，並補充她是菲律賓第一人。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "W",
+         "It's forty degrees outside. What should we do this afternoon?"
+        ]
+       ],
+       "opts": [
+        "Let's go for a long run at noon.",
+        "I'll bring my winter coat.",
+        "The Danube is a very long river.",
+        "Let's stay inside and drink plenty of water."
+       ],
+       "why": "四十度高溫 → 待在室內多喝水。中午跑步很危險。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "M",
+         "How can I save water at home?"
+        ]
+       ],
+       "opts": [
+        "Buy more cotton T-shirts.",
+        "Drink coffee every morning.",
+        "Water covers most of the Earth.",
+        "Take shorter showers and fix leaking taps."
+       ],
+       "why": "How 問方法 → 縮短淋浴、修漏水的水龍頭。",
+       "a": 3
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Who became Norway's new king?"
+        ]
+       ],
+       "opts": [
+        "Norway is in northern Europe.",
+        "King Harald's son, Haakon.",
+        "In the royal palace in Oslo.",
+        "He was eighty-nine years old."
+       ],
+       "why": "Who 問人 → 哈拉爾國王的兒子哈康。",
+       "a": 1
+      }
+     ]
+    },
+    {
+     "name": "第二部分　言談理解",
+     "tip": "聽一段對話或短文，回答問題（問題也會唸出來）。",
+     "items": [
+      {
+       "say": [
+        [
+         "W",
+         "Why was the tennis final stopped?"
+        ],
+        [
+         "M",
+         "Because of heavy rain and lightning. They finished it the next day."
+        ],
+        [
+         "W",
+         "That must have been hard for the players."
+        ],
+        [
+         "M",
+         "Yes, but Eala played even better after the break."
+        ]
+       ],
+       "q": "When did the final finish?",
+       "opts": [
+        "A week later.",
+        "In the morning before the match.",
+        "On the next day.",
+        "Before the rain started."
+       ],
+       "why": "男生說 They finished it the next day。",
+       "a": 2
+      },
+      {
+       "say": [
+        [
+         "M",
+         "My grandmother lives alone, and it's so hot this week."
+        ],
+        [
+         "W",
+         "You should call her every day and make sure she drinks enough water."
+        ],
+        [
+         "M",
+         "Good idea. Maybe I'll visit her after school, too."
+        ],
+        [
+         "W",
+         "That's kind of you. Older people are more at risk in a heatwave."
+        ]
+       ],
+       "q": "What does the woman suggest?",
+       "opts": [
+        "Calling his grandmother every day.",
+        "Buying his grandmother an air conditioner.",
+        "Taking his grandmother to the beach.",
+        "Moving his grandmother to another city."
+       ],
+       "why": "女生建議 call her every day，確認她有喝夠水。",
+       "a": 0
+      },
+      {
+       "say": [
+        [
+         "W",
+         "Welcome to our water exhibition. Did you know that only about three percent of the world's water is fresh? And most of that is frozen in ice. In the next room, you'll see how much water is needed to make everyday things, like a cup of coffee or a cotton T-shirt."
+        ]
+       ],
+       "q": "What will visitors see in the next room?",
+       "opts": [
+        "A huge block of ice.",
+        "How much water is used to make everyday things.",
+        "Coffee being made by hand.",
+        "A map of the world's rivers."
+       ],
+       "why": "最後一句：下一間展示製造日常用品要用多少水。",
+       "a": 1
+      },
+      {
+       "say": [
+        [
+         "M",
+         "Norway is a constitutional monarchy. The king is the head of state, but elected politicians make the laws. The king's job is mostly ceremonial. He opens parliament, meets foreign leaders, and represents the country at important events."
+        ]
+       ],
+       "q": "Who makes the laws in Norway?",
+       "opts": [
+        "Elected politicians.",
+        "The queen.",
+        "The king.",
+        "Foreign leaders."
+       ],
+       "why": "elected politicians make the laws；國王只負責禮儀性工作。",
+       "a": 0
+      }
+     ]
+    }
+   ]
+  },
   {
    "type": "mcq",
    "key": "vocab",
