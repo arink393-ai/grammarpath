@@ -2468,6 +2468,8 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="english-cat-engine.js?v=ec-1a2e5787afa4"></script>
 <script src="english-cat-bridge.js?v=ec-1a2e5787afa4"></script>
 <script src="english-cat-ui.js?v=ec-1a2e5787afa4"></script>
+<script src="gc-dict.js?v=1" defer></script>
+<script src="gc-coach.js?v=1"></script>
 <script>
 /* Supabase backend (teacher dashboard + progress sync + homework).
    The anon key is meant to be public; Row Level Security protects the data. */
@@ -8556,6 +8558,7 @@ function renderWriting(h){
       ${guest?`<p class="vf-sub"><b>登入帳號</b>後，就能在這裡把作文交給老師批改、看回饋與分數。</p><button class="btn btn-navy" onclick="try{openAuthModal()}catch(e){}">登入 / 註冊</button>`:`<p class="vf-sub">寫好一篇就貼到這裡交給老師。老師會在<b>「📝 作業繳交」</b>後台批改、給分數與回饋；你之後到作業頁就能看到。需先<b>登入帳號</b>。</p>
       <input id="wrSubTitle" class="wr-sub-title" placeholder="標題／題目（選填），例如：My favorite food">
       <textarea id="wrSubText" class="wr-sub-text" rows="7" placeholder="把你的作文貼上來或直接打在這裡…" oninput="gcLive(this,'wrSubGC')"></textarea>
+      <button type="button" class="btn btn-ghost gcc-open" onclick="GCCoach.start('wrSubText','wrSubCoach')">🐾 一步一步改（教我每個字）</button><div id="wrSubCoach"></div>
       <div id="wrSubGC" class="gc-live"></div>
       <div class="wr-prac-btns"><button class="btn btn-navy" onclick="wrSubmitWriting()">📤 繳交 Submit</button> <a class="btn btn-ghost" href="#/homework">查看老師回饋 →</a></div>
       <p id="wrSubMsg" class="vf-sub" style="margin-top:8px" hidden></p>`}
@@ -8965,16 +8968,87 @@ const LegacyGC = (function(){
   function thirdPerson(v){ const irr={have:"has",do:"does",go:"goes",be:"is"}; if(irr[v])return irr[v]; if(/(s|sh|ch|x|z|o)$/.test(v))return v+"es"; if(/[^aeiou]y$/.test(v))return v.slice(0,-1)+"ies"; return v+"s"; }
   function vingForm(v){ if(/ie$/.test(v))return v.slice(0,-2)+"ying"; if(/[^aeiou]e$/.test(v)&&v!=="be")return v.slice(0,-1)+"ing"; return v+"ing"; }
   function shouldBeAn(w){ const lw=w.toLowerCase(); if(CONS_SOUND.has(lw))return false; if(VOWEL_SOUND_H.has(lw))return true; return /^[aeiou]/.test(lw); }
+  /* 不規則動詞沿用「動詞三態學習單」題庫 VF_SHEET：[V1, 中文, V2, V3, …] */
+  let IRR=null;
+  function irr(){ if(IRR) return IRR; IRR={base:{},v2:{},v3:{}};
+    (typeof VF_SHEET!=="undefined"?VF_SHEET:[]).forEach(r=>{ const b=r[0], p=r[2], pp=r[3].split("/")[0]; IRR.base[b]={p,pp}; if(p!==b) IRR.v2[p]=b; if(pp!==b) IRR.v3[pp]=b; });
+    return IRR; }
+  const DOUBLE=new Set(["stop","plan","shop","drop","hop","chat","jog","hug","rob","nod","beg","trip","clap","skip","rub","plug","step","tap","grab"]);
+  function isVerbBase(v){ return BASE_SET.has(v)||!!irr().base[v]; }
+  function pastOf(v){ const I=irr().base[v]; if(I) return I.p; if(v==="be") return null; if(DOUBLE.has(v)) return v+v.slice(-1)+"ed"; if(/e$/.test(v)) return v+"d"; if(/[^aeiou]y$/.test(v)) return v.slice(0,-1)+"ied"; return v+"ed"; }
+  function baseOf3rd(w){ if(w==="has") return "have"; if(w==="does") return "do";
+    const c=[]; if(/ies$/.test(w)) c.push(w.slice(0,-3)+"y"); if(/es$/.test(w)) c.push(w.slice(0,-2)); if(/s$/.test(w)) c.push(w.slice(0,-1));
+    return c.find(x=>isVerbBase(x)&&thirdPerson(x)===w)||null; }
+  function baseOfPast(w){ const I=irr(); if(I.v2[w]&&!I.base[w]) return I.v2[w];
+    if(/ed$/.test(w)){ const c=[w.slice(0,-2),w.slice(0,-1),w.slice(0,-3),w.replace(/ied$/,"y")]; return c.find(x=>BASE_SET.has(x)&&pastOf(x)===w)||null; } return null; }
+  const cap=(src,w)=>/^[A-Z]/.test(src)?w.charAt(0).toUpperCase()+w.slice(1):w;
+  const AUX_BEFORE=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|may|might|let|make|makes|made|help|helps|helped|see|saw|watch|watched|hear|heard|to)\s*$/i;
+  const COUNT_NOUNS={dog:"dogs",cat:"cats",book:"books",friend:"friends",student:"students",apple:"apples",car:"cars",toy:"toys",boy:"boys",girl:"girls",teacher:"teachers",idea:"ideas",question:"questions",photo:"photos",song:"songs",game:"games",shoe:"shoes",class:"classes",hour:"hours",day:"days",year:"years",week:"weeks",month:"months",minute:"minutes",egg:"eggs",pen:"pens",pencil:"pencils",bird:"birds",tree:"trees",flower:"flowers",house:"houses",room:"rooms",chair:"chairs",desk:"desks",box:"boxes",bus:"buses",bag:"bags",cup:"cups",bottle:"bottles",kid:"kids",player:"players",animal:"animals",brother:"brothers",sister:"sisters",cookie:"cookies",banana:"bananas",orange:"oranges",window:"windows",door:"doors",picture:"pictures",story:"stories",country:"countries",city:"cities",baby:"babies",potato:"potatoes",tomato:"tomatoes",knife:"knives",leaf:"leaves",sandwich:"sandwiches",dish:"dishes",dollar:"dollars",child:"children",man:"men",woman:"women",foot:"feet",tooth:"teeth",mouse:"mice",person:"people",lesson:"lessons",subject:"subjects",ticket:"tickets",page:"pages",dress:"dresses",hat:"hats",shirt:"shirts",sock:"socks",hand:"hands",eye:"eyes",ear:"ears",leg:"legs"};
+  const TO_V2=new Set("went ate took wrote came ran did gave bought brought thought taught caught spoke drank swam sang knew grew drove wore chose forgot began flew drew threw rode hid stole woke slept became told sold heard met sent built understood stood held rang showed got made said paid kept sat".split(" "));
   function check(text){
     const issues=[]; if(!text) return issues;
     const add=(i,j,sev,msg,fix,cat)=>{ issues.push({i,j,sev,msg,fix,cat,snip:text.slice(i,j)}); };
     let m;
+    /* —— 先跑比較精準的動詞／名詞規則；後面的舊規則若與它們重疊會被去掉 —— */
+    const I=irr();
+    const reSent=/[^.!?\n]+[.!?]*/g; let sm;
+    while((sm=reSent.exec(text))){ const s=sm[0], off=sm.index;
+      const mk=s.match(/\b(yesterday|last\s+(?:night|week|month|year|weekend|summer|winter|spring|time|sunday|monday|tuesday|wednesday|thursday|friday|saturday)|\w+\s+ago|when\s+(?:i|he|she|we|they)\s+(?:was|were))\b/i);
+      if(!mk || /\b(tomorrow|next|will|going to|now|every|usually|always|often)\b/i.test(s)) continue;
+      const reP=/\b(I|you|he|she|it|we|they|my (?:mom|dad|mother|father|brother|sister|teacher|friend|family|parents|friends))\s+([a-z]+)\b/gi; let pm, hasPast=false;
+      while((pm=reP.exec(s))){ const w=pm[2].toLowerCase(), b=isVerbBase(w)?w:baseOf3rd(w); if(!b||b==="be") continue;
+        const p=pastOf(b); if(!p||p===w) continue;
+        if(AUX_BEFORE.test(text.slice(Math.max(0,off+pm.index-14), off+pm.index))) continue;
+        const vi=off+pm.index+pm[0].length-pm[2].length;
+        add(vi,vi+w.length,"err","句子裡有過去的時間「"+mk[0]+"」，動詞要用過去式："+pm[2]+" → "+p,cap(pm[2],p),"過去式"); hasPast=true;
+      }
+      if(!hasPast) hasPast=/\b(?:I|you|he|she|it|we|they)\s+([a-z]+)/gi.test(s) && [...s.matchAll(/\b(?:I|you|he|she|it|we|they)\s+([a-z]+)/gi)].some(x=>baseOfPast(x[1].toLowerCase()));
+      if(hasPast){ const reAnd=/\band\s+([a-z]+)\b/gi; let am;
+        while((am=reAnd.exec(s))){ const w=am[1].toLowerCase(); if(!isVerbBase(w)||/^(work|love|help|fall|light|ring|set|cost|fight|sleep|be|have)$/.test(w)) continue;
+          const p=pastOf(w); if(!p||p===w) continue; const vi=off+am.index+am[0].length-am[1].length;
+          add(vi,vi+w.length,"err","句子裡有過去的時間「"+mk[0]+"」，and 後面的動詞也要用過去式："+am[1]+" → "+p,p,"過去式"); } }
+    }
+    const rePerf=/\b(have|has|had|haven't|hasn't|hadn't)\s+((?:not|never|ever|already|just)\s+)?([a-z]+)\b/gi;
+    while((m=rePerf.exec(text))){ const w=m[3].toLowerCase(); let b=null;
+      if(I.v2[w]&&!I.base[w]&&I.base[I.v2[w]].pp!==w) b=I.v2[w];
+      else if(m[2]&&I.base[w]&&I.base[w].pp!==w) b=w;
+      if(!b) continue; const pp=I.base[b].pp, vi=m.index+m[0].length-m[3].length;
+      add(vi,vi+w.length,"err","完成式 "+m[1]+" 後面要接過去分詞 V3："+m[3]+" → "+pp,pp,"完成式 V3"); }
+    const rePass=/\b(am|is|are|was|were|be|been|being)\s+((?:not|never|always|often|already|just)\s+)?([a-z]+)(\s+by\b)?/gi;
+    while((m=rePass.exec(text))){ const w=m[3].toLowerCase(); let b=null;
+      if(I.v2[w]&&!I.base[w]&&(w!=="broke"||m[4])&&I.base[I.v2[w]].pp!==w) b=I.v2[w];
+      else if(m[4]&&I.base[w]&&I.base[w].pp!==w) b=w;
+      else if(m[4]&&BASE_SET.has(w)&&!I.base[w]) b=w;
+      if(!b) continue; const pp=I.base[b]?I.base[b].pp:pastOf(b), vi=m.index+m[1].length+(m[0].slice(m[1].length).indexOf(m[3]));
+      add(vi,vi+w.length,"err","被動語態 be 動詞＋過去分詞 V3："+m[1]+" "+m[3]+" → "+m[1]+" "+pp,pp,"被動 V3"); }
+    const reAux=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|might)\s+(not\s+)?((?:I|you|he|she|it|we|they)\s+)?([a-z]+)\b/gi;
+    while((m=reAux.exec(text))){ const w=m[4].toLowerCase(); if(w==="be"||w==="not") continue;
+      let b=baseOfPast(w), how="過去式"; if(!b){ b=baseOf3rd(w); how="加了 s"; } if(!b) continue;
+      const vi=m.index+m[0].length-m[4].length;
+      add(vi,vi+w.length,"err","助動詞 "+m[1]+" 後面的動詞要用原形（不能用"+how+"）："+m[4]+" → "+b,b,"助動詞＋原形"); }
+    const reTo=/\bto\s+([a-z]+)\b/gi;
+    while((m=reTo.exec(text))){ const w=m[1].toLowerCase(); if(!TO_V2.has(w)) continue; const b=I.v2[w]; if(!b) continue; const vi=m.index+m[0].length-m[1].length;
+      add(vi,vi+w.length,"err","不定詞 to 後面要接原形動詞："+m[0]+" → to "+b,b,"to＋原形"); }
+    const rePl=/\b(two|three|four|five|six|seven|eight|nine|ten|twenty|hundred|\d+|many|several|these|those|both|a few)\s+([a-z]+)\b/gi;
+    while((m=rePl.exec(text))){ const w=m[2].toLowerCase(); if(!COUNT_NOUNS[w]) continue; if(/^1$/.test(m[1])) continue; const vi=m.index+m[0].length-m[2].length;
+      add(vi,vi+w.length,"err",m[1]+" 後面的名詞要用複數："+m[2]+" → "+COUNT_NOUNS[w],cap(m[2],COUNT_NOUNS[w]),"名詞複數"); }
+    const reVery=/\bvery\s+(like|likes|liked|love|loves|loved|want|wants|wanted|enjoy|enjoys|enjoyed|hate|hates|need|needs|hope|hopes|miss|misses|thank)\b/gi;
+    while((m=reVery.exec(text))){ add(m.index,m.index+4,"err","very 不能直接修飾動詞「"+m[1]+"」，要用 really（或句尾加 very much）",cap(m[0],"really"),"very＋動詞"); }
+    const reListen=/\b(listen|listens|listened|listening)\s+(?=(?:music|the|my|your|his|her|their|our|me|him|them|us|it|songs?|a|this|that)\b)/gi;
+    while((m=reListen.exec(text))){ add(m.index,m.index+m[1].length,"err","listen 後面要先加 to 才能接要聽的東西：listen to …",m[1]+" to","listen to"); }
+    const reHome=/\b(go|goes|went|going|gone|come|comes|came|coming|get|gets|got|arrive|arrives|arrived)\s+to\s+(home|there|here)\b/gi;
+    while((m=reHome.exec(text))){ add(m.index,m.index+m[0].length,"err","home／there／here 本身就有「到…」的意思，前面不加 to："+m[0],m[1]+" "+m[2],"不加 to"); }
+    const reMore=/\b(more|most)\s+(better|worse|bigger|smaller|taller|shorter|longer|faster|slower|easier|harder|happier|cheaper|older|younger|higher|lower|nicer|larger|colder|hotter|warmer|heavier|busier|earlier|prettier|stronger|best|worst|biggest|tallest|fastest|easiest|happiest|oldest|youngest|highest|smallest|longest|cheapest|nicest|largest|coldest|hottest|strongest)\b/gi;
+    while((m=reMore.exec(text))){ add(m.index,m.index+m[0].length,"err","「"+m[2]+"」已經是比較級／最高級，前面不用再加 "+m[1],cap(m[1],m[2]),"比較級重複"); }
+    const reIng=/\b(interesting|exciting|boring|surprising|tiring)\s+(?=(?:in|about|with|at)\b)/gi;
+    while((m=reIng.exec(text))){ const fx={interesting:"interested",exciting:"excited",boring:"bored",surprising:"surprised",tiring:"tired"}[m[1].toLowerCase()];
+      add(m.index,m.index+m[1].length,"err","說「人覺得…」要用 -ed：「"+m[1]+" "+text.slice(m.index+m[0].length).split(/\s/)[0]+"」→ "+fx,cap(m[1],fx),"-ed／-ing 形容詞"); }
     const reWord=/[A-Za-z']+/g;
     while((m=reWord.exec(text))){ const w=m[0], lw=w.toLowerCase(); if(MISSPELL[lw]){ let fix=MISSPELL[lw]; if(/^[A-Z]/.test(w)) fix=fix.charAt(0).toUpperCase()+fix.slice(1); add(m.index,m.index+w.length,"err","拼字／縮寫可能有誤：「"+w+"」",fix,"拼字／縮寫"); } }
     const reI=/\bi\b/g; while((m=reI.exec(text))){ add(m.index,m.index+1,"err","英文的「我」要用大寫 I","I","大寫 I"); }
     const reArt=/\b(a|an)\s+([A-Za-z]{2,})/gi; while((m=reArt.exec(text))){ const art=m[1], word=m[2], an=shouldBeAn(word); if(art.toLowerCase()==="a" && an){ add(m.index,m.index+1,"err","母音開頭的字前面用 an：「"+art+" "+word+"」","an","a / an"); } else if(art.toLowerCase()==="an" && !an){ add(m.index,m.index+2,"err","子音開頭的字前面用 a：「"+art+" "+word+"」","a","a / an"); } }
     const reBe=/\b(am|is|are|was|were)\s+([a-z]+)\b/gi; while((m=reBe.exec(text))){ const v=m[2].toLowerCase(); if(BASE_SET.has(v)){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","be 動詞後面動詞要用進行式 (-ing)，或拿掉 be 動詞：「"+m[1]+" "+m[2]+"」",vingForm(v),"be＋動詞"); } }
-    const re3=/\b(he|she|it)\s+([a-z]+)\b/gi; while((m=re3.exec(text))){ const v=m[2].toLowerCase(); if(BASE_SET.has(v)){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","主詞是 "+m[1]+"（第三人稱單數），動詞要加 s：「"+m[1]+" "+m[2]+"」",thirdPerson(v),"第三人稱單數加 s"); } }
+    const re3=/\b(he|she|it|everyone|everybody|someone|somebody|nobody|my (?:mom|dad|mother|father|brother|sister|teacher|friend))\s+([a-z]+)\b/gi; while((m=re3.exec(text))){ const v=m[2].toLowerCase(); if(AUX_BEFORE.test(text.slice(Math.max(0,m.index-14),m.index))) continue; if((BASE_SET.has(v)||(I.base[v]&&v!=="be"))&&pastOf(v)!==v){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","主詞是 "+m[1]+"（第三人稱單數），動詞要加 s：「"+m[1]+" "+m[2]+"」",thirdPerson(v),"第三人稱單數加 s"); } }
     const reDont=/\b(he|she|it)\s+do\s*n['’]?t\b/gi; while((m=reDont.exec(text))){ add(m.index,m.index+m[0].length,"err","第三人稱單數否定要用 doesn't：「"+m[0]+"」",m[1]+" doesn't","第三人稱單數加 s"); }
     const reThere=/\bthere\s+is\s+(many|some|several|two|three|four|five|six|seven|eight|nine|ten|a lot of|lots of|\d+)\b/gi; while((m=reThere.exec(text))){ const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+8,"err","後面是複數，要用 there are：「"+m[0]+"」",(cap?"There":"there")+" are","there is／are"); }
     const reThere2=/\bthere\s+are\s+(a|an|one)\b/gi; while((m=reThere2.exec(text))){ const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+9,"err","後面是單數，要用 there is：「"+m[0]+"」",(cap?"There":"there")+" is","there is／are"); }
@@ -8986,7 +9060,8 @@ const LegacyGC = (function(){
     const reCm=/,([A-Za-z])/g; while((m=reCm.exec(text))){ add(m.index,m.index+m[0].length,"warn","逗號後要空一格",", "+m[1],"標點"); }
     const reCap=/(^|[.!?]\s+)([a-z])/g; while((m=reCap.exec(text))){ const ci=m.index+m[0].length-1; if(!issues.some(x=>x.i===ci && x.sev==="err")) add(ci,ci+1,"warn","句首字母要大寫",text[ci].toUpperCase(),"句首大寫"); }
     const trimmed=text.trim(); if(trimmed.length>=15 && !/[.!?]["'\)\]]?$/.test(trimmed)){ add(text.length,text.length,"warn","句子結尾別忘了標點（. ? !）","","句尾標點"); }
-    return issues.sort((a,b)=>a.i-b.i || a.j-b.j);
+    const kept=[]; for(const it of issues){ if(it.sev==="err"&&it.j>it.i&&kept.some(k=>k.sev==="err"&&k.j>k.i&&k.i<it.j&&it.i<k.j)) continue; kept.push(it); }
+    return kept.sort((a,b)=>a.i-b.i || a.j-b.j);
   }
   function autofix(text){
     const issues=check(text).filter(x=>x.fix!==undefined && x.fix!=="" && x.j>x.i);
@@ -8994,7 +9069,7 @@ const LegacyGC = (function(){
     for(const it of issues){ if(it.j>used) continue; out=out.slice(0,it.i)+it.fix+out.slice(it.j); used=it.i; }
     return out;
   }
-  return { check, autofix };
+  return { check, autofix, irr, pastOf };
 })();
 const GC = window.EnglishCatBridge ? window.EnglishCatBridge.createBridge(LegacyGC) : LegacyGC;
 let GC_T=null;
@@ -9011,7 +9086,7 @@ function gcAutofix(taId,panelId){
   const ta=document.getElementById(taId),p=document.getElementById(panelId);if(!ta||!p)return;
   if(window.EnglishCatUI&&GC.shared){window.EnglishCatUI.commit(ta,p,GC.autofix(ta.value),GC,"已套用最小修正，可復原。");}
 }
-function gcDemo(){ const t=document.getElementById("gcIn"); if(!t)return; t.value="i went to the park yesterday.  my freind and me plays basketball. There is many dog there. She have a apple and he go home"; gcLive(t,"gcPanel"); }
+function gcDemo(){ const t=document.getElementById("gcIn"); if(!t)return; t.value="i go to the park yesterday and play basketball with my freind.  There is many dog there. She have a apple. I very like dogs and I listen music every day"; gcLive(t,"gcPanel"); }
 function gcClearIn(){ const t=document.getElementById("gcIn"); if(!t)return; t.value=""; gcLive(t,"gcPanel"); }
 function renderGrammar(){
   app.innerHTML=`<div class="view verb-forms grammar2">
@@ -9023,13 +9098,15 @@ function renderGrammar(){
     <div class="crumb"><a href="#/home">Home</a> › 文法檢查</div>
     <div class="eyebrow" style="color:var(--teal)">Grammar Check · 文法檢查</div>
     <h1 class="display">文法檢查<span class="zh-term-lg" style="color:var(--teal)">英文貓助手 × Grammar Check</span></h1>
-    <p class="lede">把你的英文句子或段落貼上來，英文貓助手會<b>即時</b>提供文法修正、常用搭配與中文解釋。選擇情境、保護姓名與術語，逐項確認原意後採用；修正可以復原。</p>
+    <p class="lede">把你的英文句子或段落貼上來，英文貓助手會<b>即時</b>提供文法修正、常用搭配與中文解釋。想一個字一個字弄懂，就按 <b>🐾 一步一步改</b>：每次只看一個錯，告訴你那個字是什麼意思、為什麼錯，按「我知道了」就幫你把那個字改好。</p>
     <div class="vf-sec">
       <textarea id="gcIn" class="gc-ta" aria-label="要檢查的英文" maxlength="20000" placeholder="在這裡輸入英文…例如：I like to play basketball with my friends." oninput="gcLive(this,'gcPanel')"></textarea>
       <div class="gc-tools">
+        <button class="btn btn-primary" onclick="GCCoach.start('gcIn','gcCoach')">🐾 一步一步改（教我每個字）</button>
         <button class="btn btn-ghost" onclick="gcDemo()">👀 看範例</button>
         <button class="btn btn-ghost" onclick="gcClearIn()">🧹 清除</button>
       </div>
+      <div id="gcCoach"></div>
       <div id="gcPanel" class="gc-live"></div>
     </div>
     <div class="vf-sec"><h2>🔎 會檢查哪些常見錯誤？</h2>
@@ -9039,6 +9116,8 @@ function renderGrammar(){
         <li>be 動詞 + 動詞（可能需要進行式或拿掉 be，需先確認句意）</li>
         <li>第三人稱單數加 s（He like → He likes）</li>
         <li>there is / are、much / many 搭配</li>
+        <li>時態與動詞形式：yesterday 要用過去式（I go → I went）、have + V3（have ate → have eaten）、被動 be + V3、did / can / will / to 後面接原形</li>
+        <li>名詞複數（two cat → two cats）、very like → really like、listen to、go home、more better、interested / interesting</li>
         <li>常見拼字與縮寫漏撇號（dont → don't）</li>
         <li>標點、空格、重複字</li>
       </ul>
@@ -9136,6 +9215,7 @@ function renderSpeaking(){
       <p class="vf-sub">開口前可以先把要說的英文寫下來，系統會<b>即時</b>幫你抓常見錯誤；改好再照著念、錄音會更順。這份草稿只幫你練習，<b>不會</b>交給老師。</p>
       <div class="spk-box" style="margin-top:4px">
         <textarea id="spkScript" class="gc-ta2" rows="4" placeholder="把你想說的英文寫在這裡…例如：Hi, my name is Amy. I am twelve years old. I like playing basketball." oninput="gcLive(this,'spkScriptGC')"></textarea>
+        <button type="button" class="btn btn-ghost gcc-open" onclick="GCCoach.start('spkScript','spkScriptCoach')">🐾 一步一步改（教我每個字）</button><div id="spkScriptCoach"></div>
         <div id="spkScriptGC" class="gc-live"></div>
       </div>
     </div>
