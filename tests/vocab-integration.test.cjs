@@ -3,7 +3,7 @@ const {createAccountStorage}=require('../vocab/account-storage.js');
 function harness(){
  const m=new Map(),storage={get length(){return m.size},key:i=>[...m.keys()][i],getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k)};
  const node={addEventListener(){},classList:{toggle(){}},querySelectorAll:()=>[]};
- const context=vm.createContext({console:{warn(){}},localStorage:storage,createAccountStorage,createBookLoader:require("../vocab/book-loader.js").createBookLoader,VOCAB_CATALOG:[],document:{querySelector:()=>node,addEventListener(){}},window:{addEventListener(){}},location:{search:'',hash:'#home'},URLSearchParams,BUILTIN_BOOKS:[{id:'jh-core',words:[],title:'test'}],setTimeout:()=>1,clearTimeout(){}});
+ const context=vm.createContext({console:{warn(){}},localStorage:storage,createAccountStorage,createBookLoader:require("../vocab/book-loader.js").createBookLoader,VOCAB_CATALOG:[],document:{documentElement:{setAttribute(){},removeAttribute(){}},querySelector:()=>node,addEventListener(){}},getComputedStyle:()=>({getPropertyValue:()=>''}),window:{addEventListener(){}},location:{search:'',hash:'#home'},URLSearchParams,BUILTIN_BOOKS:[{id:'jh-core',words:[],title:'test'}],setTimeout:()=>1,clearTimeout(){}});
  const source=fs.readFileSync(require.resolve('../vocab/app.js'),'utf8').replace(/app.innerHTML='<p class="muted">正在載入帳號與本機進度…<\/p>';\s*cloudInit\(\);\s*$/,'');
  vm.runInContext(source+`;route=()=>{};home=()=>{};globalThis.api={CLOUD,LS,switchAccount,cloudPull,cloudPush,cloudDelete,syncAccount,markDirty,prog,saveProg,getSettings:()=>settings};`,context);
  return context.api;
