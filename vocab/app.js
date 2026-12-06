@@ -553,8 +553,9 @@ function study() {
         <button class="iconbtn ${star ? 'on' : ''}" data-act="star" title="加入生詞本">${star ? '★' : '☆'}</button></div>
       </div>${body}</div>`;
   fillInfo(app);
-  // 每張卡只自動念一次：出題時念單字；看答案不再自動念例句（例句可點 🔊 自己聽）
+  // 每張卡：出題時自動念單字一次；看答案時自動念例句一次（各只念一遍）
   if (S.phase === 'q' && settings.autoplay && !S.spoke) { S.spoke = true; speak(w.w); }
+  if (S.phase.startsWith('a') && w.ex && settings.autoplay && !S.exSpoke) { S.exSpoke = true; speak(w.ex); }
 }
 
 function requeue(it) {
