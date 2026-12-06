@@ -60,6 +60,8 @@ a{color:var(--teal);text-decoration:none}
 .nav button[data-nav]{text-align:left;width:100%;padding:11px 12px;border-radius:10px;font:500 15px var(--sans);color:var(--ink)}
 .nav button[data-nav]:hover{background:var(--bg)}
 .nav button[data-nav].active{color:var(--teal);font-weight:700;background:var(--teal-bg)}
+.nav a.nav-ext{display:block;text-align:left;width:100%;padding:11px 12px;border-radius:10px;font:500 15px var(--sans);color:var(--ink);text-decoration:none}
+.nav a.nav-ext:hover{background:var(--bg)}
 .nav-more{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
 .nav-more>summary{list-style:none;cursor:pointer;padding:11px 12px;border-radius:10px;font:600 13.5px var(--sans);color:var(--muted)}
 .nav-more>summary::-webkit-details-marker{display:none}
@@ -2370,6 +2372,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   <button data-nav="#/home">🏝️ 首頁 Home</button>
   <button data-nav="#/adventure">🗺️ 小冒險 Adventure</button>
   <button data-nav="#/daily">🗓️ 每日練習 Daily</button>
+  <a class="nav-ext" href="vocab/">📖 每日單字 Daily Vocab（獨立 App）</a>
   <div class="nav-group">課程 Lessons</div>
   <button data-nav="#/level/basic">📗 初級 Basic</button>
   <button data-nav="#/level/intermediate">📘 中級 Intermediate</button>
@@ -3163,6 +3166,7 @@ function renderHome(){
       <button class="btn btn-ghost" onclick="location.hash='#/theory'">🧠 Theory 學習理論</button>
       <button class="btn btn-ghost" onclick="location.hash='#/reflect'">📓 反思筆記 Reflection</button>
       <button class="btn btn-ghost" onclick="location.hash='#/resources'">🔤 Resources 發音·片語·慣用語</button>
+      <a class="btn btn-ghost" href="vocab/">📖 每日單字 Daily Vocab（獨立 App）</a>
       <a class="btn btn-ghost" href="exams.html">📝 歷屆試題 Past Papers</a>
       <a class="btn btn-ghost" href="ted.html">🎬 TED 教育專區 TED Talks</a>
     </div>

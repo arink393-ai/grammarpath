@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v308-grammar-coach";
+const CACHE = "eci-v309-vocab-menu-link";
 const SHELL = [
   "./",
   "./index.html",
