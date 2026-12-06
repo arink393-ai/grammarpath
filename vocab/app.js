@@ -110,9 +110,11 @@ const vImg = w => `<div class="vpic"><img src="img/${kSlug(w)}.png" alt="" loadi
 function speak(text, slow, acc) {
   const accent = acc || settings.accent;
   if (!text) return;
-  if (audio) { audio.pause(); audio = null; }
+  if (audio) { audio.onerror = null; try { audio.pause(); } catch (_) {} audio = null; }
   if (window.speechSynthesis) speechSynthesis.cancel();
-  const fallback = () => {
+  // onerror 與 play().catch() 可能同時觸發，用 once 包起來，確保每段備援只跑一次（避免雙重語音）
+  const once = fn => { let used = false; return () => { if (used) return; used = true; fn(); }; };
+  const fallback = once(() => {
     if (!window.speechSynthesis) return;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = accent === 1 ? 'en-GB' : 'en-US';
@@ -120,13 +122,12 @@ function speak(text, slow, acc) {
     const v = speechSynthesis.getVoices().find(v => v.lang === u.lang && /Samantha|Google|Daniel|Karen|Ava|Serena/.test(v.name));
     if (v) u.voice = v;
     speechSynthesis.speak(u);
-  };
-  const youdaoOrBrowser = () => {
+  });
+  const youdaoOrBrowser = once(() => {
     if (settings.voice !== 'youdao' && !acc) return fallback();
-    audio = new Audio('https://dict.youdao.com/dictvoice?type=' + accent + '&audio=' + encodeURIComponent(text));
-    audio.onerror = fallback;
-    audio.play().catch(fallback);
-  };
+    const yd = new Audio('https://dict.youdao.com/dictvoice?type=' + accent + '&audio=' + encodeURIComponent(text));
+    audio = yd; yd.onerror = fallback; yd.play().catch(fallback);
+  });
   // 單字用 Kokoro 真人發音（美式）；口音比較或英式(accent 1) → 有道；失敗再退瀏覽器
   if (!acc && accent !== 1) {
     const a = new Audio('audio/' + kShard(text) + '/' + kSlug(text) + '.mp3');

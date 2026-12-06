@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v314-vocab-audio-once";
+const CACHE = "eci-v315-vocab-no-double-audio";
 const SHELL = [
   "./",
   "./index.html",
@@ -110,7 +110,7 @@ const SHELL = [
   "./vocab/book-loader.js?v=3",
   "./offline-content.js?v=9",
   "./vocab/account-storage.js?v=2",
-  "./vocab/app.js?v=13",
+  "./vocab/app.js?v=14",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
