@@ -5,9 +5,10 @@
  "articles": [
   "world-aids-day-2026",
   "human-rights-day-2026",
-  "migrants-day-2026"
+  "migrants-day-2026",
+  "epidemic-preparedness-day-2026"
  ],
- "intro": "範圍：12 月本週重點——世界愛滋日、世界人權日、國際移民日。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
+ "intro": "範圍：12 月本週重點——世界愛滋日、世界人權日、國際移民日、國際防疫日。題型比照學測：聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題、翻譯。",
  "sections": [
   {
    "type": "listen",
@@ -40,18 +41,18 @@
        "say": [
         [
          "W",
-         "Can you get HIV by shaking hands?"
+         "Did you know today is the International Day of Epidemic Preparedness?"
         ]
        ],
        "opts": [
-        "I'll shake hands with the teacher.",
-        "No, it doesn't spread that way.",
-        "Yes, wash your hands before dinner.",
-        "Hands have five fingers."
+        "Sorry, I prefer tea to coffee.",
+        "Right. It reminds us to get ready before the next outbreak.",
+        "It takes about three days by train.",
+        "No, I've never been to that hospital."
        ],
-       "why": "握手不會傳染愛滋。",
+       "why": "對方提到國際防疫日，合理回應是說明它的意義：提醒我們在下次疫情前做好準備。其他選項答非所問。",
        "a": 1,
-       "zh": "W：握手會感染愛滋病毒嗎？"
+       "zh": "W：你知道今天是國際防疫日嗎？"
       },
       {
        "say": [
@@ -156,20 +157,20 @@
       {
        "say": [
         [
-         "W",
-         "Many migrant workers send part of their wages to their families back home. This money is called remittances. It helps pay for food, school fees and medical care."
+         "M",
+         "During COVID-19, Taiwan set up a Central Epidemic Command Center. It worked for nearly twelve hundred days and was closed in May 2023. Experts say the lessons Taiwan learned from SARS in 2003 helped it respond quickly."
         ]
        ],
-       "q": "What are remittances?",
+       "q": "According to the speaker, what helped Taiwan respond quickly to COVID-19?",
        "opts": [
-        "Fees paid to agencies.",
-        "Money that migrants send home.",
-        "A kind of school.",
-        "Medicine for workers."
+        "A new hospital built in 2023.",
+        "Lessons learned from SARS.",
+        "Vaccines made in twelve days.",
+        "Help from twelve hundred cities."
        ],
-       "why": "This money is called remittances：移工寄回家的錢。",
+       "why": "最後一句：the lessons Taiwan learned from SARS in 2003 helped it respond quickly。1,200 是指揮中心運作的天數，2023 是解編的年份。",
        "a": 1,
-       "zh": "W：許多移工會把部分薪水寄回家鄉給家人。這筆錢叫做僑匯，可以幫忙支付食物、學費和醫療費用。　問：什麼是僑匯？"
+       "zh": "M：新冠疫情期間，台灣成立了中央流行疫情指揮中心。它運作了將近一千兩百天，於 2023 年 5 月關閉。專家說，台灣從 2003 年 SARS 學到的教訓，幫助它快速應對疫情。　問：根據說話者，是什麼幫助台灣快速應對新冠疫情？"
       },
       {
        "say": [
@@ -226,17 +227,17 @@
      "zh": "愛滋病毒會削弱身體的免疫系統，讓人更難對抗感染。"
     },
     {
-     "q": "Thanks to modern medicine, people with HIV who start treatment early can expect a nearly normal ___.",
+     "q": "The 2003 SARS outbreak ___ serious weaknesses in Taiwan's disease-control system, which were fixed in the years that followed.",
      "opts": [
-      "lifeguard",
-      "lifeline",
-      "lifespan",
-      "lifestyle"
+      "exported",
+      "expanded",
+      "exposed",
+      "exploded"
      ],
-     "src": "world-aids-day-2026",
-     "why": "lifespan 壽命：預期活得跟一般人差不多久。lifestyle 生活方式、lifeguard 救生員、lifeline 命脈。",
+     "src": "epidemic-preparedness-day-2026",
+     "why": "exposed 暴露、揭露：疫情讓弱點被看見。exported 出口、expanded 擴大、exploded 爆炸。",
      "a": 2,
-     "zh": "多虧現代醫學，及早開始治療的愛滋感染者可以預期擁有接近正常的壽命。"
+     "zh": "2003 年的 SARS 疫情暴露了台灣防疫體系的嚴重弱點，這些弱點在之後幾年獲得修正。"
     },
     {
      "q": "Fear of being judged is a major ___ that stops some people from getting tested.",
@@ -252,17 +253,17 @@
      "zh": "害怕被評斷是讓一些人不去檢測的主要障礙。"
     },
     {
-     "q": "Forty-eight countries voted for the declaration, none voted against it, and eight ___.",
+     "q": "Hospitals keep ___ of masks and medicine so that they are ready when a new disease suddenly appears.",
      "opts": [
-      "attacked",
-      "abstained",
-      "attended",
-      "applauded"
+      "storylines",
+      "stepladders",
+      "stopwatches",
+      "stockpiles"
      ],
-     "src": "human-rights-day-2026",
-     "why": "abstain 棄權：既不贊成也不反對。attend 出席、attack 攻擊、applaud 鼓掌。",
-     "a": 1,
-     "zh": "四十八個國家投票贊成這份宣言，沒有國家反對，另有八國棄權。"
+     "src": "epidemic-preparedness-day-2026",
+     "why": "stockpiles 儲備物資：事先存好的口罩和藥品。storylines 故事情節、stepladders 梯子、stopwatches 碼錶。",
+     "a": 3,
+     "zh": "醫院會儲備口罩和藥品，以便新的疾病突然出現時能夠應對。"
     },
     {
      "q": "The declaration is not a ___ treaty, so countries are not legally forced to follow it.",
@@ -317,17 +318,17 @@
      "zh": "移工把錢寄回家，幫助家人支付食物和學費。"
     },
     {
-     "q": "Many workers pay high fees to ___ agencies before they even arrive in Taiwan.",
+     "q": "When a virus spreads unchecked, it has more chances to ___, and new versions may appear.",
      "opts": [
-      "recruitment",
-      "replacement",
-      "retirement",
-      "refreshment"
+      "migrate",
+      "motivate",
+      "mutate",
+      "meditate"
      ],
-     "src": "migrants-day-2026",
-     "why": "recruitment agency 仲介（招募機構）。retirement 退休、refreshment 茶點、replacement 替換。",
-     "a": 0,
-     "zh": "許多移工在抵達台灣之前，就付了高額費用給仲介。"
+     "src": "epidemic-preparedness-day-2026",
+     "why": "mutate 突變：病毒無節制地傳播，就有更多機會產生新變種。migrate 遷移、motivate 激勵、meditate 冥想。",
+     "a": 2,
+     "zh": "當病毒無節制地傳播時，它就有更多機會突變，新的變種可能因此出現。"
     }
    ]
   },
@@ -377,17 +378,17 @@
      "zh": "治療能讓病毒維持在測不到濃度的人，不會把病毒傳給伴侶。"
     },
     {
-     "q": "People who fear ___ may avoid getting tested.",
+     "q": "The pandemic showed ___ unready most countries were for a global health crisis.",
      "opts": [
-      "to judge",
-      "be judged",
-      "being judged",
-      "judging"
+      "how",
+      "what",
+      "which",
+      "that"
      ],
-     "pt": "動名詞被動",
-     "why": "fear + V-ing；害怕「被評斷」→ being judged。",
-     "a": 2,
-     "zh": "害怕被評斷的人可能會避免去做檢測。"
+     "pt": "名詞子句（how + 形容詞）",
+     "why": "show 後接名詞子句；要表達「有多麼」沒準備好 → how + 形容詞（how unready）。what/which 不能直接修飾形容詞，that 子句後面意思不完整。",
+     "a": 0,
+     "zh": "這場大流行顯示出大多數國家對全球健康危機有多麼缺乏準備。"
     },
     {
      "q": "The document was an attempt ___ a common standard for all peoples and all nations.",
@@ -416,17 +417,17 @@
      "zh": "張彭春主張，這份宣言不但應該反映西方的思想，也應該反映儒家的價值。"
     },
     {
-     "q": "The declaration is available in over 500 languages, ___ it one of the most translated documents ever.",
+     "q": "Taiwan's epidemic command center operated for nearly 1,200 days before it ___ in May 2023.",
      "opts": [
-      "makes",
-      "making",
-      "to make",
-      "made"
+      "disbanded",
+      "was disbanded",
+      "has disbanded",
+      "had been disbanding"
      ],
-     "pt": "分詞構句（表結果）",
-     "why": "逗號後 V-ing 表示結果：「使它成為…」→ making。",
+     "pt": "過去式被動",
+     "why": "指揮中心是「被解編」的，且發生在過去的 2023 年 5 月 → 過去式被動 was disbanded。has disbanded 不能和過去時間連用。",
      "a": 1,
-     "zh": "這份宣言有超過 500 種語言的版本，使它成為史上翻譯最多的文件之一。"
+     "zh": "台灣的疫情指揮中心運作了將近 1,200 天，於 2023 年 5 月解編。"
     },
     {
      "q": "As Taiwan's population ages, families ___ rely on migrant caregivers.",
@@ -455,17 +456,17 @@
      "zh": "家庭看護不受勞動基準法保障，所以她們的工時可能非常長。"
     },
     {
-     "q": "If migrants help build our cities, what do we owe ___ in return?",
+     "q": "Experts say the best time to prepare is before the next outbreak, not ___ it.",
      "opts": [
-      "them",
-      "theirs",
-      "they",
-      "their"
+      "while",
+      "when",
+      "during",
+      "until"
      ],
-     "pt": "受格代名詞",
-     "why": "owe + 人 + 物；作受詞用受格 them。",
-     "a": 0,
-     "zh": "如果移工幫忙建設我們的城市，我們應該回報他們什麼？"
+     "pt": "介系詞 during vs. 連接詞 while",
+     "why": "空格後只有名詞 it（指 the next outbreak）→ 用介系詞 during。while、when 是連接詞，後面要接子句；until 意思不合。",
+     "a": 2,
+     "zh": "專家說，做準備最好的時機是在下一次疫情爆發之前，而不是在疫情期間。"
     }
    ]
   },
