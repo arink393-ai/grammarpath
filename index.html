@@ -1070,6 +1070,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .mr-script{margin-top:8px;font:400 13.5px/1.6 var(--sans);color:var(--body)}
 .mr-script summary{cursor:pointer;color:var(--teal);font-weight:600}
 .mr-script p{margin:4px 0}
+.mr-zh{font:400 13px/1.6 var(--sans);color:var(--muted);margin-top:6px}
 .mr-tip{font-size:13.5px;color:var(--muted);margin:-4px 0 10px}
 .mr-gap{display:inline-block;min-width:60px;border-bottom:2px solid var(--navy);color:transparent}
 @media(min-width:640px){.mr-opts4{display:grid;grid-template-columns:1fr 1fr}}
@@ -14674,12 +14675,12 @@ async function rdPrintAll(){
    列印：沿用每週閱讀的列印預覽（rdOpenWorksheet），勾「顯示解答」即教師版。
    新增月份：寫 reviews/<月>.json，再在 MR_LIST 加一筆（open＝學生開始看得到的日期，v＝改檔後要換）。 */
 const MR_LIST = [
-  {m:"2026-07", label:"7 月",  open:"2026-07-27", v:"2"},
-  {m:"2026-08", label:"8 月",  open:"2026-08-24", v:"2"},
-  {m:"2026-09", label:"9 月",  open:"2026-09-21", v:"2"},
-  {m:"2026-10", label:"10 月", open:"2026-10-26", v:"2"},
-  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"3"},
-  {m:"2026-12", label:"12 月", open:"2026-12-21", v:"2"}
+  {m:"2026-07", label:"7 月",  open:"2026-07-27", v:"3"},
+  {m:"2026-08", label:"8 月",  open:"2026-08-24", v:"3"},
+  {m:"2026-09", label:"9 月",  open:"2026-09-21", v:"3"},
+  {m:"2026-10", label:"10 月", open:"2026-10-26", v:"3"},
+  {m:"2026-11", label:"11 月", open:"2026-11-23", v:"4"},
+  {m:"2026-12", label:"12 月", open:"2026-12-21", v:"3"}
 ];
 let MR = null;            // {m, d, ans:{}, done:false}
 const MR_LET = "ABCDEFGHIJ";
@@ -14735,6 +14736,8 @@ function mrScore(){
 function mrPara(text, nums, fill){ return text.replace(/\[\[(\d+)\]\]/g, (_, k)=>fill(nums[+k-1], +k-1)); }
 function mrSecHead(s){ return `<h2 class="section mr-sec-h">${esc(s.title)}</h2>${s.tip?`<p class="mr-tip">${esc(s.tip)}</p>`:""}`; }
 function mrFb(ok, why, extra){ return `<div class="rd-why ${ok?"ok":"no"}">${ok?"✓ 答對了！":"✗ "+(extra||"")}　${esc(why||"")}</div>`; }
+function mrZhLine(z){ return z ? `<div class="mr-zh">📖 中譯：${esc(z)}</div>` : ""; }
+function mrZhFull(zs){ return zs && zs.length ? `<details class="mr-script"><summary>看全文中譯</summary>${zs.map(z=>`<p>${esc(z)}</p>`).join("")}</details>` : ""; }
 function mrSrcName(id){ const r = rdById(id); return r ? `${r.week ? r.week+" " : ""}${r.zh}` : ""; }
 
 function renderReview(m){
@@ -14765,25 +14768,25 @@ function renderReview(m){
       + pt.items.map(it=>`<div class="rd-q mr-q"><div class="rd-q-h"><button class="btn btn-ghost mr-play" onclick="mrPlay('${it.n}')" id="mr-play-${it.n}">▶ 播放</button><span class="rd-qn">聽 ${it.n.slice(1)}</span></div>
         ${it.q ? `<div class="rd-q-text">${esc(it.q)}</div>` : ""}
         <div class="rd-opts">${it.opts.map((o,oi)=>optBtn(it.n, oi, o, it)).join("")}</div>
-        ${done ? mrFb(A[it.n]===it.a, it.why, "正確答案："+MR_LET[it.a]) + `<details class="mr-script"><summary>看聽力稿</summary>${it.say.map(([w,t])=>`<p><b>${{W:"W",M:"M"}[w]||w}:</b> ${esc(t)}</p>`).join("")}${it.q?`<p><b>Q:</b> ${esc(it.q)}</p>`:""}</details>` : ""}</div>`).join("")).join("");
+        ${done ? mrFb(A[it.n]===it.a, it.why, "正確答案："+MR_LET[it.a]) + `<details class="mr-script"><summary>看聽力稿與中譯</summary>${it.say.map(([w,t])=>`<p><b>${{W:"W",M:"M"}[w]||w}:</b> ${esc(t)}</p>`).join("")}${it.q?`<p><b>Q:</b> ${esc(it.q)}</p>`:""}${it.zh?`<p class="mr-zh">中譯：${esc(it.zh)}</p>`:""}</details>` : ""}</div>`).join("")).join("");
     if(s.type==="mcq") return mrSecHead(s) + s.items.map(it=>`<div class="rd-q mr-q"><div class="rd-q-h">${it.pt?`<span class="rd-qt">${esc(it.pt)}</span>`:""}<span class="rd-qn">${it.n}</span></div>
       <div class="rd-q-text">${esc(it.q).replace(/_{3,}/, '<span class="mr-gap">______</span>')}</div>
       <div class="rd-opts mr-opts4">${it.opts.map((o,oi)=>optBtn(it.n, oi, o, it)).join("")}</div>
-      ${done ? mrFb(A[it.n]===it.a, it.why + (it.src ? `（📰 ${mrSrcName(it.src)}）` : ""), "正確答案："+MR_LET[it.a]) : ""}</div>`).join("");
+      ${done ? mrFb(A[it.n]===it.a, it.why + (it.src ? `（📰 ${mrSrcName(it.src)}）` : ""), "正確答案："+MR_LET[it.a]) + mrZhLine(it.zh) : ""}</div>`).join("");
     if(s.type==="cloze") return mrSecHead(s) + s.passages.map(p=>`<div class="mr-passage"><h3>${esc(p.title)}</h3>
       ${p.text.map(t=>`<p>${mrPara(esc(t), p.items.map(x=>x.n), n=>`<span class="mr-blank ${done?(A[n]===p.items.find(x=>x.n===n).a?"ok":"no"):(A[n]!=null?"set":"")}">${n}</span>`)}</p>`).join("")}</div>
       ${p.items.map(it=>`<div class="rd-q mr-q mr-cq"><div class="mr-cq-n"><span class="rd-qn">${it.n}</span></div>
         <div class="rd-opts mr-opts4">${it.opts.map((o,oi)=>optBtn(it.n, oi, o, it)).join("")}</div>
-        ${done ? mrFb(A[it.n]===it.a, it.why, "正確答案："+MR_LET[it.a]) : ""}</div>`).join("")}`).join("");
+        ${done ? mrFb(A[it.n]===it.a, it.why, "正確答案："+MR_LET[it.a]) : ""}</div>`).join("")}${done ? mrZhFull(p.zh) : ""}`).join("");
     if(s.type==="bank") return mrSecHead(s) + s.passages.map(p=>`<div class="mr-passage"><h3>${esc(p.title)}</h3>
       <div class="mr-bank">${p.bank.map((w,i)=>`<span><b>(${MR_LET[i]})</b> ${esc(w)}</span>`).join("")}</div>
       ${p.text.map(t=>`<p>${mrPara(esc(t), p.ns, (n,i)=>sel(n, i, p.bank, A[n]===p.ans[i], true))}</p>`).join("")}
-      ${done ? `<div class="mr-keys">${p.ns.map((n,i)=>mrFb(A[n]===p.ans[i], p.why[i], `(${n}) 正確答案：(${MR_LET[p.ans[i]]}) ${p.bank[p.ans[i]]}`).replace('✓ 答對了！', `✓ (${n}) 答對了！`)).join("")}</div>` : ""}</div>`).join("");
+      ${done ? `<div class="mr-keys">${p.ns.map((n,i)=>mrFb(A[n]===p.ans[i], p.why[i], `(${n}) 正確答案：(${MR_LET[p.ans[i]]}) ${p.bank[p.ans[i]]}`).replace('✓ 答對了！', `✓ (${n}) 答對了！`)).join("")}</div>` + mrZhFull(p.zh) : ""}</div>`).join("");
     if(s.type==="struct") return mrSecHead(s) + `<div class="mr-passage"><h3>${esc(s.title2)}</h3>
       <ol class="mr-sopts">${s.opts.map((o,i)=>`<li><b>(${MR_LET[i]})</b> ${esc(o)}</li>`).join("")}</ol>
       ${s.text.map(t=>`<p>${mrPara(esc(t), s.ns, (n,i)=>sel(n, i, s.opts, A[n]===s.ans[i], false))}</p>`).join("")}
-      ${done ? `<div class="mr-keys">${s.ns.map((n,i)=>mrFb(A[n]===s.ans[i], s.why[i], `(${n}) 正確答案：(${MR_LET[s.ans[i]]})`).replace('✓ 答對了！', `✓ (${n}) 答對了！`)).join("")}</div>` : ""}</div>`;
-    if(s.type==="mixed") return mrSecHead(s) + `<div class="mr-passage"><h3>${esc(s.title2)}</h3>${s.text.map(t=>`<p>${esc(t)}</p>`).join("")}</div>`
+      ${done ? `<div class="mr-keys">${s.ns.map((n,i)=>mrFb(A[n]===s.ans[i], s.why[i], `(${n}) 正確答案：(${MR_LET[s.ans[i]]})`).replace('✓ 答對了！', `✓ (${n}) 答對了！`)).join("")}</div>` + mrZhFull(s.zh) : ""}</div>`;
+    if(s.type==="mixed") return mrSecHead(s) + `<div class="mr-passage"><h3>${esc(s.title2)}</h3>${s.text.map(t=>`<p>${esc(t)}</p>`).join("")}${done ? mrZhFull(s.zh) : ""}</div>`
       + s.items.map(it=>{ const a = A[it.n];
         let body = "", fb = "";
         if(it.t==="fill"){
@@ -14869,40 +14872,53 @@ function mrReset(){ if(!confirm("清除這份複習卷的所有作答，重新�
 
 /* 列印版（學生版／教師版），放進每週閱讀的列印預覽 */
 function mrSheetHTML(d){
+  /* 學生版只印題目；勾「顯示解答（教師版）」後，每題下方出現詳解（答案＋解析＋中譯）、每篇短文附全文中譯，最後一頁是答案速查表 */
   const O = (opts, a) => `<div class="mrp-opts">${opts.map((o,i)=>`<span class="${i===a?"opt-ok":""}">(${MR_LET[i]}) ${rdEsc(o)}</span>`).join("")}</div>`;
   const B = n => `<span class="cz-b">${n}</span>`;
-  const keys = [];
+  const X = html => `<div class="mrp-xp">${html}</div>`;
+  const ZH = z => z ? `<div class="mrp-zh">中譯：${rdEsc(z)}</div>` : "";
+  const FULL = zs => zs && zs.length ? X(`<b>📖 全文中譯</b>${zs.map(z=>`<p>${rdEsc(z)}</p>`).join("")}`) : "";
+  const quick = [];   // [大題, "1.B　2.C …"]
   const parts = d.sections.map(s=>{
     const h = `<h2>${rdEsc(s.title)}</h2>${s.tip?`<p class="ws-tip">${rdEsc(s.tip)}</p>`:""}`;
     if(s.type==="listen"){
       const all = s.parts.flatMap(pt=>pt.items);
-      keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}（含聽力稿，可由老師朗讀）</b>${all.map(it=>`<div class="ak"><b>聽 ${it.n.slice(1)}. (${MR_LET[it.a]})</b> ${it.say.map(([w,t])=>`${w}: ${rdEsc(t)}`).join(" ／ ")}${it.q?` ／ Q: ${rdEsc(it.q)}`:""}<br>${rdEsc(it.why)}</div>`).join("")}</div>`);
-      return `<h2>${rdEsc(s.title)}</h2><p class="ws-tip">請依老師播放的音檔作答（線上複習卷頁面每題都有 ▶ 播放；教師版解答附聽力稿，也可以由老師朗讀）。</p>`
-        + s.parts.map(pt=>`<div class="mrp-pass"><h3>${rdEsc(pt.name)}</h3><p class="ws-tip">${rdEsc(pt.tip)}</p>${pt.items.map(it=>`<div class="q"><div class="qh"><span class="qn">聽 ${it.n.slice(1)}.</span> ${it.q?rdEsc(it.q):""}</div><div class="rd-ws-options">${it.opts.map((o,oi)=>`<div class="rd-ws-option${oi===it.a?" opt-ok":""}">(${MR_LET[oi]}) ${rdEsc(o)}</div>`).join("")}</div></div>`).join("")}</div>`).join("");
+      quick.push([s.title, all.map(it=>`聽${it.n.slice(1)}.${MR_LET[it.a]}`).join("　")]);
+      return `<h2>${rdEsc(s.title)}</h2><p class="ws-tip">請依老師播放的音檔作答（線上複習卷頁面每題都有 ▶ 播放；教師版每題附聽力稿，也可以由老師朗讀）。</p>`
+        + s.parts.map(pt=>`<div class="mrp-pass"><h3>${rdEsc(pt.name)}</h3><p class="ws-tip">${rdEsc(pt.tip)}</p>${pt.items.map(it=>`<div class="q"><div class="qh"><span class="qn">聽 ${it.n.slice(1)}.</span> ${it.q?rdEsc(it.q):""}</div><div class="rd-ws-options">${it.opts.map((o,oi)=>`<div class="rd-ws-option${oi===it.a?" opt-ok":""}">(${MR_LET[oi]}) ${rdEsc(o)}</div>`).join("")}</div>
+          ${X(`<b>✓ (${MR_LET[it.a]})</b> ${rdEsc(it.why)}<div class="mrp-script">聽力稿：${it.say.map(([w,t])=>`${w}: ${rdEsc(t)}`).join(" ／ ")}${it.q?` ／ Q: ${rdEsc(it.q)}`:""}</div>${ZH(it.zh)}`)}</div>`).join("")}</div>`).join("");
     }
-    if(s.type==="mcq"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.items.map(it=>`<div class="ak"><b>${it.n}. (${MR_LET[it.a]})</b> ${rdEsc(it.why)}</div>`).join("")}</div>`);
-      return h + s.items.map(it=>`<div class="q"><div class="qh"><span class="qn">${it.n}.</span> ${rdEsc(it.q).replace(/_{3,}/,"________")}${it.pt?`<span class="qtag">${rdEsc(it.pt)}</span>`:""}</div>${O(it.opts, it.a)}</div>`).join(""); }
-    if(s.type==="cloze"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.passages.map(p=>p.items.map(it=>`<div class="ak"><b>${it.n}. (${MR_LET[it.a]})</b> ${rdEsc(it.why)}</div>`).join("")).join("")}</div>`);
+    if(s.type==="mcq"){ quick.push([s.title, s.items.map(it=>`${it.n}.${MR_LET[it.a]}`).join("　")]);
+      return h + s.items.map(it=>`<div class="q"><div class="qh"><span class="qn">${it.n}.</span> ${rdEsc(it.q).replace(/_{3,}/,"________")}${it.pt?`<span class="qtag">${rdEsc(it.pt)}</span>`:""}</div>${O(it.opts, it.a)}
+        ${X(`<b>✓ (${MR_LET[it.a]}) ${rdEsc(it.opts[it.a])}</b>　${rdEsc(it.why)}${ZH(it.zh)}`)}</div>`).join(""); }
+    if(s.type==="cloze"){ quick.push([s.title, s.passages.flatMap(p=>p.items).map(it=>`${it.n}.${MR_LET[it.a]}`).join("　")]);
       return h + s.passages.map(p=>`<div class="mrp-pass"><h3>${rdEsc(p.title)}</h3><div class="cz-text">${p.text.map(t=>`<p>${mrPara(rdEsc(t), p.items.map(x=>x.n), B)}</p>`).join("")}</div>
-        ${p.items.map(it=>`<div class="mrp-ci"><span class="qn">${it.n}.</span>${O(it.opts, it.a)}</div>`).join("")}</div>`).join(""); }
-    if(s.type==="bank"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.passages.map(p=>`<div class="ak">${p.ns.map((n,i)=>`(${n}) ${MR_LET[p.ans[i]]} ${rdEsc(p.bank[p.ans[i]])}`).join("　")}</div>`).join("")}</div>`);
+        ${p.items.map(it=>`<div class="mrp-ci"><span class="qn">${it.n}.</span>${O(it.opts, it.a)}</div>${X(`<b>✓ ${it.n}. (${MR_LET[it.a]}) ${rdEsc(it.opts[it.a])}</b>　${rdEsc(it.why)}`)}`).join("")}
+        ${FULL(p.zh)}</div>`).join(""); }
+    if(s.type==="bank"){ quick.push([s.title, s.passages.map(p=>p.ns.map((n,i)=>`${n}.${MR_LET[p.ans[i]]}`).join("　")).join("　")]);
       return h + s.passages.map(p=>`<div class="mrp-pass"><h3>${rdEsc(p.title)}</h3><div class="cz-bank">${p.bank.map((w,i)=>`<span><b>(${MR_LET[i]})</b> ${rdEsc(w)}</span>`).join("")}</div>
         <div class="cz-text">${p.text.map(t=>`<p>${mrPara(rdEsc(t), p.ns, B)}</p>`).join("")}</div>
-        <div class="cz-lines">${p.ns.map((n,i)=>`<span>(${n}) ______<span class="ak-inline"> ${MR_LET[p.ans[i]]}</span></span>`).join("")}</div></div>`).join(""); }
-    if(s.type==="struct"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b><div class="ak">${s.ns.map((n,i)=>`(${n}) ${MR_LET[s.ans[i]]}`).join("　")}</div>${s.why.map(w=>`<div class="ak">${rdEsc(w)}</div>`).join("")}</div>`);
+        <div class="cz-lines">${p.ns.map((n,i)=>`<span>(${n}) ______<span class="ak-inline"> ${MR_LET[p.ans[i]]}</span></span>`).join("")}</div>
+        ${X(p.ns.map((n,i)=>`<div><b>✓ ${n}. (${MR_LET[p.ans[i]]}) ${rdEsc(p.bank[p.ans[i]])}</b>　${rdEsc((p.why||[])[i]||"")}</div>`).join(""))}
+        ${FULL(p.zh)}</div>`).join(""); }
+    if(s.type==="struct"){ quick.push([s.title, s.ns.map((n,i)=>`${n}.${MR_LET[s.ans[i]]}`).join("　")]);
       return h + `<div class="mrp-pass"><h3>${rdEsc(s.title2)}</h3><div class="cz-bank mrp-sopts">${s.opts.map((o,i)=>`<span><b>(${MR_LET[i]})</b> ${rdEsc(o)}</span>`).join("")}</div>
         <div class="cz-text">${s.text.map(t=>`<p>${mrPara(rdEsc(t), s.ns, B)}</p>`).join("")}</div>
-        <div class="cz-lines">${s.ns.map((n,i)=>`<span>(${n}) ______<span class="ak-inline"> ${MR_LET[s.ans[i]]}</span></span>`).join("")}</div></div>`; }
+        <div class="cz-lines">${s.ns.map((n,i)=>`<span>(${n}) ______<span class="ak-inline"> ${MR_LET[s.ans[i]]}</span></span>`).join("")}</div>
+        ${X(s.ns.map((n,i)=>`<div><b>✓ ${n}. (${MR_LET[s.ans[i]]})</b>　${rdEsc(s.why[i])}</div>`).join(""))}
+        ${FULL(s.zh)}</div>`; }
     if(s.type==="mixed"){
-      keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.items.map(it=>`<div class="ak"><b>${it.n}.</b> ${it.t==="fill" ? rdEsc(it.blanks.map(b=>b.ans[0]).join("、")) : it.t==="multi" ? it.a.map(i=>MR_LET[i]).join("、") : rdEsc(it.ref)}　${rdEsc(it.why)}</div>`).join("")}</div>`);
-      return h + `<div class="mrp-pass"><h3>${rdEsc(s.title2)}</h3><div class="article">${s.text.map(t=>`<p>${rdEsc(t)}</p>`).join("")}</div></div>`
+      quick.push([s.title, s.items.map(it=>`${it.n}.${it.t==="fill" ? it.blanks.map(b=>b.ans[0]).join("／") : it.t==="multi" ? it.a.map(i=>MR_LET[i]).join("") : "見詳解"}`).join("　")]);
+      return h + `<div class="mrp-pass"><h3>${rdEsc(s.title2)}</h3><div class="article">${s.text.map(t=>`<p>${rdEsc(t)}</p>`).join("")}</div>${FULL(s.zh)}</div>`
         + s.items.map(it=>`<div class="q"><div class="qh"><span class="qn">${it.n}.</span> ${rdEsc(it.q)}<span class="qtag">${{fill:"填充",multi:"多選",short:"簡答"}[it.t]}</span></div>
           ${it.t==="fill" ? it.blanks.map(b=>`<div class="mrp-fill">${rdEsc(b.label)}：________________<span class="ak-inline"> ${rdEsc(b.ans[0])}</span></div>`).join("")
             : it.t==="multi" ? `<div class="rd-ws-options">${it.opts.map((o,oi)=>`<div class="rd-ws-option${it.a.includes(oi)?" opt-ok":""}">☐ (${MR_LET[oi]}) ${rdEsc(o)}</div>`).join("")}</div>`
-            : `<div class="wl"></div><div class="wl"></div><div class="ak-inline">✓ ${rdEsc(it.ref)}</div>`}</div>`).join("");
+            : `<div class="wl"></div><div class="wl"></div>`}
+          ${X(`<b>✓ ${it.t==="fill" ? rdEsc(it.blanks.map(b=>b.ans.join(" / ")).join("；")) : it.t==="multi" ? it.a.map(i=>`(${MR_LET[i]})`).join("") : "參考答案：" + rdEsc(it.ref)}</b>　${rdEsc(it.why)}`)}</div>`).join("");
     }
-    if(s.type==="trans"){ keys.push(`<div class="ak-sec"><b>${rdEsc(s.title)}</b>${s.items.map((it,i)=>`<div class="ak"><b>${i+1}.</b> ${it.ref.map(rdEsc).join(" ／ ")}<br>評分重點：${rdEsc(it.pts)}</div>`).join("")}</div>`);
-      return h + `<ol class="tr">${s.items.map(it=>`<li><div class="gt-zh">${rdEsc(it.zh)}</div><div class="wl"></div><div class="wl"></div><div class="ak-inline">✓ ${rdEsc(it.ref[0])}</div></li>`).join("")}</ol>`; }
+    if(s.type==="trans"){
+      return h + `<ol class="tr">${s.items.map(it=>`<li><div class="gt-zh">${rdEsc(it.zh)}</div><div class="wl"></div><div class="wl"></div>
+        ${X(`<b>參考答案：</b>${it.ref.map(r=>`<div>✓ ${rdEsc(r)}</div>`).join("")}<div>評分重點：${rdEsc(it.pts)}</div><div class="mrp-zh">意思正確、文法無誤即可給分；以上是常見寫法，不是唯一答案。</div>`)}</li>`).join("")}</ol>`; }
     return "";
   }).join("");
   const arts = (d.articles||[]).map(id=>rdById(id)).filter(Boolean).map(r=>`${r.week||""} ${r.zh}`).join("、");
@@ -14915,7 +14931,12 @@ function mrSheetHTML(d){
 #rd-print-preview .mrp-sopts{display:block}
 #rd-print-preview .mrp-sopts span{display:block;margin:2px 0}
 #rd-print-preview .mrp-fill{font:11pt system-ui,sans-serif;margin:6px 0 4px 20px}
-#rd-print-preview .ak-sec{margin-top:10px}
+#rd-print-preview .mrp-xp{display:none}
+#rd-print-preview.show-answers .mrp-xp{display:block;font:10pt/1.6 system-ui,sans-serif;color:#24543A;background:#EEF7F0;border-left:3px solid #2E7D4F;border-radius:4px;padding:5px 10px;margin:4px 0 10px 20px;break-inside:avoid}
+#rd-print-preview .mrp-xp p{margin:3px 0}
+#rd-print-preview .mrp-zh,#rd-print-preview .mrp-script{color:#444;margin-top:2px}
+#rd-print-preview .mrp-quick{font:10.5pt/1.8 system-ui,sans-serif}
+#rd-print-preview .mrp-quick div{margin:3px 0}
 </style>
 <section class="sheet">
   <div class="name-row"><span>Name 姓名: ____________</span><span>Class 班級: ________</span><span>No. 座號: ______</span><span>Score 分數: ______</span></div>
@@ -14923,7 +14944,9 @@ function mrSheetHTML(d){
   <div class="meta"><span class="cefr">${rdEsc(d.level)}</span>範圍：${rdEsc(arts)}</div>
   ${parts}
   <div class="src-note">📰 題目依本站每週重點閱讀改寫命題，供課堂複習使用。</div>
-  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">Answers 解答與解析</h2>${keys.join("")}</div>
+  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">答案速查 Quick Key</h2>
+    <p class="ws-tip">每題的詳解（解析＋中譯）印在該題下方；這一頁方便對答案。</p>
+    <div class="mrp-quick">${quick.map(([t,k])=>`<div><b>${rdEsc(t)}</b><br>${k}</div>`).join("")}</div></div>
 </section>`;
 }
 function mrPrint(){ if(!MR || !MR.d) return; rdOpenWorksheet([], MR.d.title, mrSheetHTML(MR.d)); }

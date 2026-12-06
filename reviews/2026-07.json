@@ -33,7 +33,8 @@
         "Yes, I play football every weekend."
        ],
        "why": "問「昨晚有沒有熬夜看比賽」→ 回答看了、很刺激。其他選項答非所問。",
-       "a": 1
+       "a": 1,
+       "zh": "W：你昨晚有熬夜看世界盃準決賽嗎？"
       },
       {
        "say": [
@@ -49,7 +50,8 @@
         "With special glasses."
        ],
        "why": "How long 問「多久」→ 時間長度。In northern Spain 回答的是地點。",
-       "a": 2
+       "a": 2,
+       "zh": "M：西班牙的日全食會持續多久？"
       },
       {
        "say": [
@@ -65,7 +67,8 @@
         "They're on sale at the stadium."
        ],
        "why": "Why 問原因 → 為了安全觀看日食。",
-       "a": 0
+       "a": 0,
+       "zh": "W：為什麼這週大家都在買特殊眼鏡？"
       },
       {
        "say": [
@@ -81,7 +84,8 @@
         "Maybe, but I'd need to learn more about the risks first."
        ],
        "why": "問「會不會買股票」→ 表達意願與考量。share 午餐是同字陷阱。",
-       "a": 3
+       "a": 3,
+       "zh": "M：你會買 SpaceX 的股票嗎？"
       }
      ]
     },
@@ -116,7 +120,8 @@
         "The hotels are already full."
        ],
        "why": "男生說全食帶附近的旅館都客滿了。",
-       "a": 3
+       "a": 3,
+       "zh": "W：你八月要去西班牙看日食嗎？／M：我本來想去，但全食帶附近的旅館都已經客滿了。／W：喔不。也許你可以改在線上看。／M：我大概會那樣做。　問：男生為什麼不去西班牙？"
       },
       {
        "say": [
@@ -145,7 +150,8 @@
         "Fly to New Jersey."
        ],
        "why": "最後女生說 let's watch it together。",
-       "a": 2
+       "a": 2,
+       "zh": "M：決賽在星期天。你覺得誰會贏？／W：我支持西班牙，他們的年輕前鋒表現太驚人了。／M：真的嗎？我覺得阿根廷比較有經驗，他們是衛冕冠軍。／W：那我們一起看，看看結果吧。　問：兩人星期天可能會做什麼？"
       },
       {
        "say": [
@@ -162,7 +168,8 @@
         "They will meet again on Thursday."
        ],
        "why": "最後一句：下雨就改在圖書館看直播。",
-       "a": 1
+       "a": 1,
+       "zh": "W：大家早安，這是科學社的提醒。星期三下午我們會在學校操場觀看日偏食。請不要用肉眼或太陽眼鏡直視太陽，我們會發給每位同學一副經認證的日食眼鏡。如果下雨，就改在圖書館看直播。　問：如果下雨會怎樣？"
       },
       {
        "say": [
@@ -179,7 +186,8 @@
         "Selling electric cars."
        ],
        "why": "most of its profit comes from Starlink, its satellite internet service。",
-       "a": 0
+       "a": 0,
+       "zh": "M：SpaceX 成立於 2002 年，目標是打造可以重複使用的火箭。這家公司虧損了很多年。現在它大部分的獲利來自衛星網路服務星鏈（Starlink）。今年六月，它的股票第一次公開出售。　問：SpaceX 現在哪個部分在賺錢？"
       }
      ]
     }
@@ -201,7 +209,8 @@
      ],
      "src": "worldcup-final",
      "why": "comeback 逆轉、反敗為勝。setback 挫折、drawback 缺點、feedback 回饋。",
-     "a": 1
+     "a": 1,
+     "zh": "上半場 0 比 2 落後，這支球隊上演驚人的逆轉，以 3 比 2 贏得比賽。"
     },
     {
      "q": "As the ___ champions, Argentina had won the trophy at the previous World Cup.",
@@ -213,7 +222,8 @@
      ],
      "src": "worldcup-final",
      "why": "defending champion 衛冕冠軍（上一屆的冠軍）。offending 冒犯的、pretending 假裝、depending 依賴。",
-     "a": 2
+     "a": 2,
+     "zh": "身為衛冕冠軍，阿根廷在上一屆世界盃奪得了獎盃。"
     },
     {
      "q": "All three host nations were ___ out in the round of 16, so none of them reached the quarter-finals.",
@@ -225,7 +235,8 @@
      ],
      "src": "worldcup-final",
      "why": "be knocked out 被淘汰。worn out 筋疲力盡、sold out 賣完、ruled out 被排除（可能性）。",
-     "a": 0
+     "a": 0,
+     "zh": "三個地主國都在 16 強被淘汰，所以沒有一隊打進八強。"
     },
     {
      "q": "Messi did not score the goal himself, but he made the pass that led to it, so he got an ___.",
@@ -237,7 +248,8 @@
      ],
      "src": "worldcup-final",
      "why": "assist 助攻：傳出促成進球的那一球。award 獎項、alarm 警報、arrow 箭。",
-     "a": 1
+     "a": 1,
+     "zh": "梅西沒有親自進球，但他傳出促成進球的那一球，所以拿到一次助攻。"
     },
     {
      "q": "Outside the narrow path, people will only see a ___ eclipse, with part of the Sun still showing.",
@@ -249,7 +261,8 @@
      ],
      "src": "eclipse-2026",
      "why": "partial 部分的：太陽還露出一部分。complete／perfect 完全的與句意相反，permanent 永久的。",
-     "a": 3
+     "a": 3,
+     "zh": "在狹窄的路徑以外，人們只會看到日偏食，太陽還會露出一部分。"
     },
     {
      "q": "Total solar eclipses are ___ in Europe; the last one seen from the mainland was in 1999.",
@@ -261,7 +274,8 @@
      ],
      "src": "eclipse-2026",
      "why": "rare 罕見的：上一次是 1999 年。common 常見的與句意相反。",
-     "a": 0
+     "a": 0,
+     "zh": "日全食在歐洲很罕見；上一次在歐洲本土看得到是 1999 年。"
     },
     {
      "q": "Never look at the Sun without ___ eclipse glasses that meet safety standards.",
@@ -273,7 +287,8 @@
      ],
      "src": "eclipse-2026",
      "why": "certified 經認證的：符合安全標準。borrowed 借來的、decorated 裝飾過的、broken 壞掉的。",
-     "a": 1
+     "a": 1,
+     "zh": "絕對不要在沒戴符合安全標準、經認證的日食眼鏡下看太陽。"
     },
     {
      "q": "SpaceX ___ about 75 billion dollars by selling its shares to the public.",
@@ -285,7 +300,8 @@
      ],
      "src": "spacex-ipo",
      "why": "raise money 募集資金。賣股票是「募到」錢，不是 wasted 浪費或 spent 花掉。",
-     "a": 2
+     "a": 2,
+     "zh": "SpaceX 藉由公開出售股票，募得大約 750 億美元。"
     },
     {
      "q": "Some analysts are ___ about the company because it has lost money for many years.",
@@ -297,7 +313,8 @@
      ],
      "src": "spacex-ipo",
      "why": "cautious 謹慎的：公司長年虧損，分析師保持保留態度。curious 好奇的、generous 慷慨的、jealous 嫉妒的。",
-     "a": 3
+     "a": 3,
+     "zh": "有些分析師對這家公司持謹慎態度，因為它已經虧損很多年。"
     },
     {
      "q": "Starlink brings in most of the company's ___, the money it earns from selling its services.",
@@ -309,7 +326,8 @@
      ],
      "src": "spacex-ipo",
      "why": "revenue 營收：賣服務賺到的錢。revenge 報復、review 評論、revolution 革命。",
-     "a": 0
+     "a": 0,
+     "zh": "星鏈帶來公司大部分的營收，也就是銷售服務所賺的錢。"
     }
    ]
   },
@@ -329,7 +347,8 @@
      ],
      "pt": "the first + to V（被動）",
      "why": "the first + to V 表示「第一個…的」；世界盃是「被主辦」→ to be hosted。",
-     "a": 0
+     "a": 0,
+     "zh": "這是第一屆由三個國家共同主辦的世界盃。"
     },
     {
      "q": "Argentina were behind against England ___ Messi inspired a late comeback.",
@@ -341,7 +360,8 @@
      ],
      "pt": "連接詞 before",
      "why": "先落後、後來才逆轉 → before「在…之前」。",
-     "a": 2
+     "a": 2,
+     "zh": "在梅西帶動最後的逆轉之前，阿根廷原本落後英格蘭。"
     },
     {
      "q": "Spain reached their first final in sixteen years ___ France 2–0.",
@@ -353,7 +373,8 @@
      ],
      "pt": "by + V-ing",
      "why": "by + V-ing「藉由…」：靠著擊敗法國打進決賽。",
-     "a": 1
+     "a": 1,
+     "zh": "西班牙以 2 比 0 擊敗法國，十六年來首度打進決賽。"
     },
     {
      "q": "___ team lifts the trophy, the 2026 World Cup will be remembered as the largest ever.",
@@ -365,7 +386,8 @@
      ],
      "pt": "whichever + 名詞",
      "why": "whichever + 名詞「不論哪一個…」，後面直接接名詞 team。whoever 不接名詞。",
-     "a": 2
+     "a": 2,
+     "zh": "不論哪一隊捧起獎盃，2026 年世界盃都會被記為史上規模最大的一屆。"
     },
     {
      "q": "Totality will last no more ___ about two and a half minutes.",
@@ -377,7 +399,8 @@
      ],
      "pt": "no more than",
      "why": "no more than「不超過、只有」。then 是「然後」，常被拼錯。",
-     "a": 0
+     "a": 0,
+     "zh": "全食階段最多只會持續大約兩分半鐘。"
     },
     {
      "q": "Not only ___ the eclipse cross Iceland, but it will also reach northern Spain.",
@@ -389,7 +412,8 @@
      ],
      "pt": "Not only 倒裝",
      "why": "Not only 放句首要倒裝。原句 The eclipse will cross Iceland → will the eclipse cross。",
-     "a": 0
+     "a": 0,
+     "zh": "這次日食不但會經過冰島，還會抵達西班牙北部。"
     },
     {
      "q": "Millions of visitors are expected ___ to the path of totality.",
@@ -401,7 +425,8 @@
      ],
      "pt": "be expected to V",
      "why": "be expected to + 原形動詞「預計會…」。",
-     "a": 3
+     "a": 3,
+     "zh": "預計將有數百萬名遊客前往全食帶。"
     },
     {
      "q": "By the close of the first day, the share price ___ to 161 dollars.",
@@ -413,7 +438,8 @@
      ],
      "pt": "by + 過去時間 → 過去完成式",
      "why": "by the close of the first day（過去某時間點之前已完成）→ 過去完成式 had risen。",
-     "a": 3
+     "a": 3,
+     "zh": "到第一天收盤時，股價已經漲到 161 美元。"
     },
     {
      "q": "SpaceX, ___ was founded in 2002, builds reusable rockets.",
@@ -425,7 +451,8 @@
      ],
      "pt": "非限定關係子句",
      "why": "逗號後補充說明不能用 that；先行詞是公司（物）→ which。",
-     "a": 1
+     "a": 1,
+     "zh": "成立於 2002 年的 SpaceX 打造可重複使用的火箭。"
     },
     {
      "q": "The company is valued at 94 times its revenue, ___ older tech giants trade at much lower multiples.",
@@ -437,7 +464,8 @@
      ],
      "pt": "連接詞：對比",
      "why": "whereas「然而、反之」用來對比兩件事：SpaceX 估值很高，老牌科技公司低很多。",
-     "a": 1
+     "a": 1,
+     "zh": "這家公司的估值是營收的 94 倍，然而老牌科技巨頭的倍數低得多。"
     }
    ]
   },
@@ -504,6 +532,10 @@
        "why": "mark the end of「標誌著…的結束」。",
        "a": 2
       }
+     ],
+     "zh": [
+      "2026 年世界盃和以往每一屆都不一樣。這是第一次有超過 32 隊參賽：48 支國家隊前往北美洲比賽。比賽分散在美國、墨西哥和加拿大的 16 座球場進行。",
+      "有些球迷抱怨規模擴大會降低比賽品質，因為會有更多弱隊晉級。另一方面，許多足球小國很高興終於能站上世界最大的舞台。最後，在新澤西舉行的決賽為史上最大規模的世界盃畫下句點。"
      ]
     },
     {
@@ -563,6 +595,10 @@
        "why": "先行詞 moment 是時間 → 關係副詞 when。",
        "a": 0
       }
+     ],
+     "zh": [
+      "當月球運行到地球和太陽之間，就會發生日食。雖然天空可能會變暗，但在日食期間直視太陽可能傷害你的眼睛。陽光非常強烈，幾秒鐘內就可能灼傷眼睛後方，而且這種傷害一開始往往不會痛。",
+      "這就是為什麼專家要大家戴經認證的日食眼鏡，它能擋掉幾乎所有陽光。一般太陽眼鏡不論多暗都不安全。唯一能用肉眼直視的時刻是全食階段，也就是月球完全遮住太陽的短暫片刻。"
      ]
     }
    ]
@@ -600,6 +636,9 @@
       2,
       5,
       4
+     ],
+     "zh": [
+      "拉明・亞馬爾只是個青少年，卻成為這屆賽事的明星之一。西班牙之前只在 2010 年拿過一次世界盃冠軍，球迷希望這位年輕前鋒能幫助他們再次捧起獎盃。另一邊，阿根廷有梅西，這很可能是他最後一屆世界盃。對許多球迷來說，這場決賽是足球的過去與未來之間的對決。"
      ]
     },
     {
@@ -629,6 +668,9 @@
       3,
       0,
       6
+     ],
+     "zh": [
+      "一家公司第一次把股票公開賣給大眾，就叫做 IPO（首次公開發行）。SpaceX 的 IPO 打破史上最大的紀錄，募得約 750 億美元。不過這家公司並不是一直都有獲利；自 2002 年以來它已虧損超過 410 億美元。它現在大部分的收入來自衛星網路服務星鏈。買股票的投資人押注的是太空科技未來可能變成的樣子。"
      ]
     }
    ]
@@ -663,6 +705,12 @@
     "(C) 說「理由很簡單」，接著描述日全食時氣溫下降、白天見星星的震撼。",
     "前句說追日食不容易，(B) 說天氣和地點可能毀掉計畫，再用西班牙日落前、會被山或建築擋住的例子說明。",
     "結尾說值得，(D) 用追日者的話收尾。(E) 講月亮和太陽大小，與上下文無關。"
+   ],
+   "zh": [
+    "有些人跋涉數千公里，只為了在月亮的影子裡站上幾分鐘。這些旅人被稱為「追日食的人」。他們提前好幾年規劃行程、研究氣象圖，並選擇最可能晴朗的地點。",
+    "他們這麼大費周章的理由很簡單。當月球終於遮住太陽，氣溫下降、鳥兒安靜下來，白天還會看到星星。很多人說這種體驗是照片無法捕捉的。",
+    "不過，追日食並不總是容易。天氣和地點可能在一瞬間毀掉多年的計畫。例如 2026 年西班牙的日食發生在日落前不久，一座小山或一棟建築就可能擋住視線。",
+    "儘管如此，大部分追日者都說值得。就像其中一人說的：「兩分鐘的全食，可以讓你記住一輩子。」"
    ]
   },
   {
@@ -742,6 +790,11 @@
      ],
      "why": "第二段：月球越來越遠，看起來會太小、遮不住整個太陽。答案要提到「月亮看起來太小、遮不住太陽」。"
     }
+   ],
+   "zh": [
+    "日全食之所以會發生，是因為一個驚人的巧合。太陽的直徑大約是月球的 400 倍，但太陽離地球的距離也大約是月球的 400 倍。因此兩者在天空中看起來幾乎一樣大，月球剛好能遮住太陽。",
+    "這種完美的吻合不會永遠持續。月球正以每年約 3.8 公分的速度慢慢遠離地球。幾億年後，它看起來會太小，遮不住整個太陽，日全食將不再發生。地球上的人只會看到日環食，也就是月球周圍還留著一圈明亮的陽光。",
+    "日食也幫助了科學。1919 年，天文學家在日全食期間拍攝太陽附近的恆星，發現太陽的重力使星光彎曲，正如愛因斯坦所預測的。"
    ]
   },
   {

@@ -34,7 +34,8 @@
         "The election is in November."
        ],
        "why": "問「到投票年齡了嗎」→ 還沒，才 16 歲。",
-       "a": 2
+       "a": 2,
+       "zh": "W：你到可以投票的年紀了嗎？"
       },
       {
        "say": [
@@ -50,7 +51,8 @@
         "To remember the soldiers who died in war."
        ],
        "why": "紅罌粟花用來紀念戰爭中犧牲的士兵。",
-       "a": 3
+       "a": 3,
+       "zh": "M：為什麼人們在十一月要戴紅色罌粟花？"
       },
       {
        "say": [
@@ -66,7 +68,8 @@
         "On the fourth Thursday of November."
        ],
        "why": "What … eat 問吃什麼 → 火雞等食物。B 是時間、C 是和誰。",
-       "a": 0
+       "a": 0,
+       "zh": "W：你感恩節通常吃什麼？"
       },
       {
        "say": [
@@ -82,7 +85,8 @@
         "The UN is in New York."
        ],
        "why": "兒童權利公約：兒童有權表達意見，大人要認真看待。",
-       "a": 1
+       "a": 1,
+       "zh": "M：兒童有權利說出自己的想法嗎？"
       }
      ]
     },
@@ -117,7 +121,8 @@
         "It could lose control of Congress."
        ],
        "why": "男生問「掉幾席就可能失去控制權？」女生說 Exactly。",
-       "a": 3
+       "a": 3,
+       "zh": "M：為什麼今年的期中選舉這麼重要？／W：因為總統的政黨在國會只有些微多數。／M：所以如果他們輸掉幾席，就可能失去控制權？／W：沒錯。那樣要通過新法律就難多了。　問：如果總統的政黨輸掉幾席，可能會發生什麼事？"
       },
       {
        "say": [
@@ -146,7 +151,8 @@
         "Because a test is starting."
        ],
        "why": "停戰紀念日：一戰在 1918 年 11 點整結束。",
-       "a": 1
+       "a": 1,
+       "zh": "W：十一點的時候，全校會安靜兩分鐘。／M：為什麼？／W：今天是停戰紀念日。第一次世界大戰就是在 1918 年的那個整點結束的。／M：原來如此，我會提醒我的同學。　問：為什麼學校在十一點要安靜？"
       },
       {
        "say": [
@@ -163,7 +169,8 @@
         "How to cook a turkey."
        ],
        "why": "整段說明美國人怎麼過感恩節：返鄉、吃火雞、看球、說感謝。",
-       "a": 2
+       "a": 2,
+       "zh": "M：感恩節是美國最繁忙的旅遊時段之一。數千萬人返鄉和家人團聚。許多家庭會吃火雞、看美式足球，並說出自己感謝的事。　問：這段話主要在講什麼？"
       },
       {
        "say": [
@@ -180,7 +187,8 @@
         "The right to education."
        ],
        "why": "提到教育、醫療、免於暴力、休息與遊戲；沒有提到開車。",
-       "a": 0
+       "a": 0,
+       "zh": "W：《兒童權利公約》在 1989 年通過。它說每個孩子都有受教育、享有醫療照顧、免於暴力的權利，甚至還有休息和遊戲的權利。世界上幾乎每個國家都同意了這份公約。　問：哪一項權利沒有被提到？"
       }
      ]
     }
@@ -202,7 +210,8 @@
      ],
      "a": 0,
      "src": "us-midterms-2026",
-     "why": "ballot 選票：在選票上圈選後投進票匭。budget 預算、banner 橫幅、bulletin 公告。"
+     "why": "ballot 選票：在選票上圈選後投進票匭。budget 預算、banner 橫幅、bulletin 公告。",
+     "zh": "選民必須在選票上圈選，再把它投進票匭。"
     },
     {
      "q": "During the war, many ___, ordinary people who were not soldiers, lost their homes.",
@@ -214,7 +223,8 @@
      ],
      "a": 2,
      "src": "armistice-day",
-     "why": "civilians 平民：句中說明「不是士兵的一般人」。veterans 退伍軍人、officials 官員、colonists 殖民者。"
+     "why": "civilians 平民：句中說明「不是士兵的一般人」。veterans 退伍軍人、officials 官員、colonists 殖民者。",
+     "zh": "戰爭期間，許多平民（也就是不是士兵的一般人）失去了家園。"
     },
     {
      "q": "Every year on November 11, people ___ two minutes of silence to remember the soldiers who died.",
@@ -226,7 +236,8 @@
      ],
      "a": 1,
      "src": "armistice-day",
-     "why": "observe silence 默哀（遵守、舉行儀式）。deserve 應得、reserve 預訂、preserve 保存——字形相近，要看意思。"
+     "why": "observe silence 默哀（遵守、舉行儀式）。deserve 應得、reserve 預訂、preserve 保存——字形相近，要看意思。",
+     "zh": "每年 11 月 11 日，人們會默哀兩分鐘，紀念陣亡的士兵。"
     },
     {
      "q": "The two groups formed an ___ and promised to help each other if either was attacked.",
@@ -238,7 +249,8 @@
      ],
      "a": 1,
      "src": "thanksgiving-2026",
-     "why": "alliance 同盟：互相承諾援助。audience 觀眾、appliance 家電、allowance 零用錢。"
+     "why": "alliance 同盟：互相承諾援助。audience 觀眾、appliance 家電、allowance 零用錢。",
+     "zh": "這兩個群體結成同盟，承諾如果任何一方受到攻擊就互相幫助。"
     },
     {
      "q": "Almost every country has ___ the treaty, which means it has officially agreed to follow it.",
@@ -250,7 +262,8 @@
      ],
      "a": 3,
      "src": "childrens-rights-day",
-     "why": "ratify 批准（條約）：正式同意遵守。rejected 拒絕，與後半句意思相反。"
+     "why": "ratify 批准（條約）：正式同意遵守。rejected 拒絕，與後半句意思相反。",
+     "zh": "幾乎每個國家都批准了這份條約，也就是正式同意遵守它。"
     },
     {
      "q": "Children must be protected from ___, such as being forced to work long hours for very little money.",
@@ -262,7 +275,8 @@
      ],
      "a": 0,
      "src": "childrens-rights-day",
-     "why": "exploitation 剝削：被迫長時間工作卻拿很少錢。exploration 探索、explanation 解釋、exaggeration 誇大。"
+     "why": "exploitation 剝削：被迫長時間工作卻拿很少錢。exploration 探索、explanation 解釋、exaggeration 誇大。",
+     "zh": "兒童必須受到保護、免於剝削，例如被迫長時間工作卻只拿很少的錢。"
     },
     {
      "q": "In 1863, President Lincoln ___ a national day of thanks to bring the divided country together.",
@@ -274,7 +288,8 @@
      ],
      "a": 1,
      "src": "thanksgiving-2026",
-     "why": "proclaim 宣布（正式公告）。complain 抱怨、explain 解釋、retain 保留。"
+     "why": "proclaim 宣布（正式公告）。complain 抱怨、explain 解釋、retain 保留。",
+     "zh": "1863 年，林肯總統宣布設立全國感恩日，讓分裂的國家團結起來。"
     },
     {
      "q": "Neither party had enough votes, so Congress was stuck in ___ and no new laws were passed for months.",
@@ -286,7 +301,8 @@
      ],
      "a": 2,
      "src": "us-midterms-2026",
-     "why": "gridlock 僵局：卡住、沒有法案能通過。landmark 地標、shortcut 捷徑、spotlight 聚光燈。"
+     "why": "gridlock 僵局：卡住、沒有法案能通過。landmark 地標、shortcut 捷徑、spotlight 聚光燈。",
+     "zh": "兩黨都沒有足夠的票數，國會陷入僵局，好幾個月沒有通過任何新法律。"
     },
     {
      "q": "Many families ___ the time they spend together at Thanksgiving even more than the food.",
@@ -298,7 +314,8 @@
      ],
      "a": 3,
      "src": "thanksgiving-2026",
-     "why": "cherish 珍惜（文章用 cherished 珍視的）。abandon 拋棄、postpone 延後、imitate 模仿。"
+     "why": "cherish 珍惜（文章用 cherished 珍視的）。abandon 拋棄、postpone 延後、imitate 模仿。",
+     "zh": "許多家庭在感恩節更珍惜相聚的時光，甚至勝過食物本身。"
     },
     {
      "q": "Because the president's party usually loses seats, many people see the midterms as a ___ on the government's performance.",
@@ -310,7 +327,8 @@
      ],
      "a": 0,
      "src": "us-midterms-2026",
-     "why": "verdict 裁決、評判：選民對政府表現打分數。recipe 食譜、rumor 謠言、souvenir 紀念品。"
+     "why": "verdict 裁決、評判：選民對政府表現打分數。recipe 食譜、rumor 謠言、souvenir 紀念品。",
+     "zh": "因為總統的政黨通常會失去席次，許多人把期中選舉看成是對政府表現的評判。"
     }
    ]
   },
@@ -330,7 +348,8 @@
      ],
      "a": 1,
      "pt": "過去完成式被動",
-     "why": "簽約發生在「戰鬥持續到 11 點」之前，且停戰協定是「被簽」→ 過去完成式被動 had been signed。"
+     "why": "簽約發生在「戰鬥持續到 11 點」之前，且停戰協定是「被簽」→ 過去完成式被動 had been signed。",
+     "zh": "停戰協定在黎明時就已簽署，但戰鬥一直持續到上午 11 點。"
     },
     {
      "q": "All 435 House seats are up for election, ___ House members serve two-year terms.",
@@ -342,7 +361,8 @@
      ],
      "a": 0,
      "pt": "連接詞：原因",
-     "why": "後半句說明「為什麼全部改選」→ because。although 雖然、unless 除非、so that 以便。"
+     "why": "後半句說明「為什麼全部改選」→ because。although 雖然、unless 除非、so that 以便。",
+     "zh": "眾議院 435 個席次全部改選，因為眾議員的任期是兩年。"
     },
     {
      "q": "It was not until 1941 ___ Congress fixed Thanksgiving on the fourth Thursday of November.",
@@ -354,7 +374,8 @@
      ],
      "a": 1,
      "pt": "It was not until … that …",
-     "why": "固定句型 It was not until + 時間 + that + 子句「直到…才…」。"
+     "why": "固定句型 It was not until + 時間 + that + 子句「直到…才…」。",
+     "zh": "直到 1941 年，國會才把感恩節固定在十一月的第四個星期四。"
     },
     {
      "q": "The convention gives children the right ___ their views on matters that affect them.",
@@ -366,7 +387,8 @@
      ],
      "a": 2,
      "pt": "the right to V",
-     "why": "the right to + 原形動詞「做…的權利」。"
+     "why": "the right to + 原形動詞「做…的權利」。",
+     "zh": "這份公約賦予兒童就影響他們的事情表達意見的權利。"
     },
     {
      "q": "___ it was called \"the war to end all wars,\" another world war broke out about twenty years later.",
@@ -378,7 +400,8 @@
      ],
      "a": 3,
      "pt": "連接詞：讓步",
-     "why": "前後語意相反（號稱終結所有戰爭，卻又爆發大戰）→ Although 雖然。"
+     "why": "前後語意相反（號稱終結所有戰爭，卻又爆發大戰）→ Although 雖然。",
+     "zh": "雖然它被稱為「終結一切戰爭的戰爭」，但大約二十年後又爆發了另一場世界大戰。"
     },
     {
      "q": "Taiwan, ___ is not a UN member, made the convention part of its own law in 2014.",
@@ -390,7 +413,8 @@
      ],
      "a": 0,
      "pt": "非限定關係子句",
-     "why": "逗號後的補充說明（非限定用法）不能用 that，先行詞 Taiwan 在子句中當主詞 → which。"
+     "why": "逗號後的補充說明（非限定用法）不能用 that，先行詞 Taiwan 在子句中當主詞 → which。",
+     "zh": "台灣雖然不是聯合國會員，仍在 2014 年把這份公約納入本國法律。"
     },
     {
      "q": "If the Wampanoag ___ the newcomers, many colonists might not have survived their first winter.",
@@ -402,7 +426,8 @@
      ],
      "a": 1,
      "pt": "與過去事實相反的假設",
-     "why": "主句是 might not have survived（與過去事實相反）→ if 子句用過去完成式 had not helped。"
+     "why": "主句是 might not have survived（與過去事實相反）→ if 子句用過去完成式 had not helped。",
+     "zh": "如果萬帕諾亞格人沒有幫助這些新來的人，許多殖民者可能撐不過第一個冬天。"
     },
     {
      "q": "Results can take days in close races, ___ mail-in ballots are still being counted.",
@@ -414,7 +439,8 @@
      ],
      "a": 3,
      "pt": "連接詞 as（因為）",
-     "why": "as 在這裡表示原因「因為郵寄選票還在計算中」。"
+     "why": "as 在這裡表示原因「因為郵寄選票還在計算中」。",
+     "zh": "在選情接近的選區，結果可能要好幾天才出爐，因為郵寄選票還在計算中。"
     },
     {
      "q": "Not only ___ the poppy a symbol of remembrance, but it also reminds people of the cost of war.",
@@ -426,7 +452,8 @@
      ],
      "a": 3,
      "pt": "Not only 倒裝",
-     "why": "Not only 放句首要倒裝。原句是 The poppy is a symbol…，be 動詞直接移到主詞前 → is the poppy。"
+     "why": "Not only 放句首要倒裝。原句是 The poppy is a symbol…，be 動詞直接移到主詞前 → is the poppy。",
+     "zh": "罌粟花不只是紀念的象徵，也提醒人們戰爭的代價。"
     },
     {
      "q": "Millions of children are still out of school, ___ the convention's promise far from reality.",
@@ -438,7 +465,8 @@
      ],
      "a": 2,
      "pt": "分詞構句（表結果）",
-     "why": "逗號後用 V-ing 表示前面事實造成的結果：「…，使得承諾離現實很遠」。"
+     "why": "逗號後用 V-ing 表示前面事實造成的結果：「…，使得承諾離現實很遠」。",
+     "zh": "仍有數百萬兒童沒有上學，使得公約的承諾與現實差距很大。"
     }
    ]
   },
@@ -505,6 +533,10 @@
        "a": 1,
        "why": "take part in 參與（固定片語）。"
       }
+     ],
+     "zh": [
+      "每兩年的十一月，美國人會前往投票所選出國會議員。這些期中選舉在總統任期的中間舉行，但總統本人並不在選票上。儘管如此，結果仍然非常重要。如果總統的政黨失去眾議院或參議院的控制權，總統要通過新法律就會困難得多。",
+      "此外，期中選舉讓選民有機會表達他們對政府是否滿意。期中選舉的投票人數通常比總統大選少，這表示一小群積極的選民就能決定結果。有些州試著讓投票更方便，例如讓人們用郵寄方式投票。支持者說，這能幫助更多公民參與民主。"
      ]
     },
     {
@@ -564,6 +596,10 @@
        "a": 2,
        "why": "a reminder that … 提醒人們…（本月 Thanksgiving 文章也用到 a reminder of）。"
       }
+     ],
+     "zh": [
+      "1915 年春天，一位名叫約翰・麥克雷的加拿大醫生在比利時法蘭德斯的前線附近工作。一位好友在戰鬥中陣亡後，麥克雷注意到士兵墳墓之間長著鮮紅的罌粟花。即使在被戰爭翻攪過的土地上，這些花似乎也長得很茂盛。他深受感動，寫下了詩作〈在法蘭德斯戰場〉。",
+      "這首詩一發表就廣受歡迎，很快也啟發了其他人。一位美國老師莫伊娜・麥可決定每天戴一朵紅罌粟花紀念亡者，並鼓勵其他人也這麼做。如今每年十一月，數百萬人會戴上紙做的罌粟花。對許多人來說，這朵小花提醒著：和平永遠不該被視為理所當然。"
      ]
     }
    ]
@@ -601,6 +637,9 @@
       "can + 原形動詞，「表達」意見 → express。",
       "take … seriously 認真看待（固定用法）→ seriously。",
       "名詞 conditions 前要形容詞，「危險的」環境 → dangerous。"
+     ],
+     "zh": [
+      "聯合國在 1989 年通過了《兒童權利公約》。它列出每個孩子都應享有的基本權利，例如上學和獲得醫療照顧。其中最重要的觀念之一是：孩子可以表達自己的意見，而大人應該傾聽、認真看待這些意見。雖然幾乎每個國家都同意了這份條約，仍有許多孩子生活在危險的環境中，必須工作而不能讀書。"
      ]
     },
     {
@@ -630,6 +669,9 @@
       "help sb + 原形動詞，幫新移民「撐過」第一年 → survive。",
       "help + 原形動詞，「團結」分裂的國家 → unite。",
       "為失去的土地和生命「哀悼」→ mourn。celebrate 慶祝與語意相反。"
+     ],
+     "zh": [
+      "感恩節是美國最重要的節日之一。它的故事通常追溯到 1621 年，當時英國移民和萬帕諾亞格人一起享用了一頓豐收大餐。萬帕諾亞格人曾幫助這些新來的人撐過艱難的第一年。很久以後，在 1863 年，林肯總統把它定為全國感恩日，幫助團結一個因戰爭而分裂的國家。然而如今，有些美國原住民會在同一天聚集，哀悼他們族人失去的土地與生命。"
      ]
     }
    ]
@@ -664,6 +706,12 @@
     "第二段講美國的退伍軍人節和英國不同 → (A)「不是每個國家都用同樣方式紀念同一天」。",
     "前句說紀念日也可能令人痛苦，(C) 點出同一件事對不同族群意義不同，再用原住民的感恩節作例子。",
     "最後一段是結論，(D) 說紀念日與其說關於過去不如說關於現在，下一句 They give people a chance… 接著說明。(E) 只講感恩節吃什麼，和文章主旨無關。"
+   ],
+   "zh": [
+    "世界各地有許多國家會設立特別的日子，紀念歷史上的重要時刻。這些日子通常和戰爭、權利或建國有關。例如在英國和加拿大，人們會在十一月初把紅罌粟花別在外套上，並在 11 月 11 日上午 11 點默哀。",
+    "不是每個國家都用同樣的方式紀念同一天。在美國，11 月 11 日叫做退伍軍人節，紀念所有曾在軍中服役的人，而不只是陣亡者。遊行和演講很常見，許多餐廳也會請退伍軍人免費用餐。",
+    "紀念日也可能令人痛苦。同一件事對不同的群體可能有非常不同的意義。對許多美國原住民來說，感恩節讓人想起失去的土地與生命，所以自 1970 年起，有些人在同一天舉辦「全國哀悼日」。",
+    "說到底，紀念日與其說是關於過去，不如說是關於現在。它們讓人們有機會停下來、回顧，並思考自己想打造什麼樣的未來。"
    ]
   },
   {
@@ -745,6 +793,12 @@
      ],
      "why": "最後一段：did not get the required number of \"yes\" votes（同意票沒有達到門檻）。答案要提到「同意票不夠」。"
     }
+   ],
+   "zh": [
+    "在大多數民主國家，人們要滿 18 歲才能投票。不過，有越來越多地方把投票年齡降到 16 歲。2007 年，奧地利成為歐盟第一個讓 16 歲青少年在全國選舉投票的國家。馬爾他後來也跟進，德國和比利時則讓 16 歲青少年參與 2024 年的歐洲議會選舉投票。",
+    "支持者引用《兒童權利公約》背後的理念：年輕人應該在影響他們的決定中有發言權。氣候變遷、學費和住房等議題，對他們未來的影響比對任何人都大。有些研究者也認為，16 歲就開始投票的人以後比較可能持續投票，因為他們投下第一票時還住在家裡，也還在學校學習公民知識。",
+    "另一方面，批評者擔心 16 歲的青少年不夠成熟，可能只會照抄父母的選擇。也有人認為 18 歲已經和其他成人責任相符，例如簽訂合約。",
+    "在台灣，大多數選舉的投票年齡是 20 歲。2022 年，一項把投票年齡降到 18 歲的公投因為沒有達到規定的同意票數而沒有通過。"
    ]
   },
   {

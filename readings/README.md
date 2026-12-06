@@ -111,3 +111,7 @@
 - `trans`（七、翻譯 2 題）：`{zh, ref[], keys, pts}`。`keys` 是「每組任一個字出現就算」的關鍵字組，只做提示，最後以老師批改為準。
 
 出題注意：句子自己寫、不要整句照抄文章；ABCD 答案分布要平均；混合題短文的事實要查證。題號由程式自動連續編。
+
+**聽力測驗（2026-12-06 起，放在 sections 第一個）**：`{type:"listen", key:"listen", title:"聽力測驗 Listening", tip, parts:[{name:"第一部分　基本問答", tip, items[4]}, {name:"第二部分　言談理解", tip, items[4]}]}`。item：`{say:[["W"|"M", "句子"], …], q?(第二部分的問題), opts[4], a, why, zh}`。題號自動編「聽 1–8」。寫好後先啟動 Kokoro，再跑 `node tools/gen_review_audio.mjs <YYYY-MM>` 產生 `audio/review/<月>/L<n>-<句>.mp3`（W＝af_heart、M＝am_michael、問題旁白＝bm_george），音檔要一起 commit。
+
+**詳解與中譯（教師版每題下方＋線上交卷後顯示）**：mcq／listen 每題加 `zh`（填入正確答案後的整句中譯；聽力是 W：…／M：… 的稿子中譯，第二部分最後加「問：…」）；cloze／bank 每篇加 `zh:[每段中譯]`；struct、mixed 加 `zh:[每段中譯]`（篇章結構要把正確的句子填進去再翻）。bank 每格都要有 `why`。

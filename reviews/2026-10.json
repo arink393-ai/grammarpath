@@ -35,7 +35,8 @@
         "Dogs are animals, too."
        ],
        "why": "對方想養狗 → 建議去收容所領養。",
-       "a": 2
+       "a": 2,
+       "zh": "M：我們在考慮養一隻狗。"
       },
       {
        "say": [
@@ -51,7 +52,8 @@
         "Thank you so much. That's very kind of you."
        ],
        "why": "收到卡片 → 道謝。You're welcome 是回應別人道謝，角色相反。",
-       "a": 3
+       "a": 3,
+       "zh": "W：林老師，教師節快樂！這張卡片送給您。"
       },
       {
        "say": [
@@ -67,7 +69,8 @@
         "I'll buy candy at the store."
        ],
        "why": "What … dress up as 問扮成什麼 → 女巫。",
-       "a": 1
+       "a": 1,
+       "zh": "M：萬聖節你打算扮成什麼？"
       },
       {
        "say": [
@@ -83,7 +86,8 @@
         "Food usually tastes good."
        ],
        "why": "Why 問原因 → 還有數百萬人吃不飽。",
-       "a": 0
+       "a": 0,
+       "zh": "W：我們為什麼不應該把食物丟掉？"
       }
      ]
     },
@@ -114,7 +118,8 @@
         "Give it to the man."
        ],
        "why": "男生建議冰起來明天吃，女生說好主意。",
-       "a": 0
+       "a": 0,
+       "zh": "W：這個三明治我吃不完，要丟掉嗎？／M：別丟。放進冰箱，明天再吃。／W：好主意，我最討厭浪費食物了。　問：女生可能會怎麼處理這個三明治？"
       },
       {
        "say": [
@@ -143,7 +148,8 @@
         "Paper."
        ],
        "why": "Turnips and potatoes, in Ireland。南瓜是後來在美國才用的。",
-       "a": 1
+       "a": 1,
+       "zh": "M：你知道最早的傑克南瓜燈不是用南瓜做的嗎？／W：真的嗎？那是用什麼做的？／M：在愛爾蘭是用蕪菁和馬鈴薯，南瓜是後來在美國才開始用的。／W：好有趣！今晚刻南瓜燈時我要告訴我弟弟。　問：最早的傑克燈是用什麼做的？"
       },
       {
        "say": [
@@ -160,7 +166,8 @@
         "193."
        ],
        "why": "Today it has 193 member states。24 是日期、1945 是成立年。",
-       "a": 3
+       "a": 3,
+       "zh": "M：聯合國在 1945 年 10 月 24 日成立，就在第二次世界大戰剛結束之後。現在它有 193 個會員國。它的各個機構在世界各地幫助難民、對抗疾病、保護兒童。　問：聯合國現在有多少個會員國？"
       },
       {
        "say": [
@@ -177,7 +184,8 @@
         "Doctors for the cats."
        ],
        "why": "We need volunteers to walk the dogs on weekends。",
-       "a": 2
+       "a": 2,
+       "zh": "W：午安。我們的動物收容所有五十多隻貓狗在等待一個家。如果你無法領養，還是可以幫忙。我們需要志工在週末遛狗，也隨時歡迎捐贈寵物食品。　問：收容所週末需要什麼？"
       }
      ]
     }
@@ -199,7 +207,8 @@
      ],
      "src": "animal-day-2026",
      "why": "abandon 遺棄：把寵物丟在街上。adopt 領養與語意相反。",
-     "a": 3
+     "a": 3,
+     "zh": "有些家庭搬家時會遺棄寵物，把動物獨自留在街上。"
     },
     {
      "q": "Laws in many countries now protect animals from ___, such as being beaten or starved.",
@@ -211,7 +220,8 @@
      ],
      "src": "animal-day-2026",
      "why": "cruelty 虐待、殘忍：被打、被餓。curiosity 好奇心、currency 貨幣、courtesy 禮貌。",
-     "a": 3
+     "a": 3,
+     "zh": "現在許多國家的法律保護動物免受虐待，例如被毆打或挨餓。"
     },
     {
      "q": "Good teachers ___ their students' curiosity and make them want to learn more.",
@@ -223,7 +233,8 @@
      ],
      "src": "teachers-day-2026",
      "why": "spark 激發（好奇心）。spill 灑出、spoil 寵壞／腐壞、split 分開。",
-     "a": 0
+     "a": 0,
+     "zh": "好老師會激發學生的好奇心，讓他們想學更多。"
     },
     {
      "q": "There is a serious ___ of teachers; tens of millions more are needed around the world.",
@@ -235,7 +246,8 @@
      ],
      "src": "teachers-day-2026",
      "why": "shortage 短缺：還需要數千萬名老師。shortcut 捷徑、shelter 收容所。",
-     "a": 0
+     "a": 0,
+     "zh": "老師嚴重短缺；全世界還需要數千萬名老師。"
     },
     {
      "q": "Few people believe that AI can ___ a real teacher's patience and warmth.",
@@ -247,7 +259,8 @@
      ],
      "src": "teachers-day-2026",
      "why": "replace 取代。repair 修理、repeat 重複、report 報導。",
-     "a": 1
+     "a": 1,
+     "zh": "很少人相信 AI 能取代真正老師的耐心與溫暖。"
     },
     {
      "q": "Milk left out of the fridge on a hot day will quickly ___.",
@@ -259,7 +272,8 @@
      ],
      "src": "food-day-2026",
      "why": "spoil（食物）腐壞。spare 撥出、spray 噴灑。",
-     "a": 1
+     "a": 1,
+     "zh": "炎熱的天氣裡，放在冰箱外的牛奶很快就會壞掉。"
     },
     {
      "q": "War and ___ between groups have forced millions of people to leave their homes and go hungry.",
@@ -271,7 +285,8 @@
      ],
      "src": "food-day-2026",
      "why": "conflict 衝突、戰亂。comfort 舒適、concert 音樂會、contest 比賽。",
-     "a": 1
+     "a": 1,
+     "zh": "戰爭和群體之間的衝突迫使數百萬人離開家園、忍受飢餓。"
     },
     {
      "q": "The UN helps ___ who have escaped war and have nowhere safe to live.",
@@ -283,7 +298,8 @@
      ],
      "src": "un-day-2026",
      "why": "refugees 難民：逃離戰爭、無處可住。referees 裁判、relatives 親戚。",
-     "a": 0
+     "a": 0,
+     "zh": "聯合國幫助逃離戰爭、沒有安全住處的難民。"
     },
     {
      "q": "The UN cannot force countries to ___ its decisions, so some simply ignore them.",
@@ -295,7 +311,8 @@
      ],
      "src": "un-day-2026",
      "why": "obey 服從、遵守（決議）。obtain 取得、offend 冒犯、occupy 占領。",
-     "a": 2
+     "a": 2,
+     "zh": "聯合國無法強迫各國服從它的決議，所以有些國家乾脆不理會。"
     },
     {
      "q": "On Halloween night, children wear ___ so that no one can tell who they are.",
@@ -307,7 +324,8 @@
      ],
      "src": "halloween-2026",
      "why": "disguise 偽裝、喬裝：讓人認不出來。disaster 災難、disease 疾病、discount 折扣。",
-     "a": 2
+     "a": 2,
+     "zh": "萬聖節晚上，孩子們會喬裝打扮，讓別人認不出他們是誰。"
     }
    ]
   },
@@ -327,7 +345,8 @@
      ],
      "pt": "現在進行／現在式被動",
      "why": "森林是「被砍除」→ 被動 are cleared。",
-     "a": 1
+     "a": 1,
+     "zh": "隨著森林被砍伐、氣候暖化，許多物種正在失去家園。"
     },
     {
      "q": "___ a pet instead of buying one can save an animal's life.",
@@ -339,7 +358,8 @@
      ],
      "pt": "動名詞當主詞",
      "why": "動名詞 V-ing 當主詞：Adopting a pet「領養寵物」這件事。",
-     "a": 0
+     "a": 0,
+     "zh": "用領養代替購買寵物，可以拯救動物的生命。"
     },
     {
      "q": "Animals cannot speak for themselves, so it is up to people ___ for them.",
@@ -351,7 +371,8 @@
      ],
      "pt": "it is up to sb to V",
      "why": "it is up to + 人 + to V「由某人負責做…」。",
-     "a": 1
+     "a": 1,
+     "zh": "動物無法替自己發聲，所以要由人類替牠們說話。"
     },
     {
      "q": "Many teachers earn less than ___ with similar training.",
@@ -363,7 +384,8 @@
      ],
      "pt": "others（其他人）",
      "why": "泛指「其他人」用代名詞 others。other 後面要接名詞。",
-     "a": 2
+     "a": 2,
+     "zh": "許多老師的收入比受過類似訓練的其他人少。"
     },
     {
      "q": "Tens of millions of new teachers are needed ___ every child can receive a decent education.",
@@ -375,7 +397,8 @@
      ],
      "pt": "so that（目的）",
      "why": "so that + 子句「以便、為了」。in case of 後面接名詞，不接子句。",
-     "a": 0
+     "a": 0,
+     "zh": "需要數千萬名新老師，才能讓每個孩子都受到像樣的教育。"
     },
     {
      "q": "Roughly a third of all food ___ is lost or thrown away.",
@@ -387,7 +410,8 @@
      ],
      "pt": "過去分詞修飾名詞",
      "why": "被生產出來的食物 → 過去分詞 produced 修飾 food（= food that is produced）。",
-     "a": 3
+     "a": 3,
+     "zh": "所有生產出來的食物中，大約三分之一被浪費或丟掉。"
     },
     {
      "q": "There is enough food for everyone, if only we ___ it more wisely.",
@@ -399,7 +423,8 @@
      ],
      "pt": "if only + 過去式",
      "why": "if only「要是…就好了」接與現在事實相反的過去式 → shared。",
-     "a": 2
+     "a": 2,
+     "zh": "只要我們更明智地分享食物，就足夠讓每個人吃飽。"
     },
     {
      "q": "Its founders, ___ two world wars in thirty years, hoped the UN could stop a third.",
@@ -411,7 +436,8 @@
      ],
      "pt": "完成式分詞構句",
      "why": "「已經經歷過」兩次大戰（發生在希望之前）→ having + 過去分詞。",
-     "a": 3
+     "a": 3,
+     "zh": "聯合國的創立者在三十年內經歷了兩次世界大戰，希望它能阻止第三次。"
     },
     {
      "q": "Imperfect ___ it is, the UN gives enemies a place to talk.",
@@ -423,7 +449,8 @@
      ],
      "pt": "形容詞 + as + S + be（讓步）",
      "why": "Imperfect as it is = Although it is imperfect「雖然它不完美」。",
-     "a": 1
+     "a": 1,
+     "zh": "聯合國雖然不完美，但它讓敵人有一個可以對話的地方。"
     },
     {
      "q": "The jack-o'-lantern comes from a tale about a man ___ could enter neither heaven nor hell.",
@@ -435,7 +462,8 @@
      ],
      "pt": "關係代名詞 who",
      "why": "先行詞 a man（人），在子句中當主詞 → who。",
-     "a": 0
+     "a": 0,
+     "zh": "傑克燈來自一個故事，主角是一個既上不了天堂、也下不了地獄的男人。"
     }
    ]
   },
@@ -502,6 +530,10 @@
        "why": "depend on「取決於」，後面的 not just on 也呼應。",
        "a": 3
       }
+     ],
+     "zh": [
+      "問任何一個大人，有沒有哪位老師改變了他的人生，大多數人都會毫不猶豫地說出答案。那常常不是懂最多知識的老師，而是在沒有其他人注意到他們時注意到他們的那一位。也許是一位下課後留下來、第三次講解數學題的老師，或是在剛好對的時刻說出「你很擅長這個」的老師。",
+      "這樣的時刻很少出現在考試成績裡，卻可能影響一輩子。這就是世界教師日重要的原因。它提醒我們，好的教育取決於人，而不只取決於建築、書本或電腦。"
      ]
     },
     {
@@ -561,6 +593,10 @@
        "why": "先行詞 a family activity（物），在子句中當 enjoy 的受詞 → that。",
        "a": 0
       }
+     ],
+     "zh": [
+      "刻好的南瓜現在是萬聖節的象徵，但這個傳統一開始根本不是用南瓜。在愛爾蘭，人們曾在蕪菁和馬鈴薯上刻出嚇人的臉，在裡面放蠟燭。這些燈光是為了在人們相信亡魂會在人間遊走的那一晚，把惡靈嚇跑。",
+      "1800 年代愛爾蘭家庭移居美國時，把這個習俗也帶了過去。蕪菁很難找，但南瓜便宜又到處都有。南瓜也大得多、比較好刻。因此南瓜很快就取代了蕪菁。如今，刻傑克南瓜燈是每年十月數百萬人都喜愛的家庭活動。"
      ]
     }
    ]
@@ -598,6 +634,9 @@
       3,
       2,
       6
+     ],
+     "zh": [
+      "我們的星球種出的食物足夠養活每個人，但仍有數億人挨餓。原因之一是浪費：所有食物中大約有三分之一在被吃掉之前就損失或被丟掉了。有些在農場就腐壞了，有些在運送途中損壞，有些則剩在盤子上。解決這個問題並不容易，因為原因錯綜複雜。不過，如果農民、商店和家庭都盡一份力，食物就能送到最需要的人手上。"
      ]
     },
     {
@@ -627,6 +666,9 @@
       2,
       4,
       1
+     ],
+     "zh": [
+      "聯合國在 1945 年 10 月 24 日正式成立，就在第二次世界大戰剛結束之後。它的創立者希望，如果各國能夠對話，或許就能避免另一場可怕的戰爭。如今，幾乎每個國家都是聯合國的會員。它的機構幫助難民、對抗疾病，並協調對抗氣候變遷的行動。聯合國遠遠稱不上完美，但支持者指出一個重要事實：至今沒有發生第三次世界大戰。"
      ]
     }
    ]
@@ -661,6 +703,12 @@
     "(D) 說領養給流浪動物第二次機會，下一句 It also… 再補充另一個好處。",
     "(A) 用 however 轉折：領養是長期承諾，下一句說明寵物要照顧十幾年。",
     "最後問自己準備好了沒，(B) If the answer is yes 呼應這個問題作結。(E) 講寵物店價格，與段落無關。"
+   ],
+   "zh": [
+    "每年都有數百萬隻貓狗被送進動物收容所。有些是被不想再養的飼主遺棄的。其他的則是在街頭出生，或是因為家人搬家、無法再照顧牠們而被送走。",
+    "許多愛動物的人認為，得到寵物最好的方式是從收容所領養。領養讓無家可歸的動物有第二次機會過快樂的生活。這也能空出位置給另一隻需要幫助的動物。",
+    "不過，領養動物是長期的承諾，不是一時的決定。一隻寵物可能活十到十五年，每天都需要食物、運動、看獸醫和很多陪伴。",
+    "所以在帶寵物回家之前，先問問自己是否準備好承擔這份責任。如果答案是肯定的，一隻收容所的動物可能會成為你最好的朋友。"
    ]
   },
   {
@@ -742,6 +790,11 @@
      ],
      "why": "第三段：一個國家就能擋下對危難中人們的援助。答案要提到「單一國家可以阻擋」。"
     }
+   ],
+   "zh": [
+    "聯合國有 193 個會員國，但在戰爭與和平的問題上，最有權力的機構是安全理事會。它有 15 個成員：其中 10 個由大會選出、任期兩年，另外 5 個是常任理事國：中國、法國、俄羅斯、英國和美國。",
+    "這五個常任理事國擁有一種特殊權力，叫做否決權。只要其中任何一國對重要決議投下反對票，即使其他成員全都支持，決議也無法通過。",
+    "支持者說，否決權讓世界上最強大的國家留在聯合國內。他們認為，如果沒有否決權，這些強國可能乾脆退出，就像好幾個國家曾退出聯合國較弱的前身「國際聯盟」一樣。批評者則回應，否決權讓單一國家就能阻擋對危難中人們的援助，尤其當這個國家或它的盟友捲入衝突時。許多國家呼籲改革，但改變規則需要這五個常任理事國自己同意。"
    ]
   },
   {

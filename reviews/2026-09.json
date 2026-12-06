@@ -34,7 +34,8 @@
         "I don't have a bank account."
        ],
        "why": "邀請一起當志工 → 答應並問時間。food bank 不是銀行。",
-       "a": 1
+       "a": 1,
+       "zh": "W：我這星期六要去食物銀行當志工，要不要一起來？"
       },
       {
        "say": [
@@ -50,7 +51,8 @@
         "It's on a Tuesday this year."
        ],
        "why": "問 9 月 8 日為什麼特別 → 國際識字日。",
-       "a": 1
+       "a": 1,
+       "zh": "M：為什麼九月八日是特別的日子？"
       },
       {
        "say": [
@@ -66,7 +68,8 @@
         "No, I don't like basketball shoes."
        ],
        "why": "問「有沒有再度奪冠」→ 是，五連霸。D 只說地點，沒有回答。",
-       "a": 0
+       "a": 0,
+       "zh": "W：美國又贏得女籃世界盃了嗎？"
       },
       {
        "say": [
@@ -82,7 +85,8 @@
         "Red bean. It's the traditional one."
        ],
        "why": "問最喜歡的口味 → 紅豆。",
-       "a": 3
+       "a": 3,
+       "zh": "M：你最喜歡哪一種口味的月餅？"
       }
      ]
     },
@@ -117,7 +121,8 @@
         "To a bakery."
        ],
        "why": "女生說要去台南看祖父母。",
-       "a": 2
+       "a": 2,
+       "zh": "M：中秋節你會來參加我們的烤肉嗎？／W：我很想去，但我要去台南看我的祖父母。／M：喔，家人團聚。這就是這個節日的意義。／W：沒錯。不過幫我留一個月餅喔！　問：女生中秋節要去哪裡？"
       },
       {
        "say": [
@@ -146,7 +151,8 @@
         "Their schools are too big."
        ],
        "why": "many children leave school early to work。",
-       "a": 0
+       "a": 0,
+       "zh": "W：我讀到全世界大約還有七億六千萬名成人不識字。／M：太驚人了，為什麼這麼多？／W：在比較貧窮的地區，很多孩子很早就離開學校去工作，尤其是女孩。／M：所以閱讀真的是一種不是每個人都擁有的權利。　問：根據女生的說法，為什麼很多孩子很早離開學校？"
       },
       {
        "say": [
@@ -163,7 +169,8 @@
         "To the city library."
        ],
        "why": "We'll send them to small schools in the mountains。",
-       "a": 2
+       "a": 2,
+       "zh": "M：各位同學請注意。學校下週將舉辦募書活動。請帶狀況良好的舊書來，我們會把它們送到山區沒有圖書館的小學校。請在星期五之前把書送到圖書館。　問：這些書會送到哪裡？"
       },
       {
        "say": [
@@ -180,7 +187,8 @@
         "There are many ways to help others."
        ],
        "why": "第一句就點出：慈善不只是捐錢，接著舉了很多方式。",
-       "a": 3
+       "a": 3,
+       "zh": "W：慈善不只是捐錢。你可以當志工貢獻時間、到醫院捐血，或只是關心一位孤單的鄰居。研究顯示，幫助別人的人往往自己也比較快樂。　問：說話者的主要重點是什麼？"
       }
      ]
     }
@@ -202,7 +210,8 @@
      ],
      "src": "charity-day-2026",
      "why": "volunteer 當志工：不拿報酬付出時間。volume 音量、vote 投票。",
-     "a": 2
+     "a": 2,
+     "zh": "許多學生週末會到食物銀行當志工，不拿報酬地付出時間。"
     },
     {
      "q": "After the earthquake, people around the world ___ money and clothes to help the victims.",
@@ -214,7 +223,8 @@
      ],
      "src": "charity-day-2026",
      "why": "donate 捐贈。doubt 懷疑、dominate 支配、decorate 裝飾。",
-     "a": 1
+     "a": 1,
+     "zh": "地震過後，世界各地的人捐出金錢和衣物幫助災民。"
     },
     {
      "q": "Mother Teresa was famous for her good ___ among the poor and the sick.",
@@ -226,7 +236,8 @@
      ],
      "src": "charity-day-2026",
      "why": "good deeds 善行。debt 債務、deal 交易、doubt 懷疑。",
-     "a": 1
+     "a": 1,
+     "zh": "德蕾莎修女以她在窮人和病人之間的善行聞名。"
     },
     {
      "q": "Before you sign a job ___, make sure you can read and understand every line.",
@@ -238,7 +249,8 @@
      ],
      "src": "literacy-day-2026",
      "why": "job contract 工作合約。contrast 對比、contact 聯絡、content 內容——字形相近要小心。",
-     "a": 3
+     "a": 3,
+     "zh": "在簽工作合約之前，要確定你能讀懂每一行。"
     },
     {
      "q": "The United Nations ___ that around 760 million adults still cannot read a simple sentence.",
@@ -250,7 +262,8 @@
      ],
      "src": "literacy-day-2026",
      "why": "estimate 估計：七億六千萬是推估的數字。",
-     "a": 0
+     "a": 0,
+     "zh": "聯合國估計，大約有七億六千萬名成人仍然讀不懂一個簡單的句子。"
     },
     {
      "q": "For many poor families, books are a ___ they cannot afford.",
@@ -262,7 +275,8 @@
      ],
      "src": "literacy-day-2026",
      "why": "luxury 奢侈品：負擔不起的東西。文章說閱讀是 a right, not a luxury。",
-     "a": 1
+     "a": 1,
+     "zh": "對許多貧窮家庭來說，書是他們負擔不起的奢侈品。"
     },
     {
      "q": "The USA won their fifth ___ title, without losing a single World Cup in twenty years.",
@@ -274,7 +288,8 @@
      ],
      "src": "basketball-wwc-2026",
      "why": "consecutive 連續的：五連霸。comfortable 舒適的、complicated 複雜的、conventional 傳統的。",
-     "a": 0
+     "a": 0,
+     "zh": "美國拿下第五座連續的冠軍，二十年來沒有輸過一場世界盃比賽。"
     },
     {
      "q": "France led at half-time, but the USA turned the ___ into a comfortable lead in the third quarter.",
@@ -286,7 +301,8 @@
      ],
      "src": "basketball-wwc-2026",
      "why": "deficit 落後的分差：從落後變成領先。deposit 存款、defense 防守、default 預設。",
-     "a": 0
+     "a": 0,
+     "zh": "法國在半場領先，但美國在第三節把落後轉為舒適的領先。"
     },
     {
      "q": "The Mid-Autumn Festival is a time for family ___, when relatives come home to eat together.",
@@ -298,7 +314,8 @@
      ],
      "src": "midautumn-2026",
      "why": "family reunion 家人團聚。religion 宗教、reaction 反應、region 地區。",
-     "a": 2
+     "a": 2,
+     "zh": "中秋節是家人團聚的時刻，親戚們會回家一起吃飯。"
     },
     {
      "q": "According to an old ___, Chang'e flew to the moon and still lives there today.",
@@ -310,7 +327,8 @@
      ],
      "src": "midautumn-2026",
      "why": "legend 傳說：嫦娥奔月的故事。lesson 課、license 執照、layer 層。",
-     "a": 3
+     "a": 3,
+     "zh": "根據一個古老的傳說，嫦娥飛到了月亮上，直到今天還住在那裡。"
     }
    ]
   },
@@ -330,7 +348,8 @@
      ],
      "pt": "過去式被動",
      "why": "日期是「被選」的 → 被動 was not chosen。",
-     "a": 1
+     "a": 1,
+     "zh": "這個日期不是隨便選的；它是德蕾莎修女的逝世紀念日。"
     },
     {
      "q": "Studies suggest that people who give often feel happier and less ___.",
@@ -342,7 +361,8 @@
      ],
      "pt": "情緒形容詞 -ed",
      "why": "描述人的感受用 -ed 形容詞：stressed 感到有壓力的。",
-     "a": 0
+     "a": 0,
+     "zh": "研究顯示，付出的人往往覺得比較快樂、壓力比較小。"
     },
     {
      "q": "No act of kindness is ___ small to matter.",
@@ -354,7 +374,8 @@
      ],
      "pt": "too … to …",
      "why": "too + 形容詞 + to V「太…而不能…」：沒有任何善行小到沒有意義。",
-     "a": 2
+     "a": 2,
+     "zh": "沒有任何善行小到微不足道。"
     },
     {
      "q": "A person who can read can understand a contract, follow health advice, and ___ part in public life.",
@@ -366,7 +387,8 @@
      ],
      "pt": "平行結構",
      "why": "can 後面三個動詞並列，都用原形：understand、follow、take。",
-     "a": 0
+     "a": 0,
+     "zh": "識字的人能看懂合約、遵照健康建議，並參與公共生活。"
     },
     {
      "q": "About two-thirds of the adults who cannot read ___ women.",
@@ -378,7 +400,8 @@
      ],
      "pt": "分數的主詞動詞一致",
      "why": "two-thirds of + 複數名詞（adults）→ 動詞用複數 are。",
-     "a": 1
+     "a": 1,
+     "zh": "不識字的成人中，大約三分之二是女性。"
     },
     {
      "q": "Girls in poorer regions are often ___ at home instead of being sent to school.",
@@ -390,7 +413,8 @@
      ],
      "pt": "被動語態",
      "why": "be kept at home 被留在家裡（被動 be + 過去分詞）。",
-     "a": 3
+     "a": 3,
+     "zh": "比較貧窮地區的女孩常常被留在家裡，而不是被送去上學。"
     },
     {
      "q": "The USA have won 36 World Cup games in a row, a streak that ___ back to 2006.",
@@ -402,7 +426,8 @@
      ],
      "pt": "關係子句的動詞一致",
      "why": "that 指 a streak（單數）→ 動詞 goes。",
-     "a": 1
+     "a": 1,
+     "zh": "美國已經連續贏了 36 場世界盃比賽，這段連勝可以追溯到 2006 年。"
     },
     {
      "q": "France led 45–43 at half-time, ___ surprised many fans.",
@@ -414,7 +439,8 @@
      ],
      "pt": "which 指前面整句",
      "why": "逗號後用 which 代替前面整件事（法國半場領先）。that 不能放在逗號後，it 會變成兩個句子沒有連接詞。",
-     "a": 2
+     "a": 2,
+     "zh": "法國在半場以 45 比 43 領先，這讓許多球迷感到驚訝。"
     },
     {
      "q": "Chang'e is said ___ to the moon long ago.",
@@ -426,7 +452,8 @@
      ],
      "pt": "be said to have p.p.",
      "why": "據說「過去」發生的事 → be said to have + 過去分詞。",
-     "a": 3
+     "a": 3,
+     "zh": "據說嫦娥很久以前飛到了月亮上。"
     },
     {
      "q": "Outdoor barbecues have become popular in Taiwan ___ the 1980s.",
@@ -438,7 +465,8 @@
      ],
      "pt": "現在完成式 + since",
      "why": "現在完成式 + since + 起始時間「自從…以來」。for 後面接一段時間。",
-     "a": 0
+     "a": 0,
+     "zh": "自 1980 年代以來，戶外烤肉在台灣變得很受歡迎。"
     }
    ]
   },
@@ -505,6 +533,10 @@
        "why": "比較句 better to A than to B。",
        "a": 0
       }
+     ],
+     "zh": [
+      "大多數人認為慈善只對受助者有幫助。但科學家發現，付出對付出的人也有好處。在一個著名的實驗中，研究人員發給受試者一些錢，要他們把錢花在自己身上或花在別人身上。",
+      "到了一天結束時，把錢花在別人身上的人表示自己比較快樂，即使金額很小。其他研究也指出，經常當志工的人可能壓力較小，也和社區更有連結。當然，沒有人應該只為了自己感覺好而付出。儘管如此，知道善行能讓雙方都受益還是很好的。正如俗話說：「施比受更有福。」"
      ]
     },
     {
@@ -564,6 +596,10 @@
        "why": "其他國家的挑戰是「擊敗」冠軍 → beat。",
        "a": 2
       }
+     ],
+     "zh": [
+      "美國女籃是運動史上最成功的隊伍之一。她們自 2006 年以來沒有輸過任何一場世界盃比賽，2026 年擊敗法國是她們連續第五座冠軍。",
+      "然而這場決賽一點也不輕鬆。法國打得很有活力，半場還領先。轉捩點出現在第三節，美國在這一節得到 30 分，只讓對手拿 12 分。球隊領袖之一布蕾安娜・史都華最後拿下 22 分、10 個籃板。球迷說，因為球隊每年都在變，所以每一座冠軍的感覺都不同。對世界其他國家來說，挑戰很清楚：總得有人想辦法擊敗冠軍。"
      ]
     }
    ]
@@ -601,6 +637,9 @@
       3,
       0,
       6
+     ],
+     "zh": [
+      "會閱讀遠遠不只是一項學校教的技能。會閱讀的人能遵照醫生的建議、查看公車時刻表，並在簽約前看懂合約內容。全世界的識字率已經超過百分之八十六。然而仍有數百萬名成人不識字，而且他們大多住在比較貧窮的地區。這就是為什麼聯合國教科文組織每年九月都提醒我們：閱讀是一項基本權利，而不是只有有錢人才能享受的東西。"
      ]
     },
     {
@@ -630,6 +669,9 @@
       1,
       2,
       3
+     ],
+     "zh": [
+      "中秋節晚上，家人聚在一起賞月。月亮的圓代表團圓，所以很多人長途跋涉回家。月餅是最有名的節慶食物，現在麵包店販售各種口味，從紅豆到巧克力都有。在台灣，一個較新的習俗也很流行：和家人、鄰居一起烤肉。"
      ]
     }
    ]
@@ -664,6 +706,12 @@
     "That picture is changing 之後，(D) 說觀眾人數成長，接著用德國女籃世界盃滿場為例。",
     "Money is following the fans 之後，(A) 說贊助增加、薪水變好，下一句 This allows… 接著說明影響。",
     "(B) 說「最大的改變也最難衡量」，下一句說明：小女孩有了榜樣。(E) 講籃球起源，與主題無關。"
+   ],
+   "zh": [
+    "長期以來，女子運動只得到很少的媒體關注。在許多國家，報紙幾乎每天報導男子比賽，女子比賽卻只是偶爾報導。比賽很少在電視上轉播，許多女性運動員還得另外兼職才付得起帳單。",
+    "這個情況正在快速改變。女子賽事的現場與電視觀眾在許多國家持續成長。例如在德國舉行的 2026 年女籃世界盃，整個賽事期間都有大批熱情的觀眾擠滿球場。",
+    "錢也跟著球迷而來。贊助商投入更多資金，有些聯盟現在也付更好的薪水。這讓更多女性能全職訓練，運動生涯也能更長。",
+    "也許最大的改變是最難衡量的那一個。現在看這些比賽的小女孩有了跟自己相像的榜樣，她們之中有些人將成為未來的明星。"
    ]
   },
   {
@@ -742,6 +790,11 @@
      ],
      "why": "第一段：為了紀念熱愛閱讀、當老師的母親。答案要提到「紀念當老師的母親」。"
     }
+   ],
+   "zh": [
+    "2009 年，一位名叫陶德・波爾的男子做了一個像單間教室校舍的小木箱。他在裡面放滿書，裝在美國威斯康辛州自家門前的柱子上，用來紀念他熱愛閱讀、當老師的母親。鄰居可以免費拿一本書，也可以留一本給別人。",
+    "這個點子很快傳開。如今他發起的「小小免費圖書館」運動，在一百多個國家有超過十五萬個登記的書箱。它的標語很簡單：「拿一本書，分享一本書。」",
+    "支持者說，這些小圖書館不只是分享書。它們鼓勵孩子在家閱讀，尤其是在離公立圖書館很遠的社區，也讓鄰居有理由停下來聊天。有些書箱甚至還放了種子、玩具或食物，成為小小的善意中心。"
    ]
   },
   {

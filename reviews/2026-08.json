@@ -34,7 +34,8 @@
         "No, I don't play tennis on Mondays."
        ],
        "why": "問「有沒有聽說她奪冠」→ 回應有，並補充她是菲律賓第一人。",
-       "a": 2
+       "a": 2,
+       "zh": "M：你有聽說亞歷珊卓・伊拉拿下她的第一座 WTA 冠軍嗎？"
       },
       {
        "say": [
@@ -50,7 +51,8 @@
         "Let's stay inside and drink plenty of water."
        ],
        "why": "四十度高溫 → 待在室內多喝水。中午跑步很危險。",
-       "a": 3
+       "a": 3,
+       "zh": "W：外面四十度。我們今天下午該做什麼？"
       },
       {
        "say": [
@@ -66,7 +68,8 @@
         "Take shorter showers and fix leaking taps."
        ],
        "why": "How 問方法 → 縮短淋浴、修漏水的水龍頭。",
-       "a": 3
+       "a": 3,
+       "zh": "M：我在家裡可以怎麼省水？"
       },
       {
        "say": [
@@ -82,7 +85,8 @@
         "He was eighty-nine years old."
        ],
        "why": "Who 問人 → 哈拉爾國王的兒子哈康。",
-       "a": 1
+       "a": 1,
+       "zh": "W：誰成為挪威的新國王？"
       }
      ]
     },
@@ -117,7 +121,8 @@
         "Before the rain started."
        ],
        "why": "男生說 They finished it the next day。",
-       "a": 2
+       "a": 2,
+       "zh": "W：網球決賽為什麼中斷？／M：因為大雨和閃電，他們隔天才把比賽打完。／W：這對選手來說一定很辛苦。／M：是啊，但伊拉在中斷之後打得更好。　問：決賽在什麼時候結束？"
       },
       {
        "say": [
@@ -146,7 +151,8 @@
         "Moving his grandmother to another city."
        ],
        "why": "女生建議 call her every day，確認她有喝夠水。",
-       "a": 0
+       "a": 0,
+       "zh": "M：我奶奶一個人住，這星期好熱。／W：你應該每天打電話給她，確認她有喝夠水。／M：好主意。也許我放學後也去看看她。／W：你真貼心。熱浪來時，年長的人風險比較高。　問：女生建議什麼？"
       },
       {
        "say": [
@@ -163,7 +169,8 @@
         "A map of the world's rivers."
        ],
        "why": "最後一句：下一間展示製造日常用品要用多少水。",
-       "a": 1
+       "a": 1,
+       "zh": "W：歡迎來到我們的水資源展。你知道全世界只有大約百分之三的水是淡水嗎？而且其中大部分都凍結在冰裡。在下一間展廳，你會看到製造日常用品需要多少水，例如一杯咖啡或一件棉質 T 恤。　問：參觀者會在下一間展廳看到什麼？"
       },
       {
        "say": [
@@ -180,7 +187,8 @@
         "Foreign leaders."
        ],
        "why": "elected politicians make the laws；國王只負責禮儀性工作。",
-       "a": 0
+       "a": 0,
+       "zh": "M：挪威是君主立憲國家。國王是國家元首，但法律由選舉產生的政治人物制定。國王的工作大多是禮儀性的：他主持國會開議、會見外國領袖，並在重要場合代表國家。　問：挪威的法律由誰制定？"
       }
      ]
     }
@@ -202,7 +210,8 @@
      ],
      "src": "eala-first-title",
      "why": "defeat 擊敗。defend 防守、deliver 遞送、describe 描述。",
-     "a": 2
+     "a": 2,
+     "zh": "伊拉在決賽擊敗美國選手，贏得她在 WTA 巡迴賽的第一座冠軍。"
     },
     {
      "q": "Before the US Open, she was expected to ___ into the top 20 of the world rankings.",
@@ -214,7 +223,8 @@
      ],
      "src": "eala-first-title",
      "why": "climb 攀升（排名往上爬）。climate 氣候、clap 拍手、clip 修剪。",
-     "a": 0
+     "a": 0,
+     "zh": "在美網之前，她預計會攀升進入世界排名前 20 名。"
     },
     {
      "q": "She left home as a child to train at a tennis ___ in Spain.",
@@ -226,7 +236,8 @@
      ],
      "src": "eala-first-title",
      "why": "academy（專門的）學校、學院：網球學院。agency 代理機構、assembly 集會、audience 觀眾。",
-     "a": 3
+     "a": 3,
+     "zh": "她小時候就離開家，到西班牙的一所網球學院受訓。"
     },
     {
      "q": "Central Europe had to ___ days of extreme heat, with temperatures above 40°C.",
@@ -238,7 +249,8 @@
      ],
      "src": "europe-heatwave-2026",
      "why": "endure 忍受、熬過。ensure 確保、enlarge 擴大、entertain 娛樂。",
-     "a": 1
+     "a": 1,
+     "zh": "中歐必須熬過好幾天的極端高溫，氣溫超過攝氏 40 度。"
     },
     {
      "q": "Demand for electricity ___ as millions of air conditioners ran day and night.",
@@ -250,7 +262,8 @@
      ],
      "src": "europe-heatwave-2026",
      "why": "surge 激增：冷氣日夜開，用電暴增。shrink 縮小、settle 穩定、slip 下滑，意思相反。",
-     "a": 3
+     "a": 3,
+     "zh": "數百萬台冷氣日夜運轉，用電需求激增。"
     },
     {
      "q": "Scientists say heatwaves are coming with greater ___ — they happen more and more often.",
@@ -262,7 +275,8 @@
      ],
      "src": "europe-heatwave-2026",
      "why": "frequency 頻率：破折號後說明「越來越常發生」。",
-     "a": 1
+     "a": 1,
+     "zh": "科學家說熱浪來得越來越頻繁，發生得越來越常見。"
     },
     {
      "q": "Many regions are suffering a long ___, and farmers have had no rain for months.",
@@ -274,7 +288,8 @@
      ],
      "src": "water-week-2026",
      "why": "drought 乾旱：幾個月沒下雨。draft 草稿、drawer 抽屜、drift 漂流。",
-     "a": 0
+     "a": 0,
+     "zh": "許多地區正遭受長期乾旱，農民已經好幾個月沒有下雨了。"
     },
     {
      "q": "Clean water is so ___ that we should never waste a single drop.",
@@ -286,7 +301,8 @@
      ],
      "src": "water-week-2026",
      "why": "precious 珍貴的。previous 先前的、precise 精確的、pretty 漂亮的。",
-     "a": 0
+     "a": 0,
+     "zh": "乾淨的水非常珍貴，我們一滴都不該浪費。"
     },
     {
      "q": "When the old king died, his son ___ him and became the new king.",
@@ -298,7 +314,8 @@
      ],
      "src": "norway-new-king",
      "why": "succeed sb 繼承某人（的王位）。succumb 屈服、suggest 建議、support 支持。",
-     "a": 1
+     "a": 1,
+     "zh": "老國王過世後，他的兒子繼承王位，成為新國王。"
     },
     {
      "q": "In Norway, the king's role is mostly ___: he opens parliament and meets foreign leaders, but he does not make laws.",
@@ -310,7 +327,8 @@
      ],
      "src": "norway-new-king",
      "why": "ceremonial 禮儀性的：只負責典禮、象徵性的工作。commercial 商業的、criminal 犯罪的、chemical 化學的。",
-     "a": 2
+     "a": 2,
+     "zh": "在挪威，國王的角色大多是禮儀性的：他主持國會開議、會見外國領袖，但不制定法律。"
     }
    ]
   },
@@ -330,7 +348,8 @@
      ],
      "pt": "the first + to V",
      "why": "the first + to V「第一個做…的人」→ to win。",
-     "a": 1
+     "a": 1,
+     "zh": "伊拉成為第一位贏得 WTA 巡迴賽單打冠軍的菲律賓選手。"
     },
     {
      "q": "Because of heavy rain, the final had to ___ and finished the next day.",
@@ -342,7 +361,8 @@
      ],
      "pt": "助動詞 + 被動",
      "why": "比賽是「被中斷」→ had to + be + 過去分詞 → be stopped。",
-     "a": 0
+     "a": 0,
+     "zh": "因為大雨，決賽不得不中斷，隔天才打完。"
     },
     {
      "q": "She has often talked about ___ hard it was to leave her family as a child.",
@@ -354,7 +374,8 @@
      ],
      "pt": "名詞子句 how + 形容詞",
      "why": "how + 形容詞 + 主詞 + 動詞「有多麼…」：how hard it was。",
-     "a": 0
+     "a": 0,
+     "zh": "她常常談到小時候離開家人有多麼困難。"
     },
     {
      "q": "Vienna ___ 40°C a day before the national record was broken.",
@@ -366,7 +387,8 @@
      ],
      "pt": "過去完成式",
      "why": "兩件過去的事，先發生的（維也納先到 40 度）用過去完成式 had hit。",
-     "a": 0
+     "a": 0,
+     "zh": "在全國紀錄被打破的前一天，維也納就已經達到 40 度。"
     },
     {
      "q": "Health officials urged the public ___ plenty of water.",
@@ -378,7 +400,8 @@
      ],
      "pt": "urge sb to V",
      "why": "urge + 人 + to V「力勸某人做…」。",
-     "a": 1
+     "a": 1,
+     "zh": "衛生官員力勸民眾多喝水。"
     },
     {
      "q": "No single hot day can ___ on climate change by itself.",
@@ -390,7 +413,8 @@
      ],
      "pt": "助動詞 + 被動",
      "why": "某一天的高溫「被歸咎」於氣候變遷 → can be blamed on。",
-     "a": 3
+     "a": 3,
+     "zh": "沒有任何一天的高溫可以單獨歸咎於氣候變遷。"
     },
     {
      "q": "Although water covers most of the Earth, ___ than three percent of it is fresh.",
@@ -402,7 +426,8 @@
      ],
      "pt": "less than（不可數）",
      "why": "百分比／不可數量用 less than；fewer 接可數複數名詞。",
-     "a": 3
+     "a": 3,
+     "zh": "雖然水覆蓋了地球大部分的表面，但其中只有不到百分之三是淡水。"
     },
     {
      "q": "Some regions face longer droughts, ___ others suffer sudden floods.",
@@ -414,7 +439,8 @@
      ],
      "pt": "連接詞 while（對比）",
      "why": "while 在這裡表示對比「而…」：有的地方乾旱，有的地方淹水。",
-     "a": 2
+     "a": 2,
+     "zh": "有些地區面臨更長的乾旱，而另一些地區則遭受突如其來的洪水。"
     },
     {
      "q": "The king, ___ had reigned for 35 years, died peacefully in his sleep.",
@@ -426,7 +452,8 @@
      ],
      "pt": "非限定關係子句（人）",
      "why": "先行詞是人、在子句中當主詞、逗號後補充說明 → who。that 不能用在逗號後。",
-     "a": 1
+     "a": 1,
+     "zh": "在位 35 年的國王在睡夢中安詳辭世。"
     },
     {
      "q": "If she becomes queen, she ___ the first woman to rule Norway in her own right in modern times.",
@@ -438,7 +465,8 @@
      ],
      "pt": "假設語氣（未來可能）",
      "why": "文章原句用 would be 表示對未來的推測。would have been 是與過去事實相反，不合。",
-     "a": 2
+     "a": 2,
+     "zh": "如果她成為女王，她將是近代第一位憑自身資格統治挪威的女性。"
     }
    ]
   },
@@ -505,6 +533,10 @@
        "why": "一個永遠不會忘記的時刻 → never forget。",
        "a": 1
       }
+     ],
+     "zh": [
+      "亞歷珊卓・伊拉的第一座 WTA 冠軍得來不易。她輸掉第一盤，接著天氣讓情況更加艱難。大雨和閃電迫使賽會中斷決賽，選手們必須等到隔天才能打完。",
+      "比賽重新開始後，伊拉像換了一個人。她反擊拿下第二盤，接著第三盤一局都沒有丟。在菲律賓家鄉，數千名球迷熬夜看完每一分。對一個從未出過 WTA 冠軍的國家來說，這是他們永遠不會忘記的時刻。"
      ]
     },
     {
@@ -564,6 +596,10 @@
        "why": "去關心年長鄰居可以「救命」→ save lives。",
        "a": 2
       }
+     ],
+     "zh": [
+      "熱浪不只是讓人不舒服，還可能致命。身體太熱時會試著靠流汗降溫。然而，如果空氣日夜都很熱，身體就永遠沒有機會休息。",
+      "有些人比其他人更危險。年長者常常在需要喝水時也不覺得渴，而小孩的體溫可能比大人升得快得多。在戶外工作的人，例如建築工人和農民，也有風險。醫生建議大家定時喝水、穿輕便的衣服，並避開中午的太陽。他們還說，去關心年長的鄰居可以救命。"
      ]
     }
    ]
@@ -601,6 +637,9 @@
       2,
       4,
       0
+     ],
+     "zh": [
+      "水覆蓋了我們星球的大部分，但其中只有很小一部分是人們真正能用的淡水。根據聯合國，大約二十億人仍缺乏安全的飲用水。髒水會傳播疾病，而幼童最可能因此死亡。氣候變遷讓問題更嚴重，為某些地方帶來更長的乾旱、為其他地方帶來突如其來的洪水。不過，簡單的改變，例如修理漏水的水管、學會把水再利用，就能帶來真正的不同。"
      ]
     },
     {
@@ -630,6 +669,9 @@
       3,
       2,
       1
+     ],
+     "zh": [
+      "挪威和英國、日本一樣，是君主立憲國家。國王是國家元首，但他不治理國家。法律是由人民選出的政治人物制定的。國王的工作大多是象徵性的：他主持國會開議、接待外國領袖，並在重要場合代表國家。哈拉爾五世國王過世時，全國進入哀悼，許多人在王宮外獻花。"
      ]
     }
    ]
@@ -664,6 +706,12 @@
     "(A) 說都市規劃者在想辦法降溫，接著舉白屋頂、種樹的例子。",
     "前段講改造城市，(E) 轉到「幫人度過最熱的日子也一樣重要」，接著說明避暑中心。",
     "(B) 總結這些改變需要時間與金錢但很必要，下一句 Without them 的 them 指這些改變。(D) 講去海邊度假，與主題無關。"
+   ],
+   "zh": [
+    "城市常常比周圍的鄉村熱好幾度。這種現象被稱為「都市熱島效應」。道路、屋頂和建築在白天吸收熱，晚上再慢慢釋放，所以城市從來沒有真正涼下來。",
+    "都市規劃者正在嘗試各種方法降低氣溫。有些城市把屋頂漆成白色，讓它們反射陽光而不是吸收陽光。其他城市則種下數千棵樹，提供遮蔭並讓周圍的空氣變涼。",
+    "幫助人們撐過最熱的日子也同樣重要。熱浪期間，許多城鎮會在圖書館和社區活動中心開設「避暑中心」，讓家裡沒有冷氣的人可以安全地休息。",
+    "這些改變需要時間和金錢，但專家說它們是必要的。沒有這些改變，像歐洲在 2026 年經歷的熱浪會變得更加危險。"
    ]
   },
   {
@@ -745,6 +793,11 @@
      ],
      "why": "第二段：牛吃大量需要灌溉的作物。答案要提到「牛吃的作物要用水種」。"
     }
+   ],
+   "zh": [
+    "說到省水，我們通常想到的是縮短淋浴時間或關水龍頭。但我們每天用的水大部分是看不見的。科學家稱之為「水足跡」：生產我們吃的、喝的、穿的東西所用掉的淡水總量。",
+    "這些數字可能令人驚訝。種出一件 T 恤所需的棉花大約要 2,700 公升的水，足夠一個人喝兩年多。一杯咖啡大約需要 140 公升，大部分用在種咖啡豆。肉類的水足跡更大：生產一公斤牛肉大約要用 15,000 公升，因為牛會吃大量需要灌溉的作物。",
+    "這不代表我們必須停止吃東西或買衣服。但一些小選擇，例如衣服穿久一點、少吃一點肉，能省下的水遠比大家想像的多。"
    ]
   },
   {
