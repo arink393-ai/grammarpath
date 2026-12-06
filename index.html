@@ -7217,7 +7217,7 @@ function renderVerbForms(){
     <div class="vf-sec"><h2>不規則動詞 Irregular Verbs</h2><p class="vf-sub">依「三態的變化規律」分成四群，一群一群記最快。</p>${groups}</div>
     <div class="vf-sec">
       <h2>🖨 考試學習單 Test Worksheet</h2>
-      <p class="vf-sub">一鍵列印／存成 PDF：填表＋句子填空＋<b>解答表</b>，拿去當回家作業或小考。<br>三態＝V1/V2/V3；四態＝再加上<b>現在分詞 V-ing</b>。</p>
+      <p class="vf-sub">一鍵列印／存成 PDF：填表＋句子填空＋<b>解答表</b>，拿去當回家作業或小考。<b>每按一次就隨機出一份新卷</b>（從 ${VF_SHEET.length} 個不規則動詞抽 30 個），下方句子只考上方表格裡的動詞。<br>三態＝V1/V2/V3；四態＝再加上<b>現在分詞 V-ing</b>。</p>
       <div class="vf-print"><button class="btn btn-navy" onclick="vfPrintWorksheet()">🖨 動詞三態學習單</button> <button class="btn btn-navy" onclick="vfPrintWorksheet(true)">🖨 動詞四態學習單（＋V-ing）</button></div>
     </div>
     <div class="vf-sec"><h2>🎯 線上練習 Fill the Forms</h2><p class="vf-sub">輸入過去式與過去分詞，按「檢查」立刻對答案。</p><div id="vfQuiz"></div></div>
@@ -7226,12 +7226,79 @@ function renderVerbForms(){
   vfNewQuiz();
   window.scrollTo(0,0);
 }
-/* [V1, 中文, V2 過去式, V3 過去分詞, V-ing 現在分詞] */
-const VF_SHEET=[["go","去","went","gone","going"],["eat","吃","ate","eaten","eating"],["see","看見","saw","seen","seeing"],["buy","買","bought","bought","buying"],["take","拿","took","taken","taking"],["write","寫","wrote","written","writing"],["come","來","came","come","coming"],["run","跑","ran","run","running"],["do","做","did","done","doing"],["give","給","gave","given","giving"],["make","製作","made","made","making"],["find","找到","found","found","finding"],["think","想","thought","thought","thinking"],["bring","帶來","brought","brought","bringing"],["catch","抓住","caught","caught","catching"],["break","打破","broke","broken","breaking"],["speak","說","spoke","spoken","speaking"],["drink","喝","drank","drunk","drinking"],["swim","游泳","swam","swum","swimming"],["sing","唱","sang","sung","singing"],["know","知道","knew","known","knowing"],["grow","成長","grew","grown","growing"],["drive","開車","drove","driven","driving"],["wear","穿戴","wore","worn","wearing"],["choose","選擇","chose","chosen","choosing"],["forget","忘記","forgot","forgotten","forgetting"],["win","贏","won","won","winning"],["keep","保持","kept","kept","keeping"],["lose","遺失","lost","lost","losing"],["teach","教","taught","taught","teaching"]];
+/* 動詞三態學習單題庫：[V1, 中文, V2 過去式, V3 過去分詞, V-ing, 過去式句, 過去分詞句（完成式／被動）, 進行式句（可無）]
+   "_" 是空格。每次出卷隨機抽 30 個動詞當 Part A，Part B／C 的句子只從這 30 個裡出。 */
+const VF_SHEET=[
+ ["go","去","went","gone","going","Yesterday we _ to the night market.","Dad has already _ to work.","Where are you _ now?"],
+ ["eat","吃","ate","eaten","eating","I _ two eggs for breakfast this morning.","Have you ever _ durian?","The kids are _ lunch now."],
+ ["see","看見","saw","seen","seeing","We _ a rainbow after the rain yesterday.","I have never _ snow before.","We are _ our grandparents this weekend."],
+ ["buy","買","bought","bought","buying","They _ a new car last month.","She has just _ a new phone.","Dad is _ some fruit at the market."],
+ ["take","拿","took","taken","taking","He _ many photos on the trip last summer.","This photo was _ by my sister.","Look! Amy is _ a picture of the cat."],
+ ["write","寫","wrote","written","writing","Tom _ a letter to his grandma last week.","She has _ three cards today.","I am _ a story for my class."],
+ ["come","來","came","come","coming","My cousin _ to visit us last Sunday.","Spring has _ at last!","Hurry up! The bus is _."],
+ ["run","跑","ran","run","running","He _ to school yesterday because he was late.","I have _ five kilometers today.","They were _ in the park when it started to rain."],
+ ["do","做","did","done","doing","I _ my homework after dinner last night.","Have you _ your homework yet?","What are you _ now?"],
+ ["give","給","gave","given","giving","Grandpa _ me a red envelope last Chinese New Year.","This book was _ to me by my teacher.","The teacher is _ us a quiz now."],
+ ["make","製作","made","made","making","Mom _ dumplings for us last night.","These cookies were _ by my brother.","Dad is _ breakfast in the kitchen."],
+ ["find","找到","found","found","finding","I _ my lost key under the sofa yesterday.","Have you _ your cat yet?",""],
+ ["think","想","thought","thought","thinking","At first I _ the test was easy.","Have you _ about your summer plans?","What are you _ about?"],
+ ["bring","帶來","brought","brought","bringing","She _ a cake to the party last night.","Have you _ your umbrella today?","The waiter is _ our food now."],
+ ["catch","抓住","caught","caught","catching","Our cat _ a mouse last night.","The thief was _ by the police.","He is _ fish by the river."],
+ ["break","打破","broke","broken","breaking","Who _ the window yesterday?","The window was _ by the storm.",""],
+ ["speak","說","spoke","spoken","speaking","She _ to the teacher after class yesterday.","English is _ in many countries.","Who is _ on the phone?"],
+ ["drink","喝","drank","drunk","drinking","He _ a glass of milk this morning.","Have you _ enough water today?","The baby is _ milk."],
+ ["swim","游泳","swam","swum","swimming","The children _ in the lake yesterday.","I have never _ in the sea.","She is _ in the pool."],
+ ["sing","唱","sang","sung","singing","We _ a birthday song for Mom last night.","This song was _ by a famous star.","The birds are _ in the tree."],
+ ["know","知道","knew","known","knowing","I _ the answer, but I didn't say it.","We have _ each other for ten years.",""],
+ ["grow","成長","grew","grown","growing","The tree _ very fast last year.","These vegetables were _ by my grandpa.","My little brother is _ taller every day."],
+ ["drive","開車","drove","driven","driving","Dad _ us to the beach last Sunday.","My uncle has _ a taxi for twenty years.","Mom is _ us to school."],
+ ["wear","穿戴","wore","worn","wearing","She _ a red dress to the party last night.","I have _ these shoes for two years.","He is _ a blue cap today."],
+ ["choose","選擇","chose","chosen","choosing","Yesterday I _ the blue bag, not the red one.","Amy was _ as our class leader.","We are _ a gift for Mom."],
+ ["forget","忘記","forgot","forgotten","forgetting","I _ my umbrella at school yesterday.","Oh no! I have _ my password.",""],
+ ["win","贏","won","won","winning","Our team _ the game last Friday.","She has _ three gold medals.","Look! Our team is _!"],
+ ["keep","保持","kept","kept","keeping","He _ the secret for a long time.","The milk is _ in the fridge.","She is _ a diary in English this year."],
+ ["lose","遺失","lost","lost","losing","I _ my wallet on the bus yesterday.","I have _ my key again!","Our team is _ the game."],
+ ["teach","教","taught","taught","teaching","Ms. Lin _ us English last year.","We were _ to say thank you.","Mr. Wang is _ math in Room 3."],
+ ["begin","開始","began","begun","beginning","The movie _ at seven last night.","Has the class _ yet?","It is _ to rain."],
+ ["fly","飛","flew","flown","flying","A bird _ into our classroom yesterday.","Have you ever _ on a plane?","Look! A kite is _ in the sky."],
+ ["draw","畫","drew","drawn","drawing","She _ a picture of her dog last week.","This picture was _ by a little girl.","The kids are _ on the wall!"],
+ ["throw","丟","threw","thrown","throwing","He _ the ball to me a minute ago.","The ball was _ over the wall.","The boys are _ stones into the river."],
+ ["ride","騎","rode","ridden","riding","We _ our bikes to the park last Sunday.","Have you ever _ a horse?","He is _ a bike to school."],
+ ["fall","掉落","fell","fallen","falling","He _ off his bike yesterday.","Many apples have _ from the tree.","Look! The leaves are _."],
+ ["hide","躲藏","hid","hidden","hiding","The cat _ under the bed when the dog came in.","The gift was _ in the closet.","Where is Tim _?"],
+ ["steal","偷","stole","stolen","stealing","Someone _ my bike last night.","My wallet was _ on the train.",""],
+ ["wake","醒來","woke","woken","waking","I _ up at six this morning.","The baby was _ by the loud noise.",""],
+ ["sleep","睡","slept","slept","sleeping","I _ for ten hours last night.","I haven't _ well this week.","Shh! The baby is _."],
+ ["feel","感覺","felt","felt","feeling","I _ tired after the long walk yesterday.","I have never _ so happy!","How are you _ today?"],
+ ["leave","離開","left","left","leaving","The train _ at nine o'clock yesterday.","Oh no, the bus has already _!","We are _ for Tainan tomorrow."],
+ ["meet","遇見","met","met","meeting","I _ my best friend in first grade.","Have you _ our new teacher?","I am _ Amy at the library at three."],
+ ["send","寄送","sent","sent","sending","She _ me a card on my birthday last year.","The letter was _ last week.","I am _ an email to my teacher."],
+ ["spend","花費","spent","spent","spending","We _ last weekend at Grandma's house.","He has _ all his money on games.",""],
+ ["build","建造","built","built","building","They _ a sandcastle on the beach yesterday.","This bridge was _ in 1990.","They are _ a new school near my house."],
+ ["sell","賣","sold","sold","selling","He _ his old bike to a friend last week.","All the tickets were _ in one hour.","The store is _ ice cream at half price."],
+ ["tell","告訴","told","told","telling","Grandma _ us a funny story last night.","Have you _ Mom about the test?","Is he _ the truth?"],
+ ["hear","聽到","heard","heard","hearing","I _ a strange noise last night.","Have you _ the news?",""],
+ ["sit","坐","sat","sat","sitting","Yesterday we _ under the big tree.","She has _ there for an hour.","Who is _ next to you?"],
+ ["pay","付錢","paid","paid","paying","Dad _ for our dinner last night.","Have you _ for the tickets?",""],
+ ["understand","了解","understood","understood","understanding","I _ the lesson after the teacher explained it.","Have you _ the question?",""],
+ ["get","得到","got","got/gotten","getting","I _ a nice gift from my aunt yesterday.","She has _ a bad cold.","It is _ dark."],
+ ["stand","站","stood","stood","standing","We _ in line for an hour yesterday.","He has _ there all morning.","Who is _ at the door?"],
+ ["hold","舉行","held","held","holding","Our school _ a sports day last Friday.","The meeting was _ in the hall.","The girl is _ a puppy."],
+ ["ring","鈴響","rang","rung","ringing","The phone _ at midnight last night.","Has the bell _ yet?","Your phone is _!"],
+ ["become","變成","became","become","becoming","She _ a doctor in 2020.","He has _ my best friend.","It is _ colder and colder."],
+ ["show","展示","showed","shown","showing","Ben _ me his new toy yesterday.","The photos were _ on a big screen.","The teacher is _ us a video."],
+ ["read","讀","read","read","reading","I _ a comic book last night.","Have you _ this book?","Dad is _ the newspaper."],
+ ["cut","切","cut","cut","cutting","Mom _ the cake into eight pieces at the party.","My finger was _ by the paper.","She is _ the paper with scissors."],
+ ["put","放","put","put","putting","When I got home, I _ my bag on the chair.","Where have you _ my glasses?","He is _ the toys in the box."],
+ ["hurt","使受傷","hurt","hurt","hurting","I _ my leg in PE class yesterday.","Was anyone _ in the accident?",""]
+];
 function vfPrintWorksheet(four){
-  const S=VF_SHEET, half=Math.ceil(S.length/2);
-  const sents=[["Yesterday we","go","to the night market.","went"],["She has","write","three cards today.","written"],["The window was","break","by the storm.","broken"],["They","buy","a new car last month.","bought"],["Have you ever","eat","durian?","eaten"],["He","take","many photos on the trip.","took"],["My bike was","steal","last night.","stolen"],["We have","know","each other for ten years.","known"],["The children","swim","in the lake yesterday.","swam"],["This song was","sing","by a famous star.","sung"]];
-  const vings=[["Look! The baby is","sleep","right now.","sleeping"],["They were","run","in the park when it rained.","running"],["I am","write","a letter to my friend.","writing"],["She is","swim","in the pool.","swimming"]];
+  /* 隨機抽 30 個動詞；Part B 從這 30 個裡抽 10 個不重複的動詞（過去式／過去分詞各半），Part C 再抽 4 個考 V-ing */
+  const S=shuffle(VF_SHEET.slice()).slice(0,30), half=Math.ceil(S.length/2);
+  const bv=shuffle(S.slice()).slice(0,10), kinds=shuffle([5,5,5,5,5,6,6,6,6,6]);
+  const sents=bv.map((v,i)=>[v[kinds[i]], v[0], v[kinds[i]===5?2:3]]);
+  const ingPool=shuffle(S.filter(v=>v[7]&&!bv.includes(v))).concat(shuffle(bv.filter(v=>v[7])));
+  const vings=ingPool.slice(0,4).map(v=>[v[7], v[0], v[4]]);
   const headCells=four?`<th>原形 V1</th><th>中文</th><th>過去式 V2</th><th>過去分詞 V3</th><th>現在分詞 V-ing</th>`:`<th>原形 V1</th><th>中文</th><th>過去式 V2</th><th>過去分詞 V3</th>`;
   const cg=four?`<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c3"><col class="c3"></colgroup>`:`<colgroup><col class="d1"><col class="d2"><col class="d3"><col class="d3"></colgroup>`;
   const rBlank=v=>`<tr><td class="w">${v[0]}</td><td class="zh">${v[1]}</td><td></td><td></td>${four?"<td></td>":""}</tr>`;
@@ -7239,8 +7306,8 @@ function vfPrintWorksheet(four){
   const tbl=(fn,list)=>`<table class="${fn===rAns?"ans":four?"f4":""}">${cg}<thead><tr>${headCells}</tr></thead><tbody>${list.map(fn).join("")}</tbody></table>`;
   const partA=four?tbl(rBlank,S):`<div class="cols"><div>${tbl(rBlank,S.slice(0,half))}</div><div>${tbl(rBlank,S.slice(half))}</div></div>`;
   const keyA=four?tbl(rAns,S):`<div class="cols"><div>${tbl(rAns,S.slice(0,half))}</div><div>${tbl(rAns,S.slice(half))}</div></div>`;
-  const cloze=list=>list.map(s=>`<li>${s[0]} <span class="bl"></span> (${s[1]}) ${s[2]}</li>`).join("");
-  const keyLine=list=>list.map((s,i)=>`${i+1}. ${s[3]}`).join("　");
+  const cloze=list=>list.map(s=>`<li>${s[0].replace("_",`<span class="bl"></span> (${s[1]})`)}</li>`).join("");
+  const keyLine=list=>list.map((s,i)=>`${i+1}. ${s[2]}`).join("　");
   const n=four?"四態":"三態", forms=four?"V1 · V2 · V3 · V-ing":"V1 · V2 · V3";
   const nameRow=`<div class="dn"><span>Name：<u></u></span><span>Date：<u></u></span><span>Score：<u></u></span></div>`;
   const vingNote=`<h2>現在分詞 V-ing 拼字規則</h2><ul class="rule"><li>一般動詞直接加 <b>-ing</b>：play → playing</li><li><b>-e</b> 結尾去 e 加 -ing：make → making、write → writing</li><li><b>短母音＋單子音</b>重複字尾：run → running、swim → swimming</li><li><b>-ie</b> 結尾改 -ying：die → dying、lie → lying</li></ul>`;
@@ -7280,11 +7347,12 @@ function vfPrintWorksheet(four){
    @media screen and (max-width:640px){.sheet{margin:10px 6px;padding:20px 14px} .cols{flex-direction:column} .bar{flex-wrap:wrap}}
    @media print{.bar{display:none} body{background:#fff} .sheet{box-shadow:none;margin:0;max-width:none;padding:0}} @page{size:A4;margin:1.3cm}
   </style></head><body>
-   <div class="bar"><button onclick="window.print()">🖨 列印 / 存成 PDF</button><span>動詞${n}學習單——${four?"第 1 頁填表、第 2 頁句子":"一頁學習單"}。</span></div>
+   <div class="bar"><button onclick="window.print()">🖨 列印 / 存成 PDF</button><button onclick="vfSheetAgain(${four?1:0})">🔀 換一份題目</button><span>從 ${VF_SHEET.length} 個動詞隨機抽 30 個；句子只考表格裡的動詞。</span></div>
    ${sheets.join("")}
   </body></html>`;
   safeOpenPrintDoc(doc, "動詞"+n+"學習單");
 }
+function vfSheetAgain(four){ vfPrintWorksheet(!!four); toast("🔀 已換一份新題目"); }
 
 /* =====================================================
    現在分詞／過去分詞專區 Participles
