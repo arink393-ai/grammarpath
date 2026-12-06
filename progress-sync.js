@@ -4,7 +4,10 @@
   const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
   const object = x => x && typeof x === 'object' && !Array.isArray(x);
   const safeKeys = (...xs) => [...new Set(xs.flatMap(x=>Object.keys(x||{})))].filter(k=>!['__proto__','constructor','prototype'].includes(k));
-  function merge(base, local, remote, path=''){
+  const challenge=typeof module==='object'?require('./academic-challenge.js'):root.AcademicChallenge;
+  function merge(base, local, remote, path='', refund=0){
+    if(!path)refund=challenge?.duplicateSpend(base,local,remote)||0;
+    if(path==='cans'&&refund&&[base,local,remote].every(Number.isFinite))return Math.max(0,remote+local-base+refund);
     if(same(local,remote)) return copy(local);
     if(same(local,base)) return copy(remote);
     if(same(remote,base)) return copy(local);
@@ -19,7 +22,7 @@
     }
     if(object(local) && object(remote)){
       const out={}; for(const k of safeKeys(base,local,remote)){
-        const v=merge(base?.[k],local[k],remote[k],path?path+'.'+k:k); if(v!==undefined)out[k]=v;
+        const v=merge(base?.[k],local[k],remote[k],path?path+'.'+k:k,refund); if(v!==undefined)out[k]=v;
       } return out;
     }
     if(['xp','cans'].includes(path) && Number.isFinite(local) && Number.isFinite(remote)){

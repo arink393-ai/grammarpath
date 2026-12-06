@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v312-writing-tips";
+const CACHE = "eci-v313-academic-challenge";
 const SHELL = [
   "./",
   "./index.html",
@@ -79,7 +79,8 @@ const SHELL = [
   "./lesson-notes.css?v=3",
   "./homework.css?v=14",
   "./nouns-art.css?v=4",
-  "./progress-sync.js?v=1",
+  "./academic-challenge.js?v=1",
+  "./progress-sync.js?v=2",
   "./word-checkin.js?v=1",
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=21",
@@ -92,11 +93,12 @@ const SHELL = [
   "./adventure.js?v=10",
   "./vocab/books.js?v=6",
   "./vocab-quest.js?v=19",
-  "./english-cat.css?v=ec-1a2e5787afa4",
-  "./english-cat-rules.js?v=ec-1a2e5787afa4",
-  "./english-cat-engine.js?v=ec-1a2e5787afa4",
-  "./english-cat-bridge.js?v=ec-1a2e5787afa4",
-  "./english-cat-ui.js?v=ec-1a2e5787afa4",
+  "./english-cat.css?v=ec-c0573933d8c8",
+  "./english-cat-rules.js?v=ec-c0573933d8c8",
+  "./english-cat-engine.js?v=ec-c0573933d8c8",
+  "./english-cat-bridge.js?v=ec-c0573933d8c8",
+  "./english-cat-ui.js?v=ec-c0573933d8c8",
+  "./academic-challenge-ui.js?v=1",
   "./gc-dict.js?v=2",
   "./gc-tips.js?v=1",
   "./gc-coach.js?v=2",

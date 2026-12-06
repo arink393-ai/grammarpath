@@ -23,7 +23,7 @@ test('semantic tokens are retained',()=>{
   assert.equal(E.allows('2026-12-03','2026-12-04'),false);assert.equal(E.allows("He don't","He doesn't"),true);
 });
 const indexPath=local?path.resolve(base,'../grammarpath-bridge/index.html'):path.join(base,'index.html');
-function legacy(){const html=fs.readFileSync(indexPath,'utf8');const start=html.indexOf('const LegacyGC = (function(){'),end=html.indexOf('const GC = window.EnglishCatBridge',start);assert.ok(start>0&&end>start);return vm.runInNewContext(html.slice(start,end)+';LegacyGC');}
+function legacy(){const html=fs.readFileSync(indexPath,'utf8');const start=html.indexOf('const LegacyGC = (function(){'),end=html.indexOf('const GC = ',start);assert.ok(start>0&&end>start);return vm.runInNewContext(html.slice(start,end)+';LegacyGC');}
 test('island adapter retains existing rules, de-duplicates overlap, and protects code',()=>{
   const gc=B.createBridge(legacy());
   assert.equal(gc.autofix('He have a apple.'),'He has an apple.');

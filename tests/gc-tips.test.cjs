@@ -3,7 +3,7 @@ const test=require('node:test'), assert=require('node:assert');
 const fs=require('fs'), path=require('path'), ROOT=path.join(__dirname,'..');
 const src=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
 const bank=src.slice(src.indexOf('const VF_SHEET=['),src.indexOf('function vfPrintWorksheet'));
-const leg=src.slice(src.indexOf('const LegacyGC = (function(){'),src.indexOf('const GC = window.EnglishCatBridge'));
+const leg=src.slice(src.indexOf('const LegacyGC = (function(){'),src.indexOf('const GC = '));
 global.window=global;
 global.VF_SHEET=new Function(bank+';return VF_SHEET;')();
 global.GC=require(path.join(ROOT,'english-cat-bridge.js')).createBridge(new Function(bank+leg+';return LegacyGC;')());
