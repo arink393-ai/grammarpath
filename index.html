@@ -2471,8 +2471,9 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="english-cat-engine.js?v=ec-1a2e5787afa4"></script>
 <script src="english-cat-bridge.js?v=ec-1a2e5787afa4"></script>
 <script src="english-cat-ui.js?v=ec-1a2e5787afa4"></script>
-<script src="gc-dict.js?v=1" defer></script>
-<script src="gc-coach.js?v=1"></script>
+<script src="gc-dict.js?v=2" defer></script>
+<script src="gc-tips.js?v=1"></script>
+<script src="gc-coach.js?v=2"></script>
 <script>
 /* Supabase backend (teacher dashboard + progress sync + homework).
    The anon key is meant to be public; Row Level Security protects the data. */
@@ -9090,7 +9091,7 @@ function gcAutofix(taId,panelId){
   const ta=document.getElementById(taId),p=document.getElementById(panelId);if(!ta||!p)return;
   if(window.EnglishCatUI&&GC.shared){window.EnglishCatUI.commit(ta,p,GC.autofix(ta.value),GC,"已套用最小修正，可復原。");}
 }
-function gcDemo(){ const t=document.getElementById("gcIn"); if(!t)return; t.value="i go to the park yesterday and play basketball with my freind.  There is many dog there. She have a apple. I very like dogs and I listen music every day"; gcLive(t,"gcPanel"); }
+function gcDemo(){ const t=document.getElementById("gcIn"); if(!t)return; t.value="i go to the park yesterday and play basketball with my freind. It was very good.  There is many dog there. She have a apple. I very like dogs. They are so cute. I listen music every day"; gcLive(t,"gcPanel"); }
 function gcClearIn(){ const t=document.getElementById("gcIn"); if(!t)return; t.value=""; gcLive(t,"gcPanel"); }
 function renderGrammar(){
   app.innerHTML=`<div class="view verb-forms grammar2">
@@ -9102,7 +9103,7 @@ function renderGrammar(){
     <div class="crumb"><a href="#/home">Home</a> › 文法檢查</div>
     <div class="eyebrow" style="color:var(--teal)">Grammar Check · 文法檢查</div>
     <h1 class="display">文法檢查<span class="zh-term-lg" style="color:var(--teal)">英文貓助手 × Grammar Check</span></h1>
-    <p class="lede">把你的英文句子或段落貼上來，英文貓助手會<b>即時</b>提供文法修正、常用搭配與中文解釋。想一個字一個字弄懂，就按 <b>🐾 一步一步改</b>：每次只看一個錯，告訴你那個字是什麼意思、為什麼錯，按「我知道了」就幫你把那個字改好。</p>
+    <p class="lede">把你的英文句子或段落貼上來，英文貓助手會<b>即時</b>提供文法修正、常用搭配與中文解釋。想一個字一個字弄懂，就按 <b>🐾 一步一步改</b>：每次只看一個錯，告訴你那個字是什麼意思、為什麼錯，按「我知道了」就幫你把那個字改好。全部改完之後，還會給你<b>✨ 寫得更好的建議</b>（換更精準的字、把短句連起來、補上原因…），用不用由你決定。</p>
     <div class="vf-sec">
       <textarea id="gcIn" class="gc-ta" aria-label="要檢查的英文" maxlength="20000" placeholder="在這裡輸入英文…例如：I like to play basketball with my friends." oninput="gcLive(this,'gcPanel')"></textarea>
       <div class="gc-tools">

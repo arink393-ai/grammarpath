@@ -37,6 +37,13 @@ const CORE = {
  home:["n.","家；（副詞）回家"],school:["n.","學校"],friend:["n.","朋友"],day:["n.","天"],time:["n.","時間；次"],people:["n.","人們（person 的複數）"],
  yesterday:["adv.","昨天"],today:["adv.","今天"],tomorrow:["adv.","明天"],now:["adv.","現在"],ago:["adv.","…以前"],last:["adj.","上一個；最後的"],next:["adj.","下一個"],
  everyone:["pron.","每個人（當單數）"],everybody:["pron.","每個人（當單數）"],someone:["pron.","某人"],nobody:["pron.","沒有人"],something:["pron.","某事"],nothing:["pron.","沒有東西"],
+ /* 寫作建議（gc-tips.js）會推薦的字，單字書沒收的 */
+ delighted:["adj.","非常高興的"],thrilled:["adj.","興奮極了的"],upset:["adj.","難過的；不高興的"],exhausted:["adj.","筋疲力盡的"],
+ starving:["adj.","餓壞了的"],huge:["adj.","巨大的"],boiling:["adj.","熱得要命的"],stunning:["adj.","美得驚人的"],
+ fascinating:["adj.","非常有趣的；迷人的"],hilarious:["adj.","超好笑的"],terrified:["adj.","嚇壞了的"],challenging:["adj.","有挑戰性的"],
+ brilliant:["adj.","非常聰明的；很棒的"],spotless:["adj.","一塵不染的"],filthy:["adj.","髒得要命的"],packed:["adj.","擠滿人的"],
+ amazed:["adj.","非常驚訝的"],adorable:["adj.","超可愛的"],powerful:["adj.","強大的"],soaked:["adj.","濕透的"],
+ stuffed:["adj.","吃得很飽的"],dull:["adj.","無聊的；乏味的"],extremely:["adv.","極度地；非常"],
 };
 const ctx = {BUILTIN_BOOKS:[]}; vm.createContext(ctx);
 for (const f of ['jh7','jh8','jh9','gsat3','gsat4','gsat5','gsat6'])

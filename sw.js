@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v311-vocab-themes";
+const CACHE = "eci-v312-writing-tips";
 const SHELL = [
   "./",
   "./index.html",
@@ -97,8 +97,9 @@ const SHELL = [
   "./english-cat-engine.js?v=ec-1a2e5787afa4",
   "./english-cat-bridge.js?v=ec-1a2e5787afa4",
   "./english-cat-ui.js?v=ec-1a2e5787afa4",
-  "./gc-dict.js?v=1",
-  "./gc-coach.js?v=1",
+  "./gc-dict.js?v=2",
+  "./gc-tips.js?v=1",
+  "./gc-coach.js?v=2",
   "./manifest.webmanifest",
   "./vocab/",
   "./vocab/style.css?v=4",

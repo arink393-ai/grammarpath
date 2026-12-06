@@ -283,14 +283,65 @@
     box.innerHTML=`<section class="gcc gcc-done" aria-label="一步一步改完成">
       <div class="gcc-top"><b>${n?'🎉 全部改好了！':'👍 沒有找到要改的地方'}</b><button type="button" class="gcc-x" data-act="close" aria-label="關閉">✕</button></div>
       ${n?`<p>你一個字一個字改了 <b>${n}</b> 處${st.skipCount?`，跳過 ${st.skipCount} 處`:''}。今天練到的規則：</p><div class="gcc-chips">${learned}</div><ul class="gcc-log">${log}</ul>`:`<p>${st.skipCount?`剩下的 ${st.skipCount} 處你選擇跳過。`:''}目前的規則沒有抓到錯誤，但不代表全部正確，記得自己再讀一次。</p>`}
+      ${tipsHTML(st,text)}
       <div class="gcc-acts">${st.skipCount?'<button type="button" class="btn btn-ghost" data-act="again">看剛剛跳過的</button>':''}<button type="button" class="btn btn-primary" data-act="close">完成</button></div>
     </section>`;
     wire(st,box);
+  }
+
+  /* ---------- 文法改完 → 寫得更好的建議（gc-tips.js） ---------- */
+  function tipsOf(st,text){
+    const T=root.GCTips; if(!T) return [];
+    let all=[]; try{ all=T.suggest(text); }catch(e){ return []; }
+    return all.filter(t=>!st.tipSeen.has(t.key));
+  }
+  function tipsHTML(st,text){
+    if(!root.GCTips) return '';
+    const all=st.tips=tipsOf(st,text), shown=st.tipsAll?all:all.slice(0,3), more=all.length-shown.length;
+    const used=st.tipLog.length?`<p class="gcc-tip-used">✓ 已採用 ${st.tipLog.length} 個建議</p>`:'';
+    if(!all.length) return `<div class="gcc-tips">${used}<p class="gcc-tip-none">✨ 寫作建議：目前沒有發現可以再加強的地方，寫得很好！</p></div>`;
+    const card=(t,k)=>{
+      const words=(t.words||[]).filter(w=>gloss(w));
+      const btns=(t.labels||[]).map((l,n)=>t.caret!==undefined?`<button type="button" class="btn btn-ghost gcc-tip-go" data-tip="${k}" data-caret="1">${esc(l)}</button>`:`<button type="button" class="btn btn-primary gcc-tip-go" data-tip="${k}" data-c="${n}">✓ ${esc(l)}</button>`).join('');
+      return `<article class="gcc-tip">
+        <div class="gcc-tip-head"><span class="gcc-cat">${esc(t.tag)}</span><b>${esc(t.title)}</b></div>
+        <div class="gcc-tip-q">${t.quote}</div>
+        <p class="gcc-why">${t.tip}</p>
+        ${t.after?`<div class="gcc-ex gcc-tip-ex"><div><em>${t.example?'例如':'原本'}</em>${esc(t.before||'')}</div><div><em class="y">${t.example?'改成':'更好'}</em>${esc(t.after)}</div></div>`:''}
+        ${words.length?`<div class="gcc-tip-gl">${words.map(w=>glossHTML(w,'y')).join('')}</div>`:''}
+        <div class="gcc-acts">${btns}<button type="button" class="btn btn-ghost" data-tipok="${k}">${btns?'不用了':'我知道了'}</button></div>
+      </article>`;
+    };
+    return `<div class="gcc-tips">
+      <h4 class="gcc-tips-h">✨ 想寫得更好？</h4>
+      <p class="gcc-tips-sub">文法已經沒問題了。下面是讓句子更通順、更生動的建議，不是錯誤，<b>用不用由你決定</b>。</p>
+      ${used}${shown.map(card).join('')}
+      ${more>0?`<button type="button" class="btn btn-ghost gcc-tip-more" data-act="tipsmore">再看 ${more} 個建議</button>`:''}
+    </div>`;
+  }
+  function tipAct(st,k,n,caret){
+    const ta=document.getElementById(st.taId), t=(st.tips||[])[k]; if(!ta||!t) return;
+    st.tipSeen.add(t.key);
+    if(caret){
+      render(st);
+      const pos=Math.min(t.caret,ta.value.length);
+      try{ ta.focus({preventScroll:false}); ta.setSelectionRange(pos,pos); }catch(e){}
+      try{ toast(t.key==='things'?'把 things 改成具體的東西吧':'在句尾加上 because ＋ 原因'); }catch(e){}
+      return;
+    }
+    const next=root.GCTips.apply(ta.value,t,n);
+    if(next===null||next===ta.value){ render(st); return; }
+    st.tipLog.push({tag:t.tag,title:t.title});
+    setText(st,ta,next);
+    render(st);
+    try{ toast('✨ 已套用：'+t.title); }catch(e){}
   }
   function wire(st,box){
     box.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>act(st,b.dataset.act));
     box.querySelectorAll('.gcc-w').forEach(b=>b.onclick=()=>{ st.gloss=b.dataset.w; const g=box.querySelector('.gcc-gloss'); if(g) g.innerHTML=glossHTML(st.gloss); wire(st,box); say(st.gloss); });
     box.querySelectorAll('.gcc-say').forEach(b=>b.onclick=e=>{ e.stopPropagation(); say(b.dataset.say); });
+    box.querySelectorAll('.gcc-tip-go').forEach(b=>b.onclick=()=>tipAct(st,+b.dataset.tip,+(b.dataset.c||0),!!b.dataset.caret));
+    box.querySelectorAll('[data-tipok]').forEach(b=>b.onclick=()=>{ const t=(st.tips||[])[+b.dataset.tipok]; if(t) st.tipSeen.add(t.key); render(st); });
   }
 
   /* ---------- 改字 ---------- */
@@ -301,6 +352,7 @@
   function act(st,what){
     const ta=document.getElementById(st.taId), box=document.getElementById(st.boxId); if(!ta||!box) return;
     if(what==='close'){ box.innerHTML=''; delete states[st.taId]; return; }
+    if(what==='tipsmore'){ st.tipsAll=true; render(st); return; }
     if(what==='again'){ st.skipped.clear(); st.skipCount=0; render(st); return; }
     const it=st.cur; if(!it){ render(st); return; }
     if(what==='skip'){ st.skipped.add(it._key); st.skipCount++; st.gloss=null; render(st); return; }
@@ -324,7 +376,7 @@
     const ta=document.getElementById(taId), box=document.getElementById(boxId); if(!ta||!box) return;
     if(!ta.value.trim()){ try{ toast('先在框框裡輸入英文句子，再按「一步一步改」'); }catch(e){} ta.focus(); return; }
     injectCSS();
-    const st=states[taId]={taId,boxId,skipped:new Set(),skipCount:0,fixed:[],fixedLog:[],cur:null,gloss:null,internal:false,timer:null};
+    const st=states[taId]={taId,boxId,skipped:new Set(),skipCount:0,fixed:[],fixedLog:[],cur:null,gloss:null,internal:false,timer:null,tipSeen:new Set(),tipLog:[],tips:[],tipsAll:false};
     if(!ta.dataset.gccWired){ ta.dataset.gccWired='1'; ta.addEventListener('input',()=>{ const s=states[taId]; if(!s||s.internal) return; clearTimeout(s.timer); s.timer=setTimeout(()=>{ s.fixed=[]; render(s); },500); }); }
     render(st);
     box.scrollIntoView({behavior:'smooth',block:'nearest'});
@@ -376,6 +428,23 @@
 .gcc-log{margin:6px 0 0;padding-left:20px;font-size:14.5px;columns:2;column-gap:24px}
 .gcc-done p{margin:8px 0 0}
 .gcc-open{margin-top:8px}
+.gcc-tips{margin-top:18px;border-top:1.5px solid var(--teal-line);padding-top:14px;display:grid;gap:12px}
+.gcc-tips-h{margin:0;font-size:16px;color:var(--navy)}
+.gcc-tips-sub{margin:0!important;font-size:14px;color:var(--body)}
+.gcc-tip{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.gcc-tip-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.gcc-tip-head b{font-size:15.5px;color:var(--ink)}
+.gcc-tip-q{margin-top:8px;font-size:16.5px;line-height:1.9;background:var(--bg);border-radius:10px;padding:6px 10px;overflow-wrap:anywhere}
+.gcc-tip-q mark{background:#FFE58A;color:#3d2c14;border-radius:4px;padding:0 2px}
+.gcc-tip-q mark.del{background:var(--bad-bg);color:#b5523a;text-decoration:line-through}
+.gcc-tip .gcc-why{margin-top:8px;font-size:14.5px}
+.gcc-tip-ex>div{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:baseline}
+.gcc-tip-gl .gcc-gl{font-size:14px;margin:4px 0}
+.gcc-tip .gcc-acts{margin-top:10px}.gcc-tip .gcc-acts .btn{min-height:42px}
+.gcc-tip-used{margin:0!important;color:#3f6a33;font-weight:600;font-size:14px}
+.gcc-tip-none{margin:0!important;color:var(--body)}
+.gcc-note{color:var(--muted);font-size:13px}
+.gcc-tip-more{justify-self:start}
+:root[data-theme="dark"] .gcc-tip-q mark{background:#6b5714;color:#fff3c4}
 :root[data-theme="dark"] .gcc-w.cur,:root[data-theme="dark"] .gcc-p.cur{background:#6b5714;color:#fff3c4}
 @media(max-width:560px){.gcc{padding:12px}.gcc-sent{font-size:17.5px}.gcc-change{font-size:19px}.gcc-acts .btn{flex:1 1 100%}.gcc-log{columns:1}}
 @media(prefers-reduced-motion:reduce){.gcc-bar i{transition:none}}`;
