@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v299-week-1221";
+const CACHE = "eci-v300-weekly-qa";
 const SHELL = [
   "./",
   "./index.html",

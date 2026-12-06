@@ -10464,12 +10464,26 @@ function ptRender(){
   document.querySelectorAll("#ptCard .pomo-tabs button").forEach(b=>b.classList.toggle("on", b.dataset.m===PT.mode));
   document.querySelectorAll("#ptCard .pomo-presets button").forEach(b=>b.classList.toggle("on", +b.dataset.f===PT.durs.focus));
 }
-function ptStop(){ if(PT.timer){ clearInterval(PT.timer); PT.timer=null; } PT.running=false; }
-function ptTick(){ if(PT.remaining>0){ PT.remaining--; ptRender(); if(PT.remaining===0) ptComplete(); } }
+function ptStop(){ if(PT.timer){ clearInterval(PT.timer); PT.timer=null; } PT.running=false; PT.endAt=0; }
+/* 依「結束時間」算剩餘秒數：手機鎖屏／切到背景時計時器會被暫停或變慢，回來後仍顯示正確時間 */
+function ptTick(){
+  if(!PT.running) return;
+  const left = Math.max(0, Math.ceil((PT.endAt - Date.now())/1000));
+  if(left!==PT.remaining){ PT.remaining = left; ptRender(); }
+  if(left===0) ptComplete();
+}
+document.addEventListener("visibilitychange", ()=>{ if(!document.hidden && PT.running) ptTick(); });
+/* 「今天完成幾個番茄」存在這台裝置，重新整理不歸零 */
+function ptDay(){ return typeof dailyToday==="function" ? dailyToday() : new Date().toDateString(); }
+try{ const s=JSON.parse(localStorage.getItem("eci-pomo")||"null"); if(s && s.d===ptDay()) PT.rounds = +s.n||0; }catch(e){}
+function ptSaveRounds(){ try{ localStorage.setItem("eci-pomo", JSON.stringify({d:ptDay(), n:PT.rounds})); }catch(e){} }
 function ptComplete(){
   ptStop(); ptBeep();
   const wasFocus = PT.mode==="focus";
-  if(wasFocus) PT.rounds++;
+  if(wasFocus){
+    try{ const s=JSON.parse(localStorage.getItem("eci-pomo")||"null"); if(!s || s.d!==ptDay()) PT.rounds=0; }catch(e){}   // 跨過午夜就從 0 開始
+    PT.rounds++; ptSaveRounds();
+  }
   const nm = wasFocus ? ((PT.rounds % PT.roundsPerLong===0) ? "long" : "short") : "focus";
   PT.mode = nm; PT.remaining = PT.durs[nm]*60;
   if(typeof toast==="function") toast(wasFocus ? `完成一個番茄 🍅 休息一下（${PT.durs[nm]} 分）` : "休息結束，開始專注 🍅");
@@ -10478,7 +10492,8 @@ function ptComplete(){
 function ptStartPause(){
   if(PT.running){ ptStop(); ptRender(); return; }
   ptBeep(); ptStop();   // ptBeep 也順便在使用者手勢中解鎖音訊
-  PT.running=true; PT.timer=setInterval(ptTick,1000); ptRender();
+  PT.running=true; PT.endAt = Date.now() + PT.remaining*1000;
+  PT.timer=setInterval(ptTick,500); ptRender();
 }
 function ptReset(){ ptStop(); PT.remaining = PT.durs[PT.mode]*60; ptRender(); }
 function ptSwitch(mode){ if(!PT.durs[mode]) return; ptStop(); PT.mode=mode; PT.remaining=PT.durs[mode]*60; ptRender(); }
