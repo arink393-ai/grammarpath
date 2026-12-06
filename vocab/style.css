@@ -14,7 +14,7 @@
   --shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.05);
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #131615;
     --card: #1c201e;
     --ink: #e9ece9;
@@ -56,7 +56,7 @@ a.btn { text-decoration: none; color: inherit; display: inline-flex; align-items
 a.btn.mode { justify-content: flex-start; }
 .btn:active { transform: scale(.98); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-@media (prefers-color-scheme: dark) { .btn.primary { color: #0d1a15; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .btn.primary { color: #0d1a15; } }
 .btn.block { width: 100%; }
 .btn.ghost { background: transparent; border-color: transparent; color: var(--muted); font-weight: 500; }
 .btn.sm { min-height: 36px; padding: 6px 12px; font-size: 14px; border-radius: 10px; }
@@ -280,3 +280,34 @@ h2::before { font-size: .78em; margin-right: 6px; opacity: .55; }
 @media (prefers-reduced-motion: reduce) {
   .catpop, .catwiggle, #tabbar a.on .ic { animation: none; transform: none; }
 }
+
+/* ===================== 🎨 貓咪毛色主題 Cat-coat themes ===================== */
+/* 淺色系主題（紅/橙的 warn、bad 沿用 :root 預設即可） */
+html[data-theme="green"]   { --bg:#f6f4ef; --card:#ffffff; --ink:#1d2320; --muted:#6c7470; --line:#e4e1d9; --accent:#1f7a63; --accent-soft:#e2f1ec; --good:#1f7a63; }
+html[data-theme="orange"]  { --bg:#fff6ec; --card:#fffdf9; --ink:#3a2a1c; --muted:#9a7d63; --line:#f0e2d0; --accent:#d9691a; --accent-soft:#fce6d2; --good:#d9691a; }
+html[data-theme="calico"]  { --bg:#f9f2e6; --card:#ffffff; --ink:#2a2622; --muted:#8c7f70; --line:#ebdfcd; --accent:#cf6a21; --accent-soft:#f6e3cf; --good:#cf6a21; }
+html[data-theme="cow"]     { --bg:#f6f6f4; --card:#ffffff; --ink:#1b1b1d; --muted:#7a7a7e; --line:#e6e6e4; --accent:#2b2b2f; --accent-soft:#e7e7ea; --good:#2b2b2f; }
+html[data-theme="tabby"]   { --bg:#f5eee1; --card:#fffaf0; --ink:#332518; --muted:#8a765c; --line:#e7d9c2; --accent:#9c6a2b; --accent-soft:#efe0c6; --good:#9c6a2b; }
+html[data-theme="grey"]    { --bg:#eef1f4; --card:#ffffff; --ink:#26303a; --muted:#78828c; --line:#dde3e9; --accent:#52708c; --accent-soft:#dce6ef; --good:#52708c; }
+html[data-theme="white"]   { --bg:#fbfbfa; --card:#ffffff; --ink:#2b2f33; --muted:#8a9096; --line:#e9eaec; --accent:#5f93b4; --accent-soft:#e2eef5; --good:#5f93b4; }
+html[data-theme="siamese"] { --bg:#f3ece1; --card:#fffdf8; --ink:#2f2620; --muted:#8c7d6c; --line:#e6dccb; --accent:#6f4a34; --accent-soft:#e9ddd0; --good:#6f4a34; }
+html[data-theme="ragdoll"] { --bg:#f1f0f6; --card:#ffffff; --ink:#2c2f3d; --muted:#7f8292; --line:#e0e1ee; --accent:#7b8fc4; --accent-soft:#e6e9f6; --good:#7b8fc4; }
+html[data-theme="rose"]    { --bg:#fdf3f3; --card:#fffafa; --ink:#3a2c30; --muted:#9c8187; --line:#f1dede; --accent:#cf6a84; --accent-soft:#fbe1e8; --good:#cf6a84; }
+html[data-theme="tortie"]  { --bg:#f4ece2; --card:#fffaf2; --ink:#2a2018; --muted:#8a7868; --line:#e6d8c6; --accent:#b5572a; --accent-soft:#f3dcc8; --good:#b5572a; }
+html[data-theme="bengal"]  { --bg:#faf2df; --card:#fffdf4; --ink:#2d2512; --muted:#8c7c55; --line:#ece0c2; --accent:#bf8a16; --accent-soft:#f6e9c4; --good:#bf8a16; }
+/* 深色系：黑貓（琥珀金眼） */
+html[data-theme="black"] {
+  --bg:#17171c; --card:#21212a; --ink:#ececf2; --muted:#9a9aa8; --line:#32323e;
+  --accent:#e5b84a; --accent-soft:#2e2a1c; --good:#e5b84a;
+  --warn:#e5b04a; --warn-soft:#332a18; --bad:#ef7b70; --bad-soft:#3a211f; --shadow:none;
+}
+html[data-theme="black"] .btn.primary { color:#1a1407; }
+
+/* 主題選擇器 */
+.themegrid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:12px; }
+.themecard { display:flex; align-items:center; gap:10px; padding:10px 12px; border:1px solid var(--line); background:var(--card); border-radius:14px; text-align:left; min-height:54px; }
+.themecard.on { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent) inset; }
+.themecard:active { transform:scale(.97); }
+.themecard .sw { width:32px; height:32px; border-radius:10px; flex:none; display:grid; place-items:center; box-shadow:inset 0 0 0 1px rgba(0,0,0,.08); }
+.themecard .sw i { width:15px; height:15px; border-radius:6px; display:block; box-shadow:0 0 0 2px rgba(255,255,255,.6); }
+.themecard .tn { font-weight:600; font-size:14px; line-height:1.3; }

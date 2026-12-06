@@ -19,6 +19,33 @@ const KILLED = 99;
 
 /* ========== 資料 ========== */
 const DEFAULT_SETTINGS = { bookId: 'jh-core', dailyNew: 10, autoplay: true, voice: 'youdao', accent: 2 };
+
+// 🎨 貓咪毛色主題（全裝置共用、不隨帳號；sw = [重點色, 背景色]）
+const CAT_THEMES = [
+  { id:'auto',    name:'自動（日夜）', emoji:'🌓', sw:['#1f7a63','#f6f4ef'] },
+  { id:'green',   name:'貓島綠',       emoji:'🌿', sw:['#1f7a63','#f6f4ef'] },
+  { id:'orange',  name:'橘貓',         emoji:'🧡', sw:['#d9691a','#fff6ec'] },
+  { id:'calico',  name:'三花貓',       emoji:'🐈', sw:['#cf6a21','#f9f2e6'] },
+  { id:'cow',     name:'奶牛貓',       emoji:'🐮', sw:['#2b2b2f','#f6f6f4'] },
+  { id:'tabby',   name:'虎斑貓',       emoji:'🐅', sw:['#9c6a2b','#f5eee1'] },
+  { id:'grey',    name:'灰藍貓',       emoji:'🩶', sw:['#52708c','#eef1f4'] },
+  { id:'white',   name:'白貓',         emoji:'🤍', sw:['#5f93b4','#fbfbfa'] },
+  { id:'black',   name:'黑貓',         emoji:'🖤', sw:['#e5b84a','#17171c'] },
+  { id:'siamese', name:'暹羅貓',       emoji:'🍫', sw:['#6f4a34','#f3ece1'] },
+  { id:'ragdoll', name:'布偶貓',       emoji:'🩵', sw:['#7b8fc4','#f1f0f6'] },
+  { id:'rose',    name:'玫瑰貓',       emoji:'🩷', sw:['#cf6a84','#fdf3f3'] },
+  { id:'tortie',  name:'玳瑁貓',       emoji:'🌰', sw:['#b5572a','#f4ece2'] },
+  { id:'bengal',  name:'豹貓',         emoji:'🐆', sw:['#bf8a16','#faf2df'] },
+];
+const getTheme = () => { try { return localStorage.getItem('vr:theme') || 'auto'; } catch (_) { return 'auto'; } };
+function applyTheme(id) {
+  const root = document.documentElement;
+  if (!id || id === 'auto') root.removeAttribute('data-theme');
+  else root.setAttribute('data-theme', id);
+  const m = document.querySelector('meta[name="theme-color"]');
+  if (m) { const c = getComputedStyle(root).getPropertyValue('--accent').trim(); if (c) m.setAttribute('content', c); }
+}
+const setTheme = id => { try { localStorage.setItem('vr:theme', id); } catch (_) {} applyTheme(id); };
 let settings = { ...DEFAULT_SETTINGS, ...LS.get('vr:settings', {}) };
 const saveSettings = () => LS.set('vr:settings', settings);
 const requestedBook = new URLSearchParams(location.search).get('book');
@@ -526,9 +553,8 @@ function study() {
         <button class="iconbtn ${star ? 'on' : ''}" data-act="star" title="加入生詞本">${star ? '★' : '☆'}</button></div>
       </div>${body}</div>`;
   fillInfo(app);
+  // 每張卡只自動念一次：出題時念單字；看答案不再自動念例句（例句可點 🔊 自己聽）
   if (S.phase === 'q' && settings.autoplay && !S.spoke) { S.spoke = true; speak(w.w); }
-  // 看答案時自動念一次例句（只念一遍）
-  if (S.phase.startsWith('a') && w.ex && settings.autoplay && !S.exSpoke) { S.exSpoke = true; speak(w.ex); }
 }
 
 function requeue(it) {
@@ -742,6 +768,7 @@ function list() {
 /* ========== 設定 ========== */
 function me() {
   const books = allBooks();
+  const curTheme = getTheme();
   app.innerHTML = `<div class="fade">
     <h1>設定</h1>
     <h2>選擇單字書</h2>
@@ -769,6 +796,13 @@ function me() {
         </select></label>
       <div class="switch"><span>試聽</span><button class="speak" data-act="sayw" data-w="Practice makes perfect.">🔊</button></div>
     </div>
+
+    <h2>外觀主題</h2>
+    <p class="sub">挑一隻貓的毛色當配色，隨心情換 🐾</p>
+    <div class="themegrid">${CAT_THEMES.map(t => `<button class="themecard ${t.id === curTheme ? 'on' : ''}" data-act="theme" data-id="${t.id}">
+        <span class="sw" style="background:${t.sw[1]}"><i style="background:${t.sw[0]}"></i></span>
+        <span class="tn">${t.emoji} ${t.name}</span>
+      </button>`).join('')}</div>
 
     <section class="card" id="offline-content-panel"></section>
     <h2>進度備份</h2>
@@ -1093,6 +1127,7 @@ document.addEventListener('click', e => {
     if (settings.bookId === id) { settings.bookId = DEFAULT_SETTINGS.bookId; saveSettings(); }
     return me();
   }
+  if (act === 'theme') { const t = CAT_THEMES.find(x => x.id === el.dataset.id); setTheme(el.dataset.id); me(); if (t) toast(`換上${t.name}的毛色 ${t.emoji}`); return; }
   if (act === 'backup') return backup();
   if (act === 'restore') return restore();
   if (act === 'reset') { const id = curBook().id; if (confirm(`確定要清除「${curBook().title}」的所有學習進度嗎？`)) { LS.del('vr:p:' + id); LS.del('vr:star:' + id); LS.del('vr:bs:' + id); cloudDelete(id); toast('已重設'); } return; }
@@ -1112,6 +1147,7 @@ document.addEventListener('keydown', e => {
   }
 });
 
+applyTheme(getTheme());
 if (window.speechSynthesis) speechSynthesis.getVoices();
 app.innerHTML='<p class="muted">正在載入帳號與本機進度…</p>';
 cloudInit();
