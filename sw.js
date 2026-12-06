@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v302-verbforms-105";
+const CACHE = "eci-v305-english-cat-bridge";
 const SHELL = [
   "./",
   "./index.html",
@@ -92,6 +92,11 @@ const SHELL = [
   "./adventure.js?v=10",
   "./vocab/books.js?v=6",
   "./vocab-quest.js?v=19",
+  "./english-cat.css?v=ec-1a2e5787afa4",
+  "./english-cat-rules.js?v=ec-1a2e5787afa4",
+  "./english-cat-engine.js?v=ec-1a2e5787afa4",
+  "./english-cat-bridge.js?v=ec-1a2e5787afa4",
+  "./english-cat-ui.js?v=ec-1a2e5787afa4",
   "./manifest.webmanifest",
   "./vocab/",
   "./vocab/style.css?v=2",

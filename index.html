@@ -2463,6 +2463,11 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="adventure.js?v=10"></script>
 <script src="vocab/books.js?v=6"></script>
 <script src="vocab-quest.js?v=19"></script>
+<link rel="stylesheet" href="english-cat.css?v=ec-1a2e5787afa4">
+<script src="english-cat-rules.js?v=ec-1a2e5787afa4"></script>
+<script src="english-cat-engine.js?v=ec-1a2e5787afa4"></script>
+<script src="english-cat-bridge.js?v=ec-1a2e5787afa4"></script>
+<script src="english-cat-ui.js?v=ec-1a2e5787afa4"></script>
 <script>
 /* Supabase backend (teacher dashboard + progress sync + homework).
    The anon key is meant to be public; Row Level Security protects the data. */
@@ -8949,7 +8954,7 @@ function exwPick(type,k){ EXW[type]=k; renderExamWriting(); }
 /* =====================================================
    文法檢查 Grammar Check（離線規則式；抓台灣學生常見錯誤，即時提示）
    ===================================================== */
-const GC = (function(){
+const LegacyGC = (function(){
   const MISSPELL = {becuase:"because",beacuse:"because",becasue:"because",recieve:"receive",definately:"definitely",definatly:"definitely",seperate:"separate",tommorow:"tomorrow",tomorow:"tomorrow",freind:"friend",wich:"which",thier:"their",untill:"until",occured:"occurred",teh:"the",adn:"and",taht:"that",waht:"what",hte:"the",beutiful:"beautiful",beatiful:"beautiful",realy:"really",enviroment:"environment",goverment:"government",alot:"a lot",didnt:"didn't",dont:"don't",doesnt:"doesn't",cant:"can't",wont:"won't",isnt:"isn't",arent:"aren't",wasnt:"wasn't",werent:"weren't",havent:"haven't",hasnt:"hasn't",wouldnt:"wouldn't",couldnt:"couldn't",shouldnt:"shouldn't",im:"I'm",ive:"I've",youre:"you're",theyre:"they're",thats:"that's",whats:"what's"};
   const BASE = ["go","eat","play","like","want","have","do","make","take","see","come","run","walk","read","write","study","work","watch","help","love","need","get","give","say","talk","sleep","sing","dance","swim","jump","look","feel","think","know","live","speak","listen","buy","cook","clean","open","close","start","finish","use","call","ask","try","wait","stop","drink","learn","teach","wash","fix","enjoy","meet","leave","bring","put","keep","begin","win","lose","sit","stand","fall","fly","draw","ride","drive","wear","cry","smile","worry","carry","hurry","visit","travel","move","stay","turn","grow","show","tell","hope","plan"];
   const BASE_SET = new Set(BASE);
@@ -8991,39 +8996,36 @@ const GC = (function(){
   }
   return { check, autofix };
 })();
+const GC = window.EnglishCatBridge ? window.EnglishCatBridge.createBridge(LegacyGC) : LegacyGC;
 let GC_T=null;
-function gcLive(ta, panelId){ clearTimeout(GC_T); GC_T=setTimeout(()=>{ const p=document.getElementById(panelId); if(p) gcRenderPanel(p, ta.value, ta.id); }, 350); }
-function gcCSSInject(){ if(document.getElementById("gcCSS"))return; const s=document.createElement("style"); s.id="gcCSS"; s.textContent=".gc-live{margin-top:10px}.gc-head{font-size:13px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.gc-ok{color:#2a8f66}.gc-count{background:rgba(190,80,90,.12);color:#b24a57;border-radius:999px;padding:1px 9px;font-size:12px}.gc-count.warn{background:rgba(224,150,40,.16);color:#b9771a}.gc-list{display:flex;flex-direction:column;gap:7px}.gc-item{display:flex;gap:9px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:9px;padding:8px 11px;font-size:13px;line-height:1.55}.gc-item.err{border-left-color:#d66}.gc-item.warn{border-left-color:#e0a73c}.gc-dot{font-size:13px;flex:none;margin-top:1px}.gc-msg{color:var(--ink)}.gc-fix{color:#2a8f66;font-weight:600}.gc-note{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.5}.gc-fixbtn{margin-top:9px}"; document.head.appendChild(s); }
-function gcRenderPanel(p, text, taId){
-  gcCSSInject();
-  if(!text || !text.trim()){ p.innerHTML=""; return; }
-  const issues=GC.check(text);
-  if(!issues.length){ p.innerHTML='<div class="gc-head gc-ok">✅ 沒有發現明顯的問題（還是自己再讀一次喔）</div>'; return; }
-  const errs=issues.filter(x=>x.sev==="err").length, warns=issues.length-errs;
-  const canFix=issues.some(x=>x.fix!==undefined && x.fix!=="");
-  const items=issues.map(it=>{
-    const dot=it.sev==="err"?"🔴":"🟡";
-    const fix=(it.fix && it.fix.trim())?' → <span class="gc-fix">'+esc(it.fix.trim())+'</span>':"";
-    return '<div class="gc-item '+it.sev+'"><span class="gc-dot">'+dot+'</span><span class="gc-msg">'+esc(it.msg)+fix+'</span></div>';
-  }).join("");
-  p.innerHTML='<div class="gc-head">發現 '+(errs?'<span class="gc-count">'+errs+' 個可能錯誤</span>':"")+(warns?'<span class="gc-count warn">'+warns+' 個提醒</span>':"")+'</div><div class="gc-list">'+items+'</div>'+(canFix&&taId?'<button class="btn btn-ghost gc-fixbtn" onclick="gcAutofix(\''+taId+'\',\''+p.id+'\')">✨ 一鍵自動修正可修正的項目</button>':"")+'<p class="gc-note">這是離線規則式檢查，會抓常見錯誤，但不保證抓到全部，也可能偶爾誤判；最後請自己或老師再確認一次。</p>';
+function gcLive(ta, panelId){
+  if(window.EnglishCatUI){ window.EnglishCatUI.live(ta,panelId,GC); return; }
+  clearTimeout(GC_T); GC_T=setTimeout(()=>{ const p=document.getElementById(panelId); if(p) gcRenderPanel(p,ta.value,ta.id); },350);
 }
-function gcAutofix(taId, panelId){ const ta=document.getElementById(taId); if(!ta)return; ta.value=GC.autofix(ta.value); const p=document.getElementById(panelId); if(p) gcRenderPanel(p, ta.value, taId); try{ toast("已套用可自動修正的項目 ✨"); }catch(e){} }
+function gcCSSInject(){}
+function gcRenderPanel(p,text,taId){
+  if(window.EnglishCatUI){ window.EnglishCatUI.render(p,text,taId,GC); return; }
+  const issues=GC.check(text); p.textContent=issues.map(it=>it.msg).join("；") || (text.trim()?"目前無明顯問題；不代表全文正確。":"");
+}
+function gcAutofix(taId,panelId){
+  const ta=document.getElementById(taId),p=document.getElementById(panelId);if(!ta||!p)return;
+  if(window.EnglishCatUI&&GC.shared){window.EnglishCatUI.commit(ta,p,GC.autofix(ta.value),GC,"已套用最小修正，可復原。");}
+}
 function gcDemo(){ const t=document.getElementById("gcIn"); if(!t)return; t.value="i went to the park yesterday.  my freind and me plays basketball. There is many dog there. She have a apple and he go home"; gcLive(t,"gcPanel"); }
 function gcClearIn(){ const t=document.getElementById("gcIn"); if(!t)return; t.value=""; gcLive(t,"gcPanel"); }
 function renderGrammar(){
   app.innerHTML=`<div class="view verb-forms grammar2">
     <style>
-    .grammar2 .gc-ta{width:100%;box-sizing:border-box;font:inherit;font-size:14px;line-height:1.7;padding:12px 13px;border:1.5px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);resize:vertical;min-height:150px}
+    .grammar2 .gc-ta{width:100%;box-sizing:border-box;font:inherit;font-size:16px;line-height:1.7;padding:12px 13px;border:1.5px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);resize:vertical;min-height:150px}
     .grammar2 .gc-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     .grammar2 .gc-what{margin:6px 0 0;padding-left:20px;line-height:1.9;font-size:13.5px;color:var(--ink)}
     </style>
     <div class="crumb"><a href="#/home">Home</a> › 文法檢查</div>
     <div class="eyebrow" style="color:var(--teal)">Grammar Check · 文法檢查</div>
-    <h1 class="display">文法檢查<span class="zh-term-lg" style="color:var(--teal)">Grammar Check</span></h1>
-    <p class="lede">把你的英文句子或段落貼上來，系統會<b>即時</b>幫你找出常見錯誤（大小寫、a/an、be 動詞、第三人稱單數、標點…），你可以<b>注意並修正</b>後再交給老師。</p>
+    <h1 class="display">文法檢查<span class="zh-term-lg" style="color:var(--teal)">英文貓助手 × Grammar Check</span></h1>
+    <p class="lede">把你的英文句子或段落貼上來，英文貓助手會<b>即時</b>提供文法修正、常用搭配與中文解釋。選擇情境、保護姓名與術語，逐項確認原意後採用；修正可以復原。</p>
     <div class="vf-sec">
-      <textarea id="gcIn" class="gc-ta" placeholder="在這裡輸入英文…例如：I like to play basketball with my friends." oninput="gcLive(this,'gcPanel')"></textarea>
+      <textarea id="gcIn" class="gc-ta" aria-label="要檢查的英文" maxlength="20000" placeholder="在這裡輸入英文…例如：I like to play basketball with my friends." oninput="gcLive(this,'gcPanel')"></textarea>
       <div class="gc-tools">
         <button class="btn btn-ghost" onclick="gcDemo()">👀 看範例</button>
         <button class="btn btn-ghost" onclick="gcClearIn()">🧹 清除</button>
@@ -9034,7 +9036,7 @@ function renderGrammar(){
       <ul class="gc-what">
         <li>句首字母大小寫、英文「我」要大寫 I</li>
         <li>a / an 用法（a apple → an apple）</li>
-        <li>be 動詞 + 動詞（I am go → I am going）</li>
+        <li>be 動詞 + 動詞（可能需要進行式或拿掉 be，需先確認句意）</li>
         <li>第三人稱單數加 s（He like → He likes）</li>
         <li>there is / are、much / many 搭配</li>
         <li>常見拼字與縮寫漏撇號（dont → don't）</li>
@@ -9044,6 +9046,7 @@ function renderGrammar(){
     </div>
     <div class="vf-xlink">✍️ 想交作文？到「✍️ 英文作文」頁，繳交框下方也會即時幫你檢查。</div>
   </div>`;
+  gcRenderPanel(document.getElementById("gcPanel"),"","gcIn");
   window.scrollTo(0,0);
 }
 /* =====================================================
