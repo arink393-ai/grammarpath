@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v301-verbforms-random";
+const CACHE = "eci-v302-verbforms-105";
 const SHELL = [
   "./",
   "./index.html",
