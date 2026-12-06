@@ -79,7 +79,7 @@ let audio;
 const kSlug = w => String(w).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const kShard = w => { const s = kSlug(w); return /^[a-z]/.test(s) ? s[0] : '_'; };
 // 記憶圖像（老師字根字首風格剪影）：有圖才顯示，沒圖自動隱藏
-const vImg = w => `<div class="vpic" style="text-align:center;margin:4px 0 8px"><img src="img/${kSlug(w)}.png" alt="" loading="lazy" style="max-width:150px;max-height:150px;object-fit:contain" onerror="this.parentElement.remove()"></div>`;
+const vImg = w => `<div class="vpic"><img src="img/${kSlug(w)}.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`;
 function speak(text, slow, acc) {
   const accent = acc || settings.accent;
   if (!text) return;
@@ -419,7 +419,7 @@ function home() {
     <a class="backsite" href="../#/lab/vocab-method">‹ English Cat Island</a>
     ${cloudBar()}
     <p class="sub">${new Date().toLocaleDateString('zh-TW', { month: 'long', day: 'numeric', weekday: 'long' })}</p>
-    <h1>${nothing ? '今日任務完成 🎉' : '今天也來背幾個字吧'}</h1>
+    <h1>${nothing ? '今日任務完成，喵～ <span class="catpop">😸</span>' : '今天也來背幾個字吧 <span class="catwiggle">🐱</span>'}</h1>
 
     <div class="hero">
       <div class="card stat"><b>${newLeft}</b><span>待學新字</span></div>
@@ -429,8 +429,8 @@ function home() {
     </div>
 
     ${nothing
-      ? `<button class="btn primary block startbtn" data-act="extra">再多學 5 個新字</button>`
-      : `<button class="btn primary block startbtn" data-act="start">開始學習</button>`}
+      ? `<button class="btn primary block startbtn" data-act="extra">再多學 5 個新字 🐾</button>`
+      : `<button class="btn primary block startbtn" data-act="start">開始學習 🐾</button>`}
 
     <h2>目前單字書</h2>
     <div class="card">
@@ -579,9 +579,9 @@ function studyDone() {
   const S = session;
   document.body.classList.remove('focus');
   app.innerHTML = `<div class="card center fade" style="margin-top:40px;padding:32px 20px">
-      <div style="font-size:54px">🎉</div>
-      <h1>太棒了！</h1>
-      <p class="muted">這一輪完成 ${S.total} 個單字，連續打卡 ${streak()} 天</p>
+      <div style="font-size:60px" class="catpop">😸</div>
+      <h1>太棒了，喵！</h1>
+      <p class="muted">這一輪完成 ${S.total} 個單字，連續打卡 ${streak()} 天 🐾</p>
       <div class="row" style="margin-top:22px">
         <a class="btn block grow" href="#quiz">做個小測驗</a>
         <button class="btn primary block grow" data-act="home">回首頁</button>
@@ -689,7 +689,7 @@ function quizDone() {
   app.innerHTML = `<div class="card center fade" style="margin-top:24px;padding:28px 20px">
       <p class="muted">${MODES[Q.mode].name}</p>
       <div class="bigscore">${Q.score}<span style="font-size:24px;color:var(--muted)"> / ${n}</span></div>
-      <p>${Q.score === n ? '全對！太強了 💯' : Q.score >= n * 0.7 ? '很不錯，再接再厲！' : '多複習幾次就會記住的 💪'}</p>
+      <p>${Q.score === n ? '全對！喵嗚～太神啦 <span class="catpop">😻</span>' : Q.score >= n * 0.7 ? '很不錯喵，再接再厲！🐾' : '多複習幾次就會記住的喵 🐾'}</p>
       ${Q.wrong.length ? `<div style="text-align:left;margin-top:16px"><b>答錯的字</b>（已排入今日複習）<ul class="wlist">${Q.wrong.map(w => `<li><div class="top" data-act="sayw" data-w="${esc(w.w)}"><span class="ww">${esc(w.w)}</span><span class="zz">${esc(w.zh)}</span>🔊</div></li>`).join('')}</ul></div>` : ''}
       <div class="row" style="margin-top:18px">
         <button class="btn block grow" data-act="quiz" data-mode="${Q.mode}">再來一次</button>

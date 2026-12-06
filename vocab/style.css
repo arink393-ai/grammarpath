@@ -217,3 +217,66 @@ body.focus { padding-bottom: 16px; }
 .synchip b { font-family: Georgia, serif; color: var(--accent); font-size: 15px; }
 .synchip span { color: var(--muted); font-size: 12.5px; }
 .synchip:active { background: var(--accent-soft); }
+
+/* ===================== 🐾 喵化 Cat theme ===================== */
+/* 圓一點、軟一點、按起來更有彈性 */
+.card { border-radius: 20px; }
+.btn { border-radius: 14px; }
+.btn:active { transform: scale(.96); }
+.startbtn { border-radius: 18px; }
+.chip { transition: transform .12s; }
+.chip:active { transform: scale(.94); }
+
+/* 標題前的小肉球 */
+h1 .paw, h2::before { content: "🐾"; }
+h2::before { font-size: .78em; margin-right: 6px; opacity: .55; }
+
+/* 小提示（toast）也加肉球 */
+#toast::before { content: "🐾 "; }
+
+/* 發音鍵：圓圓的、按下去會縮一下，更可愛 */
+.speak { transition: transform .12s, background .2s; }
+.speak:active { transform: scale(.85) rotate(-8deg); }
+
+/* 學習卡：右下角若隱若現的大肉球 */
+.studycard { position: relative; overflow: hidden; }
+.studycard::after {
+  content: "🐾"; position: absolute; right: -10px; bottom: -16px;
+  font-size: 96px; line-height: 1; opacity: .05; transform: rotate(-14deg);
+  pointer-events: none; z-index: 0;
+}
+.studycard > * { position: relative; z-index: 1; }
+
+/* 單字記憶圖像：放進圓角小卡、淡淡貓掌背景 */
+.vpic { text-align: center; margin: 8px 0 10px; }
+.vpic img {
+  max-width: 150px; max-height: 150px; object-fit: contain;
+  border-radius: 20px; background: var(--accent-soft); padding: 12px;
+  box-shadow: var(--shadow);
+  animation: catpop .5s cubic-bezier(.3,1.5,.5,1) both;
+}
+@media (prefers-reduced-motion: reduce) { .vpic img { animation: none; } }
+
+/* 底部分頁：選到的那個彈一下 */
+#tabbar a .ic { transition: transform .18s cubic-bezier(.3,1.5,.5,1); }
+#tabbar a.on .ic { transform: translateY(-2px) scale(1.18); }
+
+/* 完成畫面：貓咪蹦出來 + 輕輕搖 */
+.catpop {
+  display: inline-block;
+  animation: catpop .55s cubic-bezier(.3,1.5,.5,1) both;
+}
+@keyframes catpop {
+  0% { transform: scale(.3) rotate(-14deg); opacity: 0; }
+  55% { transform: scale(1.18) rotate(6deg); }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+.catwiggle { display: inline-block; animation: catwiggle 2.4s ease-in-out infinite; transform-origin: 70% 90%; }
+@keyframes catwiggle {
+  0%, 92%, 100% { transform: rotate(0); }
+  94% { transform: rotate(-9deg); }
+  97% { transform: rotate(9deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .catpop, .catwiggle, #tabbar a.on .ic { animation: none; transform: none; }
+}
