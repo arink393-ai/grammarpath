@@ -311,3 +311,15 @@ html[data-theme="black"] .btn.primary { color:#1a1407; }
 .themecard .sw { width:32px; height:32px; border-radius:10px; flex:none; display:grid; place-items:center; box-shadow:inset 0 0 0 1px rgba(0,0,0,.08); }
 .themecard .sw i { width:15px; height:15px; border-radius:6px; display:block; box-shadow:0 0 0 2px rgba(255,255,255,.6); }
 .themecard .tn { font-weight:600; font-size:14px; line-height:1.3; }
+
+/* 單字書分組＋程度測驗 */
+.bookgroup { font-size: 14px; color: var(--muted); margin: 18px 2px 8px; letter-spacing: .04em; }
+.lvcard { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; margin-top: 12px; padding: 14px 16px; }
+.lvcard .grow { display: grid; gap: 2px; }
+.lvcard .lvic { font-size: 26px; }
+.lv-rules { margin: 0 0 16px; padding-left: 20px; line-height: 1.8; }
+.lv-dunno { text-align: center; border-style: dashed; border-color: var(--line); }
+.lv-chart { display: grid; gap: 8px; }
+.lv-row { display: grid; grid-template-columns: 5.5em 1fr 2.6em; align-items: center; gap: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.lv-row b { text-align: right; font-weight: 600; color: var(--muted); }
+.lv-row.on span, .lv-row.on b { color: var(--accent); font-weight: 700; }

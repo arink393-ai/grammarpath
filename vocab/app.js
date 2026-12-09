@@ -403,7 +403,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) cloud
 
 /* ========== 路由 ========== */
 let session = null, quiz = null;
-const routes = { home, study, quiz: quizHome, list, me, teacher };
+const routes = { home, study, quiz: quizHome, list, me, teacher, level: () => window.VR_LEVEL ? VR_LEVEL.render() : home() };
 let routeVersion=0;
 async function route() {
   const version=++routeVersion, owner=LS.token();
@@ -411,7 +411,7 @@ async function route() {
   if (h.startsWith('b=')) return importFromHash(h.slice(2));
   const [name] = h.split('?');
   const fn = routes[name] || home;
-  if(!['me','teacher'].includes(name) && !curBook().words){
+  if(!['me','teacher','level'].includes(name) && !curBook().words){
     app.innerHTML='<p role="status">正在載入單字書…</p>';
     try{await bookLoader.load(curBook().id);}catch(e){
       if(version===routeVersion && LS.current(owner))app.innerHTML='<p role="alert">單字書尚未下載，請連線後重試。</p><button class="btn" data-act="retry-load">重試</button> <a href="#me">選擇其他單字書</a>';
@@ -475,6 +475,8 @@ function home() {
     </div>
 
     <p class="small muted">每天完成 5 個不同單字後，<a href="../#/cats">回貓島領取 10 罐</a>；每隻貓咪 50 罐，兌換不加 XP。</p>
+    ${(() => { const L = window.VR_LEVEL && VR_LEVEL.last(); return `<a class="card lvcard" href="#level"><span class="lvic">🧭</span><span class="grow">${L ? `<b>程度測驗建議：${esc(VR_LEVEL.title(L.rec))}</b><span class="small muted">${esc(L.date)} · 估計認識約 ${L.est.toLocaleString()} 字 · 點這裡重新測驗</span>` : `<b>不知道該背哪一本？</b><span class="small muted">做 3 分鐘程度測驗，幫你推薦單字書</span>`}</span><span aria-hidden="true">›</span></a>`; })()}
+
     <h2>最近 7 天</h2>
     <div class="card">
       <div class="week">${days.map(x => `<div class="${x.v ? '' : 'zero'}" title="${x.v} 個"><span>${x.v || ''}</span><i style="height:${Math.max(3, x.v / max * 64)}px"></i>${x.d === t ? '今' : wk[new Date(x.d * 86400000).getUTCDay()]}</div>`).join('')}</div>
@@ -774,7 +776,10 @@ function me() {
   app.innerHTML = `<div class="fade">
     <h1>設定</h1>
     <h2>選擇單字書</h2>
-    <div class="booklist">${books.map(b => {
+    <a class="card lvcard" href="#level"><span class="lvic">🧭</span><span class="grow"><b>不知道選哪本？做程度測驗</b><span class="small muted">3 分鐘，從國中測到 GRE，推薦適合你的書</span></span><span aria-hidden="true">›</span></a>
+    ${[['school', '📘 課程單字書（國中・高中）'], ['exam', '🎯 檢定考試常考字'], ['custom', '🧑‍🏫 老師分享・自訂']].map(([g, gname]) => {
+      const gb = books.filter(b => (!isBuiltin(b.id) ? 'custom' : b.group === 'exam' || (VOCAB_CATALOG.find(x => x.id === b.id) || {}).group === 'exam' ? 'exam' : 'school') === g);
+      return gb.length ? `<h3 class="bookgroup">${gname}</h3><div class="booklist">${gb.map(b => {
       const c = summary(b), custom = !isBuiltin(b.id);
       return `<div class="card bookitem ${b.id === settings.bookId ? 'on' : ''}">
         <div class="grow" data-act="pickbook" data-id="${esc(b.id)}" style="cursor:pointer"><b>${esc(b.title)}</b>
@@ -783,7 +788,8 @@ function me() {
         ${b.id === settings.bookId ? '<span class="tag">使用中</span>' : `<button class="btn sm" data-act="pickbook" data-id="${esc(b.id)}">使用</button>`}
         ${custom ? `<button class="iconbtn" data-act="delbook" data-id="${esc(b.id)}" title="移除這本書">🗑</button>` : ''}
       </div>`;
-    }).join('')}</div>
+    }).join('')}</div>` : '';
+    }).join('')}
 
     <h2>學習</h2>
     <div class="card">

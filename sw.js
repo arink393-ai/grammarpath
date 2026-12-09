@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v315-vocab-no-double-audio";
+const CACHE = "eci-v316-exam-books";
 const SHELL = [
   "./",
   "./index.html",
@@ -104,13 +104,14 @@ const SHELL = [
   "./gc-coach.js?v=2",
   "./manifest.webmanifest",
   "./vocab/",
-  "./vocab/style.css?v=4",
+  "./vocab/style.css?v=5",
   "./vocab/books.js",
-  "./vocab/catalog.js?v=1",
+  "./vocab/catalog.js?v=2",
   "./vocab/book-loader.js?v=3",
   "./offline-content.js?v=9",
   "./vocab/account-storage.js?v=2",
-  "./vocab/app.js?v=14",
+  "./vocab/level-test.js?v=1",
+  "./vocab/app.js?v=15",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
