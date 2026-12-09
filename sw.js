@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v316-exam-books";
+const CACHE = "eci-v317-wordinfo-exam";
 const SHELL = [
   "./",
   "./index.html",
@@ -111,7 +111,7 @@ const SHELL = [
   "./offline-content.js?v=9",
   "./vocab/account-storage.js?v=2",
   "./vocab/level-test.js?v=1",
-  "./vocab/app.js?v=15",
+  "./vocab/app.js?v=16",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
