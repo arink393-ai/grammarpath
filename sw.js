@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v317-wordinfo-exam";
+const CACHE = "eci-v320-busstop-7000";
 const SHELL = [
   "./",
   "./index.html",
@@ -106,12 +106,12 @@ const SHELL = [
   "./vocab/",
   "./vocab/style.css?v=5",
   "./vocab/books.js",
-  "./vocab/catalog.js?v=2",
+  "./vocab/catalog.js?v=3",
   "./vocab/book-loader.js?v=3",
   "./offline-content.js?v=9",
   "./vocab/account-storage.js?v=2",
   "./vocab/level-test.js?v=1",
-  "./vocab/app.js?v=16",
+  "./vocab/app.js?v=17",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",

@@ -1,0 +1,609 @@
+/* 暖陽單字 BusStop 7000 — 通勤 12 分鐘學測單字
+   資料：../vocab/data/gsat1–6.js（大考中心高中英文參考詞彙表 1–6 級，與「每日單字」共用、共用快取）
+   音標：../vocab/info/<字首>.js；真人發音：../vocab/audio/<字首>/<slug>.mp3（單字與例句）
+   進度存在這台裝置的 localStorage（bs7:state）。 */
+'use strict';
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const today = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000); };
+const dayDate = n => new Date(n * 86400000 + new Date().getTimezoneOffset() * 60000);
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+
+/* ---------- 圖示（內嵌 SVG，不依賴字型） ---------- */
+const P = {
+  bus: 'M5 16V6a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v10M5 16h14M5 16v2a1 1 0 0 0 1 1h1v-3M19 16v2a1 1 0 0 1-1 1h-1v-3M5 11h14M8 13.5h.01M16 13.5h.01',
+  sun: 'M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z',
+  ticket: 'M3 8a2 2 0 0 0 0 4 2 2 0 0 1 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 0 0-4V6H3v2ZM13 6v12',
+  head: 'M4 15v-3a8 8 0 0 1 16 0v3M4 15a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2v-3ZM20 15a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2v-3Z',
+  quiz: 'M5 4h11l3 3v13H5V4ZM8 10h8M8 14h5M14 18l2-2 3 3',
+  mark: 'M6 3h12v18l-6-4-6 4V3Z',
+  check: 'M5 12.5 10 17 19 7',
+  play: 'M8 5v14l11-7L8 5Z',
+  pause: 'M8 5v14M16 5v14',
+  prev: 'M18 6 9 12l9 6V6ZM6 6v12',
+  next: 'M6 6l9 6-9 6V6ZM18 6v12',
+  loop: 'M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4',
+  speed: 'M12 14l4-4M5 18a8 8 0 1 1 14 0',
+  vol: 'M4 9v6h4l5 4V5L8 9H4ZM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11',
+  arrow: 'M5 12h14M13 6l6 6-6 6',
+  back: 'M19 12H5M11 6l-6 6 6 6',
+  gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z',
+  close: 'M6 6l12 12M18 6 6 18',
+  route: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM6 15V9a4 4 0 0 1 4-4h2M18 9v6a4 4 0 0 1-4 4h-2',
+  spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z'
+};
+const I = (n, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
+
+/* ---------- 資料 ---------- */
+const LEVELS = ['gsat1', 'gsat2', 'gsat3', 'gsat4', 'gsat5', 'gsat6'];
+let W = [], BY = {};
+const INFO = {}, infoLoaded = new Set();
+window.VOCAB_INFO_ADD = (c, d) => { Object.assign(INFO, d); infoLoaded.add(c); };
+const loadScript = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { s.remove(); no(new Error(src)); }; document.head.appendChild(s); });
+async function loadData() {
+  await Promise.all(LEVELS.map(id => loadScript('../vocab/data/' + id + '.js?v=3')));
+  const seen = new Set();
+  LEVELS.forEach((id, k) => {
+    const b = BUILTIN_BOOKS.find(x => x.id === id); if (!b) return;
+    b.words.forEach(w => { const key = w.w.toLowerCase(); if (seen.has(key)) return; seen.add(key); const o = { ...w, k: key, lv: k + 1 }; W.push(o); BY[key] = o; });
+  });
+}
+function loadInfo(word) {
+  const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
+  if (infoLoaded.has(c)) return Promise.resolve();
+  return loadScript('../vocab/info/' + c + '.js?v=12').catch(() => {});
+}
+const ph = w => { const e = INFO[w.k] || INFO[w.w]; return e ? (e.us || e.uk || '') : ''; };
+const POSZH = { 'n.': '名詞', 'v.': '動詞', 'adj.': '形容詞', 'adv.': '副詞', 'prep.': '介係詞', 'conj.': '連接詞', 'pron.': '代名詞', 'art.': '冠詞', 'aux.': '助動詞', 'interj.': '感嘆詞' };
+const posZh = p => String(p || '').split('/').map(x => POSZH[x.replace(/[()]/g, '')] || '').filter(Boolean).slice(0, 2).join('、');
+const zh1 = w => String(w.zh).split(/[；;]/)[0];
+
+/* ---------- 進度（這台裝置） ---------- */
+const KEY = 'bs7:state';
+const defaultExamYear = () => { const d = new Date(); return d.getMonth() >= 7 ? d.getFullYear() + 2 : d.getFullYear() + 1; };
+let S;
+function loadState() {
+  try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
+  if (!S || S.v !== 1) S = { v: 1, start: null, w: {}, days: {}, tickets: 0, stamps: 0, checked: 0, snap: null, set: { rate: 0.9, loop: false, newN: 8, exam: defaultExamYear() } };
+}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const D = () => (S.days[today()] = S.days[today()] || {});
+const learned = () => Object.keys(S.w).filter(k => BY[k]);
+const unlocked = () => W.filter(w => S.start && w.lv < S.start.lv).length + learned().filter(k => !(S.start && BY[k].lv < S.start.lv)).length;
+const basket = () => learned().filter(k => S.w[k].bk);
+
+/* 公車誤點券：漏掉的日子自動用券保住連續天數 */
+function processMissed() {
+  const t = today();
+  if (S.checked >= t - 1) { S.checked = t; return; }
+  const doneDays = Object.keys(S.days).map(Number).filter(d => d < t && (S.days[d].stamp || S.days[d].ticket));
+  if (doneDays.length) {
+    let last = Math.max(...doneDays);
+    for (let d = last + 1; d < t && d - last <= 30; d++) {
+      if (S.days[d] && (S.days[d].stamp || S.days[d].ticket)) continue;
+      if (S.tickets > 0) { S.tickets--; S.days[d] = { ...(S.days[d] || {}), ticket: 1 }; S._usedTicket = (S._usedTicket || 0) + 1; }
+      else break;
+    }
+  }
+  S.checked = t; save();
+}
+function streak() {
+  let t = today(), n = 0;
+  const ok = d => S.days[d] && (S.days[d].stamp || S.days[d].ticket);
+  if (!ok(t)) t--;
+  while (ok(t)) { n++; t--; }
+  return n;
+}
+function maybeStamp() {
+  const d = D();
+  if (d.stamp || !(d.warm && d.news && d.cloze)) return false;
+  d.stamp = 1; S.stamps = (S.stamps || 0) + 1;
+  let gift = false;
+  if (S.stamps % 5 === 0) { S.tickets++; gift = true; }
+  save();
+  setTimeout(() => toast(gift ? '☀️ 蓋上暖陽印章！滿 5 天，送你 1 張公車誤點券 🎫' : '☀️ 今日路線完成，蓋上暖陽印章！'), 400);
+  return true;
+}
+
+/* ---------- 改良版 SM-2（反應時間＋對錯自動評分） ---------- */
+function grade(k, ok, ms, src) {
+  const r = S.w[k] = S.w[k] || { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k] ? BY[k].lv : 0, seen: today() };
+  const q = !ok ? 1 : ms <= 5000 ? 5 : 3;
+  r.ef = Math.max(1.3, r.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
+  let iv;
+  if (q === 1) { r.n = 0; iv = 1; r.bk = true; r.bs = (src || 'warm') + '1'; }
+  else if (q === 3) { iv = 2; if (src === 'warm') { r.bk = true; r.bs = 'warm3'; } }
+  else { r.n++; iv = r.n === 1 ? 1 : r.n === 2 ? 4 : Math.min(60, Math.round((r.iv || 4) * r.ef)); }
+  r.iv = iv; r.due = today() + iv; r.ms = Math.round(ms); r.q = q; r.u = Date.now(); r.ld = today();
+  save();
+  return q;
+}
+
+/* ---------- 發音：先用網站的真人 MP3，沒有才用裝置語音 ---------- */
+const slug = t => String(t).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const mp3 = t => { const s = slug(t); return s ? '../vocab/audio/' + (/^[a-z]/.test(s) ? s[0] : '_') + '/' + s + '.mp3' : ''; };
+const A = new Audio(); A.preload = 'auto';
+function tts(text, lang, rate) {
+  return new Promise(res => {
+    try {
+      if (!window.speechSynthesis || document.hidden) return res(false);
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text); u.lang = lang; u.rate = rate || 1;
+      let done = false; const fin = () => { if (!done) { done = true; res(true); } };
+      u.onend = fin; u.onerror = fin; setTimeout(fin, Math.min(12000, 1500 + text.length * 180));
+      speechSynthesis.speak(u);
+    } catch (e) { res(false); }
+  });
+}
+function playUrl(url, rate) {
+  return new Promise(res => {
+    if (!url) return res(false);
+    const end = ok => { A.onended = A.onerror = null; res(ok); };
+    A.onended = () => end(true); A.onerror = () => end(false);
+    A.src = url; A.playbackRate = rate || 1; A.defaultPlaybackRate = rate || 1;
+    A.play().catch(() => end(false));
+  });
+}
+async function say(text, rate) { const ok = await playUrl(mp3(text), rate || 1); if (!ok) await tts(text, 'en-US', (rate || 1) * 0.9); }
+
+/* ---------- 共用：選項與干擾項 ---------- */
+function distract(w, n, field) {
+  const pool = W.filter(x => x.lv === w.lv && x.k !== w.k && zh1(x) !== zh1(w));
+  const samePos = pool.filter(x => String(x.pos).split('/')[0] === String(w.pos).split('/')[0]);
+  const src = samePos.length >= n * 3 ? samePos : pool;
+  const out = [], seen = new Set([field === 'w' ? w.w.toLowerCase() : zh1(w)]);
+  for (const x of shuffle(src)) { const v = field === 'w' ? x.w.toLowerCase() : zh1(x); if (seen.has(v)) continue; seen.add(v); out.push(x); if (out.length >= n) break; }
+  return out;
+}
+const blankOf = w => { const m = String(w.ex || '').match(new RegExp('\\b' + w.w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i')); return m ? m.index : -1; };
+const markEx = w => { const i = blankOf(w); return i < 0 ? esc(w.ex) : esc(w.ex.slice(0, i)) + '<mark>' + esc(w.ex.slice(i, i + w.w.length)) + '</mark>' + esc(w.ex.slice(i + w.w.length)); };
+
+/* ---------- 防中斷：狀態快照 ---------- */
+let MOD = null; // 目前模組的執行狀態
+function snap(extra) { if (!MOD) return; S.snap = { mod: MOD.mod, day: today(), i: MOD.i, items: MOD.items, ...extra }; save(); }
+function snapFor(mod) { const s = S.snap; return s && s.mod === mod && s.day === today() ? s : null; }
+
+/* ---------- 版面 ---------- */
+function tabbar(active) {
+  $('#tabbar').innerHTML = [['home', 'route', '路線首頁'], ['news', 'head', '耳機播報'], ['cloze', 'quiz', '實戰驗收'], ['basket', 'mark', '錯題籃']]
+    .map(([h, ic, t]) => `<a href="#${h}" class="${active === h ? 'on' : ''}" ${active === h ? 'aria-current="page"' : ''}>${I(ic)}<span>${t}</span></a>`).join('');
+}
+const focusMode = on => document.body.classList.toggle('focus', !!on);
+const qtop = (title, i, n, mod) => `<div class="qtop"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a>
+  <div class="grow"><div class="qtitle">${esc(title)}</div><div class="bar"><i style="width:${n ? Math.round(i / n * 100) : 0}%"></i></div></div>
+  <span class="saved" title="每一題都會自動存檔">防中斷・已保存</span><span class="num small muted">${Math.min(i + 1, n)} / ${n}</span></div>`;
+
+/* ================= 入站定位（Level 1–6 程度快篩：每級一個字，憑第一直覺） ================= */
+let PL = null;
+const plSkipped = lv => W.filter(w => w.lv < lv).length;
+function plSuggest() { const st = PL.done ? PL.start : PL.lv; return { st, hi: Math.min(6, st + 2) }; }
+function placement() {
+  focusMode(true); tabbar('');
+  if (!PL) PL = { lv: 1, words: [1, 2, 3, 4, 5, 6].map(lv => shuffle(W.filter(w => w.lv === lv && w.zh && !/\s|\//.test(w.w)))[0]), passed: {}, done: false };
+  const { st, hi } = plSuggest(), w = PL.words[PL.lv - 1], skipped = plSkipped(st);
+  const steps = [1, 2, 3, 4, 5, 6].map(lv => { const cls = PL.passed[lv] ? 'ok' : (!PL.done && lv === PL.lv) || (PL.done && lv === PL.start) ? 'now' : '';
+    return `<div class="lvstep ${cls}"><span>Lv.${lv}</span>${PL.passed[lv] ? I('check', 'sm') : cls === 'now' ? I('bus', 'sm') : '<i class="ring"></i>'}</div>`; }).join('');
+  const card = PL.done
+    ? `<div class="card done-hero"><div class="big-emoji">🚏</div><h1>定位完成：從 Level ${st} 上車</h1><p class="muted" style="margin-top:6px">${st >= 6 ? 'Level 1–5 你都秒懂，直接挑戰最高級！' : '這一站開始的字還不夠熟，從這裡背起最有效率。'}</p></div>`
+    : `<article class="card center"><div class="row" style="justify-content:space-between"><span class="chip warm">大考中心 Level ${PL.lv} 測驗字</span><button class="iconbtn" data-act="pl-say" aria-label="播放單字發音" style="width:42px;height:42px">${I('vol', 'sm')}</button></div>
+        <div class="word" style="margin-top:14px">${esc(w.w)}</div><div class="ph mono" id="ph">${esc(ph(w))}</div>
+        <p class="muted" style="margin-top:12px">看到這個單字時，你的第一直覺是？</p></article>
+      <div class="opts">
+        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！跳過這級</b><span class="small">${esc((w.pos ? w.pos + ' ' : '') + w.zh)}</span></button>
+        <button class="opt" data-act="pl-stop">${I('quiz')}<span class="grow">有點印象，但不太確定</span>${I('arrow', 'sm')}</button>
+        <button class="opt" data-act="pl-stop">${I('close')}<span class="grow">完全沒看過這個字</span>${I('arrow', 'sm')}</button></div>`;
+  app.innerHTML = `<div class="fade">
+    <div class="qtop"><a class="iconbtn" href="${S.start ? '#home' : '#placement'}" data-act="pl-quit" aria-label="返回">${I('back')}</a>
+      <div class="grow center"><b class="qtitle" style="font-size:17px;color:var(--ink)">程度快篩測驗</b><div class="small muted">大考中心 1–6 級切入定位</div></div>
+      <span class="chip mono">${PL.done ? 6 : PL.lv} / 6</span></div>
+    <div class="lvsteps" role="group" aria-label="大考中心字彙分級">${steps}</div>
+    <p class="small muted center" style="margin:8px 0 16px">已精熟的基礎單字不浪費時間重複考，幫你定位最適合的上車站點。</p>
+    ${card}
+    <article class="suggest"><div class="row"><b class="grow">建議切入點：Level ${st}${hi > st ? '–' + hi : ''} 學測核心區</b>${I('bus')}</div>
+      <p>${skipped ? `已自動跳過 Level 1${st > 2 ? '–' + (st - 1) : ''}（約 ${skipped.toLocaleString()} 個基礎單字），為你省下約 ${Math.round(skipped / S.set.newN).toLocaleString()} 天重複練習時間！` : '從第一級開始把基礎打穩，一站一站往上搭。'}</p></article>
+    <button class="btn primary block" data-act="pl-use" style="margin-top:14px">從 Level ${st} 核心區上車出發 ${I('arrow')}</button>
+  </div>`;
+  if (w && !PL.done) loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+}
+
+/* ================= 路線首頁 ================= */
+const SCENES = ['清晨的巷口早餐店', '黃昏河堤', '雨後的校門口', '夜市燈籠街', '海風漁港', '山腰茶園', '老街車站', '港邊燈塔', '圖書館前的榕樹', '稻田邊的小站', '河濱自行車道', '學測考場・終點站'];
+function home() {
+  focusMode(false); tabbar('home'); MOD = null;
+  const t = today(), d = S.days[t] || {}, total = W.length, un = unlocked(), pct = total ? un / total * 100 : 0;
+  const examDay = Math.floor(Date.UTC(S.set.exam, 0, 20) / 86400000), left = Math.max(0, examDay - t);
+  const remain = Math.max(0, total - un), rounds = remain ? left * S.set.newN / remain : 0;
+  const startLv = S.start ? S.start.lv : 3, curLv = nextNewWords(1)[0]?.lv || 6;
+  const reviewN = dueList().length, lv2 = Math.min(6, Math.max(curLv, startLv) + 2);
+  const stops = [
+    { id: 'warm', ic: 'sun', t: '1. 暖身喚醒', s: `3 分鐘・${Math.min(10, Math.max(reviewN, learned().length ? 10 : 0)) || 10} 題記憶曲線快篩`, done: d.warm },
+    { id: 'news', ic: 'head', t: '2. 今日新知（耳機模式）', s: `5 分鐘・${S.set.newN} 個新單字・主動播報`, done: d.news },
+    { id: 'cloze', ic: 'quiz', t: '3. 實戰驗收（學測模擬）', s: '4 分鐘・情境克漏字 + 詞彙選擇', done: d.cloze }];
+  const nowId = (stops.find(s => !s.done) || {}).id;
+  const wk = ['一', '二', '三', '四', '五', '六', '日'], dow = (dayDate(t).getDay() + 6) % 7;
+  const cal = wk.map((w, k) => { const n = t - dow + k, x = S.days[n] || {}; const cls = x.stamp ? 'stamp' : x.ticket ? 'ticket' : ''; return `<div class="wd">${w}</div>`; }).join('') +
+    wk.map((w, k) => { const n = t - dow + k, x = S.days[n] || {}; const cls = [x.stamp ? 'stamp' : x.ticket ? 'ticket' : '', n === t ? 'today' : ''].join(' ');
+      return `<div class="d ${cls}" title="${dayDate(n).getMonth() + 1}/${dayDate(n).getDate()}">${x.stamp ? I('sun', 'sm') : x.ticket ? I('ticket', 'sm') : n === t ? I('bus', 'sm') : dayDate(n).getDate()}</div>`; }).join('');
+  const station = (S.stamps || 0) + 1, scene = SCENES[(station - 1) % SCENES.length], nextScene = SCENES[station % SCENES.length];
+  app.innerHTML = `<div class="fade">
+    <a class="backsite" href="../#/vocab">‹ English Cat Island</a>
+    <div class="top"><span class="brand-badge">${I('bus')}</span><div class="brand grow"><b>暖陽單字</b><span>BusStop 7000</span></div>
+      <span class="chip warm" title="連續打卡天數">${I('sun', 'sm')} ${streak()} 天</span><span class="chip" title="公車誤點券">${I('ticket', 'sm')} ×${S.tickets}</span>
+      <a class="iconbtn" href="#settings" aria-label="設定" style="width:40px;height:40px">${I('gear', 'sm')}</a></div>
+    ${S._usedTicket ? `<div class="welcome">${I('ticket')}<span>你漏掉了 ${S._usedTicket} 天，已自動用掉 ${S._usedTicket} 張誤點券，連續天數保住了！</span></div>` : ''}
+    <article class="card progress-card"><div class="head"><h3>7000 單字總進度</h3><span class="num" style="font-weight:800">${pct.toFixed(1)}%</span></div>
+      <div class="bar" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct.toFixed(1)}%"></i></div>
+      <div class="foot"><span>已解鎖 <span class="num">${un.toLocaleString()}</span> / <span class="num">${total.toLocaleString()}</span> 字</span>
+        <span>${remain ? (rounds >= 1 ? `學測前可完成 <b>${rounds.toFixed(1)}</b> 輪` : `學測前可背完 <b>${Math.round(rounds * 100)}%</b>`) : '<b>全部解鎖！</b>'}</span></div>
+      <p class="small muted" style="margin-top:6px">大考中心高中英文參考詞彙表 1–6 級（俗稱 7000 單字）・距 ${S.set.exam} 學測約 ${left} 天</p></article>
+    <div class="route-head"><h2>今日 12 分鐘公車路線</h2><span class="lvl">Level ${Math.max(curLv, startLv)}–${lv2} 核心區</span></div>
+    <article class="card route"><img class="scene" src="img/route-bus.webp" alt="清晨暖陽下，公車沿著林蔭大道行駛的插畫" width="960" height="536">
+      <div class="stops">${stops.map(s => `<a class="stop ${s.done ? 'done' : s.id === nowId ? 'now' : ''}" href="#${s.id}"><span class="dot">${s.done ? I('check') : I(s.ic)}</span>
+        <span class="grow"><b>${s.t}</b><small>${s.s}</small></span>${s.done ? '<span class="tag">已完成</span>' : s.id === nowId ? I('arrow') : ''}</a>`).join('')}</div></article>
+    <article class="card" style="margin-top:14px"><div class="row" style="justify-content:space-between"><h3>溫柔打卡月曆</h3><span class="small muted">每滿 5 天送 1 張誤點券</span></div>
+      <div class="cal" aria-label="本週打卡">${cal}</div>
+      <p class="small muted" style="margin-top:10px">${I('sun', 'sm')} 暖陽印章　${I('ticket', 'sm')} 用誤點券保住的日子　${I('bus', 'sm')} 今天</p></article>
+    <article class="card scenery" style="margin-top:14px"><span class="big-emoji">🏞️</span><div><div class="no">沿途解鎖風景・第 ${station} 站</div><b>${esc(scene)}</b>
+      <p class="small muted">${d.stamp ? `今天已到站！明天巴士開往「${esc(nextScene)}」。` : `完成今日任務，巴士將開往下一站「${esc(nextScene)}」。`}</p></div></article>
+    ${basket().length ? `<a class="card row" href="#basket" style="margin-top:14px;text-decoration:none">${I('mark')}<span class="grow"><b>今日錯題籃：${basket().length} 個字</b><br><span class="small muted">聽音拼字，答對就移出錯題籃</span></span>${I('arrow')}</a>` : ''}
+  </div>`;
+  if (S._usedTicket) { delete S._usedTicket; save(); }
+}
+
+/* ---------- 選字 ---------- */
+function nextNewWords(n) {
+  const startLv = S.start ? S.start.lv : 1, out = [];
+  for (const w of W) { if (w.lv < startLv || S.w[w.k]) continue; out.push(w); if (out.length >= n) break; }
+  return out;
+}
+function dueList() {
+  const t = today();
+  return learned().filter(k => S.w[k].due <= t && S.w[k].seen < t).sort((a, b) => (S.w[b].bk ? 1 : 0) - (S.w[a].bk ? 1 : 0) || S.w[a].due - S.w[b].due);
+}
+
+/* ================= 1. 暖身喚醒（聽音辨義＋反應秒數） ================= */
+let TICK = 0;
+function warm() {
+  focusMode(true); tabbar('');
+  const d = D();
+  if (!MOD || MOD.mod !== 'warm') {
+    const sp = snapFor('warm');
+    let items = sp && sp.items;
+    if (!items) {
+      const due = dueList(); const extra = learned().filter(k => !due.includes(k) && S.w[k].seen < today()).sort((a, b) => S.w[a].due - S.w[b].due);
+      items = due.concat(extra).slice(0, 10).map(k => ({ k }));
+    }
+    MOD = { mod: 'warm', items, i: sp ? sp.i : 0, res: sp ? sp.res || [] : [], resumed: !!(sp && sp.i > 0) };
+  }
+  const M = MOD;
+  clearInterval(TICK);
+  if (!M.items.length) {
+    d.warm = 1; save(); maybeStamp();
+    app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">🌅</div><h1>還沒有舊單字可以複習</h1><p class="muted" style="margin-top:6px">第一天先從「今日新知」開始，明天起暖身就會出現你背過的字。</p></div>
+      <a class="btn primary block" href="#news">${I('head')} 前往第 2 站：耳機播報</a><a class="btn ghost block" href="#home">回路線首頁</a></div>`;
+    return;
+  }
+  if (M.i >= M.items.length) return warmDone();
+  snap({ res: M.res });
+  const it = M.items[M.i], w = BY[it.k]; if (!w) { M.i++; return warm(); }
+  const r = S.w[it.k] || {}, ago = Math.max(1, today() - (r.ld || r.seen || today()));
+  const opts = it.opts || (it.opts = shuffle([w.k, ...distract(w, 3, 'zh').map(x => x.k)]));
+  const blind = S.set.blind;
+  app.innerHTML = `<div class="fade">
+    <div class="qtop"><a class="iconbtn" href="#home" aria-label="返回路線圖">${I('back')}</a>
+      <div class="grow"><div class="row" style="justify-content:space-between"><span class="qtitle">第 1 站：暖身喚醒</span><span class="mono small">${M.i + 1} / ${M.items.length}</span></div><div class="bar"><i style="width:${Math.round(M.i / M.items.length * 100)}%"></i></div></div>
+      <span class="chip sage mono" id="timer" aria-label="反應時間">0.0s</span></div>
+    ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 題！</span></div>` : ''}
+    <article class="card center">
+      <div class="row" style="justify-content:space-between"><span class="chip warm">${ago} 天前學過・記憶曲線複習</span><span class="small" style="font-family:var(--display);font-weight:800;color:var(--ink-2)">${blind ? '純聽力盲測' : '聽音辨義'}</span></div>
+      <button class="listen-big" data-act="w-say" aria-label="播放單字發音">${I('vol')}</button>
+      <div class="${blind ? 'blind' : ''}"><div class="word">${esc(w.w)}</div><div class="ph mono" id="ph">${esc(ph(w))}</div></div>
+      <button class="chip" data-act="w-blind" style="margin-top:10px;cursor:pointer">${I('spark', 'sm')} ${blind ? '顯示單字' : '切換純聽力盲測'}</button>
+    </article>
+    <div class="opts" role="radiogroup" aria-label="詞義選項">${opts.map((k, j) => `<button class="opt" data-act="w-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span class="grow">${esc((BY[k].pos ? BY[k].pos + ' ' : '') + BY[k].zh)}</span></button>`).join('')}</div>
+    <div id="fb"></div></div>`;
+  M.resumed = false; M.busy = false;
+  loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+  M.t0 = performance.now();
+  say(w.w, S.set.rate).then(() => { if (!M.busy) M.t0 = performance.now(); });
+  TICK = setInterval(() => { const t = $('#timer'); if (!t || M.busy) return clearInterval(TICK); t.textContent = ((performance.now() - M.t0) / 1000).toFixed(1) + 's'; }, 100);
+}
+function warmPick(j) {
+  const M = MOD; if (!M || M.busy) return; M.busy = true; clearInterval(TICK);
+  const it = M.items[M.i], w = BY[it.k], ok = it.opts[j] === it.k, ms = performance.now() - M.t0;
+  const before = (S.w[it.k] || {}).iv || 0;
+  const q = grade(it.k, ok, ms, 'warm'); M.res.push({ k: it.k, ok, q });
+  const t = $('#timer'); if (t) t.textContent = (ms / 1000).toFixed(1) + 's';
+  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; if (it.opts[x] === it.k) { b.classList.add('right'); b.insertAdjacentHTML('beforeend', I('check')); } else if (x === j) b.classList.add('wrong'); });
+  const iv = S.w[it.k].iv, last = M.i + 1 >= M.items.length;
+  const msg = q === 5 ? ['秒答對！已內化為長期記憶', `SM-2 記憶曲線調整：複習間隔從 ${before || 1} 天${iv > (before || 1) ? '拉長至' : '調整為'} ${iv} 天後再見。`]
+    : q === 3 ? [`答對了，但想了 ${(ms / 1000).toFixed(1)} 秒`, '記憶有點模糊：2 天後再見一次，也放進今日錯題籃拼字加練。']
+    : ['這個字還要再加強', `${esc(w.w)} ＝ ${esc(w.zh)}。已放進今日錯題籃，明天暖身優先複習。`];
+  $('#fb').innerHTML = `<article class="feedback ${q === 1 ? 'no' : ''}"><div class="row"><b class="grow">${msg[0]}</b>${q === 5 ? I('spark') : ''}</div><p>${msg[1]}</p></article>
+    <button class="btn primary block" data-act="w-next" style="margin-top:12px">${last ? `完成暖身・前往第 2 站耳機播報` : '下一題'} ${I('arrow')}</button>`;
+  if (!ok) say(w.w, S.set.rate);
+  snap({ res: M.res });
+}
+function warmDone() {
+  const M = MOD, d = D(); d.warm = 1; S.snap = null; save(); maybeStamp();
+  MOD = null; location.hash = d.news ? '#home' : '#news';
+}
+
+/* ================= 2. 今日新知（耳機主動播報） ================= */
+let RUN = 0; // 播放序號：換字、暫停時讓舊的播放鏈停下
+function news() {
+  focusMode(true); tabbar('news');
+  const d = D();
+  if (!d.newKeys || !d.newKeys.length) { d.newKeys = nextNewWords(S.set.newN).map(w => w.k); save(); }
+  if (!d.newKeys.length) {
+    app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">🏁</div><h1>全部單字都解鎖了！</h1><p class="muted" style="margin-top:6px">接下來每天的暖身與錯題籃會幫你維持記憶。</p></div><a class="btn primary block" href="#home">回路線首頁</a></div>`;
+    return;
+  }
+  if (!MOD || MOD.mod !== 'news') { const sp = snapFor('news'); MOD = { mod: 'news', items: d.newKeys, i: sp ? Math.min(sp.i, d.newKeys.length) : 0, playing: false, phase: '', resumed: !!(sp && sp.i > 0 && !d.news) }; }
+  const M = MOD;
+  if (M.i >= M.items.length) return newsDone();
+  snap();
+  const w = BY[M.items[M.i]];
+  app.innerHTML = `<div class="fade">
+    <div class="qtop"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><div class="grow"><div class="qtitle">今日新知・耳機模式</div></div>
+      <span class="saved">防中斷即時保存中</span><span class="num small muted">${M.i + 1} / ${M.items.length}</span></div>
+    ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 個單字！</span></div>` : ''}
+    <div class="card">
+      <div class="row" style="justify-content:space-between"><span class="lvl-chip">大考中心 Level ${w.lv}</span><span class="small muted">${I('head', 'sm')} 鎖定螢幕可持續播報</span></div>
+      <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph">${esc(ph(w))}</div>
+      <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
+      ${w.ex ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
+      ${w.col && w.col.length ? `<p class="small" style="margin-top:12px"><b class="muted">搭配詞</b>　${w.col.slice(0, 2).map(c => `${esc(c[0])}（${esc(c[1])}）`).join('、')}</p>` : ''}
+      <div class="shadow-note">${I('head', 'sm')}<span>播報完自動留白 2 秒跟讀</span><span class="gap">2.0s</span></div>
+      <div class="toggles"><button class="toggle ${S.set.rate < 1 ? 'on' : ''}" data-act="n-rate">${I('speed', 'sm')} ${S.set.rate < 1 ? '0.9x 清晰慢速' : '1.0x 正常語速'}</button>
+        <button class="toggle ${S.set.loop ? 'on' : ''}" data-act="n-loop">${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}</button></div>
+      <div class="player"><button class="iconbtn" data-act="n-prev" aria-label="上一個單字">${I('prev')}</button>
+        <button class="play" data-act="n-play" aria-label="${M.playing ? '暫停' : '播報單字與例句'}">${M.playing ? I('pause') : I('play')}</button>
+        <button class="iconbtn" data-act="n-next" aria-label="下一個單字">${I('next')}</button></div>
+      <div class="phase" id="phase">${M.playing ? esc(M.phase) : '按 ▶ 開始播報：單字 → 中文 → 例句 → 跟讀留白'}</div>
+      <div class="dots">${M.items.map((k, j) => `<i class="${j < M.i ? 'done' : j === M.i ? 'on' : ''}"></i>`).join('')}</div>
+    </div>
+    ${D().news ? '' : `<button class="btn ghost block" data-act="n-skip" style="margin-top:10px">這批字都聽完了，直接去實戰驗收</button>`}
+  </div>`;
+  M.resumed = false;
+  loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+  mediaMeta(w);
+}
+function mediaMeta(w) {
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `${w.w}　${zh1(w)}`, artist: '暖陽單字・今日新知', album: `大考中心 Level ${w.lv}`, artwork: [{ src: '../icons/icon-512.png', sizes: '512x512', type: 'image/png' }] });
+    navigator.mediaSession.setActionHandler('play', () => newsPlay(true));
+    navigator.mediaSession.setActionHandler('pause', () => newsStop());
+    navigator.mediaSession.setActionHandler('nexttrack', () => newsJump(1));
+    navigator.mediaSession.setActionHandler('previoustrack', () => newsJump(-1));
+  } catch (e) {}
+}
+const setPhase = t => { if (MOD) MOD.phase = t; const p = $('#phase'); if (p) p.textContent = t; };
+async function newsPlay(fromUser) {
+  const M = MOD; if (!M || M.mod !== 'news') return;
+  const my = ++RUN; M.playing = true; news();
+  if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = 'playing'; } catch (e) {}
+  while (MOD === M && RUN === my && M.i < M.items.length) {
+    const w = BY[M.items[M.i]], rate = S.set.rate;
+    setPhase('🔊 單字'); await say(w.w, rate); if (RUN !== my) return;
+    await playUrl('silence-1s.wav', 1); if (RUN !== my) return;
+    setPhase('🀄 詞性與中文'); await tts(`${posZh(w.pos) ? posZh(w.pos) + '，' : ''}${w.zh.replace(/；/g, '，')}`, 'zh-TW', rate < 1 ? 0.95 : 1.05); if (RUN !== my) return;
+    if (w.ex) { setPhase('📖 學測高頻例句'); await say(w.ex, rate); if (RUN !== my) return; }
+    setPhase('🗣️ 換你跟讀（留白 2 秒）'); const ok = await playUrl('silence-2s.wav', 1); if (!ok) await new Promise(r => setTimeout(r, 2000)); if (RUN !== my) return;
+    markLearned(w.k);
+    if (S.set.loop) continue;
+    M.i++; snap();
+    if (M.i >= M.items.length) break;
+    news(); M.playing = true; const pb = app.querySelector('[data-act="n-play"]'); if (pb) { pb.innerHTML = I('pause'); pb.setAttribute('aria-label', '暫停'); }
+  }
+  if (MOD === M && RUN === my && M.i >= M.items.length) { M.playing = false; newsDone(); }
+}
+function newsStop() { RUN++; if (MOD) MOD.playing = false; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = 'paused'; } catch (e) {} if (MOD && MOD.mod === 'news') news(); }
+function newsJump(dir) {
+  const M = MOD; if (!M || M.mod !== 'news') return;
+  const was = M.playing; RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {}
+  if (dir > 0) markLearned(M.items[M.i]);
+  M.i = Math.max(0, Math.min(M.items.length, M.i + dir)); M.playing = false; snap();
+  if (M.i >= M.items.length) return newsDone();
+  if (was) newsPlay(); else news();
+}
+function markLearned(k) { if (!S.w[k]) { S.w[k] = { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k].lv, seen: today() }; save(); } }
+function newsDone() {
+  const d = D(); d.newKeys.forEach(markLearned); d.news = 1; S.snap = null; save(); const stamped = maybeStamp();
+  RUN++; MOD = null;
+  if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = 'none'; } catch (e) {}
+  app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">🎧</div><h1>今日 ${d.newKeys.length} 個新字聽完了！</h1>
+    <p class="muted" style="margin-top:6px">${d.newKeys.map(k => esc(BY[k].w)).join('・')}</p></div>
+    ${d.cloze ? '' : `<a class="btn primary block" href="#cloze">${I('quiz')} 下一站：實戰驗收</a>`}
+    <a class="btn ${d.cloze ? 'primary' : 'ghost'} block" href="#home">回路線首頁</a></div>`;
+  if (stamped) setTimeout(home, 1200);
+}
+
+/* ================= 3. 實戰驗收（情境克漏字 2 ＋ 詞彙選擇 3） ================= */
+function buildCloze() {
+  const d = D();
+  let keys = (d.newKeys || []).filter(k => BY[k]);
+  if (keys.length < 5) keys = keys.concat(learned().filter(k => !keys.includes(k)).sort((a, b) => S.w[a].due - S.w[b].due)).slice(0, 5);
+  keys = shuffle(keys);
+  const withBlank = keys.filter(k => blankOf(BY[k]) >= 0), clozeK = withBlank.slice(0, 2);
+  const rest = keys.filter(k => !clozeK.includes(k)).slice(0, 5 - clozeK.length);
+  const mk = (k, type) => { const w = BY[k]; return { k, type, opts: shuffle([k, ...distract(w, 3, 'w').map(x => x.k)]) }; };
+  return [...clozeK.map(k => mk(k, 'cloze')), ...rest.map(k => mk(k, 'choice'))];
+}
+function cloze() {
+  focusMode(true); tabbar('cloze');
+  const d = D();
+  if (!d.news && !(d.newKeys && d.newKeys.length) && learned().length < 5) {
+    app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">🎧</div><h1>先聽完今日新知</h1><p class="muted" style="margin-top:6px">實戰驗收會考今天的新字，先去「耳機模式」聽一輪吧。</p></div><a class="btn primary block" href="#news">${I('head')} 前往今日新知</a></div>`;
+    return;
+  }
+  if (!MOD || MOD.mod !== 'cloze') {
+    const sp = snapFor('cloze');
+    if (!d.clozeItems || d.cloze && !sp) { d.clozeItems = buildCloze(); save(); }
+    MOD = { mod: 'cloze', items: d.clozeItems, i: sp ? sp.i : 0, res: sp ? sp.res || [] : [], resumed: !!(sp && sp.i > 0) };
+  }
+  const M = MOD;
+  if (!M.items.length) { d.cloze = 1; save(); return clozeDone(); }
+  if (M.i >= M.items.length) return clozeDone();
+  snap({ res: M.res });
+  const it = M.items[M.i], w = BY[it.k];
+  let body;
+  if (it.type === 'cloze') {
+    const b = blankOf(w);
+    body = `<div class="row" style="justify-content:space-between"><span class="lvl-chip">情境克漏字・學測混合題型</span><button class="iconbtn" data-act="c-read" aria-label="朗讀短文" disabled>${I('vol')}</button></div>
+      <p class="passage" style="margin-top:12px">${esc(w.ex.slice(0, b))}<span class="blank" id="blank">( 1 )</span>${esc(w.ex.slice(b + w.w.length))}</p>
+      <p class="small muted" id="exzh" style="margin-top:6px" hidden>${esc(w.exZh || '')}</p>`;
+  } else {
+    body = `<span class="lvl-chip">詞彙選擇</span><p class="meaning" style="margin-top:12px"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</p><p class="small muted" style="margin-top:4px">哪一個英文字是這個意思？</p>`;
+  }
+  app.innerHTML = `<div class="fade">${qtop('實戰驗收', M.i, M.items.length)}
+    ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 題！</span></div>` : ''}
+    <div class="card">${body}
+      <div class="opts">${it.opts.map((k, j) => `<button class="opt" data-act="c-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span>${esc(BY[k].w)}<span class="cz" hidden>（${esc(zh1(BY[k]))}）</span></span></button>`).join('')}</div>
+      <div id="fb"></div></div></div>`;
+  M.resumed = false; M.busy = false; M.t0 = performance.now();
+}
+function clozePick(j) {
+  const M = MOD; if (!M || M.busy) return; M.busy = true;
+  const it = M.items[M.i], w = BY[it.k], ok = it.opts[j] === it.k, ms = performance.now() - M.t0;
+  const q = grade(it.k, ok, ms, it.type); M.res.push({ k: it.k, ok, q });
+  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; b.querySelector('.cz').hidden = false; if (it.opts[x] === it.k) b.classList.add('right'); else if (x === j) b.classList.add('wrong'); });
+  const bl = $('#blank'); if (bl) bl.textContent = w.w;
+  const ez = $('#exzh'); if (ez) ez.hidden = false;
+  const rd = app.querySelector('[data-act="c-read"]'); if (rd) rd.disabled = false;
+  const col = w.col && w.col[0];
+  $('#fb').innerHTML = `<div class="feedback ${ok ? '' : 'no'}">${ok ? `太棒了！正確答案是 (${'ABCD'[it.opts.indexOf(it.k)]}) ${esc(w.w)}` : `正確答案是 (${'ABCD'[it.opts.indexOf(it.k)]}) <b>${esc(w.w)}</b>：${esc(w.zh)}。已放進今日錯題籃。`}</div>
+    ${col ? `<div class="tipbox">${I('spark', 'sm')} 搭配詞提醒：<b>${esc(col[0])}</b>（${esc(col[1])}）是學測作文好用的片語！</div>` : ''}
+    <button class="btn primary block" data-act="c-next" style="margin-top:12px">${M.i + 1 < M.items.length ? '下一題' : '完成驗收'} ${I('arrow')}</button>`;
+  say(it.type === 'cloze' ? w.ex : w.w, S.set.rate);
+  snap({ res: M.res });
+}
+function clozeDone() {
+  const M = MOD, d = D(); d.cloze = 1; S.snap = null; save(); const stamped = maybeStamp();
+  const right = M ? M.res.filter(r => r.ok).length : 0, n = M ? M.items.length : 0; MOD = null;
+  app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">${right === n ? '🏆' : '📝'}</div><h1>驗收完成：${right} / ${n}</h1>
+    <p class="muted" style="margin-top:6px">${basket().length ? `錯題籃有 ${basket().length} 個字，明天會優先複習；現在也可以去拼字加練。` : '全部答對，錯題籃是空的！'}</p></div>
+    ${basket().length ? `<a class="btn sage block" href="#basket">${I('mark')} 去錯題籃加練</a>` : ''}
+    <a class="btn primary block" href="#home">回路線首頁</a></div>`;
+  if (stamped) setTimeout(home, 1400);
+}
+
+/* ================= 錯題籃：聽音拼字（答錯、猶豫超過 5 秒的字） ================= */
+const SRC_ZH = { warm1: '暖身快篩答錯', warm3: '暖身快篩猶豫超過 5 秒', cloze1: '情境克漏字誤選', choice1: '詞彙選擇題答錯' };
+const maskOf = (w, shown) => w.split('').map((c, i) => /[a-z]/i.test(c) ? (i === 0 || i === w.length - 1 || shown.has(i) ? c : '_') : c).join(' ');
+function basketView() {
+  focusMode(false); tabbar('basket');
+  const t = today(), pend = basket(), todayList = learned().filter(k => S.w[k].bk || S.w[k].sp === t);
+  if (!MOD || MOD.mod !== 'basket') MOD = { mod: 'basket', items: pend, i: 0, shown: new Set() };
+  const M = MOD;
+  M.items = M.items.filter(k => S.w[k] && (S.w[k].bk || k === M.items[M.i]));
+  const cur = M.items[M.i], w = cur && BY[cur], b = w ? blankOf(w) : -1;
+  const head = `<div class="top"><span class="brand-badge" style="background:var(--caramel-soft);color:var(--caramel-deep)">${I('mark')}</span><div class="brand grow"><b>今日錯題籃</b><span>拼字複習・隔天優先複習</span></div>
+    <span class="chip warm">✏️ ${pend.length} 題待拼寫</span></div>`;
+  const card = w ? `<article class="card">
+      <div class="row" style="justify-content:space-between"><span class="chip warm mono">拼字複習 ${Math.min(M.i + 1, M.items.length)} / ${M.items.length}</span><button class="chip" data-act="b-say" style="cursor:pointer">${I('vol', 'sm')} 聽發音拼寫</button></div>
+      <h2 style="margin-top:12px">${esc(w.pos)} ${esc(zh1(w))}</h2>
+      <p class="spell-ex">${w.ex && b >= 0 ? `${esc(w.ex.slice(0, b))}<b class="mono" id="mask">${esc(maskOf(w.w, M.shown))}</b>${esc(w.ex.slice(b + w.w.length))}` : `<b class="mono" id="mask">${esc(maskOf(w.w, M.shown))}</b>`}</p>
+      <label class="small" for="spell" style="display:block;margin-top:14px;font-family:var(--display);font-weight:800;color:var(--ink-2)">輸入完整英文單字</label>
+      <div class="row" style="margin-top:6px"><input class="spell grow" id="spell" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="輸入拼字…"><button class="btn" data-act="b-hint" style="min-height:56px">提示</button></div>
+      <div id="fb"></div>
+      <button class="btn primary block" data-act="b-check" id="bcheck" style="margin-top:12px">檢查拼字並繼續下一題</button></article>`
+    : `<div class="card done-hero"><div class="big-emoji">🧺</div><h2>${todayList.length ? '今天的錯題都拼完了！' : '錯題籃是空的'}</h2><p class="muted" style="margin-top:6px">答錯或猶豫超過 5 秒的字會自動放進來，隔天暖身優先複習。</p></div>`;
+  const list = todayList.length ? `<div class="row" style="justify-content:space-between;margin:22px 2px 10px"><h3>今日收錄錯題</h3><span class="small muted">共 ${todayList.length} 個單字</span></div>
+    <div class="stack" style="gap:10px">${todayList.map(k => { const r = S.w[k], x = BY[k]; return `<article class="card row" style="padding:14px 16px"><div class="grow"><b style="font-family:var(--display);font-size:17px">${esc(x.w)}</b> <span class="small muted">${esc(x.pos)} ${esc(zh1(x))}</span>
+      <div class="small" style="color:var(--caramel-deep)">來源：${esc(SRC_ZH[r.bs] || '答錯的字')}</div></div><span class="chip ${r.bk ? 'warm' : 'sage'}">${r.bk ? '待拼字' : '拼字完成'}</span></article>`; }).join('')}</div>` : '';
+  app.innerHTML = `<div class="fade">${head}${card}${list}</div>`;
+  if (w) { const inp = $('#spell'); inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); basketAct(M.answered ? 'b-next' : 'b-check'); } }); M.answered = false; }
+}
+function basketAct(act) {
+  const M = MOD; if (!M || M.mod !== 'basket') return;
+  const w = BY[M.items[M.i]]; if (!w) return;
+  if (act === 'b-say') return say(w.w, S.set.rate);
+  if (act === 'b-hint') { const hid = w.w.split('').map((c, i) => i).filter(i => i > 0 && i < w.w.length - 1 && /[a-z]/i.test(w.w[i]) && !M.shown.has(i)); if (hid.length) { M.shown.add(hid[0]); $('#mask').textContent = maskOf(w.w, M.shown); } return; }
+  if (act === 'b-check' && !M.answered) {
+    const v = $('#spell').value.trim().toLowerCase(); if (!v) { say(w.w, S.set.rate); return; }
+    M.answered = true;
+    const ok = v === w.w.toLowerCase();
+    if (ok) { S.w[w.k].bk = false; S.w[w.k].sp = today(); S.w[w.k].due = Math.min(S.w[w.k].due, today() + 1); save(); }
+    $('#fb').innerHTML = `<div class="feedback ${ok ? '' : 'no'}" style="margin-top:12px"><div class="row">${ok ? I('check') : ''}<b>${ok ? `拼寫完全正確！${esc(w.w)}` : `正確拼法是 ${esc(w.w)}`}</b></div><p>${ok ? '已從今日錯題籃移出，明天暖身站將優先再複習一次。' : '先留在錯題籃，等一下或明天再拼一次。'}</p></div>`;
+    $('#bcheck').dataset.act = 'b-next'; $('#bcheck').textContent = '繼續下一題';
+    if (ok) setTimeout(() => { if (MOD === M && M.answered && location.hash === '#basket') basketAct('b-next'); }, 1600);
+    else say(w.w, S.set.rate);
+    return;
+  }
+  if (act === 'b-next') { M.i++; M.shown = new Set(); M.answered = false; if (M.i >= M.items.length) { M.items = basket(); M.i = 0; } basketView(); }
+}
+
+/* ================= 設定 ================= */
+function settings() {
+  focusMode(false); tabbar('');
+  app.innerHTML = `<div class="fade stack"><div class="row"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><h1>設定</h1></div>
+    <div class="card settings">
+      <label><span>每日新字</span><select id="s-new">${[8, 10].map(n => `<option ${n === S.set.newN ? 'selected' : ''} value="${n}">${n} 個</option>`).join('')}</select></label>
+      <label><span>我的學測年份</span><select id="s-exam">${[0, 1, 2].map(k => defaultExamYear() - 1 + k).map(y => `<option ${y === S.set.exam ? 'selected' : ''} value="${y}">${y} 年 1 月</option>`).join('')}</select></label>
+      <label><span>耳機播報語速</span><select id="s-rate"><option value="0.9" ${S.set.rate < 1 ? 'selected' : ''}>0.9x 清晰慢速</option><option value="1" ${S.set.rate >= 1 ? 'selected' : ''}>1.0x 正常語速</option></select></label>
+      <label><span>起點站</span><span class="row"><b class="num">Level ${S.start ? S.start.lv : '—'}</b><a class="btn" href="#placement" style="min-height:44px">重新定位</a></span></label>
+    </div>
+    <p class="small muted">進度存在這台裝置的瀏覽器裡。清除瀏覽器資料或換手機，進度不會跟著過去。</p>
+    <button class="btn ghost block" data-act="s-reset">清除這台裝置的所有進度</button>
+    <p class="small muted center">單字資料：大學入學考試中心《高中英文參考詞彙表（111 學年度起適用）》第 1–6 級（非營利使用）</p></div>`;
+  ['s-new', 's-exam', 's-rate'].forEach(id => $('#' + id).addEventListener('change', e => {
+    const v = +e.target.value; if (id === 's-new') S.set.newN = v; if (id === 's-exam') S.set.exam = v; if (id === 's-rate') S.set.rate = v; save(); toast('已儲存');
+  }));
+}
+
+/* ================= 路由與互動 ================= */
+const ROUTES = { home, placement, warm, news, cloze, basket: basketView, settings };
+function route() {
+  const h = location.hash.slice(1) || 'home';
+  clearInterval(TICK);
+  if (MOD && MOD.mod === 'news' && h !== 'news') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} MOD = null; }
+  if (MOD && MOD.mod !== h && !(MOD.mod === 'basket' && h === 'basket')) MOD = null;
+  if (!S.start && h !== 'placement' && h !== 'settings') { location.replace('#placement'); return placement(); }
+  (ROUTES[h] || home)();
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]'); if (!el) return;
+  const a = el.dataset.act;
+  if (a === 'pl-say') return say(PL.words[PL.lv - 1].w);
+  if (a === 'pl-know' && PL && !PL.done) { PL.passed[PL.lv] = 1; if (PL.lv >= 6) { PL.done = true; PL.start = 6; } else PL.lv++; return placement(); }
+  if (a === 'pl-stop' && PL && !PL.done) { PL.done = true; PL.start = PL.lv; return placement(); }
+  if (a === 'pl-quit') { e.preventDefault(); if (!S.start) { PL = null; return placement(); } PL = null; location.hash = '#home'; return; }
+  if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; return; }
+  if (a === 'w-say') { const it = MOD.items[MOD.i]; return say(BY[it.k].w, S.set.rate); }
+  if (a === 'w-pick') return warmPick(+el.dataset.k);
+  if (a === 'w-next') { MOD.i++; return warm(); }
+  if (a === 'w-blind') { S.set.blind = !S.set.blind; save(); const bl = app.querySelector('.card.center > div:nth-of-type(2)'); if (bl) bl.classList.toggle('blind', S.set.blind); el.innerHTML = `${I('spark', 'sm')} ${S.set.blind ? '顯示單字' : '切換純聽力盲測'}`; const lab = app.querySelector('.card.center .row span.small'); if (lab) lab.textContent = S.set.blind ? '純聽力盲測' : '聽音辨義'; return; }
+  if (a === 'n-play') return MOD && MOD.playing ? newsStop() : newsPlay(true);
+  if (a === 'n-prev') return newsJump(-1);
+  if (a === 'n-next') return newsJump(1);
+  if (a === 'n-rate') { S.set.rate = S.set.rate < 1 ? 1 : 0.9; save(); A.playbackRate = S.set.rate; el.classList.toggle('on', S.set.rate < 1); el.innerHTML = `${I('speed', 'sm')} ${S.set.rate < 1 ? '0.9x 清晰慢速' : '1.0x 正常語速'}`; return; }
+  if (a === 'n-loop') { S.set.loop = !S.set.loop; save(); el.classList.toggle('on', S.set.loop); el.innerHTML = `${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}`; return; }
+  if (a === 'n-skip') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} return newsDone(); }
+  if (a === 'c-pick') return clozePick(+el.dataset.k);
+  if (a === 'c-read') return say(BY[MOD.items[MOD.i]].ex, S.set.rate);
+  if (a === 'c-next') { MOD.i++; return cloze(); }
+  if (a.startsWith('b-')) return basketAct(a);
+  if (a === 's-reset') { if (confirm('確定要清除這台裝置上的所有暖陽單字進度嗎？這個動作無法復原。')) { localStorage.removeItem(KEY); loadState(); PL = null; location.hash = '#placement'; } return; }
+});
+/* 切出去回 LINE、看公車動態後回來：回到原題；正在聽例句就從這個字的開頭重唸 */
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { if (MOD) snap(MOD.res ? { res: MOD.res } : {}); return; }
+  if (!MOD || !MOD.items || !MOD.items.length || MOD.i >= MOD.items.length) return;
+  if (MOD.mod === 'news' && MOD.playing && A.paused) { toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 個單字！`); newsPlay(); }
+  else if (MOD.mod === 'warm' || MOD.mod === 'cloze') toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 題！`);
+});
+
+(async function boot() {
+  loadState();
+  try { await loadData(); }
+  catch (e) { app.innerHTML = '<div class="card done-hero"><div class="big-emoji">📡</div><h2>單字資料下載失敗</h2><p class="muted" style="margin-top:6px">第一次使用需要連上網路，之後就能離線使用。</p><button class="btn primary block" style="margin-top:14px" onclick="location.reload()">重試</button></div>'; return; }
+  processMissed();
+  route();
+})();

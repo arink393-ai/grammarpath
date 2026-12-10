@@ -1,0 +1,82 @@
+# 大考中心 第一級：國中字庫沒收的字（多為功能字）。欄位：單字 || 詞性 || 中文 || 例句 || 例句中譯 || 搭配詞 en=中; en=中
+a/an || art. || 一個（a 接子音、an 接母音開頭的字） || I have a cat and an egg. || 我有一隻貓和一顆蛋。 || a lot of=很多; once a week=一週一次
+all || adj./pron./adv. || 全部的；所有 || All the students passed the test. || 所有學生都通過了考試。 || all day=整天; at all=（否定）一點也不
+although || conj. || 雖然 || Although it was raining, we went out. || 雖然在下雨，我們還是出門了。 || although…=雖然…（不和 but 連用）
+a.m. || adv. || 上午 || The class starts at 8 a.m. || 課程上午八點開始。 || 7 a.m.=上午七點
+and || conj. || 和；而且 || My brother and I like pizza. || 我和我哥都喜歡披薩。 || and so on=等等; both A and B=A 和 B 都
+any || adj./pron./adv. || 任何；一些（疑問、否定句） || Do you have any questions? || 你有任何問題嗎？ || any time=任何時候; not any=一點也沒有
+as || conj./adv./prep. || 當…時；如同；作為 || She works as a nurse. || 她當護理師。 || as…as=和…一樣; as well=也
+at || prep. || 在（地點、時間點） || Let's meet at the station at noon. || 我們中午在車站碰面吧。 || at home=在家; at night=晚上
+be || v. || 是；在 || I want to be a teacher. || 我想當老師。 || be good at=擅長; be going to=打算
+best || adj./adv./n. || 最好的；最好地 || She is my best friend. || 她是我最好的朋友。 || do one's best=盡力; best of all=最棒的是
+but || conj./prep. || 但是 || The bag is nice but expensive. || 這個包包很好看但很貴。 || not A but B=不是 A 而是 B
+by || prep./adv. || 被；藉由；在…旁邊 || I go to school by bus. || 我搭公車上學。 || by bus=搭公車; by the way=順帶一提
+can || aux./n. || 能夠；罐頭 || Can you swim? || 你會游泳嗎？ || can't wait=等不及; a can of soda=一罐汽水
+do || v./aux. || 做 || What do you do on weekends? || 你週末都做什麼？ || do homework=寫功課; do one's best=盡力
+email || n./v. || 電子郵件；寄電子郵件 || Please send me an email. || 請寄電子郵件給我。 || send an email=寄電子郵件; email address=電子郵件地址
+first || adj./adv./n. || 第一的；首先 || This is my first time in Japan. || 這是我第一次來日本。 || at first=起初; first of all=首先
+for || prep./conj. || 為了；給；（時間）長達 || This gift is for you. || 這個禮物是給你的。 || for example=例如; for a long time=很久
+from || prep. || 從；來自 || I am from Taiwan. || 我來自台灣。 || from A to B=從 A 到 B; be different from=與…不同
+goodbye || n./interj. || 再見 || She said goodbye and left. || 她說了再見就離開了。 || say goodbye to=跟…道別
+have || v./aux. || 有；吃；已經（完成式） || I have two sisters. || 我有兩個姊妹。 || have breakfast=吃早餐; have to=必須
+hello || interj./n. || 哈囉；你好 || Say hello to your mom for me. || 幫我向你媽媽問好。 || say hello to=向…問好
+here || adv. || 這裡 || Come here, please. || 請過來這裡。 || here you are=給你; over here=在這邊
+how || adv. || 如何；多麼 || How do you go to school? || 你怎麼去上學？ || how many=多少（可數）; how about=…如何
+hundred || n./adj. || 一百 || There are a hundred people in the hall. || 大廳裡有一百個人。 || hundreds of=數以百計的
+if || conj. || 如果；是否 || If it rains, we will stay home. || 如果下雨，我們就待在家。 || even if=即使; as if=好像
+in || prep./adv. || 在…裡面；在（月份、年） || My birthday is in May. || 我的生日在五月。 || in the morning=早上; in front of=在…前面
+into || prep. || 進入 || She walked into the room. || 她走進房間。 || turn into=變成; get into=進入
+lot || n. || 許多；一塊地 || I have a lot of homework today. || 我今天有很多功課。 || a lot of=許多; parking lot=停車場
+many || adj./pron. || 許多（可數） || How many books do you have? || 你有多少本書？ || many times=很多次; how many=多少
+may || aux. || 可以；可能 || May I come in? || 我可以進來嗎？ || may be=可能是; may I=我可以…嗎
+million || n./adj. || 百萬 || The city has two million people. || 這座城市有兩百萬人。 || millions of=數以百萬計的
+mine || pron./n. || 我的（東西）；礦坑 || This pen is mine. || 這支筆是我的。 || a friend of mine=我的一個朋友
+Mr. || n. || 先生 || Mr. Lin is our math teacher. || 林先生是我們的數學老師。 || Mr. and Mrs.=…夫婦
+Mrs. || n. || 太太；夫人 || Mrs. Chen lives next door. || 陳太太住在隔壁。 || Mrs. Wang=王太太
+Ms. || n. || 女士 || Ms. Lee is the new manager. || 李女士是新經理。 || Dear Ms.=親愛的…女士（書信）
+much || adj./adv./pron. || 許多（不可數）；非常 || How much is this shirt? || 這件襯衫多少錢？ || how much=多少（錢、量）; thank you very much=非常感謝
+must || aux. || 必須；一定 || You must wear a helmet. || 你必須戴安全帽。 || must be=一定是; must not=禁止
+no || adv./adj./n. || 不；沒有 || There is no milk in the fridge. || 冰箱裡沒有牛奶。 || no longer=不再; no problem=沒問題
+not || adv. || 不 || I am not hungry. || 我不餓。 || not only…but also=不但…而且; not at all=一點也不
+of || prep. || …的 || She is a friend of mine. || 她是我的一個朋友。 || a cup of=一杯; because of=因為
+on || prep./adv. || 在…上面；在（日期、星期幾） || The book is on the desk. || 書在桌上。 || on Monday=在週一; turn on=打開
+online || adj./adv. || 線上的；在網路上 || I bought this jacket online. || 我在網路上買了這件外套。 || online shopping=網購; go online=上網
+or || conj. || 或者；否則 || Do you want tea or coffee? || 你要茶還是咖啡？ || or else=否則; either A or B=不是 A 就是 B
+p.m. || adv. || 下午；晚上 || The store closes at 9 p.m. || 這家店晚上九點打烊。 || 3 p.m.=下午三點
+second || adj./adv./n. || 第二的；秒 || Wait a second, please. || 請稍等一下。 || second floor=二樓; in a second=馬上
+shall || aux. || 將；（提議）…好嗎 || Shall we go for a walk? || 我們去散個步好嗎？ || shall we=我們…好嗎
+so || adv./conj. || 所以；如此 || It was late, so I went home. || 時間晚了，所以我回家了。 || so…that=如此…以致; I think so=我想是的
+some || adj./pron./adv. || 一些 || Would you like some water? || 你要來點水嗎？ || some day=總有一天; some of=…之中的一些
+stair || n. || 樓梯（常用複數 stairs） || He walked up the stairs slowly. || 他慢慢走上樓梯。 || go up the stairs=上樓; flight of stairs=一段樓梯
+than || conj./prep. || 比 || My brother is taller than me. || 我哥比我高。 || more than=超過; rather than=而不是
+that || pron./adj./conj./adv. || 那個；（引導子句） || I think that he is right. || 我認為他是對的。 || that's right=沒錯; so that=以便
+the || art. || 這個；那個（特定的） || The sun rises in the east. || 太陽從東方升起。 || the same=相同的; in the morning=早上
+there || adv. || 那裡；（there is）有 || There is a cat under the table. || 桌子底下有一隻貓。 || there is/are=有; over there=在那邊
+these || pron./adj. || 這些 || These cookies are delicious. || 這些餅乾很好吃。 || these days=最近
+third || adj./adv./n. || 第三的；三分之一 || She lives on the third floor. || 她住在三樓。 || a third of=三分之一的
+this || pron./adj./adv. || 這個 || This is my new phone. || 這是我的新手機。 || this morning=今天早上; like this=像這樣
+those || pron./adj. || 那些 || Those shoes are too small for me. || 那雙鞋對我來說太小了。 || those days=那時候; those who=那些…的人
+thousand || n./adj. || 一千 || The ticket costs one thousand dollars. || 這張票要一千元。 || thousands of=數以千計的
+to || prep. || 到；向；（不定詞）去做 || I want to go to the beach. || 我想去海邊。 || to school=去學校; from A to B=從 A 到 B
+very || adv./adj. || 非常 || The test was very easy. || 這次考試非常簡單。 || very much=非常; the very same=正是同一個
+what || pron./adj. || 什麼 || What time is it? || 現在幾點？ || what about=…怎麼樣; what's up=怎麼了
+when || adv./conj. || 什麼時候；當…時 || When is your birthday? || 你的生日是什麼時候？ || when I was young=我小時候
+where || adv./conj. || 哪裡 || Where do you live? || 你住在哪裡？ || where to go=去哪裡
+which || pron./adj. || 哪一個；（關係代名詞） || Which color do you like? || 你喜歡哪個顏色？ || which one=哪一個
+who || pron. || 誰；（關係代名詞）…的人 || Who is that boy? || 那個男生是誰？ || the man who=…的那個男人
+whose || pron./adj. || 誰的 || Whose bag is this? || 這是誰的包包？ || whose turn=輪到誰
+why || adv. || 為什麼 || Why are you late? || 你為什麼遲到？ || why not=為什麼不；好啊
+will || aux./n. || 將；意志 || I will call you tomorrow. || 我明天會打給你。 || will power=意志力; against one's will=違背意願
+with || prep. || 和；用；帶有 || I live with my grandparents. || 我和祖父母住在一起。 || with a smile=帶著微笑; agree with=同意
+yes || adv./n. || 是；對 || Yes, I'd love to come. || 好啊，我很樂意來。 || say yes=答應
+zero || n./adj. || 零 || The temperature fell below zero. || 氣溫降到零度以下。 || zero waste=零浪費; below zero=零下
+OK || adj./adv./n./v. || 好；沒問題（也寫作 O.K.／okay） || Is it OK if I sit here? || 我坐這裡可以嗎？ || it's OK=沒關係; are you OK=你還好嗎
+everyone || pron. || 每個人 || Everyone was happy at the party. || 派對上每個人都很開心。 || everyone else=其他每個人
+someone || pron. || 某人 || Someone is knocking at the door. || 有人在敲門。 || someone else=別人
+he || pron. || 他 || He is my older brother. || 他是我哥哥。 || he himself=他自己
+I || pron. || 我 || I like reading on the bus. || 我喜歡在公車上看書。 || me too=我也是
+she || pron. || 她 || She plays the piano very well. || 她鋼琴彈得很好。 || she herself=她自己
+they || pron. || 他們 || They are playing basketball. || 他們正在打籃球。 || they say=據說
+we || pron. || 我們 || We are in the same class. || 我們同班。 || we all=我們大家
+you || pron. || 你；你們 || Thank you for your help. || 謝謝你的幫忙。 || you know=你知道的; see you=再見
+it || pron. || 它；牠 || It is a cute little dog. || 牠是一隻可愛的小狗。 || it is…to V=做…是…的; make it=成功做到
