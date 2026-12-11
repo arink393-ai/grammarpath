@@ -149,7 +149,7 @@ function colHTML(w) {
 
 /* ========== 單字補充：英美音標與發音、派生詞、詞根、同義詞 ========== */
 // 資料在 info/<字首>.js（tools/build_wordinfo.py 產生），點開單字時才載入那個字首的檔案
-const INFO_V = 12;   // 改了 info/*.js 就加 1
+const INFO_V = 13;   // 改了 info/*.js 就加 1
 const VOCAB_INFO = {}, infoJobs = {};
 window.VOCAB_INFO_ADD = (c, d) => Object.assign(VOCAB_INFO, d);
 const infoKey = w => String(w || '').toLowerCase();
@@ -330,6 +330,7 @@ async function cloudPull() {
   CLOUD.state = 'synced';
   for (const row of data || []) {
     const id = row.book_id;
+    if(id==='busstop7000')continue;   // 暖陽單字 BusStop 7000 的進度（同一張表、自己管理）
     if(CLOUD.deletes.has(id))continue;
     if (row.book_data && !allBooks().some(b => b.id === id)) LS.set('vr:books', [...customBooks(), row.book_data]);
     const p = prog(id);

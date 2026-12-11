@@ -237,3 +237,4 @@ body.focus #tabbar { display: none; }
 .feedback b { font-family: var(--display); font-weight: 800; font-size: 16px; }
 .spell-ex { margin-top: 6px; font-size: 17px; line-height: 1.7; }
 .spell-ex b { color: var(--caramel-deep); letter-spacing: .12em; white-space: nowrap; }
+.lvstep small { font-size: 10.5px; font-weight: 600; opacity: .85; }

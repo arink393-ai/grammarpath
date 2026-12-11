@@ -54,22 +54,79 @@ async function loadData() {
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
-  return loadScript('../vocab/info/' + c + '.js?v=12').catch(() => {});
+  return loadScript('../vocab/info/' + c + '.js?v=13').catch(() => {});
 }
 const ph = w => { const e = INFO[w.k] || INFO[w.w]; return e ? (e.us || e.uk || '') : ''; };
 const POSZH = { 'n.': '名詞', 'v.': '動詞', 'adj.': '形容詞', 'adv.': '副詞', 'prep.': '介係詞', 'conj.': '連接詞', 'pron.': '代名詞', 'art.': '冠詞', 'aux.': '助動詞', 'interj.': '感嘆詞' };
 const posZh = p => String(p || '').split('/').map(x => POSZH[x.replace(/[()]/g, '')] || '').filter(Boolean).slice(0, 2).join('、');
 const zh1 = w => String(w.zh).split(/[；;]/)[0];
 
-/* ---------- 進度（這台裝置） ---------- */
-const KEY = 'bs7:state';
+/* ---------- 進度：本機＋（登入時）雲端同步到網站帳號，老師後台看得到 ---------- */
+const GUEST_KEY = 'bs7:state', BOOK_ID = 'busstop7000';
+let KEY = GUEST_KEY;
 const defaultExamYear = () => { const d = new Date(); return d.getMonth() >= 7 ? d.getFullYear() + 2 : d.getFullYear() + 1; };
 let S;
+const freshState = () => ({ v: 1, start: null, w: {}, days: {}, tickets: 0, stamps: 0, checked: 0, snap: null, mu: 0, set: { rate: 0.9, loop: false, newN: 8, exam: defaultExamYear(), zh: true } });
 function loadState() {
   try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) { S = null; }
-  if (!S || S.v !== 1) S = { v: 1, start: null, w: {}, days: {}, tickets: 0, stamps: 0, checked: 0, snap: null, set: { rate: 0.9, loop: false, newN: 8, exam: defaultExamYear() } };
+  if (!S || S.v !== 1) S = freshState();
+  if (S.set.zh === undefined) S.set.zh = true;
 }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const save = () => { S.mu = Date.now(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} schedulePush(); };
+
+/* 雲端：沿用網站帳號（同一個 Supabase 專案），存在 vocab_progress 表 book_id = busstop7000 的一列 */
+const CLOUD = { sb: null, user: null, state: 'off', timer: 0, busy: false };
+async function cloudInit() {
+  const cfg = window.VR_SUPABASE;
+  if (!cfg || !window.supabase) return;
+  try {
+    CLOUD.sb = window.supabase.createClient(cfg.url, cfg.key, { auth: { persistSession: true, autoRefreshToken: true } });
+    const { data: { session } } = await CLOUD.sb.auth.getSession();
+    if (!session || !session.user) { CLOUD.state = 'guest'; return; }
+    CLOUD.user = session.user;
+    KEY = 'bs7:u:' + session.user.id;
+    if (!localStorage.getItem(KEY) && localStorage.getItem(GUEST_KEY) && !localStorage.getItem('bs7:adopted')) {
+      localStorage.setItem(KEY, localStorage.getItem(GUEST_KEY)); localStorage.setItem('bs7:adopted', session.user.id);   // 第一次登入：把這台裝置原本的進度帶進帳號（只做一次）
+    }
+    loadState();
+    await cloudPull();
+  } catch (e) { CLOUD.state = 'error'; console.warn('busstop cloud', e); }
+}
+async function cloudPull() {
+  const { data, error } = await CLOUD.sb.from('vocab_progress').select('words,days').eq('user_id', CLOUD.user.id).eq('book_id', BOOK_ID).maybeSingle();
+  if (error) { CLOUD.state = 'error'; return; }
+  CLOUD.state = 'synced';
+  if (!data) { if (S.start || Object.keys(S.w).length) schedulePush(10); return; }
+  const meta = (data.days || {}).meta || {};
+  for (const [k, r] of Object.entries(data.words || {})) if (r && (!S.w[k] || (r.u || 0) > (S.w[k].u || 0))) S.w[k] = r;
+  for (const [d, x] of Object.entries(data.days || {})) {
+    if (d === 'meta' || !x) continue;
+    const y = S.days[d] || {};
+    S.days[d] = { ...x, ...y, warm: y.warm || x.warm, news: y.news || x.news, cloze: y.cloze || x.cloze, stamp: y.stamp || x.stamp, ticket: y.ticket || x.ticket };
+  }
+  if ((meta.mu || 0) > (S.mu || 0)) { ['start', 'tickets', 'stamps', 'checked'].forEach(k => { if (meta[k] !== undefined) S[k] = meta[k]; }); if (meta.set) S.set = { ...S.set, ...meta.set }; }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  schedulePush(2000);
+}
+function schedulePush(ms) { if (!CLOUD.user) return; clearTimeout(CLOUD.timer); CLOUD.timer = setTimeout(cloudPush, ms ?? 4000); }
+async function cloudPush() {
+  if (!CLOUD.user || CLOUD.busy) return;
+  CLOUD.busy = true;
+  const cut = today() - 120, days = {};
+  for (const [d, x] of Object.entries(S.days)) if (+d >= cut) { const { clozeItems, ...rest } = x; days[d] = rest; }
+  days.meta = { start: S.start, tickets: S.tickets, stamps: S.stamps, checked: S.checked, set: S.set, mu: S.mu, unlocked: W.length ? unlocked() : 0, basket: W.length ? basket().length : 0, streak: streak() };
+  const now = new Date().toISOString();
+  try {
+    const { error } = await CLOUD.sb.from('vocab_progress').upsert({ user_id: CLOUD.user.id, book_id: BOOK_ID, book_title: '暖陽單字 BusStop 7000', total: W.length, words: S.w, stars: [], days, book_data: null, last_active: now, updated_at: now }, { onConflict: 'user_id,book_id' });
+    CLOUD.state = error ? 'error' : 'synced';
+    if (error) { console.warn('busstop push', error); schedulePush(20000); }
+  } catch (e) { CLOUD.state = 'error'; schedulePush(20000); }
+  CLOUD.busy = false;
+  const c = $('#cloudchip'); if (c) c.outerHTML = cloudChip();
+}
+const cloudChip = () => CLOUD.user
+  ? `<p id="cloudchip" class="small" style="margin:10px 2px 0;color:var(--sage-ink)">${CLOUD.state === 'error' ? '⚠️ 雲端同步暫時失敗，進度先存在這台裝置，稍後自動重試' : '☁️ 進度已同步到你的網站帳號，老師後台看得到'}</p>`
+  : `<a id="cloudchip" class="welcome" href="../#/home" style="text-decoration:none;margin-top:12px">${I('spark')}<span>目前未登入：進度只存在這台裝置。<b>點這裡登入 English Cat Island</b>，進度就會同步到帳號，老師也看得到。</span></a>`;
 const D = () => (S.days[today()] = S.days[today()] || {});
 const learned = () => Object.keys(S.w).filter(k => BY[k]);
 const unlocked = () => W.filter(w => S.start && w.lv < S.start.lv).length + learned().filter(k => !(S.start && BY[k].lv < S.start.lv)).length;
@@ -126,6 +183,7 @@ function grade(k, ok, ms, src) {
 const slug = t => String(t).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const mp3 = t => { const s = slug(t); return s ? '../vocab/audio/' + (/^[a-z]/.test(s) ? s[0] : '_') + '/' + s + '.mp3' : ''; };
 const A = new Audio(); A.preload = 'auto';
+const zhUrl = w => { const s = slug(w.w); return s ? '../vocab/audio-zh/' + (/^[a-z]/.test(s) ? s[0] : '_') + '/' + s + '.m4a' : ''; };
 function tts(text, lang, rate) {
   return new Promise(res => {
     try {
@@ -176,23 +234,27 @@ const qtop = (title, i, n, mod) => `<div class="qtop"><a class="iconbtn" href="#
   <div class="grow"><div class="qtitle">${esc(title)}</div><div class="bar"><i style="width:${n ? Math.round(i / n * 100) : 0}%"></i></div></div>
   <span class="saved" title="每一題都會自動存檔">防中斷・已保存</span><span class="num small muted">${Math.min(i + 1, n)} / ${n}</span></div>`;
 
-/* ================= 入站定位（Level 1–6 程度快篩：每級一個字，憑第一直覺） ================= */
+/* ================= 入站定位（Level 1–6 程度快篩：每級 15 個字，憑第一直覺；12 個秒懂算過關） ================= */
+const PL_N = 15, PL_PASS = 12;
 let PL = null;
 const plSkipped = lv => W.filter(w => w.lv < lv).length;
 function plSuggest() { const st = PL.done ? PL.start : PL.lv; return { st, hi: Math.min(6, st + 2) }; }
 function placement() {
   focusMode(true); tabbar('');
-  if (!PL) PL = { lv: 1, words: [1, 2, 3, 4, 5, 6].map(lv => shuffle(W.filter(w => w.lv === lv && w.zh && !/\s|\//.test(w.w)))[0]), passed: {}, done: false };
-  const { st, hi } = plSuggest(), w = PL.words[PL.lv - 1], skipped = plSkipped(st);
+  if (!PL) PL = { lv: 1, i: 0, words: [0, 1, 2, 3, 4, 5, 6].map(lv => lv ? shuffle(W.filter(w => w.lv === lv && w.zh && !/\s|\//.test(w.w))).slice(0, PL_N) : []), know: {}, miss: {}, passed: {}, done: false };
+  const { st, hi } = plSuggest(), w = PL.words[PL.lv][PL.i], skipped = plSkipped(st);
+  const kn = PL.know[PL.lv] || 0, ms = PL.miss[PL.lv] || 0;
   const steps = [1, 2, 3, 4, 5, 6].map(lv => { const cls = PL.passed[lv] ? 'ok' : (!PL.done && lv === PL.lv) || (PL.done && lv === PL.start) ? 'now' : '';
-    return `<div class="lvstep ${cls}"><span>Lv.${lv}</span>${PL.passed[lv] ? I('check', 'sm') : cls === 'now' ? I('bus', 'sm') : '<i class="ring"></i>'}</div>`; }).join('');
+    return `<div class="lvstep ${cls}"><span>Lv.${lv}</span>${PL.passed[lv] ? I('check', 'sm') : cls === 'now' ? I('bus', 'sm') : '<i class="ring"></i>'}${PL.know[lv] !== undefined || PL.miss[lv] !== undefined ? `<small class="mono">${PL.know[lv] || 0}/${PL_N}</small>` : ''}</div>`; }).join('');
   const card = PL.done
     ? `<div class="card done-hero"><div class="big-emoji">🚏</div><h1>定位完成：從 Level ${st} 上車</h1><p class="muted" style="margin-top:6px">${st >= 6 ? 'Level 1–5 你都秒懂，直接挑戰最高級！' : '這一站開始的字還不夠熟，從這裡背起最有效率。'}</p></div>`
-    : `<article class="card center"><div class="row" style="justify-content:space-between"><span class="chip warm">大考中心 Level ${PL.lv} 測驗字</span><button class="iconbtn" data-act="pl-say" aria-label="播放單字發音" style="width:42px;height:42px">${I('vol', 'sm')}</button></div>
+    : `<article class="card center"><div class="row" style="justify-content:space-between"><span class="chip warm">Level ${PL.lv} 測驗字・第 <span class="mono">${PL.i + 1}/${PL_N}</span> 個</span><button class="iconbtn" data-act="pl-say" aria-label="播放單字發音" style="width:42px;height:42px">${I('vol', 'sm')}</button></div>
         <div class="word" style="margin-top:14px">${esc(w.w)}</div><div class="ph mono" id="ph">${esc(ph(w))}</div>
-        <p class="muted" style="margin-top:12px">看到這個單字時，你的第一直覺是？</p></article>
+        <p class="muted" style="margin-top:12px">看到這個單字時，你的第一直覺是？</p>
+        <div class="bar thin" style="margin-top:12px" aria-label="這一級的進度"><i style="width:${Math.round((kn + ms) / PL_N * 100)}%"></i></div>
+        <p class="small muted" style="margin-top:6px">這一級已秒懂 <b class="mono">${kn}</b> 個；${PL_PASS} 個以上就算過關</p></article>
       <div class="opts">
-        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！跳過這級</b><span class="small">${esc((w.pos ? w.pos + ' ' : '') + w.zh)}</span></button>
+        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！認識這個字</b><span class="small">${esc((w.pos ? w.pos + ' ' : '') + w.zh)}</span></button>
         <button class="opt" data-act="pl-stop">${I('quiz')}<span class="grow">有點印象，但不太確定</span>${I('arrow', 'sm')}</button>
         <button class="opt" data-act="pl-stop">${I('close')}<span class="grow">完全沒看過這個字</span>${I('arrow', 'sm')}</button></div>`;
   app.innerHTML = `<div class="fade">
@@ -239,6 +301,7 @@ function home() {
       <div class="foot"><span>已解鎖 <span class="num">${un.toLocaleString()}</span> / <span class="num">${total.toLocaleString()}</span> 字</span>
         <span>${remain ? (rounds >= 1 ? `學測前可完成 <b>${rounds.toFixed(1)}</b> 輪` : `學測前可背完 <b>${Math.round(rounds * 100)}%</b>`) : '<b>全部解鎖！</b>'}</span></div>
       <p class="small muted" style="margin-top:6px">大考中心高中英文參考詞彙表 1–6 級（俗稱 7000 單字）・距 ${S.set.exam} 學測約 ${left} 天</p></article>
+    ${cloudChip()}
     <div class="route-head"><h2>今日 12 分鐘公車路線</h2><span class="lvl">Level ${Math.max(curLv, startLv)}–${lv2} 核心區</span></div>
     <article class="card route"><img class="scene" src="img/route-bus.webp" alt="清晨暖陽下，公車沿著林蔭大道行駛的插畫" width="960" height="536">
       <div class="stops">${stops.map(s => `<a class="stop ${s.done ? 'done' : s.id === nowId ? 'now' : ''}" href="#${s.id}"><span class="dot">${s.done ? I('check') : I(s.ic)}</span>
@@ -359,11 +422,12 @@ function news() {
       ${w.col && w.col.length ? `<p class="small" style="margin-top:12px"><b class="muted">搭配詞</b>　${w.col.slice(0, 2).map(c => `${esc(c[0])}（${esc(c[1])}）`).join('、')}</p>` : ''}
       <div class="shadow-note">${I('head', 'sm')}<span>播報完自動留白 2 秒跟讀</span><span class="gap">2.0s</span></div>
       <div class="toggles"><button class="toggle ${S.set.rate < 1 ? 'on' : ''}" data-act="n-rate">${I('speed', 'sm')} ${S.set.rate < 1 ? '0.9x 清晰慢速' : '1.0x 正常語速'}</button>
-        <button class="toggle ${S.set.loop ? 'on' : ''}" data-act="n-loop">${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}</button></div>
+        <button class="toggle ${S.set.loop ? 'on' : ''}" data-act="n-loop">${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}</button>
+        <button class="toggle ${S.set.zh ? 'on' : ''}" data-act="n-zh" style="grid-column:1 / -1">🀄 念中文意思：${S.set.zh ? '開（鎖屏也會念）' : '關（只念英文）'}</button></div>
       <div class="player"><button class="iconbtn" data-act="n-prev" aria-label="上一個單字">${I('prev')}</button>
         <button class="play" data-act="n-play" aria-label="${M.playing ? '暫停' : '播報單字與例句'}">${M.playing ? I('pause') : I('play')}</button>
         <button class="iconbtn" data-act="n-next" aria-label="下一個單字">${I('next')}</button></div>
-      <div class="phase" id="phase">${M.playing ? esc(M.phase) : '按 ▶ 開始播報：單字 → 中文 → 例句 → 跟讀留白'}</div>
+      <div class="phase" id="phase">${M.playing ? esc(M.phase) : `按 ▶ 開始播報：單字 → ${S.set.zh ? '中文 → ' : ''}例句 → 跟讀留白`}</div>
       <div class="dots">${M.items.map((k, j) => `<i class="${j < M.i ? 'done' : j === M.i ? 'on' : ''}"></i>`).join('')}</div>
     </div>
     ${D().news ? '' : `<button class="btn ghost block" data-act="n-skip" style="margin-top:10px">這批字都聽完了，直接去實戰驗收</button>`}
@@ -391,7 +455,12 @@ async function newsPlay(fromUser) {
     const w = BY[M.items[M.i]], rate = S.set.rate;
     setPhase('🔊 單字'); await say(w.w, rate); if (RUN !== my) return;
     await playUrl('silence-1s.wav', 1); if (RUN !== my) return;
-    setPhase('🀄 詞性與中文'); await tts(`${posZh(w.pos) ? posZh(w.pos) + '，' : ''}${w.zh.replace(/；/g, '，')}`, 'zh-TW', rate < 1 ? 0.95 : 1.05); if (RUN !== my) return;
+    if (S.set.zh) {
+      setPhase('🀄 詞性與中文');
+      const okZh = await playUrl(zhUrl(w), rate < 1 ? 0.95 : 1);   // 預錄人聲：鎖屏也會念
+      if (!okZh) await tts(`${posZh(w.pos) ? posZh(w.pos) + '，' : ''}${w.zh.replace(/；/g, '，')}`, 'zh-TW', rate < 1 ? 0.95 : 1.05);
+      if (RUN !== my) return;
+    }
     if (w.ex) { setPhase('📖 學測高頻例句'); await say(w.ex, rate); if (RUN !== my) return; }
     setPhase('🗣️ 換你跟讀（留白 2 秒）'); const ok = await playUrl('silence-2s.wav', 1); if (!ok) await new Promise(r => setTimeout(r, 2000)); if (RUN !== my) return;
     markLearned(w.k);
@@ -545,14 +614,16 @@ function settings() {
     <div class="card settings">
       <label><span>每日新字</span><select id="s-new">${[8, 10].map(n => `<option ${n === S.set.newN ? 'selected' : ''} value="${n}">${n} 個</option>`).join('')}</select></label>
       <label><span>我的學測年份</span><select id="s-exam">${[0, 1, 2].map(k => defaultExamYear() - 1 + k).map(y => `<option ${y === S.set.exam ? 'selected' : ''} value="${y}">${y} 年 1 月</option>`).join('')}</select></label>
+      <label><span>耳機播報念中文意思</span><select id="s-zh"><option value="1" ${S.set.zh ? 'selected' : ''}>開（鎖屏也會念）</option><option value="0" ${S.set.zh ? '' : 'selected'}>關（只念英文）</option></select></label>
       <label><span>耳機播報語速</span><select id="s-rate"><option value="0.9" ${S.set.rate < 1 ? 'selected' : ''}>0.9x 清晰慢速</option><option value="1" ${S.set.rate >= 1 ? 'selected' : ''}>1.0x 正常語速</option></select></label>
       <label><span>起點站</span><span class="row"><b class="num">Level ${S.start ? S.start.lv : '—'}</b><a class="btn" href="#placement" style="min-height:44px">重新定位</a></span></label>
     </div>
-    <p class="small muted">進度存在這台裝置的瀏覽器裡。清除瀏覽器資料或換手機，進度不會跟著過去。</p>
-    <button class="btn ghost block" data-act="s-reset">清除這台裝置的所有進度</button>
+    ${CLOUD.user ? `<p class="small muted">已登入：${esc(CLOUD.user.email || '')}。進度會同步到網站帳號，換手機登入同一個帳號就能接著背，老師後台也看得到。</p>` : '<p class="small muted">目前未登入，進度只存在這台裝置。到 English Cat Island 登入後再回來，就會自動同步到帳號。</p>'}
+    ${cloudChip()}
+    <button class="btn ghost block" data-act="s-reset" style="margin-top:12px">${CLOUD.user ? '清除這個帳號的暖陽單字進度' : '清除這台裝置的所有進度'}</button>
     <p class="small muted center">單字資料：大學入學考試中心《高中英文參考詞彙表（111 學年度起適用）》第 1–6 級（非營利使用）</p></div>`;
-  ['s-new', 's-exam', 's-rate'].forEach(id => $('#' + id).addEventListener('change', e => {
-    const v = +e.target.value; if (id === 's-new') S.set.newN = v; if (id === 's-exam') S.set.exam = v; if (id === 's-rate') S.set.rate = v; save(); toast('已儲存');
+  ['s-new', 's-exam', 's-rate', 's-zh'].forEach(id => $('#' + id).addEventListener('change', e => {
+    const v = +e.target.value; if (id === 's-new') S.set.newN = v; if (id === 's-exam') S.set.exam = v; if (id === 's-rate') S.set.rate = v; if (id === 's-zh') S.set.zh = !!v; save(); toast('已儲存');
   }));
 }
 
@@ -571,9 +642,17 @@ window.addEventListener('hashchange', route);
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act;
-  if (a === 'pl-say') return say(PL.words[PL.lv - 1].w);
-  if (a === 'pl-know' && PL && !PL.done) { PL.passed[PL.lv] = 1; if (PL.lv >= 6) { PL.done = true; PL.start = 6; } else PL.lv++; return placement(); }
-  if (a === 'pl-stop' && PL && !PL.done) { PL.done = true; PL.start = PL.lv; return placement(); }
+  if (a === 'pl-say') return say(PL.words[PL.lv][PL.i].w);
+  if ((a === 'pl-know' || a === 'pl-stop') && PL && !PL.done) {
+    const lv = PL.lv;
+    if (a === 'pl-know') PL.know[lv] = (PL.know[lv] || 0) + 1; else PL.miss[lv] = (PL.miss[lv] || 0) + 1;
+    PL.i++;
+    if ((PL.know[lv] || 0) >= PL_PASS) {   // 過關：直接進下一級
+      PL.passed[lv] = 1; PL.i = 0;
+      if (lv >= 6) { PL.done = true; PL.start = 6; } else PL.lv++;
+    } else if ((PL.miss[lv] || 0) > PL_N - PL_PASS || PL.i >= PL_N) { PL.done = true; PL.start = lv; }   // 不可能過關了：起點站就是這一級
+    return placement();
+  }
   if (a === 'pl-quit') { e.preventDefault(); if (!S.start) { PL = null; return placement(); } PL = null; location.hash = '#home'; return; }
   if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; return; }
   if (a === 'w-say') { const it = MOD.items[MOD.i]; return say(BY[it.k].w, S.set.rate); }
@@ -584,17 +663,18 @@ document.addEventListener('click', e => {
   if (a === 'n-prev') return newsJump(-1);
   if (a === 'n-next') return newsJump(1);
   if (a === 'n-rate') { S.set.rate = S.set.rate < 1 ? 1 : 0.9; save(); A.playbackRate = S.set.rate; el.classList.toggle('on', S.set.rate < 1); el.innerHTML = `${I('speed', 'sm')} ${S.set.rate < 1 ? '0.9x 清晰慢速' : '1.0x 正常語速'}`; return; }
+  if (a === 'n-zh') { S.set.zh = !S.set.zh; save(); el.classList.toggle('on', S.set.zh); el.textContent = `🀄 念中文意思：${S.set.zh ? '開（鎖屏也會念）' : '關（只念英文）'}`; toast(S.set.zh ? '會念中文意思（鎖屏也會念）' : '只念英文單字和例句'); return; }
   if (a === 'n-loop') { S.set.loop = !S.set.loop; save(); el.classList.toggle('on', S.set.loop); el.innerHTML = `${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}`; return; }
   if (a === 'n-skip') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} return newsDone(); }
   if (a === 'c-pick') return clozePick(+el.dataset.k);
   if (a === 'c-read') return say(BY[MOD.items[MOD.i]].ex, S.set.rate);
   if (a === 'c-next') { MOD.i++; return cloze(); }
   if (a.startsWith('b-')) return basketAct(a);
-  if (a === 's-reset') { if (confirm('確定要清除這台裝置上的所有暖陽單字進度嗎？這個動作無法復原。')) { localStorage.removeItem(KEY); loadState(); PL = null; location.hash = '#placement'; } return; }
+  if (a === 's-reset') { if (confirm(CLOUD.user ? '確定要清除這個帳號的暖陽單字進度嗎？雲端紀錄也會一起清空，無法復原。' : '確定要清除這台裝置上的所有暖陽單字進度嗎？這個動作無法復原。')) { localStorage.removeItem(KEY); S = freshState(); save(); PL = null; location.hash = '#placement'; } return; }
 });
 /* 切出去回 LINE、看公車動態後回來：回到原題；正在聽例句就從這個字的開頭重唸 */
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { if (MOD) snap(MOD.res ? { res: MOD.res } : {}); return; }
+  if (document.hidden) { if (MOD) snap(MOD.res ? { res: MOD.res } : {}); if (CLOUD.user) { clearTimeout(CLOUD.timer); cloudPush(); } return; }
   if (!MOD || !MOD.items || !MOD.items.length || MOD.i >= MOD.items.length) return;
   if (MOD.mod === 'news' && MOD.playing && A.paused) { toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 個單字！`); newsPlay(); }
   else if (MOD.mod === 'warm' || MOD.mod === 'cloze') toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 題！`);
@@ -602,7 +682,7 @@ document.addEventListener('visibilitychange', () => {
 
 (async function boot() {
   loadState();
-  try { await loadData(); }
+  try { await Promise.all([loadData(), cloudInit()]); }
   catch (e) { app.innerHTML = '<div class="card done-hero"><div class="big-emoji">📡</div><h2>單字資料下載失敗</h2><p class="muted" style="margin-top:6px">第一次使用需要連上網路，之後就能離線使用。</p><button class="btn primary block" style="margin-top:14px" onclick="location.reload()">重試</button></div>'; return; }
   processMissed();
   route();

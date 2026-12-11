@@ -19110,7 +19110,7 @@ function paintTeacher(){
 function tcVocabBody(students){
   if(TDATA.vocabErr) return `<div class="card" style="padding:18px">還讀不到背單字資料：${esc(TDATA.vocabErr)}<br><span class="tc-sub">請到 Supabase → SQL Editor 執行 <code>supabase/vocab.sql</code> 建立資料表。</span></div>`;
   const d0 = new Date(), T = Math.floor((d0.getTime() - d0.getTimezoneOffset()*60000)/86400000);
-  const byUser = {}; (TDATA.vocab||[]).forEach(r=>(byUser[r.user_id]=byUser[r.user_id]||[]).push(r));
+  const byUser = {}; (TDATA.vocab||[]).filter(r=>r.book_id!=='busstop7000').forEach(r=>(byUser[r.user_id]=byUser[r.user_id]||[]).push(r));
   // 這些欄位來自學生端同步的資料，一律轉成數字再顯示（避免被塞入 HTML）
   const num = v => { const n = Number(v); return Number.isFinite(n) ? n : 0; };
   const sumDays = (rows, from) => rows.reduce((a,r)=>a+Object.entries(r.days||{}).reduce((b,[d,x])=>b+(+d>=from&&x?num(x.n)+num(x.r):0),0),0);
@@ -19136,7 +19136,34 @@ function tcVocabBody(students){
     }).join("");
   }).join("") || `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:20px">還沒有學生資料。</td></tr>`;
   return `<p class="tc-sub" style="margin:0 0 12px">學生在 <a href="vocab/" target="_blank" rel="noopener">每日單字</a> 登入後的背單字進度。近 7 天有背單字：<b>${activeWeek} / ${students.length}</b> 人。<br>「待複習」＝今天該複習但還沒複習的字；「常忘的字」上標是忘記次數。</p>
-    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>單字書</th><th>已學</th><th>熟記</th><th>待複習</th><th>今日</th><th>近7天</th><th>常忘的字</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>單字書</th><th>已學</th><th>熟記</th><th>待複習</th><th>今日</th><th>近7天</th><th>常忘的字</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${tcBusStopBody(students, T, num)}`;
+}
+/* ---- 暖陽單字 BusStop 7000（busstop/）進度：vocab_progress 表 book_id = busstop7000 ---- */
+function tcBusStopBody(students, T, num){
+  const byUser = {}; (TDATA.vocab||[]).filter(r=>r.book_id==='busstop7000').forEach(r=>{ byUser[r.user_id]=r; });
+  const used = students.filter(p=>byUser[p.id]).length;
+  const ok = (r,d) => { const x = r.days && r.days[d]; return !!(x && (x.stamp || x.ticket)); };
+  const rows = students.map(p=>{
+    const r = byUser[p.id], name = `<td>${esc(p.name||"")}<div class="tc-sub">${esc(p.email||"")}</div></td>`;
+    if(!r) return `<tr>${name}<td colspan="8" style="color:var(--muted)">還沒用過暖陽單字</td></tr>`;
+    const meta = (r.days && r.days.meta) || {}, words = Object.entries(r.words||{}).filter(([,x])=>x&&typeof x==='object');
+    const startLv = meta.start && num(meta.start.lv) ? num(meta.start.lv) : "—";
+    const unlocked = num(meta.unlocked) || words.length, total = num(r.total), pct = total ? Math.min(100, Math.round(unlocked/total*100)) : 0;
+    let t = T; if(!ok(r,t)) t--; let streak = 0; while(ok(r,t)){ streak++; t--; }
+    let week = 0; for(let d=T-6; d<=T; d++) if(r.days && r.days[d] && r.days[d].stamp) week++;
+    const td = (r.days && r.days[T]) || {}, st = k => td[k] ? "✅" : "▫️";
+    const bk = words.filter(([,x])=>x.bk), weak = bk.slice(0,4).map(([k])=>esc(k)).join("、") || "—";
+    const last = r.last_active ? new Date(r.last_active).toLocaleDateString("zh-TW",{month:"numeric",day:"numeric"}) : "—";
+    return `<tr>${name}<td class="num">Lv.${startLv}</td>
+      <td class="num">${unlocked.toLocaleString()} / ${total ? total.toLocaleString() : "?"}<div class="tc-vbar"><i style="width:${pct}%"></i></div></td>
+      <td class="num">${words.length}</td><td class="num">${streak} 天<div class="tc-sub">誤點券 ${num(meta.tickets)}</div></td>
+      <td class="num">${week} / 7</td><td>${st("warm")} 暖身 ${st("news")} 新知 ${st("cloze")} 驗收</td>
+      <td class="tc-weak">${bk.length ? `${bk.length} 個：${weak}` : "—"}</td><td class="num">${last}</td></tr>`;
+  }).join("") || `<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:20px">還沒有學生資料。</td></tr>`;
+  return `<h3 style="margin:26px 0 6px">🚌 暖陽單字 BusStop 7000</h3>
+    <p class="tc-sub" style="margin:0 0 12px">學生在 <a href="busstop/" target="_blank" rel="noopener">暖陽單字</a> 登入後的學測單字進度（大考中心 1–6 級）。用過的學生：<b>${used} / ${students.length}</b> 人。<br>「已解鎖」包含程度快篩跳過的基礎字；「近7天打卡」＝三站全部完成的天數；錯題籃是還沒拼對的字。</p>
+    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>起點站</th><th>已解鎖</th><th>已背新字</th><th>連續打卡</th><th>近7天打卡</th><th>今天三站</th><th>錯題籃</th><th>最後使用</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 async function tcActive(id,active){ await CLOUD.setAssignmentActive(id,active); toast(active?"已開放":"已關閉"); }
 async function tcGrade(id){
