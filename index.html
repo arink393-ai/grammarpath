@@ -254,6 +254,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rg-follow{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .rg-follow input{accent-color:var(--good)}
 .rg-line.rg-speaking{background:#ffe4a5;color:#46351f;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rg-line .rg-word-speaking{background:#ffc257;color:#372403;border-radius:3px;box-shadow:0 0 0 1px #9a5600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .rg-bank-h{font:700 13px var(--sans);color:var(--navy);margin-bottom:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
 .rg-bank-h span{font:400 12px var(--sans);color:var(--muted)}
 .rg-chips{display:flex;flex-wrap:wrap;gap:9px}
@@ -13991,18 +13992,24 @@ function rgClearPlayback(){
   rgPaintPlayback();
 }
 function rgPaintPlayback(){
-  const activeLine = rgFollow && rgPlayback ? rgPlayback.line : null;
-  const current = app.querySelector(".rg-speaking");
-  const line = activeLine == null ? null : app.querySelector(`[data-rg-line="${activeLine}"]`);
-  const next = line && rgPlayback.wordOffset != null
-    ? [...line.querySelectorAll("[data-rg-word]")].find(word=>{
-        const start = Number(word.dataset.rgWord);
-        return start <= rgPlayback.wordOffset && rgPlayback.wordOffset < start + word.textContent.length;
-      })
-    : line;
-  if(current === next) return;
-  current?.classList.remove("rg-speaking");
-  next?.classList.add("rg-speaking");
+  const playback = rgFollow ? rgPlayback : null;
+  const line = playback?.line == null ? null : app.querySelector(`[data-rg-line="${playback.line}"]`);
+  const word = line && playback.wordOffset != null
+    ? [...line.querySelectorAll("[data-rg-word]")].find(candidate=>{
+        const start = Number(candidate.dataset.rgWord);
+        return start <= playback.wordOffset && playback.wordOffset < start + candidate.textContent.length;
+      }) || null
+    : null;
+  const currentLine = app.querySelector(".rg-line.rg-speaking");
+  const currentWord = app.querySelector(".rg-word-speaking");
+  if(currentLine !== line){
+    currentLine?.classList.remove("rg-speaking");
+    line?.classList.add("rg-speaking");
+  }
+  if(currentWord !== word){
+    currentWord?.classList.remove("rg-word-speaking");
+    word?.classList.add("rg-word-speaking");
+  }
 }
 function rgSetFollow(enabled){
   rgFollow = enabled;
