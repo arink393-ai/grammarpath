@@ -33,24 +33,65 @@ const P = {
   gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z',
   close: 'M6 6l12 12M18 6 6 18',
   route: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM6 15V9a4 4 0 0 1 4-4h2M18 9v6a4 4 0 0 1-4 4h-2',
-  spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z'
+  spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z',
+  book: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5ZM4 19a2 2 0 0 1 2-2h13M9 7h6'
 };
 const I = (n, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
 
 /* ---------- 資料 ---------- */
 const LEVELS = ['gsat1', 'gsat2', 'gsat3', 'gsat4', 'gsat5', 'gsat6'];
-let W = [], BY = {};
+/* 路線＝單字書：學測 7000（預設）、國中、檢定考試、Language Lab 小書、老師分享的書。
+   每個字的記憶紀錄（S.w）跨路線共用：在國中路線背過的字，換到學測路線就不會再當新字。 */
+let W = [], BY = {}, ROUTE = null, SMALL = null;
+const LOADED = new Set();
 const INFO = {}, infoLoaded = new Set();
 window.VOCAB_INFO_ADD = (c, d) => { Object.assign(INFO, d); infoLoaded.add(c); };
 const loadScript = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => { s.remove(); no(new Error(src)); }; document.head.appendChild(s); });
-async function loadData() {
-  await Promise.all(LEVELS.map(id => loadScript('../vocab/data/' + id + '.js?v=3')));
-  const seen = new Set();
-  LEVELS.forEach((id, k) => {
-    const b = BUILTIN_BOOKS.find(x => x.id === id); if (!b) return;
-    b.words.forEach(w => { const key = w.w.toLowerCase(); if (seen.has(key)) return; seen.add(key); const o = { ...w, k: key, lv: k + 1 }; W.push(o); BY[key] = o; });
-  });
+const catalog = () => (typeof VOCAB_CATALOG !== 'undefined' ? VOCAB_CATALOG : window.VOCAB_CATALOG) || [];   // catalog.js 用 const 宣告，不在 window 上
+async function loadSmall() {   // vocab/books.js 用 const 宣告，所以讀成文字再取出
+  if (SMALL) return SMALL;
+  try { const src = await (await fetch('../vocab/books.js?v=6')).text(); SMALL = new Function(src.replace(/^\s*const BUILTIN_BOOKS\s*=/m, 'var BUILTIN_BOOKS =') + ';return BUILTIN_BOOKS;')() || []; } catch (e) { SMALL = []; }
+  return SMALL;
 }
+function routeDef(id) {
+  if (!id || id === 'gsat') return { id: 'gsat', title: '學測 7000', sub: '大考中心高中英文參考詞彙表 1–6 級', books: LEVELS, levels: true, group: 'gsat' };
+  const c = catalog().find(b => b.id === id);
+  if (c && !LEVELS.includes(id)) return { id, title: c.title, sub: c.desc, books: [id], group: c.group === 'exam' ? 'exam' : 'school' };
+  const sm = (SMALL || []).find(b => b.id === id); if (sm) return { id, title: sm.title, sub: sm.desc, books: [id], group: 'small' };
+  const cu = (S.custom || []).find(b => b.id === id); if (cu) return { id, title: cu.title, sub: cu.desc || '老師分享的單字書', books: [id], group: 'custom' };
+  return null;
+}
+const bookObj = id => BUILTIN_BOOKS.find(x => x.id === id) || (SMALL || []).find(x => x.id === id) || (S.custom || []).find(x => x.id === id);
+async function loadBook(id) {
+  if (LOADED.has(id)) return;
+  if (!bookObj(id)) { if (LEVELS.includes(id) || catalog().some(b => b.id === id)) await loadScript('../vocab/data/' + id + '.js?v=3'); else await loadSmall(); }
+  const b = bookObj(id); if (!b) return;
+  b.words.forEach(w => { const k = String(w.w).toLowerCase(); if (!BY[k]) BY[k] = { ...w, k, b: id, lv: LEVELS.indexOf(id) + 1 }; });
+  LOADED.add(id);
+}
+async function useRoute(id) {
+  if (id && id !== 'gsat' && !routeDef(id)) await loadSmall();
+  const R = routeDef(id) || routeDef('gsat');
+  await Promise.all(R.books.map(loadBook));
+  const seen = new Set(); W = [];
+  R.books.forEach(bid => (bookObj(bid) || { words: [] }).words.forEach(w => {
+    const k = String(w.w).toLowerCase(); if (seen.has(k)) return; seen.add(k);
+    const o = { ...(BY[k] || w), k, lv: R.levels ? LEVELS.indexOf(bid) + 1 : 1 }; W.push(o); BY[k] = o;
+  }));
+  ROUTE = R; S.route = R.id;
+}
+/* 背過的字可能來自別條路線：把它們的書也載進來，暖身、錯題籃才找得到 */
+const TRIED = new Set();   // 每本書只試載一次；書裡找不到的字就略過（不會卡住）
+function missingBooks() {
+  const need = new Set();
+  for (const [k, r] of Object.entries(S.w)) if (!BY[k]) { const b = r.b || (r.lv ? 'gsat' + r.lv : 'gsat1'); if (!TRIED.has(b)) need.add(b); }
+  return need;
+}
+async function loadLearnedBooks() {
+  const need = missingBooks(); need.forEach(b => TRIED.add(b));
+  await Promise.all([...need].map(id => loadBook(id).catch(() => {})));
+}
+const levelLabel = w => ROUTE && ROUTE.levels && w.lv ? `大考中心 Level ${w.lv}` : (ROUTE ? ROUTE.title : '');
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
@@ -94,7 +135,7 @@ async function cloudInit() {
   } catch (e) { CLOUD.state = 'error'; console.warn('busstop cloud', e); }
 }
 async function cloudPull() {
-  const { data, error } = await CLOUD.sb.from('vocab_progress').select('words,days').eq('user_id', CLOUD.user.id).eq('book_id', BOOK_ID).maybeSingle();
+  const { data, error } = await CLOUD.sb.from('vocab_progress').select('words,days,book_data').eq('user_id', CLOUD.user.id).eq('book_id', BOOK_ID).maybeSingle();
   if (error) { CLOUD.state = 'error'; return; }
   CLOUD.state = 'synced';
   if (!data) { if (S.start || Object.keys(S.w).length) schedulePush(10); return; }
@@ -105,7 +146,9 @@ async function cloudPull() {
     const y = S.days[d] || {};
     S.days[d] = { ...x, ...y, warm: y.warm || x.warm, news: y.news || x.news, cloze: y.cloze || x.cloze, stamp: y.stamp || x.stamp, ticket: y.ticket || x.ticket };
   }
-  if ((meta.mu || 0) > (S.mu || 0)) { ['start', 'tickets', 'stamps', 'checked'].forEach(k => { if (meta[k] !== undefined) S[k] = meta[k]; }); if (meta.set) S.set = { ...S.set, ...meta.set }; }
+  ((data.book_data || {}).custom || []).forEach(b => { if (b && b.id && Array.isArray(b.words) && !(S.custom || []).some(x => x.id === b.id)) (S.custom = S.custom || []).push(b); });
+  if (meta.migrated && !S.migrated) S.migrated = meta.migrated;
+  if ((meta.mu || 0) > (S.mu || 0)) { ['start', 'tickets', 'stamps', 'checked', 'route'].forEach(k => { if (meta[k] !== undefined) S[k] = meta[k]; }); if (meta.set) S.set = { ...S.set, ...meta.set }; }
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
   schedulePush(2000);
 }
@@ -115,10 +158,10 @@ async function cloudPush() {
   CLOUD.busy = true;
   const cut = today() - 120, days = {};
   for (const [d, x] of Object.entries(S.days)) if (+d >= cut) { const { clozeItems, ...rest } = x; days[d] = rest; }
-  days.meta = { start: S.start, tickets: S.tickets, stamps: S.stamps, checked: S.checked, set: S.set, mu: S.mu, unlocked: W.length ? unlocked() : 0, basket: W.length ? basket().length : 0, streak: streak() };
+  days.meta = { route: S.route, routeTitle: ROUTE ? ROUTE.title : '', migrated: S.migrated || 0, start: S.start, tickets: S.tickets, stamps: S.stamps, checked: S.checked, set: S.set, mu: S.mu, unlocked: W.length ? unlocked() : 0, basket: W.length ? basket().length : 0, streak: streak() };
   const now = new Date().toISOString();
   try {
-    const { error } = await CLOUD.sb.from('vocab_progress').upsert({ user_id: CLOUD.user.id, book_id: BOOK_ID, book_title: '暖陽單字 BusStop 7000', total: W.length, words: S.w, stars: [], days, book_data: null, last_active: now, updated_at: now }, { onConflict: 'user_id,book_id' });
+    const { error } = await CLOUD.sb.from('vocab_progress').upsert({ user_id: CLOUD.user.id, book_id: BOOK_ID, book_title: '暖陽單字 BusStop 7000', total: W.length, words: S.w, stars: [], days, book_data: (S.custom || []).length ? { custom: S.custom } : null, last_active: now, updated_at: now }, { onConflict: 'user_id,book_id' });
     CLOUD.state = error ? 'error' : 'synced';
     if (error) { console.warn('busstop push', error); schedulePush(20000); }
   } catch (e) { CLOUD.state = 'error'; schedulePush(20000); }
@@ -130,7 +173,7 @@ const cloudChip = () => CLOUD.user
   : `<a id="cloudchip" class="welcome" href="../#/home" style="text-decoration:none;margin-top:12px">${I('spark')}<span>目前未登入：進度只存在這台裝置。<b>點這裡登入 English Cat Island</b>，進度就會同步到帳號，老師也看得到。</span></a>`;
 const D = () => (S.days[today()] = S.days[today()] || {});
 const learned = () => Object.keys(S.w).filter(k => BY[k]);
-const unlocked = () => W.filter(w => S.start && w.lv < S.start.lv).length + learned().filter(k => !(S.start && BY[k].lv < S.start.lv)).length;
+const unlocked = () => W.filter(w => S.w[w.k] || (ROUTE && ROUTE.levels && S.start && w.lv < S.start.lv)).length;
 const basket = () => learned().filter(k => S.w[k].bk);
 
 /* 公車誤點券：漏掉的日子自動用券保住連續天數 */
@@ -168,7 +211,7 @@ function maybeStamp() {
 
 /* ---------- 改良版 SM-2（反應時間＋對錯自動評分） ---------- */
 function grade(k, ok, ms, src) {
-  const r = S.w[k] = S.w[k] || { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k] ? BY[k].lv : 0, seen: today() };
+  const r = S.w[k] = S.w[k] || { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k] ? BY[k].lv : 0, b: BY[k] ? BY[k].b : undefined, seen: today() };
   const q = !ok ? 1 : ms <= 5000 ? 5 : 3;
   r.ef = Math.max(1.3, r.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
   let iv;
@@ -210,7 +253,8 @@ async function say(text, rate) { const ok = await playUrl(mp3(text), rate || 1);
 
 /* ---------- 共用：選項與干擾項 ---------- */
 function distract(w, n, field) {
-  const pool = W.filter(x => x.lv === w.lv && x.k !== w.k && zh1(x) !== zh1(w));
+  let pool = W.filter(x => x.lv === w.lv && x.k !== w.k && zh1(x) !== zh1(w));
+  if (pool.length < n * 3) pool = Object.values(BY).filter(x => x.k !== w.k && zh1(x) !== zh1(w));   // 小書或別條路線的字：從所有載入的字裡挑
   const samePos = pool.filter(x => String(x.pos).split('/')[0] === String(w.pos).split('/')[0]);
   const src = samePos.length >= n * 3 ? samePos : pool;
   const out = [], seen = new Set([field === 'w' ? w.w.toLowerCase() : zh1(w)]);
@@ -227,7 +271,7 @@ function snapFor(mod) { const s = S.snap; return s && s.mod === mod && s.day ===
 
 /* ---------- 版面 ---------- */
 function tabbar(active) {
-  $('#tabbar').innerHTML = [['home', 'route', '路線首頁'], ['news', 'head', '耳機播報'], ['cloze', 'quiz', '實戰驗收'], ['basket', 'mark', '錯題籃']]
+  $('#tabbar').innerHTML = [['home', 'route', '路線首頁'], ['news', 'head', '耳機播報'], ['cloze', 'quiz', '實戰驗收'], ['basket', 'mark', '錯題籃'], ['list', 'book', '單字本']]
     .map(([h, ic, t]) => `<a href="#${h}" class="${active === h ? 'on' : ''}" ${active === h ? 'aria-current="page"' : ''}>${I(ic)}<span>${t}</span></a>`).join('');
 }
 const focusMode = on => document.body.classList.toggle('focus', !!on);
@@ -281,7 +325,7 @@ function home() {
   const t = today(), d = S.days[t] || {}, total = W.length, un = unlocked(), pct = total ? un / total * 100 : 0;
   const examDay = Math.floor(Date.UTC(S.set.exam, 0, 20) / 86400000), left = Math.max(0, examDay - t);
   const remain = Math.max(0, total - un), rounds = remain ? left * S.set.newN / remain : 0;
-  const startLv = S.start ? S.start.lv : 3, curLv = nextNewWords(1)[0]?.lv || 6;
+  const lvRoute = ROUTE.levels, startLv = S.start ? S.start.lv : 3, curLv = nextNewWords(1)[0]?.lv || 6;
   const reviewN = dueList().length, lv2 = Math.min(6, Math.max(curLv, startLv) + 2);
   const stops = [
     { id: 'warm', ic: 'sun', t: '1. 暖身喚醒', s: `3 分鐘・${Math.min(10, Math.max(reviewN, learned().length ? 10 : 0)) || 10} 題記憶曲線快篩`, done: d.warm },
@@ -294,18 +338,19 @@ function home() {
       return `<div class="d ${cls}" title="${dayDate(n).getMonth() + 1}/${dayDate(n).getDate()}">${x.stamp ? I('sun', 'sm') : x.ticket ? I('ticket', 'sm') : n === t ? I('bus', 'sm') : dayDate(n).getDate()}</div>`; }).join('');
   const station = (S.stamps || 0) + 1, scene = SCENES[(station - 1) % SCENES.length], nextScene = SCENES[station % SCENES.length];
   app.innerHTML = `<div class="fade">
-    <a class="backsite" href="../#/vocab">‹ English Cat Island</a>
+    <a class="backsite" href="../#/home">‹ English Cat Island</a>
     <div class="top"><span class="brand-badge">${I('bus')}</span><div class="brand grow"><b>暖陽單字</b><span>BusStop 7000</span></div>
       <span class="chip warm" title="連續打卡天數">${I('sun', 'sm')} ${streak()} 天</span><span class="chip" title="公車誤點券">${I('ticket', 'sm')} ×${S.tickets}</span>
       <a class="iconbtn" href="#settings" aria-label="設定" style="width:40px;height:40px">${I('gear', 'sm')}</a></div>
     ${S._usedTicket ? `<div class="welcome">${I('ticket')}<span>你漏掉了 ${S._usedTicket} 天，已自動用掉 ${S._usedTicket} 張誤點券，連續天數保住了！</span></div>` : ''}
-    <article class="card progress-card"><div class="head"><h3>7000 單字總進度</h3><span class="num" style="font-weight:800">${pct.toFixed(1)}%</span></div>
+    <a class="card row routechip" href="#routes"><span class="grow"><span class="small muted">目前路線</span><b>${esc(ROUTE.title)}</b></span><span class="chip warm">換路線 ${I('arrow', 'sm')}</span></a>
+    <article class="card progress-card"><div class="head"><h3>${lvRoute ? '7000 單字總進度' : esc(ROUTE.title) + ' 進度'}</h3><span class="num" style="font-weight:800">${pct.toFixed(1)}%</span></div>
       <div class="bar" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct.toFixed(1)}%"></i></div>
       <div class="foot"><span>已解鎖 <span class="num">${un.toLocaleString()}</span> / <span class="num">${total.toLocaleString()}</span> 字</span>
         <span>${remain ? (rounds >= 1 ? `學測前可完成 <b>${rounds.toFixed(1)}</b> 輪` : `學測前可背完 <b>${Math.round(rounds * 100)}%</b>`) : '<b>全部解鎖！</b>'}</span></div>
-      <p class="small muted" style="margin-top:6px">大考中心高中英文參考詞彙表 1–6 級（俗稱 7000 單字）・距 ${S.set.exam} 學測約 ${left} 天</p></article>
+      <p class="small muted" style="margin-top:6px">${lvRoute ? '大考中心高中英文參考詞彙表 1–6 級（俗稱 7000 單字）' : esc(ROUTE.sub || '')}・距 ${S.set.exam} 學測約 ${left} 天</p></article>
     ${cloudChip()}
-    <div class="route-head"><h2>今日 12 分鐘公車路線</h2><span class="lvl">Level ${Math.max(curLv, startLv)}–${lv2} 核心區</span></div>
+    <div class="route-head"><h2>今日 12 分鐘公車路線</h2><span class="lvl">${lvRoute ? `Level ${Math.max(curLv, startLv)}–${lv2} 核心區` : esc(ROUTE.title)}</span></div>
     <article class="card route"><img class="scene" src="img/route-bus.webp" alt="清晨暖陽下，公車沿著林蔭大道行駛的插畫" width="960" height="536">
       <div class="stops">${stops.map(s => `<a class="stop ${s.done ? 'done' : s.id === nowId ? 'now' : ''}" href="#${s.id}"><span class="dot">${s.done ? I('check') : I(s.ic)}</span>
         <span class="grow"><b>${s.t}</b><small>${s.s}</small></span>${s.done ? '<span class="tag">已完成</span>' : s.id === nowId ? I('arrow') : ''}</a>`).join('')}</div></article>
@@ -321,7 +366,7 @@ function home() {
 
 /* ---------- 選字 ---------- */
 function nextNewWords(n) {
-  const startLv = S.start ? S.start.lv : 1, out = [];
+  const startLv = ROUTE && ROUTE.levels && S.start ? S.start.lv : 1, out = [];
   for (const w of W) { if (w.lv < startLv || S.w[w.k]) continue; out.push(w); if (out.length >= n) break; }
   return out;
 }
@@ -334,12 +379,13 @@ function dueList() {
 let TICK = 0;
 function warm() {
   focusMode(true); tabbar('');
+  if (missingBooks().size) { app.innerHTML = '<p class="loading">🚌 整理你背過的字…</p>'; return loadLearnedBooks().then(() => { if (location.hash === '#warm') warm(); }); }
   const d = D();
   if (!MOD || MOD.mod !== 'warm') {
     const sp = snapFor('warm');
     let items = sp && sp.items;
     if (!items) {
-      const due = dueList(); const extra = learned().filter(k => !due.includes(k) && S.w[k].seen < today()).sort((a, b) => S.w[a].due - S.w[b].due);
+      const due = dueList(); const extra = learned().filter(k => !due.includes(k) && S.w[k].seen < today() && (S.w[k].iv || 0) <= 30).sort((a, b) => S.w[a].due - S.w[b].due);
       items = due.concat(extra).slice(0, 10).map(k => ({ k }));
     }
     MOD = { mod: 'warm', items, i: sp ? sp.i : 0, res: sp ? sp.res || [] : [], resumed: !!(sp && sp.i > 0) };
@@ -418,7 +464,7 @@ function news() {
       <span class="saved">防中斷即時保存中</span><span class="num small muted">${M.i + 1} / ${M.items.length}</span></div>
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 個單字！</span></div>` : ''}
     <div class="card">
-      <div class="row" style="justify-content:space-between"><span class="lvl-chip">大考中心 Level ${w.lv}</span><span class="small muted">${I('head', 'sm')} 鎖定螢幕可持續播報</span></div>
+      <div class="row" style="justify-content:space-between"><span class="lvl-chip">${esc(levelLabel(w))}</span><span class="small muted">${I('head', 'sm')} 鎖定螢幕可持續播報</span></div>
       <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
       <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
       ${w.ex ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
@@ -442,7 +488,7 @@ function news() {
 function mediaMeta(w) {
   if (!('mediaSession' in navigator)) return;
   try {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: `${w.w}　${zh1(w)}`, artist: '暖陽單字・今日新知', album: `大考中心 Level ${w.lv}`, artwork: [{ src: '../icons/icon-512.png', sizes: '512x512', type: 'image/png' }] });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: `${w.w}　${zh1(w)}`, artist: '暖陽單字・今日新知', album: levelLabel(w), artwork: [{ src: '../icons/icon-512.png', sizes: '512x512', type: 'image/png' }] });
     navigator.mediaSession.setActionHandler('play', () => newsPlay(true));
     navigator.mediaSession.setActionHandler('pause', () => newsStop());
     navigator.mediaSession.setActionHandler('nexttrack', () => newsJump(1));
@@ -483,7 +529,7 @@ function newsJump(dir) {
   if (M.i >= M.items.length) return newsDone();
   if (was) newsPlay(); else news();
 }
-function markLearned(k) { if (!S.w[k]) { S.w[k] = { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k].lv, seen: today() }; save(); } }
+function markLearned(k) { if (!S.w[k]) { S.w[k] = { n: 0, ef: 2.5, iv: 0, due: today(), lv: BY[k].lv, b: BY[k].b, seen: today() }; save(); } }
 function newsDone() {
   const d = D(); d.newKeys.forEach(markLearned); d.news = 1; S.snap = null; save(); const stamped = maybeStamp();
   RUN++; MOD = null;
@@ -690,6 +736,160 @@ async function launchAsks() {
   if (Notification.permission === 'default' && S.set.push !== 'off' && !later('bs7:pushLater')) showPushSheet();
 }
 
+/* ================= 換路線（單字書） ================= */
+async function routesView() {
+  focusMode(false); tabbar('');
+  app.innerHTML = '<p class="loading">🚌 整理路線中…</p>';
+  await loadSmall();
+  const cnt = id => { const c = catalog().find(b => b.id === id); const b = bookObj(id); return b ? b.words.length : c ? c.count : 0; };
+  const done = id => { const b = bookObj(id); return b ? b.words.filter(w => S.w[String(w.w).toLowerCase()]).length : null; };
+  const gsatTotal = LEVELS.reduce((a, id) => a + cnt(id), 0);
+  const row = (id, title, sub, n) => { const on = (S.route || 'gsat') === id, d = done(id);
+    return `<div class="card bookrow ${on ? 'on' : ''}"><div class="grow"><b>${esc(title)}</b><div class="small muted">${esc(sub || '')}</div>
+      <div class="small muted mono">${n.toLocaleString()} 字${d !== null && d ? ` · 已背 ${d.toLocaleString()}` : ''}</div></div>
+      ${on ? '<span class="chip sage">搭乘中</span>' : `<button class="btn" data-act="rt-use" data-id="${esc(id)}" style="min-height:44px">搭這條</button>`}
+      ${id.startsWith('c_') || (S.custom || []).some(b => b.id === id) ? `<button class="iconbtn" data-act="rt-del" data-id="${esc(id)}" aria-label="移除這本書" style="width:40px;height:40px">${I('close', 'sm')}</button>` : ''}</div>`; };
+  const school = catalog().filter(b => /^jh\d$/.test(b.id)), exam = catalog().filter(b => b.group === 'exam');
+  const small = (SMALL || []), custom = S.custom || [];
+  app.innerHTML = `<div class="fade stack"><div class="row"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><h1>換路線</h1></div>
+    <p class="small muted">每條路線就是一本單字書。背過的字會跨路線記住，換路線不會重背。</p>
+    <h3 class="grp">🚌 學測主線</h3>${row('gsat', '學測 7000（大考中心 1–6 級）', '高中生的主線：程度快篩後從適合的 Level 上車', gsatTotal)}
+    <a class="btn ghost block" href="#placement">不知道從哪裡開始？做程度快篩</a>
+    <h3 class="grp">📘 國中</h3>${school.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
+    <h3 class="grp">🎯 檢定考試常考字</h3>${exam.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
+    ${small.length ? `<h3 class="grp">🧪 Language Lab 與精選小書</h3>${small.map(b => row(b.id, b.title, b.desc, b.words.length)).join('')}` : ''}
+    <h3 class="grp">🧑‍🏫 老師分享的單字書</h3>${custom.length ? custom.map(b => row(b.id, b.title, b.desc || '老師分享的單字書', b.words.length)).join('') : '<p class="small muted">點老師給的單字書連結，就會出現在這裡。</p>'}
+    <a class="btn ghost block" href="../vocab/#teacher">老師：建立單字書並分享給學生 →</a></div>`;
+}
+
+/* ================= 單字本：查字、詞根、同義詞、真人影片 ================= */
+let LQ = '', LF = 'all', LMAX = 60;
+function wordStatus(k) { const r = S.w[k]; if (!r) return 'new'; if (r.bk) return 'basket'; return (r.iv || 0) >= 21 ? 'master' : 'learning'; }
+function listView() {
+  focusMode(false); tabbar('list');
+  const F = { all: '全部', learning: '學習中', basket: '錯題籃', master: '熟記', new: '未學' }, q = LQ.trim().toLowerCase();
+  const pool = q ? Object.values(BY).filter(w => (W.includes(w) || S.w[w.k]) && (w.k.includes(q) || String(w.zh || '').includes(q))) : W;
+  const words = pool.filter(w => LF === 'all' || wordStatus(w.k) === LF);
+  const tag = k => { const st = wordStatus(k), r = S.w[k]; if (st === 'new') return ''; if (st === 'basket') return '<span class="chip warm">錯題籃</span>';
+    if (st === 'master') return '<span class="chip sage">熟記</span>'; const d = r.due - today(); return `<span class="chip">${d <= 0 ? '待複習' : d + ' 天後'}</span>`; };
+  app.innerHTML = `<div class="fade"><h1>單字本</h1><p class="small muted" style="margin-top:4px">${esc(ROUTE.title)}・${words.length.toLocaleString()} 個${q ? '（搜尋包含你背過的所有字）' : ''}</p>
+    <div class="filters">${Object.entries(F).map(([k, v]) => `<button class="chip ${k === LF ? 'warm' : ''}" data-act="lf" data-f="${k}" style="cursor:pointer">${v}</button>`).join('')}</div>
+    <input class="spell" id="lsearch" type="search" placeholder="搜尋英文或中文" value="${esc(LQ)}" style="font-size:17px;text-align:left;margin-top:12px">
+    <ul class="wlist">${words.slice(0, LMAX).map(w => `<li><button class="wtop" data-act="lx" data-k="${esc(w.k)}"><b>${esc(w.w)}</b><span class="grow small muted">${esc(zh1(w))}</span>${tag(w.k)}</button><div class="wmore" hidden></div></li>`).join('') || '<p class="muted center" style="padding:30px 0">沒有符合的單字</p>'}</ul>
+    ${words.length > LMAX ? `<button class="btn block" data-act="lmore" style="margin-top:12px">再顯示 ${Math.min(60, words.length - LMAX)} 個（共 ${words.length.toLocaleString()}）</button>` : ''}</div>`;
+  const inp = $('#lsearch');
+  inp.addEventListener('input', () => { LQ = inp.value; LMAX = 60; const pos = inp.selectionStart; listView(); const n = $('#lsearch'); n.focus(); n.setSelectionRange(pos, pos); });
+}
+function wordDetail(box, k) {
+  const w = BY[k]; if (!w) return;
+  const paint = () => { const d = INFO[k] || INFO[w.w] || {};
+    const row = (en, sub) => `<button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(sub || '')}</span>${I('vol', 'sm')}</button>`;
+    box.innerHTML = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
+      <div class="phrow"><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">英 <span class="mono">${esc(d.uk || '')}</span> ${I('vol', 'sm')}</button><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">美 <span class="mono">${esc(d.us || '')}</span> ${I('vol', 'sm')}</button></div>
+      ${w.ex ? `<div class="ex" data-act="sayw" data-w="${esc(w.ex)}" style="cursor:pointer"><div class="en">${markEx(w)} ${I('vol', 'sm')}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
+      ${w.col && w.col.length ? `<div class="colh">常見搭配</div>${w.col.map(([en, zh]) => row(en, zh)).join('')}` : ''}
+      ${d.der && d.der.length ? `<div class="colh">派生詞</div>${d.der.map(([en, pos, zh]) => row(en, (pos ? pos + ' ' : '') + zh)).join('')}` : ''}
+      ${d.rt ? `<div class="colh">詞根拆解</div><p class="rt">${esc(d.rt)}</p>` : ''}
+      ${d.syn && d.syn.length ? `<div class="colh">同義詞</div><div class="syns">${d.syn.map(([en, zh]) => `<button class="chip" data-act="sayw" data-w="${esc(en)}" style="cursor:pointer"><b>${esc(en)}</b> ${esc(zh || '')}</button>`).join('')}</div>` : ''}
+      <div class="ygbox" data-w="${esc(w.w)}"><button class="btn block" data-act="yg" style="margin-top:12px">🎬 聽真人怎麼說<span class="small muted">（YouGlish 影片片段）</span></button></div>`; };
+  paint(); loadInfo(w.w).then(() => { if (box.isConnected) paint(); });
+}
+
+/* ---------- 真人影片（YouGlish 官方嵌入元件，只播含這個字的那一句） ---------- */
+let ygReady, YGW = null, ygN = 0; const trCache = {};
+function loadYG() {
+  if (window.YG && YG.Widget) return Promise.resolve();
+  if (!ygReady) ygReady = new Promise((ok, no) => { window.onYouglishAPIReady = ok; const t = document.createElement('script'); t.src = 'https://youglish.com/public/emb/widget.js'; t.async = true; t.onerror = no; document.head.appendChild(t); setTimeout(() => no(new Error('timeout')), 12000); });
+  return ygReady;
+}
+async function translateZh(text) {
+  if (trCache[text]) return trCache[text];
+  try { const j = await (await fetch('https://api.mymemory.translated.net/get?langpair=en|zh-TW&q=' + encodeURIComponent(text))).json(); const t = j.responseData && j.responseData.translatedText; if (t && !/MYMEMORY WARNING|INVALID/i.test(t)) return (trCache[text] = t); } catch (e) {}
+  return '';
+}
+async function openYG(box) {
+  const word = box.dataset.w, id = 'ygw' + (++ygN);
+  if (YGW) { try { YGW.widget.close(); } catch (e) {} YGW = null; }
+  box.innerHTML = `<div class="ygframe"><div id="${id}"></div></div><div class="ygcap"><div class="small muted">影片載入中…</div></div>
+    <div class="row" style="margin-top:8px"><button class="btn grow" data-act="ygreplay">↻ 再聽一次</button><button class="btn grow" data-act="ygnext">換一個人說 →</button></div>
+    <p class="small muted" style="margin-top:6px">影片來自 YouTube，由 <a href="https://youglish.com" target="_blank" rel="noopener">YouGlish</a> 提供 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a> · 中文為機器翻譯</p>`;
+  const cap = box.querySelector('.ygcap');
+  try { await loadYG(); } catch (e) { cap.innerHTML = '<div class="small muted">無法載入 YouGlish，請稍後再試（學校網路可能擋了 YouTube）。</div>'; return; }
+  if (!document.getElementById(id)) return;
+  const me = { armed: true };
+  me.widget = new YG.Widget(id, { width: box.clientWidth, components: 16, autoStart: 1, restrictionMode: 1, events: {
+    onFetchDone: e => { if (!e.totalResult) cap.innerHTML = '<div class="small muted">找不到這個字的影片片段。</div>'; },
+    onVideoChange: () => { me.armed = true; },
+    onCaptionChange: async e => {
+      if (!me.armed) return; let raw = String(e.caption || '');
+      try { raw = decodeURIComponent(raw.replace(/\+/g, ' ')); } catch (_) {}
+      raw = raw.replace(/[‎‏]/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+      const plain = raw.replace(/\[\[\[|\]\]\]/g, '');
+      cap.innerHTML = `<div>${esc(raw).replace(/\[\[\[(.*?)\]\]\]/g, '<mark>$1</mark>')}</div><div class="small muted zh">翻譯中…</div>`;
+      const zh = await translateZh(plain); const z = cap.querySelector('.zh'); if (z) z.textContent = zh || '（翻譯暫時無法取得）';
+    },
+    onCaptionConsumed: () => { if (me.armed) { me.armed = false; try { me.widget.pause(); } catch (_) {} } } } });
+  YGW = me; me.widget.fetch(word, 'english', 'us');
+}
+
+/* ---------- 老師分享的單字書連結（#b=…，舊每日單字的連結也適用） ---------- */
+async function unpackBook(code) {
+  const kind = code[0], bytes = b64u(code.slice(1));
+  if (kind === 'j') return new TextDecoder().decode(bytes);
+  const out = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer();
+  return new TextDecoder().decode(out);
+}
+async function importBook(code) {
+  try {
+    const book = JSON.parse(await unpackBook(decodeURIComponent(code)));
+    if (!book || typeof book.title !== 'string' || !Array.isArray(book.words) || !book.words.length) throw 0;
+    const str = v => typeof v === 'string' ? v.slice(0, 500) : '';
+    const taken = new Set([...catalog().map(b => b.id), ...LEVELS, 'gsat', ...((await loadSmall()) || []).map(b => b.id)]);
+    book.title = str(book.title); book.desc = str(book.desc);
+    book.id = /^[\w-]{1,40}$/.test(book.id || '') && !taken.has(book.id) ? book.id : 'c_' + Date.now().toString(36);
+    book.words = book.words.filter(w => w && str(w.w) && str(w.zh)).slice(0, 3000).map(w => {
+      const o = { w: str(w.w), zh: str(w.zh) }; ['ph', 'pos', 'ex', 'exZh'].forEach(k => { if (str(w[k])) o[k] = str(w[k]); });
+      if (Array.isArray(w.col)) o.col = w.col.filter(c => Array.isArray(c) && str(c[0])).slice(0, 8).map(c => [str(c[0]), str(c[1])]);
+      return o; });
+    if (!book.words.length) throw 0;
+    S.custom = (S.custom || []).filter(b => b.id !== book.id); S.custom.push(book);
+    LOADED.delete(book.id); await useRoute(book.id); save();
+    history.replaceState(null, '', location.pathname + '#home'); route();
+    toast(`🚌 已加入老師的單字書「${book.title}」，現在就搭這條路線`);
+  } catch (e) { history.replaceState(null, '', location.pathname + '#home'); route(); toast('連結無法讀取，請跟老師確認連結是否完整'); }
+}
+
+/* ---------- 每日單字（舊 App）的進度搬過來：這台裝置＋雲端，只做一次 ---------- */
+async function migrateFromVocab() {
+  if (S.migrated) return;
+  const pre = 'vr:u:' + encodeURIComponent(CLOUD.user ? CLOUD.user.id : 'guest') + ':', prog = {}; let custom = [], bookId = null;
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i); if (!key || !key.startsWith(pre)) continue; const rest = key.slice(pre.length);
+      try { if (rest.startsWith('vr:p:')) prog[rest.slice(5)] = JSON.parse(localStorage.getItem(key) || '{}');
+        else if (rest === 'vr:books') custom = JSON.parse(localStorage.getItem(key) || '[]');
+        else if (rest === 'vr:settings') bookId = (JSON.parse(localStorage.getItem(key) || '{}') || {}).bookId; } catch (_) {}
+    }
+    if (CLOUD.user && CLOUD.sb) {
+      const { data } = await CLOUD.sb.from('vocab_progress').select('book_id,words,book_data').eq('user_id', CLOUD.user.id).neq('book_id', BOOK_ID);
+      for (const r of data || []) { prog[r.book_id] = { ...(r.words || {}), ...(prog[r.book_id] || {}) }; if (r.book_data && !custom.some(b => b.id === r.book_id)) custom.push(r.book_data); }
+    }
+  } catch (e) { return; }   // 讀不到就下次再搬
+  const IV = [0, 1, 2, 4, 7, 15, 30, 60, 120]; let n = 0;
+  for (const [bid, words] of Object.entries(prog)) for (const [w, r] of Object.entries(words || {})) {
+    if (!r || typeof r !== 'object') continue; const k = String(w).toLowerCase(); if (S.w[k]) continue;
+    const st = r.s >= 99 ? 8 : Math.max(0, Math.min(8, +r.s || 0));
+    S.w[k] = { n: Math.min(st, 6), ef: 2.5, iv: IV[st] || 1, due: r.s >= 99 ? today() + 60 : (+r.due || today()), seen: +r.d0 || today() - 1, u: +r.u || 0, b: bid, lv: LEVELS.indexOf(bid) + 1 }; n++;
+  }
+  custom.forEach(b => { if (b && b.id && Array.isArray(b.words) && !(S.custom || []).some(x => x.id === b.id)) (S.custom = S.custom || []).push(b); });
+  if (!S.route && bookId) {
+    if (/^gsat[1-6]$/.test(bookId)) { S.route = 'gsat'; if (!S.start) S.start = { lv: +bookId.slice(4), date: today() }; }
+    else if (bookId !== 'jh-core') S.route = bookId;
+  }
+  S.migrated = n || 1; save();
+  if (n) setTimeout(() => toast(`📦 已把「每日單字」的 ${n} 個字的進度搬到暖陽單字`), 1200);
+}
+
 /* ================= 設定 ================= */
 function settings() {
   focusMode(false); tabbar('');
@@ -701,6 +901,7 @@ function settings() {
       <label><span>耳機播報語速</span><select id="s-rate"><option value="0.9" ${S.set.rate < 1 ? 'selected' : ''}>0.9x 清晰慢速</option><option value="1" ${S.set.rate >= 1 ? 'selected' : ''}>1.0x 正常語速</option></select></label>
       <div class="srow"><span>上下學提醒<br><small class="muted">每天 06:00、16:30</small></span><span id="pushctl" class="muted small">檢查中…</span></div>
       <div class="srow"><span>加入主畫面</span>${isStandalone() ? '<span class="chip sage">已加入 ✓</span>' : '<button class="btn" data-act="ins-show" style="min-height:44px">看怎麼加入</button>'}</div>
+      <div class="srow"><span>目前路線<br><small class="muted">${esc(ROUTE.title)}</small></span><a class="btn" href="#routes" style="min-height:44px">換路線</a></div>
       <label><span>起點站</span><span class="row"><b class="num">Level ${S.start ? S.start.lv : '—'}</b><a class="btn" href="#placement" style="min-height:44px">重新定位</a></span></label>
     </div>
     ${CLOUD.user ? `<p class="small muted">已登入：${esc(CLOUD.user.email || '')}。進度會同步到網站帳號，換手機登入同一個帳號就能接著背，老師後台也看得到。</p>` : '<p class="small muted">目前未登入，進度只存在這台裝置。到 English Cat Island 登入後再回來，就會自動同步到帳號。</p>'}
@@ -719,13 +920,15 @@ function settings() {
 }
 
 /* ================= 路由與互動 ================= */
-const ROUTES = { home, placement, warm, news, cloze, basket: basketView, settings };
+const ROUTES = { home, placement, warm, news, cloze, basket: basketView, settings, routes: routesView, list: listView };
 function route() {
-  const h = location.hash.slice(1) || 'home';
+  if (location.hash.startsWith('#b=')) return importBook(location.hash.slice(3));
+  const h = (location.hash.slice(1) || 'home').split('?')[0];
   clearInterval(TICK);
   if (MOD && MOD.mod === 'news' && h !== 'news') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} MOD = null; }
   if (MOD && MOD.mod !== h && !(MOD.mod === 'basket' && h === 'basket')) MOD = null;
-  if (!S.start && h !== 'placement' && h !== 'settings') { location.replace('#placement'); return placement(); }
+  if (h === 'placement' && ROUTE.id !== 'gsat') { useRoute('gsat').then(route); return; }
+  if (ROUTE.id === 'gsat' && !S.start && !['placement', 'settings', 'routes', 'list'].includes(h)) { location.replace('#placement'); return placement(); }
   (ROUTES[h] || home)();
   window.scrollTo(0, 0);
 }
@@ -740,6 +943,14 @@ document.addEventListener('click', e => {
   if (a === 'push-on') return enablePush();
   if (a === 'push-off') return disablePush();
   if (a === 'push-later') { try { sessionStorage.setItem('bs7:pushLater', '1'); } catch (_) {} closeSheet(); return; }
+  if (a === 'rt-use') { const id = el.dataset.id; app.innerHTML = '<p class="loading">🚌 換車中…</p>'; useRoute(id).then(() => { save(); toast(`🚌 換到「${ROUTE.title}」`); location.hash = '#home'; route(); }); return; }
+  if (a === 'rt-del') { const b = (S.custom || []).find(x => x.id === el.dataset.id); if (b && confirm(`移除「${b.title}」？背過的字的紀錄會保留。`)) { S.custom = S.custom.filter(x => x.id !== b.id); LOADED.delete(b.id); if (S.route === b.id) useRoute('gsat').then(() => { save(); routesView(); }); else { save(); routesView(); } } return; }
+  if (a === 'lf') { LF = el.dataset.f; LMAX = 60; return listView(); }
+  if (a === 'lmore') { LMAX += 60; return listView(); }
+  if (a === 'lx') { const box = el.nextElementSibling; box.hidden = !box.hidden; if (!box.hidden && !box.dataset.done) { box.dataset.done = 1; wordDetail(box, el.dataset.k); } say(BY[el.dataset.k].w, S.set.rate); return; }
+  if (a === 'sayw') { e.stopPropagation(); return say(el.dataset.w, S.set.rate); }
+  if (a === 'yg') return openYG(el.closest('.ygbox'));
+  if (a === 'ygreplay' || a === 'ygnext') { if (YGW) { YGW.armed = true; try { a === 'ygnext' ? YGW.widget.next() : YGW.widget.replay(); } catch (_) {} } return; }
   if (a === 'pl-say') return say(PL.words[PL.lv][PL.i].w);
   if (a === 'pl-know' && PL && !PL.done && !PL.reveal) { PL.reveal = true; return placement(); }   // 先揭露中文，讓學生自己確認
   if ((a === 'pl-confirm' || a === 'pl-forgot' || a === 'pl-stop') && PL && !PL.done) {
@@ -753,7 +964,7 @@ document.addEventListener('click', e => {
     return placement();
   }
   if (a === 'pl-quit') { e.preventDefault(); if (!S.start) { PL = null; return placement(); } PL = null; location.hash = '#home'; return; }
-  if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; setTimeout(launchAsks, 1200); return; }
+  if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; S.route = 'gsat'; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; setTimeout(launchAsks, 1200); return; }
   if (a === 'w-say') { const it = MOD.items[MOD.i]; return say(BY[it.k].w, S.set.rate); }
   if (a === 'w-pick') return warmPick(+el.dataset.k);
   if (a === 'w-next') { MOD.i++; return warm(); }
@@ -781,7 +992,14 @@ document.addEventListener('visibilitychange', () => {
 
 (async function boot() {
   loadState();
-  try { await Promise.all([loadData(), cloudInit()]); }
+  try {
+    await Promise.all([cloudInit(), loadScript('../vocab/catalog.js?v=3').catch(() => {})]);
+    await migrateFromVocab();
+    const q = new URLSearchParams(location.search).get('book');   // ?book=<id>：從外部連結指定路線（例如 Language Lab 章節）
+    if (q) { await loadSmall(); if (routeDef(q)) S.route = q; history.replaceState(null, '', location.pathname + location.hash); }
+    await useRoute(S.route || 'gsat');
+    loadLearnedBooks();
+  }
   catch (e) { app.innerHTML = '<div class="card done-hero"><div class="big-emoji">📡</div><h2>單字資料下載失敗</h2><p class="muted" style="margin-top:6px">第一次使用需要連上網路，之後就能離線使用。</p><button class="btn primary block" style="margin-top:14px" onclick="location.reload()">重試</button></div>'; return; }
   processMissed();
   route();

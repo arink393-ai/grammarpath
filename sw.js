@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v322-busstop-push";
+const CACHE = "eci-v323-vocab-merged";
 const SHELL = [
   "./",
   "./index.html",
@@ -81,7 +81,7 @@ const SHELL = [
   "./nouns-art.css?v=4",
   "./academic-challenge.js?v=1",
   "./progress-sync.js?v=2",
-  "./word-checkin.js?v=1",
+  "./word-checkin.js?v=2",
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=21",
   "./homework.js?v=21",

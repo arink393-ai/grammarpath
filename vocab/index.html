@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
+<script>
+  // 每日單字已整併到「暖陽單字 BusStop 7000」：學生一律轉過去（老師出書頁 #teacher 保留）
+  var toBus = function () { if (!/^#teacher/.test(location.hash)) location.replace('../busstop/' + location.search + location.hash); };
+  toBus(); window.addEventListener('hashchange', toBus);
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f7a63">

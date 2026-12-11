@@ -9,7 +9,11 @@
     for(let i=0;i<storage.length;i++){const k=storage.key(i);if(!k?.startsWith(prefix))continue;
      try{for(const [w,r] of Object.entries(JSON.parse(storage.getItem(k)||'{}'))){if(r.studyDay===day)words.add(normalize(w));}}catch(_){}
     }
-   }words.delete('');return [...words];
+   }
+   // 暖陽單字 BusStop 7000（busstop/）：今天新學或複習過的字
+   if(storage&&userId){try{const bs=JSON.parse(storage.getItem('bs7:u:'+userId)||'null');
+    if(bs&&bs.w)for(const [w,r] of Object.entries(bs.w)){if(r&&(r.seen===day||r.ld===day))words.add(normalize(w));}}catch(_){}}
+   words.delete('');return [...words];
   },
   claimed(data,date,midnight){return !!data.wordClaims?.[date] || data.checkin?.last===midnight || data.checkin===midnight;},
   claim(data,date,midnight,words,reward=10){

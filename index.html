@@ -2372,8 +2372,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   <button data-nav="#/home">🏝️ 首頁 Home</button>
   <button data-nav="#/adventure">🗺️ 小冒險 Adventure</button>
   <button data-nav="#/daily">🗓️ 每日練習 Daily</button>
-  <a class="nav-ext" href="vocab/">📖 每日單字 Daily Vocab（獨立 App）</a>
-  <a class="nav-ext" href="busstop/">🚌 暖陽單字 BusStop 7000（學測通勤）</a>
+  <a class="nav-ext" href="busstop/">🚌 背單字・暖陽單字 BusStop 7000</a>
   <div class="nav-group">課程 Lessons</div>
   <button data-nav="#/level/basic">📗 初級 Basic</button>
   <button data-nav="#/level/intermediate">📘 中級 Intermediate</button>
@@ -2456,7 +2455,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="academic-challenge.js?v=1"></script>
 <script src="progress-sync.js?v=2"></script>
-<script src="word-checkin.js?v=1"></script>
+<script src="word-checkin.js?v=2"></script>
 <script src="curriculum-loader.js?v=15"></script>
 <script src="lesson-notes.js?v=21"></script>
 <script src="ted-data.js?v=1"></script>
@@ -2990,7 +2989,7 @@ function paintHeader(){
   const canEl = $("#canPill"); if(canEl) canEl.textContent = "🥫 " + (store.data.cans||0);
   const ci = $("#checkinPill");
   if(ci){ const done = store.checkinClaimed(); ci.classList.toggle("done", done);
-    ci.textContent = done ? "✓ 今日已領罐罐" : store.canCheckIn()?"🥫 領取 " + CHECKIN_REWARD + " 罐":"📚 背單字 " + Math.min(5,store.dailyWords().length) + "/5"; ci.title="每天完成 5 個不同單字，領取 10 罐；每日限一次"; }
+    ci.textContent = done ? "✓ 今日已領罐罐" : store.canCheckIn()?"🥫 領取 " + CHECKIN_REWARD + " 罐":"📚 背單字 " + Math.min(5,store.dailyWords().length) + "/5"; ci.title="每天在暖陽單字背 5 個不同單字，領取 10 罐；每日限一次"; }
   const u = currentUser();
   const nm = $("#amName"), em = $("#amEmail"), ac = $("#amCans");
   if(u){ if(nm) nm.textContent = u.name; if(em) em.textContent = u.email; if(ac) ac.textContent = store.data.cans||0; }
@@ -3037,8 +3036,7 @@ async function route(){
   else if(h[0]==="adventure") renderAdventure();
   else if(h[0]==="daily" && h[1]) startDaily(h[1]);
   else if(h[0]==="daily") renderDaily();
-  else if(h[0]==="vocab" && h[1]) startVocabQuest(h[1]);
-  else if(h[0]==="vocab") renderVocabHub();
+  else if(h[0]==="vocab") location.replace("busstop/");   // 背單字已整併到暖陽單字 BusStop 7000
   else if(h[0]==="games") renderGames();
   else if(h[0]==="game" && h[1]) startGame(h[1], h[2]||"all");
   else if(h[0]==="island") renderIsland();
@@ -3118,7 +3116,7 @@ document.addEventListener("keydown", (e)=>{ if(e.key==="Escape" && $("#mainNav")
 function dailyTabs(active){
   return `<div class="res-subtabs daily-subtabs">
     <button class="res-subtab ${active==='quests'?'active':''}" onclick="location.hash='#/daily'">🎯 文法任務 Quests</button>
-    <button class="res-subtab ${active==='vocab'?'active':''}" onclick="location.hash='#/vocab'">📚 背單字 Words</button>
+    <button class="res-subtab ${active==='vocab'?'active':''}" onclick="location.href='busstop/'">📚 背單字 Words</button>
   </div>`;
 }
 
@@ -3172,8 +3170,7 @@ function renderHome(){
       <button class="btn btn-ghost" onclick="location.hash='#/theory'">🧠 Theory 學習理論</button>
       <button class="btn btn-ghost" onclick="location.hash='#/reflect'">📓 反思筆記 Reflection</button>
       <button class="btn btn-ghost" onclick="location.hash='#/resources'">🔤 Resources 發音·片語·慣用語</button>
-      <a class="btn btn-ghost" href="vocab/">📖 每日單字 Daily Vocab（獨立 App）</a>
-      <a class="btn btn-ghost" href="busstop/">🚌 暖陽單字 BusStop 7000（學測通勤）</a>
+      <a class="btn btn-ghost" href="busstop/">🚌 背單字・暖陽單字 BusStop 7000</a>
       <a class="btn btn-ghost" href="exams.html">📝 歷屆試題 Past Papers</a>
       <a class="btn btn-ghost" href="ted.html">🎬 TED 教育專區 TED Talks</a>
     </div>
@@ -13625,9 +13622,9 @@ function renderCatDex(){
       <div class="dex-machine-copy"><div class="eyebrow">A LITTLE SURPRISE</div><h2>${left?'把期待，轉成一隻貓。':'全員到齊，貓島好熱鬧！'}</h2>
       <p>${left?`還有 ${left} 隻貓咪等著和你相遇。每次隨機抽出一隻未收藏的貓咪，不會重複。`:'你已集滿目前全部貓咪，謝謝你每天陪牠們一起學習。'}</p>
       <button id="dexDraw" class="btn btn-primary" ${left&&cans>=CATDEX_COST?'':'disabled'} onclick="dexDraw()">${!left?'✓ 已集滿全部貓咪':`🥫 ${CATDEX_COST} 罐 · 轉一次扭蛋`}</button>
-      <p class="dex-rules">${left?`每隻未收藏貓咪機率相同（1 / ${left}）・不增加 EXP`:'不再扣除罐罐'}${left&&cans<CATDEX_COST?`<br>還差 ${CATDEX_COST-cans} 罐，<a href="#/vocab/${todayKey()}">去背單字 →</a>`:''}</p></div>
+      <p class="dex-rules">${left?`每隻未收藏貓咪機率相同（1 / ${left}）・不增加 EXP`:'不再扣除罐罐'}${left&&cans<CATDEX_COST?`<br>還差 ${CATDEX_COST-cans} 罐，<a href="busstop/">去背單字 →</a>`:''}</p></div>
     </section>
-    <div class="dex-bar"><span>已收藏 <b>${owned}</b> / ${CAT_DEX.length}</span><span>🥫 罐罐：<b>${cans}</b></span><a class="btn btn-ghost" href="#/vocab/${todayKey()}">背 5 個單字領罐罐 →</a></div>
+    <div class="dex-bar"><span>已收藏 <b>${owned}</b> / ${CAT_DEX.length}</span><span>🥫 罐罐：<b>${cans}</b></span><a class="btn btn-ghost" href="busstop/">背 5 個單字領罐罐 →</a></div>
     <h2>貓咪圖鑑</h2><div class="dex-grid">${cards}</div>
     <p class="rd-note">🐱 原有收藏保留。每次扭蛋 50 罐，保證遇見新朋友；慢慢收集，不用趕。</p>
   </div>`;
@@ -18304,7 +18301,7 @@ function renderGames(){
 /* books.js is already loaded by the main page (BUILTIN_BOOKS exists with the
    small starter books); here we lazily add the big data books, reusing the
    same URLs/version as the 背單字 app so the cache is shared, then flatten. */
-const WB_BOOKS = ["jh7","jh8","jh9","gsat3","gsat4","gsat5","gsat6"];
+const WB_BOOKS = ["jh7","jh8","jh9","gsat1","gsat2","gsat3","gsat4","gsat5","gsat6"];
 let WB = null, WB_P = null;
 function loadWordBank(){
   if(WB) return Promise.resolve(WB);
@@ -19155,7 +19152,7 @@ function tcBusStopBody(students, T, num){
     const td = (r.days && r.days[T]) || {}, st = k => td[k] ? "✅" : "▫️";
     const bk = words.filter(([,x])=>x.bk), weak = bk.slice(0,4).map(([k])=>esc(k)).join("、") || "—";
     const last = r.last_active ? new Date(r.last_active).toLocaleDateString("zh-TW",{month:"numeric",day:"numeric"}) : "—";
-    return `<tr>${name}<td class="num">Lv.${startLv}</td>
+    return `<tr>${name}<td class="num">Lv.${startLv}<div class="tc-sub">${esc(meta.routeTitle||"學測 7000")}</div></td>
       <td class="num">${unlocked.toLocaleString()} / ${total ? total.toLocaleString() : "?"}<div class="tc-vbar"><i style="width:${pct}%"></i></div></td>
       <td class="num">${words.length}</td><td class="num">${streak} 天<div class="tc-sub">誤點券 ${num(meta.tickets)}</div></td>
       <td class="num">${week} / 7</td><td>${st("warm")} 暖身 ${st("news")} 新知 ${st("cloze")} 驗收</td>
@@ -19163,7 +19160,7 @@ function tcBusStopBody(students, T, num){
   }).join("") || `<tr><td colspan="9" style="text-align:center;color:var(--muted);padding:20px">還沒有學生資料。</td></tr>`;
   return `<h3 style="margin:26px 0 6px">🚌 暖陽單字 BusStop 7000</h3>
     <p class="tc-sub" style="margin:0 0 12px">學生在 <a href="busstop/" target="_blank" rel="noopener">暖陽單字</a> 登入後的學測單字進度（大考中心 1–6 級）。用過的學生：<b>${used} / ${students.length}</b> 人。<br>「已解鎖」包含程度快篩跳過的基礎字；「近7天打卡」＝三站全部完成的天數；錯題籃是還沒拼對的字。</p>
-    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>起點站</th><th>已解鎖</th><th>已背新字</th><th>連續打卡</th><th>近7天打卡</th><th>今天三站</th><th>錯題籃</th><th>最後使用</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>起點站／目前路線</th><th>已解鎖</th><th>已背新字</th><th>連續打卡</th><th>近7天打卡</th><th>今天三站</th><th>錯題籃</th><th>最後使用</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 async function tcActive(id,active){ await CLOUD.setAssignmentActive(id,active); toast(active?"已開放":"已關閉"); }
 async function tcGrade(id){
@@ -19285,7 +19282,7 @@ $("#resetForm").addEventListener("submit", async (e)=>{
 $("#checkinPill").addEventListener("click", ()=>{
   if(store.checkIn()){ const b=store._bonus||0; store._bonus=0; toast("🐾 今日打卡完成 +" + CHECKIN_REWARD + " 🥫" + (b?`　🔥 連續 ${store.data.streak.count} 天！額外 +${b} 🥫`:"")); }
   else if(store.checkinClaimed())toast("今天已領取過囉，明天背 5 個字再來 🐾");
-  else {toast("先完成 5 個不同單字，再領取 10 罐 🥫");location.hash="#/vocab/"+todayKey();}
+  else {toast("先在暖陽單字背 5 個不同單字，再領取 10 罐 🥫");setTimeout(()=>{location.href="busstop/";},900);}
 });
 /* account menu */
 $("#acctBtn").addEventListener("click", (e)=>{ e.stopPropagation(); const m = $("#acctMenu"); m.hidden = !m.hidden; });

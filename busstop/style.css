@@ -198,7 +198,7 @@ ul.basket-list { padding: 0; margin: 12px 0 0; }
 .done-hero h1 { margin-top: 10px; }
 
 /* 底部導覽 */
-#tabbar { position: fixed; left: 0; right: 0; bottom: 0; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 10; }
+#tabbar { position: fixed; left: 0; right: 0; bottom: 0; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); display: grid; grid-template-columns: repeat(5, 1fr); padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); z-index: 10; }
 #tabbar a { display: grid; justify-items: center; gap: 2px; text-decoration: none; color: var(--muted); font-family: var(--display); font-weight: 700; font-size: 12.5px; padding: 6px 0; min-height: 52px; border-radius: 14px; }
 #tabbar a.on { color: var(--caramel-deep); background: var(--caramel-soft); }
 #tabbar a .ico { width: 24px; height: 24px; }
@@ -253,3 +253,29 @@ body.focus #tabbar { display: none; }
 .reveal { margin-top: 14px; padding: 12px 14px; border-radius: var(--r-md); background: var(--sage-soft); color: var(--sage-ink); font-size: 19px; font-weight: 700; animation: fade .2s ease-out; }
 :root[data-theme="dark"] .reveal { color: var(--ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .reveal { color: var(--ink); } }
+
+/* 換路線／單字本（整併每日單字） */
+.routechip { text-decoration: none; margin-bottom: 12px; padding: 12px 16px; }
+.routechip .grow { display: grid; }
+.routechip b { font-family: var(--display); font-size: 16px; }
+.grp { margin: 10px 2px 0; font-size: 15px; color: var(--ink-2); }
+.bookrow { display: flex; align-items: center; gap: 10px; padding: 14px 16px; }
+.bookrow b { font-family: var(--display); font-size: 16px; }
+.bookrow.on { border-color: var(--caramel); box-shadow: 0 0 0 1px var(--caramel) inset; }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.wlist { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+.wlist li { background: var(--card); border: 1px solid color-mix(in srgb, var(--line) 55%, transparent); border-radius: var(--r-md); overflow: hidden; }
+.wtop { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 54px; padding: 10px 14px; border: 0; background: none; text-align: left; }
+.wtop b { font-family: var(--display); font-size: 17.5px; }
+.wmore { padding: 0 14px 14px; display: grid; gap: 8px; }
+.wmore .ex { margin-top: 4px; }
+.phrow, .syns { display: flex; gap: 8px; flex-wrap: wrap; }
+.colh { font-family: var(--display); font-weight: 800; font-size: 12.5px; color: var(--muted); letter-spacing: .06em; margin-top: 6px; }
+.colrow { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 0; background: var(--card-2); border-radius: 12px; padding: 9px 12px; min-height: 44px; }
+.colrow b { font-family: var(--display); }
+.colrow span { flex: 1; color: var(--ink-2); font-size: 14px; }
+.rt { font-size: 15px; color: var(--ink-2); }
+.ygframe { border-radius: 14px; overflow: hidden; margin-top: 10px; }
+.ygcap { margin-top: 8px; font-size: 15px; }
+.ygcap mark { background: var(--caramel-soft); color: inherit; }
+#tabbar a span { white-space: nowrap; }
