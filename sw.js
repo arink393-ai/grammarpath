@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v325-busstop-verbs";
+const CACHE = "eci-v326-listening-follow";
 const SHELL = [
   "./",
   "./index.html",
