@@ -254,7 +254,7 @@ function placement() {
         <div class="bar thin" style="margin-top:12px" aria-label="這一級的進度"><i style="width:${Math.round((kn + ms) / PL_N * 100)}%"></i></div>
         <p class="small muted" style="margin-top:6px">這一級已秒懂 <b class="mono">${kn}</b> 個；${PL_PASS} 個以上就算過關</p></article>
       <div class="opts">
-        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！認識這個字</b><span class="small">${esc((w.pos ? w.pos + ' ' : '') + w.zh)}</span></button>
+        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！認識這個字</b></button>
         <button class="opt" data-act="pl-stop">${I('quiz')}<span class="grow">有點印象，但不太確定</span>${I('arrow', 'sm')}</button>
         <button class="opt" data-act="pl-stop">${I('close')}<span class="grow">完全沒看過這個字</span>${I('arrow', 'sm')}</button></div>`;
   app.innerHTML = `<div class="fade">
