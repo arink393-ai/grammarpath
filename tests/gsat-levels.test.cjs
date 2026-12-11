@@ -19,3 +19,13 @@ test('busstop app script parses and loads the shared level data',()=>{
   new Function(src);
   for(const id of ids) assert.ok(src.includes("'"+id+"'"),id);
 });
+test('busstop verbs.js matches the verb bank in index.html (run tools/build_busstop_verbs.mjs after editing VF_SHEET/VF_GROUPS)',()=>{
+  const src=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
+  const bank=src.slice(src.indexOf('const VF_SHEET=['),src.indexOf('function vfPrintWorksheet'));
+  const grp=src.slice(src.indexOf('const VF_GROUPS=['),src.indexOf('function vfHi('));
+  const [V,G]=new Function(bank+grp+';return [VF_SHEET,VF_GROUPS];')();
+  const B=new Function(fs.readFileSync(path.join(ROOT,'busstop/verbs.js'),'utf8').replace('var BS_VERBS=','return '))();
+  assert.equal(Object.keys(B.verbs).length,V.length);
+  assert.deepEqual(B.groups.map(g=>g.w.join(' ')),G.map(g=>g.w));
+  for(const v of V) assert.deepEqual(B.verbs[v[0]],v.slice(1),v[0]);
+});

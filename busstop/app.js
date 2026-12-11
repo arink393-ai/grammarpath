@@ -53,7 +53,32 @@ async function loadSmall() {   // vocab/books.js 用 const 宣告，所以讀成
   try { const src = await (await fetch('../vocab/books.js?v=6')).text(); SMALL = new Function(src.replace(/^\s*const BUILTIN_BOOKS\s*=/m, 'var BUILTIN_BOOKS =') + ';return BUILTIN_BOOKS;')() || []; } catch (e) { SMALL = []; }
   return SMALL;
 }
+/* 不規則動詞三態（busstop/verbs.js，由 index.html 的動詞題庫產生）：每個動詞一筆，key 用 vf:原形，跟一般單字的記憶紀錄分開 */
+let VERBS = null;
+async function loadVerbs() {
+  if (VERBS) return VERBS;
+  if (!window.BS_VERBS) await loadScript('verbs.js?v=1');
+  const D0 = window.BS_VERBS || { groups: [], verbs: {} }, words = [];
+  D0.groups.forEach((g, gi) => g.w.forEach(v1 => { const v = D0.verbs[v1]; if (!v) return;
+    const [zh, v2, v3, ving, past, perf, prog] = v;
+    words.push({ k: 'vf:' + v1, w: v1, zh, pos: 'v.', vf: { v2, v3, ving, past, perf, prog, g: gi + 1, gt: g.t, gr: g.r }, ex: past.replace('_', v2.split('/')[0]) }); }));
+  VERBS = { id: 'verbs', title: '不規則動詞三態', desc: '105 個常用不規則動詞，依母音變化分 16 組', words };
+  return VERBS;
+}
+const vfForms = w => `${w.w} · ${w.vf.v2} · ${w.vf.v3}`;
+const vfHi = (base, form) => form.split('/').map(f => { if (f === base) return esc(f); let a = 0; while (a < base.length && a < f.length && base[a] === f[a]) a++;
+  let b = 0; while (b < base.length - a && b < f.length - a && base[base.length - 1 - b] === f[f.length - 1 - b]) b++;
+  return esc(f.slice(0, a)) + '<mark>' + esc(f.slice(a, f.length - b)) + '</mark>' + esc(f.slice(f.length - b)); }).join(' / ');
+const vfLine = w => `${esc(w.w)} · ${vfHi(w.w, w.vf.v2)} · ${vfHi(w.w, w.vf.v3)}`;
+const vfFill = (sent, form) => sent.replace('_', form.split('/')[0]);
+/* 暖身的錯誤選項：學生最常犯的錯（全部加 -ed、V2／V3 對調、兩個都寫 V2…） */
+function vfWrong(w) {
+  const v2 = w.vf.v2.split('/')[0], v3 = w.vf.v3.split('/').pop(), ed = w.w + (/e$/.test(w.w) ? 'd' : 'ed'), right = `${w.vf.v2} · ${w.vf.v3}`;
+  const c = [`${ed} · ${ed}`, `${v3} · ${v2}`, `${v2} · ${v2}`, `${v3} · ${v3}`, `${v2} · ${ed}`, `${w.w} · ${v3}`, `${v2} · ${w.w}`, `${ed} · ${v3}`, `${v2} · ${v3.replace(/e?$/, 'en')}`, `${w.vf.ving} · ${w.vf.ving}`];
+  return shuffle(c.filter((x, i, a) => x !== right && a.indexOf(x) === i)).slice(0, 3);
+}
 function routeDef(id) {
+  if (id === 'verbs') return { id: 'verbs', title: '不規則動詞三態', sub: '105 個常用不規則動詞，依母音變化分組，一組一組背', books: ['verbs'], group: 'grammar', verbs: true };
   if (!id || id === 'gsat') return { id: 'gsat', title: '學測 7000', sub: '大考中心高中英文參考詞彙表 1–6 級', books: LEVELS, levels: true, group: 'gsat' };
   const c = catalog().find(b => b.id === id);
   if (c && !LEVELS.includes(id)) return { id, title: c.title, sub: c.desc, books: [id], group: c.group === 'exam' ? 'exam' : 'school' };
@@ -61,12 +86,13 @@ function routeDef(id) {
   const cu = (S.custom || []).find(b => b.id === id); if (cu) return { id, title: cu.title, sub: cu.desc || '老師分享的單字書', books: [id], group: 'custom' };
   return null;
 }
-const bookObj = id => BUILTIN_BOOKS.find(x => x.id === id) || (SMALL || []).find(x => x.id === id) || (S.custom || []).find(x => x.id === id);
+const bookObj = id => (id === 'verbs' ? VERBS : null) || BUILTIN_BOOKS.find(x => x.id === id) || (SMALL || []).find(x => x.id === id) || (S.custom || []).find(x => x.id === id);
 async function loadBook(id) {
   if (LOADED.has(id)) return;
+  if (id === 'verbs') await loadVerbs();
   if (!bookObj(id)) { if (LEVELS.includes(id) || catalog().some(b => b.id === id)) await loadScript('../vocab/data/' + id + '.js?v=3'); else await loadSmall(); }
   const b = bookObj(id); if (!b) return;
-  b.words.forEach(w => { const k = String(w.w).toLowerCase(); if (!BY[k]) BY[k] = { ...w, k, b: id, lv: LEVELS.indexOf(id) + 1 }; });
+  b.words.forEach(w => { const k = w.k || String(w.w).toLowerCase(); if (!BY[k]) BY[k] = { ...w, k, b: id, lv: LEVELS.indexOf(id) + 1 }; });
   LOADED.add(id);
 }
 async function useRoute(id) {
@@ -75,8 +101,8 @@ async function useRoute(id) {
   await Promise.all(R.books.map(loadBook));
   const seen = new Set(); W = [];
   R.books.forEach(bid => (bookObj(bid) || { words: [] }).words.forEach(w => {
-    const k = String(w.w).toLowerCase(); if (seen.has(k)) return; seen.add(k);
-    const o = { ...(BY[k] || w), k, lv: R.levels ? LEVELS.indexOf(bid) + 1 : 1 }; W.push(o); BY[k] = o;
+    const k = w.k || String(w.w).toLowerCase(); if (seen.has(k)) return; seen.add(k);
+    const o = { ...(BY[k] || w), k, lv: R.levels ? LEVELS.indexOf(bid) + 1 : (w.vf ? w.vf.g : 1) }; W.push(o); BY[k] = o;
   }));
   ROUTE = R; S.route = R.id;
 }
@@ -84,14 +110,14 @@ async function useRoute(id) {
 const TRIED = new Set();   // 每本書只試載一次；書裡找不到的字就略過（不會卡住）
 function missingBooks() {
   const need = new Set();
-  for (const [k, r] of Object.entries(S.w)) if (!BY[k]) { const b = r.b || (r.lv ? 'gsat' + r.lv : 'gsat1'); if (!TRIED.has(b)) need.add(b); }
+  for (const [k, r] of Object.entries(S.w)) if (!BY[k]) { const b = k.startsWith('vf:') ? 'verbs' : r.b || (r.lv ? 'gsat' + r.lv : 'gsat1'); if (!TRIED.has(b)) need.add(b); }
   return need;
 }
 async function loadLearnedBooks() {
   const need = missingBooks(); need.forEach(b => TRIED.add(b));
   await Promise.all([...need].map(id => loadBook(id).catch(() => {})));
 }
-const levelLabel = w => ROUTE && ROUTE.levels && w.lv ? `大考中心 Level ${w.lv}` : (ROUTE ? ROUTE.title : '');
+const levelLabel = w => w.vf ? `第 ${w.vf.g} 組・${w.vf.gt}` : ROUTE && ROUTE.levels && w.lv ? `大考中心 Level ${w.lv}` : (ROUTE ? ROUTE.title : '');
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
@@ -215,7 +241,7 @@ function grade(k, ok, ms, src) {
   const q = !ok ? 1 : ms <= 5000 ? 5 : 3;
   r.ef = Math.max(1.3, r.ef + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
   let iv;
-  if (q === 1) { r.n = 0; iv = 1; r.bk = true; r.bs = (src || 'warm') + '1'; }
+  if (q === 1) { r.n = 0; iv = 1; r.bk = true; r.bs = (src || 'warm') + '1'; if (src === 'vpast') r.bf = 'v2'; else if (src === 'vperf' || src === 'warm') r.bf = 'v3'; }
   else if (q === 3) { iv = 2; if (src === 'warm') { r.bk = true; r.bs = 'warm3'; } }
   else { r.n++; iv = r.n === 1 ? 1 : r.n === 2 ? 4 : Math.min(60, Math.round((r.iv || 4) * r.ef)); }
   r.iv = iv; r.due = today() + iv; r.ms = Math.round(ms); r.q = q; r.u = Date.now(); r.ld = today();
@@ -402,7 +428,9 @@ function warm() {
   snap({ res: M.res });
   const it = M.items[M.i], w = BY[it.k]; if (!w) { M.i++; return warm(); }
   const r = S.w[it.k] || {}, ago = Math.max(1, today() - (r.ld || r.seen || today()));
+  if (w.vf && !it.ans) { it.ans = `${w.vf.v2} · ${w.vf.v3}`; it.opts = shuffle([it.ans, ...vfWrong(w)]); }
   const opts = it.opts || (it.opts = shuffle([w.k, ...distract(w, 3, 'zh').map(x => x.k)]));
+  const optLabel = o => w.vf ? o : (BY[o].pos ? BY[o].pos + ' ' : '') + BY[o].zh;
   const blind = S.set.blind;
   app.innerHTML = `<div class="fade">
     <div class="qtop"><a class="iconbtn" href="#home" aria-label="返回路線圖">${I('back')}</a>
@@ -410,12 +438,12 @@ function warm() {
       <span class="chip sage mono" id="timer" aria-label="反應時間">0.0s</span></div>
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 題！</span></div>` : ''}
     <article class="card center">
-      <div class="row" style="justify-content:space-between"><span class="chip warm">${ago} 天前學過・記憶曲線複習</span><span class="small" style="font-family:var(--display);font-weight:800;color:var(--ink-2)">${blind ? '純聽力盲測' : '聽音辨義'}</span></div>
+      <div class="row" style="justify-content:space-between"><span class="chip warm">${ago} 天前學過・記憶曲線複習</span><span class="small" style="font-family:var(--display);font-weight:800;color:var(--ink-2)">${w.vf ? '三態快篩' : blind ? '純聽力盲測' : '聽音辨義'}</span></div>
       <button class="listen-big" data-act="w-say" aria-label="播放單字發音">${I('vol')}</button>
-      <div class="${blind ? 'blind' : ''}"><div class="word">${esc(w.w)}</div><div class="ph mono" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div></div>
+      <div class="${blind ? 'blind' : ''}"><div class="word">${esc(w.w)}</div>${w.vf ? `<p class="meaning"><span class="pos">v.</span>${esc(w.zh)}</p><p class="muted" style="margin-top:6px">過去式 · 過去分詞是？</p>` : `<div class="ph mono" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>`}</div>
       <button class="chip" data-act="w-blind" style="margin-top:10px;cursor:pointer">${I('spark', 'sm')} ${blind ? '顯示單字' : '切換純聽力盲測'}</button>
     </article>
-    <div class="opts" role="radiogroup" aria-label="詞義選項">${opts.map((k, j) => `<button class="opt" data-act="w-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span class="grow">${esc((BY[k].pos ? BY[k].pos + ' ' : '') + BY[k].zh)}</span></button>`).join('')}</div>
+    <div class="opts" role="radiogroup" aria-label="詞義選項">${opts.map((k, j) => `<button class="opt" data-act="w-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span class="grow">${esc(optLabel(k))}</span></button>`).join('')}</div>
     <div id="fb"></div></div>`;
   M.resumed = false; M.busy = false;
   fillPh(w);
@@ -425,18 +453,18 @@ function warm() {
 }
 function warmPick(j) {
   const M = MOD; if (!M || M.busy) return; M.busy = true; clearInterval(TICK);
-  const it = M.items[M.i], w = BY[it.k], ok = it.opts[j] === it.k, ms = performance.now() - M.t0;
+  const it = M.items[M.i], w = BY[it.k], right = it.ans || it.k, ok = it.opts[j] === right, ms = performance.now() - M.t0;
   const before = (S.w[it.k] || {}).iv || 0;
   const q = grade(it.k, ok, ms, 'warm'); M.res.push({ k: it.k, ok, q });
   const t = $('#timer'); if (t) t.textContent = (ms / 1000).toFixed(1) + 's';
-  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; if (it.opts[x] === it.k) { b.classList.add('right'); b.insertAdjacentHTML('beforeend', I('check')); } else if (x === j) b.classList.add('wrong'); });
+  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; if (it.opts[x] === right) { b.classList.add('right'); b.insertAdjacentHTML('beforeend', I('check')); } else if (x === j) b.classList.add('wrong'); });
   const iv = S.w[it.k].iv, last = M.i + 1 >= M.items.length;
   const msg = q === 5 ? ['秒答對！已內化為長期記憶', `SM-2 記憶曲線調整：複習間隔從 ${before || 1} 天${iv > (before || 1) ? '拉長至' : '調整為'} ${iv} 天後再見。`]
     : q === 3 ? [`答對了，但想了 ${(ms / 1000).toFixed(1)} 秒`, '記憶有點模糊：2 天後再見一次，也放進今日錯題籃拼字加練。']
-    : ['這個字還要再加強', `${esc(w.w)} ＝ ${esc(w.zh)}。已放進今日錯題籃，明天暖身優先複習。`];
+    : ['這個字還要再加強', w.vf ? `${vfLine(w)}（${esc(w.zh)}）。${esc(w.vf.gr)} 已放進今日錯題籃，明天暖身優先複習。` : `${esc(w.w)} ＝ ${esc(w.zh)}。已放進今日錯題籃，明天暖身優先複習。`];
   $('#fb').innerHTML = `<article class="feedback ${q === 1 ? 'no' : ''}"><div class="row"><b class="grow">${msg[0]}</b>${q === 5 ? I('spark') : ''}</div><p>${msg[1]}</p></article>
     <button class="btn primary block" data-act="w-next" style="margin-top:12px">${last ? `完成暖身・前往第 2 站耳機播報` : '下一題'} ${I('arrow')}</button>`;
-  if (!ok) say(w.w, S.set.rate);
+  if (!ok) say(w.vf ? vfForms(w) : w.w, S.set.rate);
   snap({ res: M.res });
 }
 function warmDone() {
@@ -465,9 +493,14 @@ function news() {
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 個單字！</span></div>` : ''}
     <div class="card">
       <div class="row" style="justify-content:space-between"><span class="lvl-chip">${esc(levelLabel(w))}</span><span class="small muted">${I('head', 'sm')} 鎖定螢幕可持續播報</span></div>
+      ${w.vf ? `<div class="word vfword" style="margin-top:12px">${vfLine(w)}</div>
+      <div class="meaning"><span class="pos">v.</span>${esc(w.zh)}</div>
+      <p class="small" style="margin-top:8px;color:var(--ink-2)">${esc(w.vf.gr)}</p>
+      <div class="ex"><div class="exlabel">過去式 V2</div><div class="en">${esc(w.vf.past.split('_')[0])}<mark>${esc(w.vf.v2.split('/')[0])}</mark>${esc(w.vf.past.split('_').slice(1).join('_'))}</div>
+        <div class="exlabel" style="margin-top:10px">完成式／被動 V3</div><div class="en">${esc(w.vf.perf.split('_')[0])}<mark>${esc(w.vf.v3.split('/').pop())}</mark>${esc(w.vf.perf.split('_').slice(1).join('_'))}</div></div>` : `
       <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
-      <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
-      ${w.ex ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
+      <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>`}
+      ${w.ex && !w.vf ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
       ${w.col && w.col.length ? `<p class="small" style="margin-top:12px"><b class="muted">搭配詞</b>　${w.col.slice(0, 2).map(c => `${esc(c[0])}（${esc(c[1])}）`).join('、')}</p>` : ''}
       <div class="shadow-note">${I('head', 'sm')}<span>播報完自動留白 2 秒跟讀</span><span class="gap">2.0s</span></div>
       <div class="toggles"><button class="toggle ${S.set.rate < 1 ? 'on' : ''}" data-act="n-rate">${I('speed', 'sm')} ${S.set.rate < 1 ? '0.9x 清晰慢速' : '1.0x 正常語速'}</button>
@@ -476,7 +509,7 @@ function news() {
       <div class="player"><button class="iconbtn" data-act="n-prev" aria-label="上一個單字">${I('prev')}</button>
         <button class="play" data-act="n-play" aria-label="${M.playing ? '暫停' : '播報單字與例句'}">${M.playing ? I('pause') : I('play')}</button>
         <button class="iconbtn" data-act="n-next" aria-label="下一個單字">${I('next')}</button></div>
-      <div class="phase" id="phase">${M.playing ? esc(M.phase) : `按 ▶ 開始播報：單字 → ${S.set.zh ? '中文 → ' : ''}例句 → 跟讀留白`}</div>
+      <div class="phase" id="phase">${M.playing ? esc(M.phase) : `按 ▶ 開始播報：${w.vf ? '三態' : '單字'} → ${S.set.zh ? '中文 → ' : ''}例句 → 跟讀留白`}</div>
       <div class="dots">${M.items.map((k, j) => `<i class="${j < M.i ? 'done' : j === M.i ? 'on' : ''}"></i>`).join('')}</div>
     </div>
     ${D().news ? '' : `<button class="btn ghost block" data-act="n-skip" style="margin-top:10px">這批字都聽完了，直接去實戰驗收</button>`}
@@ -502,7 +535,7 @@ async function newsPlay(fromUser) {
   if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = 'playing'; } catch (e) {}
   while (MOD === M && RUN === my && M.i < M.items.length) {
     const w = BY[M.items[M.i]], rate = S.set.rate;
-    setPhase('🔊 單字'); await say(w.w, rate); if (RUN !== my) return;
+    setPhase(w.vf ? '🔊 三態' : '🔊 單字'); await say(w.vf ? `${w.w}, ${w.vf.v2.split('/')[0]}, ${w.vf.v3.split('/').pop()}` : w.w, rate); if (RUN !== my) return;
     await playUrl('silence-1s.wav', 1); if (RUN !== my) return;
     if (S.set.zh) {
       setPhase('🀄 詞性與中文');
@@ -510,7 +543,8 @@ async function newsPlay(fromUser) {
       if (!okZh) await tts(`${posZh(w.pos) ? posZh(w.pos) + '，' : ''}${w.zh.replace(/；/g, '，')}`, 'zh-TW', rate < 1 ? 0.95 : 1.05);
       if (RUN !== my) return;
     }
-    if (w.ex) { setPhase('📖 學測高頻例句'); await say(w.ex, rate); if (RUN !== my) return; }
+    if (w.vf) { setPhase('📖 過去式例句'); await say(vfFill(w.vf.past, w.vf.v2), rate); if (RUN !== my) return; setPhase('📖 完成式／被動例句'); await say(w.vf.perf.replace('_', w.vf.v3.split('/').pop()), rate); if (RUN !== my) return; }
+    else if (w.ex) { setPhase('📖 學測高頻例句'); await say(w.ex, rate); if (RUN !== my) return; }
     setPhase('🗣️ 換你跟讀（留白 2 秒）'); const ok = await playUrl('silence-2s.wav', 1); if (!ok) await new Promise(r => setTimeout(r, 2000)); if (RUN !== my) return;
     markLearned(w.k);
     if (S.set.loop) continue;
@@ -547,6 +581,11 @@ function buildCloze() {
   let keys = (d.newKeys || []).filter(k => BY[k]);
   if (keys.length < 5) keys = keys.concat(learned().filter(k => !keys.includes(k)).sort((a, b) => S.w[a].due - S.w[b].due)).slice(0, 5);
   keys = shuffle(keys);
+  if (keys.some(k => BY[k].vf)) return keys.map((k, i) => { const w = BY[k];   // 動詞三態：過去式句填 V2、完成式／被動句填 V3
+    if (!w.vf) return { k, type: 'choice', opts: shuffle([k, ...distract(w, 3, 'w').map(x => x.k)]) };
+    const type = i % 2 ? 'vperf' : 'vpast', ans = (type === 'vpast' ? w.vf.v2 : w.vf.v3).split('/')[0];
+    const cand = [w.vf.v2, w.vf.v3, w.w, w.vf.ving, w.w + (/e$/.test(w.w) ? 'd' : 'ed')].map(x => x.split('/')[0]).filter((x, j, a) => x !== ans && a.indexOf(x) === j);
+    return { k, type, ans, opts: shuffle([ans, ...cand.slice(0, 3)]) }; });
   const withBlank = keys.filter(k => blankOf(BY[k]) >= 0), clozeK = withBlank.slice(0, 2);
   const rest = keys.filter(k => !clozeK.includes(k)).slice(0, 5 - clozeK.length);
   const mk = (k, type) => { const w = BY[k]; return { k, type, opts: shuffle([k, ...distract(w, 3, 'w').map(x => x.k)]) }; };
@@ -570,7 +609,12 @@ function cloze() {
   snap({ res: M.res });
   const it = M.items[M.i], w = BY[it.k];
   let body;
-  if (it.type === 'cloze') {
+  if (it.ans) {
+    const sent = it.type === 'vpast' ? w.vf.past : w.vf.perf, i0 = sent.indexOf('_');
+    body = `<div class="row" style="justify-content:space-between"><span class="lvl-chip">動詞三態・${it.type === 'vpast' ? '過去式' : '完成式／被動（過去分詞）'}</span><button class="iconbtn" data-act="c-read" aria-label="朗讀句子" disabled>${I('vol')}</button></div>
+      <p class="passage" style="margin-top:12px">${esc(sent.slice(0, i0))}<span class="blank" id="blank">( ${esc(w.w)} )</span>${esc(sent.slice(i0 + 1))}</p>
+      <p class="small muted" style="margin-top:6px">用括號裡動詞的正確形式（${esc(w.zh)}）</p>`;
+  } else if (it.type === 'cloze') {
     const b = blankOf(w);
     body = `<div class="row" style="justify-content:space-between"><span class="lvl-chip">情境克漏字・學測混合題型</span><button class="iconbtn" data-act="c-read" aria-label="朗讀短文" disabled>${I('vol')}</button></div>
       <p class="passage" style="margin-top:12px">${esc(w.ex.slice(0, b))}<span class="blank" id="blank">( 1 )</span>${esc(w.ex.slice(b + w.w.length))}</p>
@@ -581,16 +625,24 @@ function cloze() {
   app.innerHTML = `<div class="fade">${qtop('實戰驗收', M.i, M.items.length)}
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 題！</span></div>` : ''}
     <div class="card">${body}
-      <div class="opts">${it.opts.map((k, j) => `<button class="opt" data-act="c-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span>${esc(BY[k].w)}<span class="cz" hidden>（${esc(zh1(BY[k]))}）</span></span></button>`).join('')}</div>
+      <div class="opts">${it.opts.map((k, j) => `<button class="opt" data-act="c-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span>${it.ans ? esc(k) : `${esc(BY[k].w)}<span class="cz" hidden>（${esc(zh1(BY[k]))}）</span>`}</span></button>`).join('')}</div>
       <div id="fb"></div></div></div>`;
   M.resumed = false; M.busy = false; M.t0 = performance.now();
 }
 function clozePick(j) {
   const M = MOD; if (!M || M.busy) return; M.busy = true;
-  const it = M.items[M.i], w = BY[it.k], ok = it.opts[j] === it.k, ms = performance.now() - M.t0;
+  const it = M.items[M.i], w = BY[it.k], right = it.ans || it.k, ok = it.opts[j] === right, ms = performance.now() - M.t0;
   const q = grade(it.k, ok, ms, it.type); M.res.push({ k: it.k, ok, q });
-  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; b.querySelector('.cz').hidden = false; if (it.opts[x] === it.k) b.classList.add('right'); else if (x === j) b.classList.add('wrong'); });
-  const bl = $('#blank'); if (bl) bl.textContent = w.w;
+  document.querySelectorAll('.opt').forEach((b, x) => { b.disabled = true; const cz = b.querySelector('.cz'); if (cz) cz.hidden = false; if (it.opts[x] === right) b.classList.add('right'); else if (x === j) b.classList.add('wrong'); });
+  const bl = $('#blank'); if (bl) bl.textContent = it.ans || w.w;
+  if (it.ans) {
+    const L = 'ABCD'[it.opts.indexOf(right)], kind = it.type === 'vpast' ? '過去式' : '過去分詞', sent = vfFill(it.type === 'vpast' ? w.vf.past : w.vf.perf, it.ans);
+    $('#fb').innerHTML = `<div class="feedback ${ok ? '' : 'no'}">${ok ? `太棒了！正確答案是 (${L}) ${esc(it.ans)}（${esc(w.w)} 的${kind}）` : `正確答案是 (${L}) <b>${esc(it.ans)}</b>：${esc(w.w)} 的${kind}。已放進今日錯題籃。`}</div>
+      <div class="tipbox">${I('spark', 'sm')} ${vfLine(w)}　<span class="small">第 ${w.vf.g} 組：${esc(w.vf.gr)}</span></div>
+      <button class="btn primary block" data-act="c-next" style="margin-top:12px">${M.i + 1 < M.items.length ? '下一題' : '完成驗收'} ${I('arrow')}</button>`;
+    const rd = app.querySelector('[data-act="c-read"]'); if (rd) rd.disabled = false;
+    say(sent, S.set.rate); snap({ res: M.res }); return;
+  }
   const ez = $('#exzh'); if (ez) ez.hidden = false;
   const rd = app.querySelector('[data-act="c-read"]'); if (rd) rd.disabled = false;
   const col = w.col && w.col[0];
@@ -610,8 +662,14 @@ function clozeDone() {
   if (stamped) setTimeout(home, 1400);
 }
 
+/* 錯題籃要拼的字：一般單字拼原字；動詞三態拼答錯的那個形式（過去式或過去分詞） */
+function spellOf(w) {
+  if (!w.vf) return { ans: w.w, accept: [String(w.w).toLowerCase()], ex: w.ex || '', label: `${w.pos || ''} ${zh1(w)}` };
+  const isV2 = (S.w[w.k] || {}).bf === 'v2', forms = (isV2 ? w.vf.v2 : w.vf.v3).split('/'), ans = isV2 ? forms[0] : forms[forms.length - 1];
+  return { ans, accept: forms.map(f => f.toLowerCase()), ex: (isV2 ? w.vf.past : w.vf.perf).replace('_', ans), label: `${w.w} 的${isV2 ? '過去式' : '過去分詞'}（${w.zh}）` };
+}
 /* ================= 錯題籃：聽音拼字（答錯、猶豫超過 5 秒的字） ================= */
-const SRC_ZH = { warm1: '暖身快篩答錯', warm3: '暖身快篩猶豫超過 5 秒', cloze1: '情境克漏字誤選', choice1: '詞彙選擇題答錯' };
+const SRC_ZH = { warm1: '暖身快篩答錯', warm3: '暖身快篩猶豫超過 5 秒', cloze1: '情境克漏字誤選', choice1: '詞彙選擇題答錯', vpast1: '動詞三態：過去式填錯', vperf1: '動詞三態：過去分詞填錯' };
 const maskOf = (w, shown) => w.split('').map((c, i) => /[a-z]/i.test(c) ? (i === 0 || i === w.length - 1 || shown.has(i) ? c : '_') : c).join(' ');
 function basketView() {
   focusMode(false); tabbar('basket');
@@ -619,13 +677,13 @@ function basketView() {
   if (!MOD || MOD.mod !== 'basket') MOD = { mod: 'basket', items: pend, i: 0, shown: new Set() };
   const M = MOD;
   M.items = M.items.filter(k => S.w[k] && (S.w[k].bk || k === M.items[M.i]));
-  const cur = M.items[M.i], w = cur && BY[cur], b = w ? blankOf(w) : -1;
+  const cur = M.items[M.i], w = cur && BY[cur], T = w ? spellOf(w) : null, b = T ? T.ex.indexOf(T.ans) : -1;
   const head = `<div class="top"><span class="brand-badge" style="background:var(--caramel-soft);color:var(--caramel-deep)">${I('mark')}</span><div class="brand grow"><b>今日錯題籃</b><span>拼字複習・隔天優先複習</span></div>
     <span class="chip warm">✏️ ${pend.length} 題待拼寫</span></div>`;
   const card = w ? `<article class="card">
       <div class="row" style="justify-content:space-between"><span class="chip warm mono">拼字複習 ${Math.min(M.i + 1, M.items.length)} / ${M.items.length}</span><button class="chip" data-act="b-say" style="cursor:pointer">${I('vol', 'sm')} 聽發音拼寫</button></div>
-      <h2 style="margin-top:12px">${esc(w.pos)} ${esc(zh1(w))}</h2>
-      <p class="spell-ex">${w.ex && b >= 0 ? `${esc(w.ex.slice(0, b))}<b class="mono" id="mask">${esc(maskOf(w.w, M.shown))}</b>${esc(w.ex.slice(b + w.w.length))}` : `<b class="mono" id="mask">${esc(maskOf(w.w, M.shown))}</b>`}</p>
+      <h2 style="margin-top:12px">${esc(T.label)}</h2>
+      <p class="spell-ex">${T.ex && b >= 0 ? `${esc(T.ex.slice(0, b))}<b class="mono" id="mask">${esc(maskOf(T.ans, M.shown))}</b>${esc(T.ex.slice(b + T.ans.length))}` : `<b class="mono" id="mask">${esc(maskOf(T.ans, M.shown))}</b>`}</p>
       <label class="small" for="spell" style="display:block;margin-top:14px;font-family:var(--display);font-weight:800;color:var(--ink-2)">輸入完整英文單字</label>
       <div class="row" style="margin-top:6px"><input class="spell grow" id="spell" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="輸入拼字…"><button class="btn" data-act="b-hint" style="min-height:56px">提示</button></div>
       <div id="fb"></div>
@@ -640,14 +698,15 @@ function basketView() {
 function basketAct(act) {
   const M = MOD; if (!M || M.mod !== 'basket') return;
   const w = BY[M.items[M.i]]; if (!w) return;
-  if (act === 'b-say') return say(w.w, S.set.rate);
-  if (act === 'b-hint') { const hid = w.w.split('').map((c, i) => i).filter(i => i > 0 && i < w.w.length - 1 && /[a-z]/i.test(w.w[i]) && !M.shown.has(i)); if (hid.length) { M.shown.add(hid[0]); $('#mask').textContent = maskOf(w.w, M.shown); } return; }
+  const T = spellOf(w), A0 = T.ans;
+  if (act === 'b-say') return say(A0, S.set.rate);
+  if (act === 'b-hint') { const hid = A0.split('').map((c, i) => i).filter(i => i > 0 && i < A0.length - 1 && /[a-z]/i.test(A0[i]) && !M.shown.has(i)); if (hid.length) { M.shown.add(hid[0]); $('#mask').textContent = maskOf(A0, M.shown); } return; }
   if (act === 'b-check' && !M.answered) {
-    const v = $('#spell').value.trim().toLowerCase(); if (!v) { say(w.w, S.set.rate); return; }
+    const v = $('#spell').value.trim().toLowerCase(); if (!v) { say(A0, S.set.rate); return; }
     M.answered = true;
-    const ok = v === w.w.toLowerCase();
+    const ok = T.accept.includes(v);
     if (ok) { S.w[w.k].bk = false; S.w[w.k].sp = today(); S.w[w.k].due = Math.min(S.w[w.k].due, today() + 1); save(); }
-    $('#fb').innerHTML = `<div class="feedback ${ok ? '' : 'no'}" style="margin-top:12px"><div class="row">${ok ? I('check') : ''}<b>${ok ? `拼寫完全正確！${esc(w.w)}` : `正確拼法是 ${esc(w.w)}`}</b></div><p>${ok ? '已從今日錯題籃移出，明天暖身站將優先再複習一次。' : '先留在錯題籃，等一下或明天再拼一次。'}</p></div>`;
+    $('#fb').innerHTML = `<div class="feedback ${ok ? '' : 'no'}" style="margin-top:12px"><div class="row">${ok ? I('check') : ''}<b>${ok ? `拼寫完全正確！${esc(A0)}` : `正確拼法是 ${esc(A0)}`}</b></div><p>${ok ? '已從今日錯題籃移出，明天暖身站將優先再複習一次。' : '先留在錯題籃，等一下或明天再拼一次。'}</p></div>`;
     $('#bcheck').dataset.act = 'b-next'; $('#bcheck').textContent = '繼續下一題';
     if (ok) setTimeout(() => { if (MOD === M && M.answered && location.hash === '#basket') basketAct('b-next'); }, 1600);
     else say(w.w, S.set.rate);
@@ -741,8 +800,9 @@ async function routesView() {
   focusMode(false); tabbar('');
   app.innerHTML = '<p class="loading">🚌 整理路線中…</p>';
   await loadSmall();
+  await loadVerbs();
   const cnt = id => { const c = catalog().find(b => b.id === id); const b = bookObj(id); return b ? b.words.length : c ? c.count : 0; };
-  const done = id => { const b = bookObj(id); return b ? b.words.filter(w => S.w[String(w.w).toLowerCase()]).length : null; };
+  const done = id => { const b = bookObj(id); return b ? b.words.filter(w => S.w[w.k || String(w.w).toLowerCase()]).length : null; };
   const gsatTotal = LEVELS.reduce((a, id) => a + cnt(id), 0);
   const row = (id, title, sub, n) => { const on = (S.route || 'gsat') === id, d = done(id);
     return `<div class="card bookrow ${on ? 'on' : ''}"><div class="grow"><b>${esc(title)}</b><div class="small muted">${esc(sub || '')}</div>
@@ -755,6 +815,7 @@ async function routesView() {
     <p class="small muted">每條路線就是一本單字書。背過的字會跨路線記住，換路線不會重背。</p>
     <h3 class="grp">🚌 學測主線</h3>${row('gsat', '學測 7000（大考中心 1–6 級）', '高中生的主線：程度快篩後從適合的 Level 上車', gsatTotal)}
     <a class="btn ghost block" href="#placement">不知道從哪裡開始？做程度快篩</a>
+    <h3 class="grp">🔁 文法單字</h3>${row('verbs', '不規則動詞三態', '105 個常用不規則動詞，依母音變化分 16 組，一組一組背 V1・V2・V3', (await loadVerbs()).words.length)}
     <h3 class="grp">📘 國中</h3>${school.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
     <h3 class="grp">🎯 檢定考試常考字</h3>${exam.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
     ${small.length ? `<h3 class="grp">🧪 Language Lab 與精選小書</h3>${small.map(b => row(b.id, b.title, b.desc, b.words.length)).join('')}` : ''}
@@ -775,13 +836,15 @@ function listView() {
   app.innerHTML = `<div class="fade"><h1>單字本</h1><p class="small muted" style="margin-top:4px">${esc(ROUTE.title)}・${words.length.toLocaleString()} 個${q ? '（搜尋包含你背過的所有字）' : ''}</p>
     <div class="filters">${Object.entries(F).map(([k, v]) => `<button class="chip ${k === LF ? 'warm' : ''}" data-act="lf" data-f="${k}" style="cursor:pointer">${v}</button>`).join('')}</div>
     <input class="spell" id="lsearch" type="search" placeholder="搜尋英文或中文" value="${esc(LQ)}" style="font-size:17px;text-align:left;margin-top:12px">
-    <ul class="wlist">${words.slice(0, LMAX).map(w => `<li><button class="wtop" data-act="lx" data-k="${esc(w.k)}"><b>${esc(w.w)}</b><span class="grow small muted">${esc(zh1(w))}</span>${tag(w.k)}</button><div class="wmore" hidden></div></li>`).join('') || '<p class="muted center" style="padding:30px 0">沒有符合的單字</p>'}</ul>
+    <ul class="wlist">${words.slice(0, LMAX).map(w => `<li><button class="wtop" data-act="lx" data-k="${esc(w.k)}"><b>${w.vf ? vfLine(w) : esc(w.w)}</b><span class="grow small muted">${esc(zh1(w))}</span>${tag(w.k)}</button><div class="wmore" hidden></div></li>`).join('') || '<p class="muted center" style="padding:30px 0">沒有符合的單字</p>'}</ul>
     ${words.length > LMAX ? `<button class="btn block" data-act="lmore" style="margin-top:12px">再顯示 ${Math.min(60, words.length - LMAX)} 個（共 ${words.length.toLocaleString()}）</button>` : ''}</div>`;
   const inp = $('#lsearch');
   inp.addEventListener('input', () => { LQ = inp.value; LMAX = 60; const pos = inp.selectionStart; listView(); const n = $('#lsearch'); n.focus(); n.setSelectionRange(pos, pos); });
 }
 function wordDetail(box, k) {
   const w = BY[k]; if (!w) return;
+  if (w.vf) { box.innerHTML = `<p><span class="pos">v.</span>${esc(w.zh)}　<span class="small muted">第 ${w.vf.g} 組：${esc(w.vf.gt)}</span></p><p class="rt">${esc(w.vf.gr)}</p>
+      ${[['過去式 V2', w.vf.past, w.vf.v2.split('/')[0]], ['完成式／被動 V3', w.vf.perf, w.vf.v3.split('/').pop()], ['進行式 V-ing', w.vf.prog, w.vf.ving]].filter(x => x[1]).map(([lab, sent, f]) => `<div class="colh">${lab}</div><button class="colrow" data-act="sayw" data-w="${esc(sent.replace('_', f))}"><span>${esc(sent.split('_')[0])}<b>${esc(f)}</b>${esc(sent.split('_').slice(1).join('_'))}</span>${I('vol', 'sm')}</button>`).join('')}`; return; }
   const paint = () => { const d = INFO[k] || INFO[w.w] || {};
     const row = (en, sub) => `<button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(sub || '')}</span>${I('vol', 'sm')}</button>`;
     box.innerHTML = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
@@ -947,7 +1010,7 @@ document.addEventListener('click', e => {
   if (a === 'rt-del') { const b = (S.custom || []).find(x => x.id === el.dataset.id); if (b && confirm(`移除「${b.title}」？背過的字的紀錄會保留。`)) { S.custom = S.custom.filter(x => x.id !== b.id); LOADED.delete(b.id); if (S.route === b.id) useRoute('gsat').then(() => { save(); routesView(); }); else { save(); routesView(); } } return; }
   if (a === 'lf') { LF = el.dataset.f; LMAX = 60; return listView(); }
   if (a === 'lmore') { LMAX += 60; return listView(); }
-  if (a === 'lx') { const box = el.nextElementSibling; box.hidden = !box.hidden; if (!box.hidden && !box.dataset.done) { box.dataset.done = 1; wordDetail(box, el.dataset.k); } say(BY[el.dataset.k].w, S.set.rate); return; }
+  if (a === 'lx') { const box = el.nextElementSibling, w = BY[el.dataset.k]; box.hidden = !box.hidden; if (!box.hidden && !box.dataset.done) { box.dataset.done = 1; wordDetail(box, el.dataset.k); } say(w.vf ? vfForms(w) : w.w, S.set.rate); return; }
   if (a === 'sayw') { e.stopPropagation(); return say(el.dataset.w, S.set.rate); }
   if (a === 'yg') return openYG(el.closest('.ygbox'));
   if (a === 'ygreplay' || a === 'ygnext') { if (YGW) { YGW.armed = true; try { a === 'ygnext' ? YGW.widget.next() : YGW.widget.replay(); } catch (_) {} } return; }
@@ -977,7 +1040,7 @@ document.addEventListener('click', e => {
   if (a === 'n-loop') { S.set.loop = !S.set.loop; save(); el.classList.toggle('on', S.set.loop); el.innerHTML = `${I('loop', 'sm')} 單句循環：${S.set.loop ? '開' : '關'}`; return; }
   if (a === 'n-skip') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} return newsDone(); }
   if (a === 'c-pick') return clozePick(+el.dataset.k);
-  if (a === 'c-read') return say(BY[MOD.items[MOD.i]].ex, S.set.rate);
+  if (a === 'c-read') { const it = MOD.items[MOD.i], w = BY[it.k]; return say(it.ans ? vfFill(it.type === 'vpast' ? w.vf.past : w.vf.perf, it.ans) : w.ex, S.set.rate); }
   if (a === 'c-next') { MOD.i++; return cloze(); }
   if (a.startsWith('b-')) return basketAct(a);
   if (a === 's-reset') { if (confirm(CLOUD.user ? '確定要清除這個帳號的暖陽單字進度嗎？雲端紀錄也會一起清空，無法復原。' : '確定要清除這台裝置上的所有暖陽單字進度嗎？這個動作無法復原。')) { localStorage.removeItem(KEY); S = freshState(); save(); PL = null; location.hash = '#placement'; } return; }
