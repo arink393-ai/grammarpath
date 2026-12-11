@@ -2940,12 +2940,12 @@ const tts = {
     this.voice = all.slice().sort((a,b)=>score(b)-score(a))[0] || null; },
   stop(){ rgClearPlayback(); if(typeof rdStopAudio==="function") rdStopAudio();
     if(this.ok){ this._cancel = true; this._q = []; speechSynthesis.cancel(); } },
-  _one(text, rate, pitch, onend, onstart){
+  _one(text, rate, pitch, onend, onstart, onboundary){
     const u = new SpeechSynthesisUtterance(text);
     u.lang = (this.voice && this.voice.lang) || "en-US";
     u.rate = rate || 0.95; u.pitch = (pitch==null?1.0:pitch);
     if(this.voice) u.voice = this.voice;
-    u.onend = onend; u.onerror = onend; u.onstart = onstart || null;
+    u.onend = onend; u.onerror = onend; u.onstart = onstart || null; u.onboundary = onboundary || null;
     try{ speechSynthesis.resume(); }catch(e){}
     speechSynthesis.speak(u); },
   /* Speak sentence by sentence with a short gap. Two wins over one long utterance:
@@ -13993,7 +13993,13 @@ function rgClearPlayback(){
 function rgPaintPlayback(){
   const activeLine = rgFollow && rgPlayback ? rgPlayback.line : null;
   const current = app.querySelector(".rg-speaking");
-  const next = activeLine == null ? null : app.querySelector(`[data-rg-line="${activeLine}"]`);
+  const line = activeLine == null ? null : app.querySelector(`[data-rg-line="${activeLine}"]`);
+  const next = line && rgPlayback.wordOffset != null
+    ? [...line.querySelectorAll("[data-rg-word]")].find(word=>{
+        const start = Number(word.dataset.rgWord);
+        return start <= rgPlayback.wordOffset && rgPlayback.wordOffset < start + word.textContent.length;
+      })
+    : line;
   if(current === next) return;
   current?.classList.remove("rg-speaking");
   next?.classList.add("rg-speaking");
@@ -14025,7 +14031,7 @@ function rgSetLevel(lvl){ rgBuild(RG.id, lvl); renderReadGame(RG.id, lvl); }
 function rgSplitLines(p){
   return rgSentenceSegmenter ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p];
 }
-function rgSpeakLines(lines, rate){
+function rgSpeakLines(lines, rate, wordMode = false){
   if(!tts.ok) return;
   const playback = rgPlayback = {line:null};
   const read = i => {
@@ -14042,8 +14048,13 @@ function rgSpeakLines(lines, rate){
     }, ()=>{
       if(rgPlayback !== playback) return;
       playback.line = i;
+      playback.wordOffset = null;
       rgPaintPlayback();
-    });
+    }, wordMode ? event=>{
+      if(rgPlayback !== playback || (event.name && event.name !== "word")) return;
+      playback.wordOffset = event.charIndex;
+      rgPaintPlayback();
+    } : null);
   };
   read(0);
 }
@@ -14611,7 +14622,7 @@ function rdStopAudio(){ if(rdAudioEl){ try{ rdAudioEl.pause(); }catch(e){} rdAud
 function rdSpeak(id, li){
   tts.stop();                                   // also stops any playing mp3 (see tts.stop)
   const r = rdById(id), lv = r.levels[li];
-  if(rgFollow && tts.ok){ rgSpeakLines(lv.text.flatMap(rgSplitLines), 0.92); return; }
+  if(rgFollow && tts.ok){ rgSpeakLines(lv.text.flatMap(rgSplitLines), 0.92, true); return; }
   const fallback = () => tts.speak(lv.title + ". " + lv.text.join(" "), 0.92);
   const src = RD_AUDIO[id] && RD_AUDIO[id][li];
   if(src){
@@ -15437,6 +15448,34 @@ function rdPhrasesHTML(lv){
     <div class="rd-ph-head"><h3>🔗 片語・慣用語 Phrases & Idioms</h3><span>本篇 ${lv.ph.length} 個常用片語：先讀原文句子，再試著理解例句，真的不懂再點「看翻譯」</span></div>
     <div class="rd-ph-list">${cards}</div></section>`;
 }
+function rdPrepareWordHighlights(){
+  for(const line of app.querySelectorAll(".rd-article [data-rg-line]")){
+    const walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while(walker.nextNode()){
+      const node = walker.currentNode;
+      if(!node.parentElement.closest(".st-tag")) nodes.push(node);
+    }
+    const leading = nodes.map(node=>node.data).join("").match(/^\s*/)[0].length;
+    let offset = -leading;
+    for(const node of nodes){
+      const text = node.data;
+      const fragment = document.createDocumentFragment();
+      let end = 0;
+      for(const match of text.matchAll(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)){
+        fragment.append(text.slice(end, match.index));
+        const word = document.createElement("span");
+        word.dataset.rgWord = offset + match.index;
+        word.textContent = match[0];
+        fragment.append(word);
+        end = match.index + match[0].length;
+      }
+      fragment.append(text.slice(end));
+      node.replaceWith(fragment);
+      offset += text.length;
+    }
+  }
+}
 function renderReading(id, keepScroll){
   if(!rdById(id).levels) return rdNeed(rdById(id), ()=>renderReading(id, keepScroll));
   const y = keepScroll ? window.scrollY : 0;
@@ -15547,6 +15586,7 @@ function renderReading(id, keepScroll){
       改寫自 <b>${r.src}</b> 等媒體之公開報導（${r.date}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載；文中觀點與用字為教學改寫，著作權歸原報導媒體所有。</div>
     ${echoModalHTML()}
   </div>`;
+  rdPrepareWordHighlights();
   rgPaintPlayback();
   rvRender();
   raRender();
