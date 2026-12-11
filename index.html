@@ -14552,7 +14552,7 @@ function renderNobelWeek(teacher){
   </div>`;
   window.scrollTo(0,0);
 }
-function rdSetLevel(l){ RD_LEVEL = l; RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; renderReading(rdCurId); }
+function rdSetLevel(l){ if(l !== RD_LEVEL) tts.stop(); RD_LEVEL = l; RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; renderReading(rdCurId); }
 function rdPick(qi, oi){ if(RD_SHOW) return; RD_ANS[qi] = oi; renderReading(rdCurId, true); }
 function rdCheck(){ RD_SHOW = true; renderReading(rdCurId, true); }
 function rdReset(){ RD_ANS = {}; RD_SHOW = false; renderReading(rdCurId); }
