@@ -250,3 +250,6 @@ body.focus #tabbar { display: none; }
 .steps li { padding-left: 4px; }
 .srow { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 56px; border-bottom: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
 .srow small { font-size: 12.5px; }
+.reveal { margin-top: 14px; padding: 12px 14px; border-radius: var(--r-md); background: var(--sage-soft); color: var(--sage-ink); font-size: 19px; font-weight: 700; animation: fade .2s ease-out; }
+:root[data-theme="dark"] .reveal { color: var(--ink); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .reveal { color: var(--ink); } }

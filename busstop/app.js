@@ -56,6 +56,7 @@ function loadInfo(word) {
   if (infoLoaded.has(c)) return Promise.resolve();
   return loadScript('../vocab/info/' + c + '.js?v=13').catch(() => {});
 }
+function fillPh(w) { loadInfo(w.w).then(() => { const p = $('#ph'); if (p && p.dataset.k === w.k && !p.textContent) p.textContent = ph(w); }); }   // 只補「目前畫面上那個字」的音標
 const ph = w => { const e = INFO[w.k] || INFO[w.w]; return e ? (e.us || e.uk || '') : ''; };
 const POSZH = { 'n.': '名詞', 'v.': '動詞', 'adj.': '形容詞', 'adv.': '副詞', 'prep.': '介係詞', 'conj.': '連接詞', 'pron.': '代名詞', 'art.': '冠詞', 'aux.': '助動詞', 'interj.': '感嘆詞' };
 const posZh = p => String(p || '').split('/').map(x => POSZH[x.replace(/[()]/g, '')] || '').filter(Boolean).slice(0, 2).join('、');
@@ -249,14 +250,16 @@ function placement() {
   const card = PL.done
     ? `<div class="card done-hero"><div class="big-emoji">🚏</div><h1>定位完成：從 Level ${st} 上車</h1><p class="muted" style="margin-top:6px">${st >= 6 ? 'Level 1–5 你都秒懂，直接挑戰最高級！' : '這一站開始的字還不夠熟，從這裡背起最有效率。'}</p></div>`
     : `<article class="card center"><div class="row" style="justify-content:space-between"><span class="chip warm">Level ${PL.lv} 測驗字・第 <span class="mono">${PL.i + 1}/${PL_N}</span> 個</span><button class="iconbtn" data-act="pl-say" aria-label="播放單字發音" style="width:42px;height:42px">${I('vol', 'sm')}</button></div>
-        <div class="word" style="margin-top:14px">${esc(w.w)}</div><div class="ph mono" id="ph">${esc(ph(w))}</div>
-        <p class="muted" style="margin-top:12px">看到這個單字時，你的第一直覺是？</p>
+        <div class="word" style="margin-top:14px">${esc(w.w)}</div><div class="ph mono" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
+        ${PL.reveal ? `<div class="reveal"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div><p class="muted" style="margin-top:10px">跟你想的意思一樣嗎？</p>` : '<p class="muted" style="margin-top:12px">看到這個單字時，你的第一直覺是？</p>'}
         <div class="bar thin" style="margin-top:12px" aria-label="這一級的進度"><i style="width:${Math.round((kn + ms) / PL_N * 100)}%"></i></div>
         <p class="small muted" style="margin-top:6px">這一級已秒懂 <b class="mono">${kn}</b> 個；${PL_PASS} 個以上就算過關</p></article>
-      <div class="opts">
-        <button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！認識這個字</b></button>
+      <div class="opts">${PL.reveal
+        ? `<button class="opt sure" data-act="pl-confirm">${I('check')}<b class="grow">沒錯，跟我想的一樣</b>${I('arrow', 'sm')}</button>
+        <button class="opt" data-act="pl-forgot">${I('close')}<span class="grow">跟我想的不一樣，算忘記了</span>${I('arrow', 'sm')}</button>`
+        : `<button class="opt sure" data-act="pl-know">${I('spark')}<b class="grow">秒懂！認識這個字</b></button>
         <button class="opt" data-act="pl-stop">${I('quiz')}<span class="grow">有點印象，但不太確定</span>${I('arrow', 'sm')}</button>
-        <button class="opt" data-act="pl-stop">${I('close')}<span class="grow">完全沒看過這個字</span>${I('arrow', 'sm')}</button></div>`;
+        <button class="opt" data-act="pl-stop">${I('close')}<span class="grow">完全沒看過這個字</span>${I('arrow', 'sm')}</button>`}</div>`;
   app.innerHTML = `<div class="fade">
     <div class="qtop"><a class="iconbtn" href="${S.start ? '#home' : '#placement'}" data-act="pl-quit" aria-label="返回">${I('back')}</a>
       <div class="grow center"><b class="qtitle" style="font-size:17px;color:var(--ink)">程度快篩測驗</b><div class="small muted">大考中心 1–6 級切入定位</div></div>
@@ -268,7 +271,7 @@ function placement() {
       <p>${skipped ? `已自動跳過 Level 1${st > 2 ? '–' + (st - 1) : ''}（約 ${skipped.toLocaleString()} 個基礎單字），為你省下約 ${Math.round(skipped / S.set.newN).toLocaleString()} 天重複練習時間！` : '從第一級開始把基礎打穩，一站一站往上搭。'}</p></article>
     <button class="btn primary block" data-act="pl-use" style="margin-top:14px">從 Level ${st} 核心區上車出發 ${I('arrow')}</button>
   </div>`;
-  if (w && !PL.done) loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+  if (w && !PL.done) fillPh(w);
 }
 
 /* ================= 路線首頁 ================= */
@@ -363,13 +366,13 @@ function warm() {
     <article class="card center">
       <div class="row" style="justify-content:space-between"><span class="chip warm">${ago} 天前學過・記憶曲線複習</span><span class="small" style="font-family:var(--display);font-weight:800;color:var(--ink-2)">${blind ? '純聽力盲測' : '聽音辨義'}</span></div>
       <button class="listen-big" data-act="w-say" aria-label="播放單字發音">${I('vol')}</button>
-      <div class="${blind ? 'blind' : ''}"><div class="word">${esc(w.w)}</div><div class="ph mono" id="ph">${esc(ph(w))}</div></div>
+      <div class="${blind ? 'blind' : ''}"><div class="word">${esc(w.w)}</div><div class="ph mono" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div></div>
       <button class="chip" data-act="w-blind" style="margin-top:10px;cursor:pointer">${I('spark', 'sm')} ${blind ? '顯示單字' : '切換純聽力盲測'}</button>
     </article>
     <div class="opts" role="radiogroup" aria-label="詞義選項">${opts.map((k, j) => `<button class="opt" data-act="w-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span class="grow">${esc((BY[k].pos ? BY[k].pos + ' ' : '') + BY[k].zh)}</span></button>`).join('')}</div>
     <div id="fb"></div></div>`;
   M.resumed = false; M.busy = false;
-  loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+  fillPh(w);
   M.t0 = performance.now();
   say(w.w, S.set.rate).then(() => { if (!M.busy) M.t0 = performance.now(); });
   TICK = setInterval(() => { const t = $('#timer'); if (!t || M.busy) return clearInterval(TICK); t.textContent = ((performance.now() - M.t0) / 1000).toFixed(1) + 's'; }, 100);
@@ -416,7 +419,7 @@ function news() {
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 個單字！</span></div>` : ''}
     <div class="card">
       <div class="row" style="justify-content:space-between"><span class="lvl-chip">大考中心 Level ${w.lv}</span><span class="small muted">${I('head', 'sm')} 鎖定螢幕可持續播報</span></div>
-      <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph">${esc(ph(w))}</div>
+      <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
       <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
       ${w.ex ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
       ${w.col && w.col.length ? `<p class="small" style="margin-top:12px"><b class="muted">搭配詞</b>　${w.col.slice(0, 2).map(c => `${esc(c[0])}（${esc(c[1])}）`).join('、')}</p>` : ''}
@@ -433,7 +436,7 @@ function news() {
     ${D().news ? '' : `<button class="btn ghost block" data-act="n-skip" style="margin-top:10px">這批字都聽完了，直接去實戰驗收</button>`}
   </div>`;
   M.resumed = false;
-  loadInfo(w.w).then(() => { const p = $('#ph'); if (p && !p.textContent) p.textContent = ph(w); });
+  fillPh(w);
   mediaMeta(w);
 }
 function mediaMeta(w) {
@@ -738,9 +741,10 @@ document.addEventListener('click', e => {
   if (a === 'push-off') return disablePush();
   if (a === 'push-later') { try { sessionStorage.setItem('bs7:pushLater', '1'); } catch (_) {} closeSheet(); return; }
   if (a === 'pl-say') return say(PL.words[PL.lv][PL.i].w);
-  if ((a === 'pl-know' || a === 'pl-stop') && PL && !PL.done) {
-    const lv = PL.lv;
-    if (a === 'pl-know') PL.know[lv] = (PL.know[lv] || 0) + 1; else PL.miss[lv] = (PL.miss[lv] || 0) + 1;
+  if (a === 'pl-know' && PL && !PL.done && !PL.reveal) { PL.reveal = true; return placement(); }   // 先揭露中文，讓學生自己確認
+  if ((a === 'pl-confirm' || a === 'pl-forgot' || a === 'pl-stop') && PL && !PL.done) {
+    const lv = PL.lv; PL.reveal = false;
+    if (a === 'pl-confirm') PL.know[lv] = (PL.know[lv] || 0) + 1; else PL.miss[lv] = (PL.miss[lv] || 0) + 1;
     PL.i++;
     if ((PL.know[lv] || 0) >= PL_PASS) {   // 過關：直接進下一級
       PL.passed[lv] = 1; PL.i = 0;
