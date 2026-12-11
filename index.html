@@ -7233,7 +7233,7 @@ function renderVerbForms(){
     <div class="vf-sec">
       <h2>🖨 考試學習單 Test Worksheet</h2>
       <p class="vf-sub">一鍵列印／存成 PDF：填表＋句子填空＋<b>解答表</b>，拿去當回家作業或小考。<b>每按一次就隨機出一份新卷</b>（從 ${VF_SHEET.length} 個不規則動詞抽 30 個），下方句子只考上方表格裡的動詞。<br>三態＝V1/V2/V3；四態＝再加上<b>現在分詞 V-ing</b>。</p>
-      <div class="vf-print"><button class="btn btn-navy" onclick="vfPrintWorksheet()">🖨 動詞三態學習單</button> <button class="btn btn-navy" onclick="vfPrintWorksheet(true)">🖨 動詞四態學習單（＋V-ing）</button></div>
+      <div class="vf-print"><button class="btn btn-primary" onclick="vfPrintStudy()">📘 動詞三態學習版（四頁，依母音分組）</button> <button class="btn btn-navy" onclick="vfPrintWorksheet()">🖨 動詞三態學習單</button> <button class="btn btn-navy" onclick="vfPrintWorksheet(true)">🖨 動詞四態學習單（＋V-ing）</button></div>
     </div>
     <div class="vf-sec"><h2>🎯 線上練習 Fill the Forms</h2><p class="vf-sub">輸入過去式與過去分詞，按「檢查」立刻對答案。</p><div id="vfQuiz"></div></div>
     <div class="vf-xlink">🧩 想看 V-ing 與 V3 怎麼當形容詞、組分詞片語？到 <a href="#/participles">現在分詞／過去分詞專區</a>。</div>
@@ -7409,6 +7409,75 @@ function vfPrintWorksheet(four){
    ${sheets.join("")}
   </body></html>`;
   safeOpenPrintDoc(doc, "動詞"+n+"學習單");
+}
+/* ===== 動詞三態「學習版」：依母音變化分組（固定內容，與隨機出題分開）。第 1–2 頁學習、第 3–4 頁自我練習 ===== */
+const VF_GROUPS=[
+ {p:1,t:"三態同形　A-A-A",r:"原形＝過去式＝過去分詞，背一個就等於背三個。read 拼字不變，但過去式、過去分詞要念 /rɛd/。",w:"cut put hit let set shut cost hurt quit spread split upset read"},
+ {p:1,t:"原形＝過去分詞　A-B-A",r:"只有過去式變，過去分詞和原形一樣。",w:"come become run"},
+ {p:1,t:"Ven 形 ①　原形＋(e)n",r:"過去分詞＝原形後面加 -n／-en。",w:"give forgive eat see take mistake shake fall beat"},
+ {p:1,t:"Ven 形 ②　過去式＋(e)n",r:"先背過去式，過去分詞＝過去式加 -n／-en。",w:"speak break steal wake choose freeze"},
+ {p:1,t:"Ven 形 ③　短母音＋重複子音＋en",r:"過去分詞母音變短，最後的子音重複再加 -en。",w:"write ride bite hide forget get forbid"},
+ {p:1,t:"Ven 形 ④　過去分詞念短母音",r:"過去式念 /o/，過去分詞回到原形的拼法但念短音 /ɪ/。",w:"drive rise"},
+ {p:1,t:"-ow／-aw／-y → -ew → -own／-awn",r:"過去式一律 -ew，過去分詞加 -n。show 是例外：過去式規則變化 showed。",w:"know grow throw blow draw fly show"},
+ {p:2,t:"-ought／-aught",r:"過去式＝過去分詞，都念 /ɔt/。有字母 a 的（catch、teach）寫 -aught，其他寫 -ought。",w:"buy bring think fight catch teach"},
+ {p:2,t:"i → a → u",r:"原形 i，過去式 a /æ/，過去分詞 u /ʌ/。多半是 -in／-im／-ing／-ink 結尾。",w:"begin swim sing ring drink sink"},
+ {p:2,t:"過去式＝過去分詞，母音變 u",r:"過去式和過去分詞一樣，母音都變成 u /ʌ/（win → won 也念 /ʌ/）。",w:"sting swing hang stick dig strike win"},
+ {p:2,t:"長母音 ee／ea → 短母音 e (+t)",r:"長音 /iː/ 變短音 /ɛ/，很多字尾再加 -t。",w:"keep sleep sweep feel mean deal leave meet feed lead flee"},
+ {p:2,t:"-ear → -ore → -orn",r:"過去式 -ore，過去分詞 -orn。hear 是例外（heard）。",w:"wear tear"},
+ {p:2,t:"-end → -ent",r:"字尾 d 變 t；build 也是同一型（built）。",w:"send spend lend bend build"},
+ {p:2,t:"-ay → -aid",r:"字尾 -ay 改成 -aid。",w:"pay say lay"},
+ {p:2,t:"-ell → -old",r:"字尾 -ell 改成 -old。",w:"sell tell"},
+ {p:2,t:"其他：個別記住",r:"沒有固定規律，最常用、最常考，要特別熟。stand／understand 同一型（-and → -ood）。",w:"go do have make find hear lose sit stand understand hold light shine shoot slide lie"}
+];
+function vfHi(base,form){
+  /* 標出和原形不同的部分：sing → s<b>a</b>ng */
+  return form.split("/").map(f=>{ if(f===base) return esc(f);
+    let a=0; while(a<base.length&&a<f.length&&base[a]===f[a]) a++;
+    let b=0; while(b<base.length-a&&b<f.length-a&&base[base.length-1-b]===f[f.length-1-b]) b++;
+    return esc(f.slice(0,a))+"<b>"+esc(f.slice(a,f.length-b))+"</b>"+esc(f.slice(f.length-b)); }).join(" / ");
+}
+function vfPrintStudy(){
+  const by={}; VF_SHEET.forEach(v=>{ by[v[0]]=v; });
+  const grp=(g,i,test)=>{ const rows=g.w.split(" ").map(k=>by[k]).filter(Boolean);
+    return `<section class="g"><h3><span class="no">${i+1}</span>${esc(g.t)}</h3><p class="r">${esc(g.r)}</p>
+      <table><colgroup><col class="a"><col class="b"><col class="b"><col class="c"></colgroup><thead><tr><th>原形 V1</th><th>過去式 V2</th><th>過去分詞 V3</th><th>中文</th></tr></thead><tbody>${rows.map(v=>test
+        ?`<tr><td class="w">${esc(v[0])}</td><td></td><td></td><td class="zh">${esc(v[1])}</td></tr>`
+        :`<tr><td class="w">${esc(v[0])}</td><td>${vfHi(v[0],v[2])}</td><td>${vfHi(v[0],v[3])}</td><td class="zh">${esc(v[1])}</td></tr>`).join("")}</tbody></table></section>`; };
+  const page=(n,test)=>VF_GROUPS.map((g,i)=>g.p===n?grp(g,i,test):"").join("");
+  const total=VF_GROUPS.reduce((a,g)=>a+g.w.split(" ").length,0);
+  const nameRow=`<div class="dn"><span>Class：<u></u></span><span>No.：<u></u></span><span>Name：<u></u></span></div>`;
+  const intro=`<div class="intro"><p>動詞依照時間有三種形式，稱為「動詞三態」：<b>原形 V1</b>、<b>過去式 V2</b>、<b>過去分詞 V3</b>。大部分動詞加 <b>-ed</b> 就好（規則變化），這份講義整理的是要另外記的<b>不規則動詞</b>。</p>
+    <p>文法書常把不規則動詞分成四型：<b>A-A-A</b>（cut-cut-cut）、<b>A-B-B</b>（keep-kept-kept）、<b>A-B-A</b>（run-ran-run）、<b>A-B-C</b>（sing-sang-sung）。其實它們多半跟著<b>母音的變化</b>走，同一組的字一起念，就能一口氣記住一整串。</p>
+    <p class="tip">🔊 背法：每一組<b>大聲念</b>「原形－過去式－過去分詞」三遍，邊念邊注意<b>粗體</b>的字母怎麼變；第 3、4 頁蓋住答案練習，再翻回第 1、2 頁對答案。</p></div>`;
+  const sheets=[
+    `<div class="sheet"><h1>不規則動詞三態　學習版 ①</h1><p class="sub">Irregular Verbs · 依母音變化分組 · 共 ${total} 個動詞</p>${nameRow}${intro}<div class="grid">${page(1,false)}</div><p class="foot">English Cat Island · 動詞三態專區　1 / 4</p></div>`,
+    `<div class="sheet"><h1>不規則動詞三態　學習版 ②</h1><p class="sub">粗體字母＝和原形不一樣的地方</p><div class="grid">${page(2,false)}</div><p class="foot">English Cat Island · 動詞三態專區　2 / 4</p></div>`,
+    `<div class="sheet"><h1>不規則動詞三態　自我練習 ①</h1><p class="sub">寫出過去式 V2 與過去分詞 V3。想不起來時看組別規則提示；寫完翻回第 1 頁對答案。</p>${nameRow}<div class="grid">${page(1,true)}</div><p class="foot">English Cat Island · 動詞三態專區　3 / 4</p></div>`,
+    `<div class="sheet"><h1>不規則動詞三態　自我練習 ②</h1><p class="sub">寫完翻回第 2 頁對答案；錯的字圈起來，隔天再練一次。</p><div class="grid">${page(2,true)}</div><p class="foot">English Cat Island · 動詞三態專區　4 / 4</p></div>`];
+  const doc=`<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>不規則動詞三態 學習版（四頁）</title><style>
+   *{box-sizing:border-box} body{font-family:Arial,"PingFang TC","Microsoft JhengHei",sans-serif;color:#111;margin:0;background:#e9e9e9;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+   .bar{position:sticky;top:0;display:flex;gap:12px;align-items:center;background:#1f7a6e;color:#fff;padding:10px 16px;font-size:14px;z-index:2;flex-wrap:wrap}
+   .bar button{font:inherit;background:#fff;color:#1f7a6e;border:0;border-radius:8px;padding:7px 14px;font-weight:700;cursor:pointer}
+   .sheet{background:#fff;max-width:800px;margin:16px auto;padding:30px 36px;box-shadow:0 8px 24px rgba(0,0,0,.14);break-after:page;page-break-after:always}
+   .sheet:last-child{break-after:auto;page-break-after:auto}
+   h1{font-size:18px;margin:0 0 2px;border-bottom:2.5px double #1f7a6e;padding-bottom:4px} .sub{color:#555;font-size:11.5px;margin:4px 0 8px}
+   .dn{display:flex;gap:22px;font-size:12px;margin:0 0 8px} .dn u{border-bottom:1px solid #000;min-width:90px;display:inline-block}
+   .intro{font-size:10.8px;line-height:1.55;margin-bottom:6px} .intro p{margin:0 0 4px} .intro .tip{background:#eef5f3;border-radius:6px;padding:4px 8px}
+   .grid{columns:2;column-gap:16px}
+   .g{break-inside:avoid;page-break-inside:avoid;margin:0 0 7px;display:inline-block;width:100%}
+   h3{font-size:12px;margin:0 0 2px;background:#1f7a6e;color:#fff;padding:3px 7px;border-radius:4px} h3 .no{display:inline-block;background:#fff;color:#1f7a6e;border-radius:50%;width:16px;height:16px;line-height:16px;text-align:center;font-size:10px;margin-right:6px}
+   .r{font-size:9.6px;color:#444;margin:1px 0 2px;line-height:1.4}
+   table{border-collapse:collapse;width:100%;table-layout:fixed} col.a{width:24%} col.b{width:28%} col.c{width:20%}
+   td,th{border:1px solid #666;padding:1px 5px;font-size:11px;text-align:left;vertical-align:middle;word-break:break-word} th{background:#eef5f3;font-size:9.5px}
+   td{height:0.5cm} td.w{font-weight:700} td.zh{color:#555;font-size:10px} td b{color:#c0392b}
+   .foot{text-align:right;font-size:10px;color:#888;margin:6px 0 0}
+   @media screen and (max-width:640px){.sheet{margin:10px 6px;padding:18px 12px} .grid{columns:1}}
+   @media print{.bar{display:none} body{background:#fff} .sheet{box-shadow:none;margin:0;max-width:none;padding:0}} @page{size:A4;margin:1.1cm}
+  </style></head><body>
+   <div class="bar"><button onclick="window.print()">🖨 列印 / 存成 PDF</button><span>學習版固定內容（共 4 頁）：第 1–2 頁看規則背，第 3–4 頁自我練習。要隨機考卷請用另外兩個學習單按鈕。</span></div>
+   ${sheets.join("")}
+  </body></html>`;
+  safeOpenPrintDoc(doc, "不規則動詞三態 學習版");
 }
 function vfSheetAgain(four){ vfPrintWorksheet(!!four); toast("🔀 已換一份新題目"); }
 
