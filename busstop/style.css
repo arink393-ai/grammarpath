@@ -238,3 +238,15 @@ body.focus #tabbar { display: none; }
 .spell-ex { margin-top: 6px; font-size: 17px; line-height: 1.7; }
 .spell-ex b { color: var(--caramel-deep); letter-spacing: .12em; white-space: nowrap; }
 .lvstep small { font-size: 10.5px; font-weight: 600; opacity: .85; }
+
+/* 加入主畫面／開啟提醒的底部面板 */
+.sheet-wrap { position: fixed; inset: 0; background: rgba(28, 28, 24, .45); display: flex; align-items: flex-end; justify-content: center; z-index: 30; animation: fade .2s ease-out; }
+.sheet { width: 100%; max-width: 560px; background: var(--bg); border-radius: 24px 24px 0 0; padding: 22px 20px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 12px; max-height: 92vh; overflow-y: auto; }
+.sheet h2 { text-align: center; }
+.sheet-icon { display: grid; place-items: center; }
+.sheet-icon img { border-radius: 16px; box-shadow: var(--shadow); }
+.perks, .steps { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.perks li::marker { content: "☀️ "; }
+.steps li { padding-left: 4px; }
+.srow { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 56px; border-bottom: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.srow small { font-size: 12.5px; }

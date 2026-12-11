@@ -607,6 +607,86 @@ function basketAct(act) {
   if (act === 'b-next') { M.i++; M.shown = new Set(); M.answered = false; if (M.i >= M.items.length) { M.items = basket(); M.i = 0; } basketView(); }
 }
 
+
+/* ================= 加入主畫面＋上下學提醒（06:00、16:30） ================= */
+const VAPID_PUB = 'BMgOriCzeN0o-18ToLbUcUFZnexZszJGEufrAfRfRttBruumgTKnmjEctky--wEeQbF2Q_iLxEdNFtDWwdqKn7M';
+const UA = navigator.userAgent;
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = !/Android/i.test(UA) && (/iPhone|iPad|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+const inAppBrowser = /Line\/|FBAN|FBAV|Instagram|Messenger|MicroMessenger/i.test(UA);
+const pushSupported = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if ($('#sheet')) showInstallSheet(); });
+window.addEventListener('appinstalled', () => { closeSheet(); toast('🚌 已加入主畫面！從桌面的「暖陽單字」打開就能收到上下學提醒'); });
+const swReady = () => navigator.serviceWorker.register('../sw.js').then(() => navigator.serviceWorker.ready);
+function sheet(html) {
+  closeSheet();
+  const el = document.createElement('div'); el.id = 'sheet'; el.className = 'sheet-wrap';
+  el.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-h">${html}</div>`;
+  document.body.appendChild(el); el.querySelector('button')?.focus({ preventScroll: true });
+}
+function closeSheet() { $('#sheet')?.remove(); }
+const shareIcon = '<svg class="ico sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+function showInstallSheet() {
+  let how;
+  if (inAppBrowser) how = `<p>你現在是在 <b>LINE／IG 等 App 內建的瀏覽器</b>，這裡沒辦法加入主畫面。</p>
+      <ol class="steps"><li>點右上角「⋯」或分享選單</li><li>選「<b>用預設瀏覽器開啟</b>」（iPhone 請用 <b>Safari</b>）</li><li>開啟後再按一次加入主畫面</li></ol>
+      <button class="btn primary block" data-act="ins-copy">複製網址</button>`;
+  else if (installEvt) how = `<p>一鍵加入，之後從手機桌面就能直接打開。</p><button class="btn primary block" data-act="ins-go">${I('bus')} 加入主畫面</button>`;
+  else if (isIOS) how = `<ol class="steps"><li>點瀏覽器的 <b>分享</b> 按鈕 ${shareIcon}（Safari 在畫面下方）</li><li>往下滑，選「<b>加入主畫面</b>」</li><li>右上角點「<b>新增</b>」，桌面就會出現暖陽單字</li></ol>
+      <p class="small muted">iPhone 一定要從主畫面打開，才收得到上下學提醒（iOS 16.4 以上）。</p>`;
+  else how = `<p>打開瀏覽器選單（⋮），選「<b>安裝應用程式</b>」或「<b>加到主畫面</b>」。</p>`;
+  sheet(`<div class="sheet-icon"><img src="icons/icon-192.png" alt="" width="64" height="64"></div>
+    <h2 id="sheet-h">把暖陽單字加入主畫面</h2>
+    <ul class="perks"><li>像 App 一樣全螢幕，一點就上車</li><li>每天 <b>06:00</b>、<b>16:30</b> 上下學時間跳出提醒</li></ul>
+    ${how}<button class="btn ghost block" data-act="ins-later">稍後再說</button>`);
+}
+async function pushState() {
+  if (!pushSupported()) return 'unsupported';
+  if (Notification.permission === 'denied') return 'denied';
+  try { const reg = await swReady(); const sub = await reg.pushManager.getSubscription(); return sub && Notification.permission === 'granted' ? 'on' : 'off'; } catch (e) { return 'off'; }
+}
+function showPushSheet() {
+  sheet(`<div class="sheet-icon big-emoji">🔔</div><h2 id="sheet-h">開啟上下學提醒？</h2>
+    <p>每天 <b>上午 6:00</b> 和 <b>下午 4:30</b>，公車進站時提醒你背今天的單字。下午如果三站都完成了，就不會再吵你。</p>
+    <button class="btn primary block" data-act="push-on">${I('spark')} 開啟提醒</button><button class="btn ghost block" data-act="push-later">稍後再說</button>`);
+}
+const b64u = s => { const p = '='.repeat((4 - s.length % 4) % 4), b = atob((s + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(b, c => c.charCodeAt(0)); };
+async function registerSub(sub) {
+  const j = sub.toJSON(), args = { p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth };
+  if (CLOUD.sb) { const { error } = await CLOUD.sb.rpc('register_push', args); if (error) throw error; return; }
+  const cfg = window.VR_SUPABASE; const r = await fetch(cfg.url + '/rest/v1/rpc/register_push', { method: 'POST', headers: { apikey: cfg.key, Authorization: 'Bearer ' + cfg.key, 'Content-Type': 'application/json' }, body: JSON.stringify(args) });
+  if (!r.ok) throw new Error(r.status);
+}
+async function enablePush() {
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== 'granted') { closeSheet(); toast(perm === 'denied' ? '通知被擋住了：請到手機「設定 → 通知」打開暖陽單字' : '之後可以在設定裡開啟提醒'); return; }
+    const reg = await swReady();
+    const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u(VAPID_PUB) });
+    await registerSub(sub);
+    S.set.push = 'on'; save(); closeSheet(); toast('🔔 已開啟：每天 06:00、16:30 提醒你搭暖陽公車');
+  } catch (e) { console.warn('push', e); S.set.push = 'retry'; save(); closeSheet(); toast('提醒設定暫時失敗，下次打開會自動再試'); }
+  if (location.hash === '#settings') settings();
+}
+async function disablePush() {
+  try { const reg = await swReady(); const sub = await reg.pushManager.getSubscription(); if (sub) { const ep = sub.endpoint; await sub.unsubscribe(); if (CLOUD.sb) await CLOUD.sb.rpc('unregister_push', { p_endpoint: ep }); } } catch (e) {}
+  S.set.push = 'off'; save(); toast('已關閉上下學提醒'); if (location.hash === '#settings') settings();
+}
+/* 每次打開：沒加入主畫面就先問加入；已加入（或 Android 可直接推播）就問要不要開提醒 */
+async function launchAsks() {
+  if (!S.start) return;
+  if ('serviceWorker' in navigator) swReady().catch(() => {});
+  const later = k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } };
+  if (!isStandalone() && !later('bs7:installLater')) return showInstallSheet();
+  if (!pushSupported() || (isIOS && !isStandalone())) return;
+  if (Notification.permission === 'granted') {   // 已同意：確保訂閱還在（登入後也順便綁定帳號）
+    if (S.set.push !== 'off') try { const reg = await swReady(); const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u(VAPID_PUB) }); await registerSub(sub); if (S.set.push !== 'on') { S.set.push = 'on'; save(); } } catch (e) {}
+    return;
+  }
+  if (Notification.permission === 'default' && S.set.push !== 'off' && !later('bs7:pushLater')) showPushSheet();
+}
+
 /* ================= 設定 ================= */
 function settings() {
   focusMode(false); tabbar('');
@@ -616,12 +696,20 @@ function settings() {
       <label><span>我的學測年份</span><select id="s-exam">${[0, 1, 2].map(k => defaultExamYear() - 1 + k).map(y => `<option ${y === S.set.exam ? 'selected' : ''} value="${y}">${y} 年 1 月</option>`).join('')}</select></label>
       <label><span>耳機播報念中文意思</span><select id="s-zh"><option value="1" ${S.set.zh ? 'selected' : ''}>開（鎖屏也會念）</option><option value="0" ${S.set.zh ? '' : 'selected'}>關（只念英文）</option></select></label>
       <label><span>耳機播報語速</span><select id="s-rate"><option value="0.9" ${S.set.rate < 1 ? 'selected' : ''}>0.9x 清晰慢速</option><option value="1" ${S.set.rate >= 1 ? 'selected' : ''}>1.0x 正常語速</option></select></label>
+      <div class="srow"><span>上下學提醒<br><small class="muted">每天 06:00、16:30</small></span><span id="pushctl" class="muted small">檢查中…</span></div>
+      <div class="srow"><span>加入主畫面</span>${isStandalone() ? '<span class="chip sage">已加入 ✓</span>' : '<button class="btn" data-act="ins-show" style="min-height:44px">看怎麼加入</button>'}</div>
       <label><span>起點站</span><span class="row"><b class="num">Level ${S.start ? S.start.lv : '—'}</b><a class="btn" href="#placement" style="min-height:44px">重新定位</a></span></label>
     </div>
     ${CLOUD.user ? `<p class="small muted">已登入：${esc(CLOUD.user.email || '')}。進度會同步到網站帳號，換手機登入同一個帳號就能接著背，老師後台也看得到。</p>` : '<p class="small muted">目前未登入，進度只存在這台裝置。到 English Cat Island 登入後再回來，就會自動同步到帳號。</p>'}
     ${cloudChip()}
     <button class="btn ghost block" data-act="s-reset" style="margin-top:12px">${CLOUD.user ? '清除這個帳號的暖陽單字進度' : '清除這台裝置的所有進度'}</button>
     <p class="small muted center">單字資料：大學入學考試中心《高中英文參考詞彙表（111 學年度起適用）》第 1–6 級（非營利使用）</p></div>`;
+  pushState().then(st => { const el = $('#pushctl'); if (!el) return;
+    el.innerHTML = st === 'on' ? '<button class="btn" data-act="push-off" style="min-height:44px">已開啟・關閉</button>'
+      : st === 'denied' ? '已被手機封鎖：請到「設定 → 通知」開啟'
+      : st === 'unsupported' ? (isIOS ? '先把暖陽單字加入主畫面，從桌面打開才能開啟' : '這個瀏覽器不支援通知')
+      : (isIOS && !isStandalone()) ? '先加入主畫面，從桌面打開才能開啟'
+      : '<button class="btn primary" data-act="push-on" style="min-height:44px">開啟提醒</button>'; });
   ['s-new', 's-exam', 's-rate', 's-zh'].forEach(id => $('#' + id).addEventListener('change', e => {
     const v = +e.target.value; if (id === 's-new') S.set.newN = v; if (id === 's-exam') S.set.exam = v; if (id === 's-rate') S.set.rate = v; if (id === 's-zh') S.set.zh = !!v; save(); toast('已儲存');
   }));
@@ -642,6 +730,13 @@ window.addEventListener('hashchange', route);
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act;
+  if (a === 'ins-go' && installEvt) { installEvt.prompt(); installEvt.userChoice.then(c => { if (c.outcome !== 'accepted') toast('之後可以在設定裡再加入'); installEvt = null; closeSheet(); }); return; }
+  if (a === 'ins-later') { try { sessionStorage.setItem('bs7:installLater', '1'); } catch (_) {} closeSheet(); if (!isIOS) launchAsks(); return; }
+  if (a === 'ins-copy') { navigator.clipboard?.writeText(location.href.split('#')[0]).then(() => toast('已複製網址，貼到 Safari／Chrome 打開'), () => toast(location.href.split('#')[0])); return; }
+  if (a === 'ins-show') return showInstallSheet();
+  if (a === 'push-on') return enablePush();
+  if (a === 'push-off') return disablePush();
+  if (a === 'push-later') { try { sessionStorage.setItem('bs7:pushLater', '1'); } catch (_) {} closeSheet(); return; }
   if (a === 'pl-say') return say(PL.words[PL.lv][PL.i].w);
   if ((a === 'pl-know' || a === 'pl-stop') && PL && !PL.done) {
     const lv = PL.lv;
@@ -654,7 +749,7 @@ document.addEventListener('click', e => {
     return placement();
   }
   if (a === 'pl-quit') { e.preventDefault(); if (!S.start) { PL = null; return placement(); } PL = null; location.hash = '#home'; return; }
-  if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; return; }
+  if (a === 'pl-use') { const lv = plSuggest().st; S.start = { lv, date: today() }; save(); PL = null; toast(`🚌 從 Level ${lv} 上車！`); location.hash = '#home'; setTimeout(launchAsks, 1200); return; }
   if (a === 'w-say') { const it = MOD.items[MOD.i]; return say(BY[it.k].w, S.set.rate); }
   if (a === 'w-pick') return warmPick(+el.dataset.k);
   if (a === 'w-next') { MOD.i++; return warm(); }
@@ -686,4 +781,5 @@ document.addEventListener('visibilitychange', () => {
   catch (e) { app.innerHTML = '<div class="card done-hero"><div class="big-emoji">📡</div><h2>單字資料下載失敗</h2><p class="muted" style="margin-top:6px">第一次使用需要連上網路，之後就能離線使用。</p><button class="btn primary block" style="margin-top:14px" onclick="location.reload()">重試</button></div>'; return; }
   processMissed();
   route();
+  setTimeout(launchAsks, 900);
 })();

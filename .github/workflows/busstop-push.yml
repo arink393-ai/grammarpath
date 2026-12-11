@@ -1,0 +1,29 @@
+# 暖陽單字 BusStop 7000：台灣時間 06:00、16:30 推播上下學提醒
+# GitHub 排程常會晚幾分鐘，所以提早 20 分鐘啟動，腳本再等到整點才送出。
+name: busstop-push
+on:
+  schedule:
+    - cron: "40 21 * * *"   # 05:40 台灣時間 → 等到 06:00 送出
+    - cron: "10 8 * * *"    # 16:10 台灣時間 → 等到 16:30 送出
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "morning / afternoon（手動測試會立刻送出）"
+        default: "morning"
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools/busstop_push.mjs, sparse-checkout-cone-mode: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --no-save web-push@3.6.7
+      - run: node tools/busstop_push.mjs
+        env:
+          SLOT: ${{ github.event.inputs.slot }}
+          NOW: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          VAPID_PUBLIC_KEY: "BMgOriCzeN0o-18ToLbUcUFZnexZszJGEufrAfRfRttBruumgTKnmjEctky--wEeQbF2Q_iLxEdNFtDWwdqKn7M"
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          BUSSTOP_PUSH_SECRET: ${{ secrets.BUSSTOP_PUSH_SECRET }}

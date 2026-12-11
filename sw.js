@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v321-busstop-sync";
+const CACHE = "eci-v322-busstop-push";
 const SHELL = [
   "./",
   "./index.html",
@@ -187,4 +187,26 @@ self.addEventListener("fetch", (e) => {
       return r;
     }).catch(() => cached || Response.error()))
   );
+});
+
+// 暖陽單字 BusStop 7000：上下學推播（tools/busstop_push.mjs 由 GitHub Actions 在 06:00、16:30 送出）
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data && e.data.text() }; }
+  e.waitUntil(self.registration.showNotification(d.title || "暖陽單字 BusStop 7000", {
+    body: d.body || "公車進站了，來背今天的單字吧！",
+    icon: "busstop/icons/icon-192.png",
+    badge: "busstop/icons/icon-192.png",
+    tag: d.tag || "busstop",
+    renotify: true,
+    data: { url: d.url || "busstop/" }
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "busstop/", self.registration.scope).href;
+  e.waitUntil(clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+    for (const c of list) if (c.url.startsWith(url) && "focus" in c) return c.focus();
+    return clients.openWindow(url);
+  }));
 });
