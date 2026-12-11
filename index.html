@@ -14017,39 +14017,41 @@ function rgBuild(id, lvl, reseed){
   // 保險：找不到位置的字不放進單字庫，否則遊戲永遠差一個做不完
   const placed = new Set(paras.flat().filter(sg=>sg.type!=="text").map(sg=>sg.correct.toLowerCase()));
   pairs = pairs.filter(pr=>placed.has(pr.correct.toLowerCase()));
-  const lines = r.levels[lvl].text.map(p=>rgSentenceSegmenter
-    ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p]);
+  const lines = r.levels[lvl].text.map(rgSplitLines);
   RG = {id, lvl, pairs, paras, lines, seed, fixed:{}, selIdx:null, selSeg:null, shakeId:null, flashIdx:null, rewarded:new Set()};
 }
 function rgShuffle(){ rgBuild(RG.id, RG.lvl, (Date.now()&0xffff)); renderReadGame(RG.id, RG.lvl); }
 function rgSetLevel(lvl){ rgBuild(RG.id, lvl); renderReadGame(RG.id, lvl); }
+function rgSplitLines(p){
+  return rgSentenceSegmenter ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p];
+}
+function rgSpeakLines(lines, rate){
+  if(!tts.ok) return;
+  const playback = rgPlayback = {line:null};
+  const read = i => {
+    if(rgPlayback !== playback) return;
+    if(i === lines.length){ rgClearPlayback(); return; }
+    const sentence = lines[i].trim();
+    if(!sentence){ read(i + 1); return; }
+    tts._one(sentence, rate, null, event=>{
+      if(rgPlayback !== playback) return;
+      if(event.type === "error"){ rgClearPlayback(); return; }
+      playback.line = null;
+      rgPaintPlayback();
+      setTimeout(()=>read(i + 1), 170);
+    }, ()=>{
+      if(rgPlayback !== playback) return;
+      playback.line = i;
+      rgPaintPlayback();
+    });
+  };
+  read(0);
+}
 function rgPlay(){
   if(!RG) return;
   tts.stop();                                   // also stops any playing mp3
   const r = rdById(RG.id), lvl = RG.lvl, lv = r.levels[lvl];
-  const fallback = () => {
-    if(!tts.ok) return;
-    const playback = rgPlayback = {line:null};
-    const lines = RG.lines.flat();
-    const read = i => {
-      if(rgPlayback !== playback) return;
-      if(i === lines.length){ rgClearPlayback(); return; }
-      const sentence = lines[i].trim();
-      if(!sentence){ read(i + 1); return; }
-      tts._one(sentence, 0.88, null, event=>{
-        if(rgPlayback !== playback) return;
-        if(event.type === "error"){ rgClearPlayback(); return; }
-        playback.line = null;
-        rgPaintPlayback();
-        setTimeout(()=>read(i + 1), 170);
-      }, ()=>{
-        if(rgPlayback !== playback) return;
-        playback.line = i;
-        rgPaintPlayback();
-      });
-    };
-    read(0);
-  };
+  const fallback = () => rgSpeakLines(RG.lines.flat(), 0.88);
   if(rgFollow && tts.ok){ fallback(); return; }
   const src = RD_AUDIO[r.id] && RD_AUDIO[r.id][lvl];
   if(src){
@@ -14609,6 +14611,7 @@ function rdStopAudio(){ if(rdAudioEl){ try{ rdAudioEl.pause(); }catch(e){} rdAud
 function rdSpeak(id, li){
   tts.stop();                                   // also stops any playing mp3 (see tts.stop)
   const r = rdById(id), lv = r.levels[li];
+  if(rgFollow && tts.ok){ rgSpeakLines(lv.text.flatMap(rgSplitLines), 0.92); return; }
   const fallback = () => tts.speak(lv.title + ". " + lv.text.join(" "), 0.92);
   const src = RD_AUDIO[id] && RD_AUDIO[id][li];
   if(src){
@@ -15442,7 +15445,18 @@ function renderReading(id, keepScroll){
   const tabs = [["a","A1–A2","初級"],["b","B1–B2","中級"],["c","C1–C2","高級"]]
     .map(t=>`<button class="rd-lv-tab ${RD_LEVEL===t[0]?"active":""}" onclick="rdSetLevel('${t[0]}')">${t[1]}<span>${t[2]}</span></button>`).join("");
   const stOn = RD_ST && lv.st;
-  const paras = lv.text.map((p,i)=>`<p class="rd-p"><span class="rd-pn">${i+1}</span>${stOn ? rdStMark(p, i, lv) : rdMarkText(p, lv)}</p>`).join("");
+  let lineIndex = 0;
+  const paras = lv.text.map((p,i)=>{
+    const lines = rgSplitLines(p).map(line=>`<span class="rg-line" data-rg-line="${lineIndex++}">${stOn ? rdStMark(line, i, lv) : rdMarkText(line, lv)}</span>`).join("");
+    return `<p class="rd-p"><span class="rd-pn">${i+1}</span>${lines}</p>`;
+  }).join("");
+  const currentGame = RG?.id === id && RG.lvl === RD_LEVEL ? RG : null;
+  const translation = lv.tz?.length === lv.text.length
+    ? `<details><summary>中文翻譯</summary>${lv.tz.map((p,i)=>{
+      const fixed = currentGame?.paras[i].filter(seg=>currentGame.fixed[seg.id]).map(seg=>seg.correct) || [];
+      return `<p class="rg-zh">${rgMarkChinese(p, fixed, lv)}</p>`;
+    }).join("")}</details>` : "";
+
   const gloss = lv.gloss.map(g=>`<div class="rd-gl"><b>${g[0]}</b> <i>${g[1]}</i> <span>${g[2]}</span>${tts.ok?` <button class="res-audio mini" onclick="speak('${String(g[0]).replace(/'/g,"\\'")}')">🔊</button>`:""}</div>`).join("");
   const LET = "ABCD";
   const qs = lv.q.map((q,qi)=>{
@@ -15505,8 +15519,13 @@ function renderReading(id, keepScroll){
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
       ${lv.st ? `<div class="rd-st-bar"><button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button></div>` : ""}
       ${stOn ? rdStPanel(lv) : ""}
-      ${paras}
       <div class="rd-tools">${speakBtn}
+        <label class="rg-follow"><input type="checkbox" onchange="rgSetFollow(this.checked)" ${rgFollow && tts.ok ? "checked" : ""} ${tts.ok ? "" : "disabled"}>同步底色</label>
+        <span class="lx-hint" id="rgFollowHint">${rgFollow && tts.ok ? "使用裝置語音逐句跟讀" : ""}</span>
+      </div>
+      ${paras}
+      ${translation}
+      <div class="rd-tools">
         <button class="btn btn-ghost" onclick="rdToggleGloss()">${RD_GLOSS?"隱藏":"顯示"}單字表 Glossary</button>
         <button class="btn btn-ghost" onclick="rdPrint('${r.id}','${RD_LEVEL}')">🖨 列印練習卷 Print</button>
         <button class="btn btn-ghost" onclick="rdPrintLevels('${r.id}')">🖨 三級合印</button>
@@ -15528,6 +15547,7 @@ function renderReading(id, keepScroll){
       改寫自 <b>${r.src}</b> 等媒體之公開報導（${r.date}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載；文中觀點與用字為教學改寫，著作權歸原報導媒體所有。</div>
     ${echoModalHTML()}
   </div>`;
+  rgPaintPlayback();
   rvRender();
   raRender();
   if(keepScroll) window.scrollTo(0, y);
