@@ -822,6 +822,8 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-pre-sub{font:700 15px var(--sans);color:var(--navy);margin:14px 0 0}
 .rd-pre .rd-gloss{background:var(--paper);margin-top:8px}
 .rd-pre .rd-ph,.rd-pre .rv{margin:14px 0 0}
+.rd-quiz-cta{margin-top:10px}
+.rd-quiz-cta small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
 .rd-pre-go{text-align:center;margin-top:16px}
 .rd-pre-go .btn{font-size:16px;padding:12px 22px}
 .rd-pre-go small{display:block;font-size:12px;color:var(--muted);margin-top:6px}
@@ -15453,6 +15455,15 @@ function rdMarkText(text, lv){
   ph.forEach(x => { t = t.replace(rdPhRe(x), m => { keep.push(`<span class="rd-phm" title="${esc(x.p)}：${esc(x.zh)}">${esc(m)}</span>`); return "\uE000" + (keep.length-1) + "\uE001"; }); });
   return rdMarkGloss(t, lv.gloss).replace(/\uE000(\d+)\uE001/g, (_, i) => keep[+i]);
 }
+/* 出單字考卷：把本篇本級 gloss 帶到單字測驗生成器（同站，#q=base64url(JSON{t,i,w})） */
+function rdQuizBtn(r, lv){
+  if(!lv.gloss || !lv.gloss.length) return "";
+  const w = lv.gloss.map(g=>g[0]+" "+g[2]).join("\n");
+  const obj = { t:(r.zh||r.topic)+"　單字小考", i:(r.day||r.date||"")+"（"+(lv.cefr||"")+"）", w };
+  const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(obj)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  const href = "/vocab-quiz-generator/#q=" + b64;
+  return `<div class="rd-quiz-cta"><a class="btn btn-ghost" href="${href}" target="_blank" rel="noopener">📝 用這些單字出考卷（老師）</a><small>開啟單字測驗生成器，已帶入本篇 ${lv.gloss.length} 個單字</small></div>`;
+}
 function rdPhrasesHTML(lv){
   if(!lv.ph || !lv.ph.length) return "";
   const cards = lv.ph.map(x => {
@@ -15557,7 +15568,7 @@ function renderReading(id, keepScroll){
   const preSec = !hasPre ? "" : preOpen ? `<section class="rd-pre">
       <div class="rd-pre-h"><span class="rd-step">Step 1</span><h2>先背單字・片語 Words &amp; Phrases first</h2>${started ? `<button class="rd-pre-fold" onclick="rdTogglePre()">收起 ▲</button>` : ""}</div>
       <p class="rd-pre-tip">讀文章前，先認識這篇（${lv.cefr}）的 <b>${lv.gloss.length} 個單字</b>${nPh ? `和 <b>${nPh} 個片語</b>` : ""}：點 🔊 跟著唸，再挑一個單字遊戲玩，記熟了再開始閱讀，文章會讀得更順。</p>
-      ${lv.gloss.length ? `<div class="rd-pre-sub">📝 單字 Words</div><div class="rd-gloss">${gloss}</div>` : ""}
+      ${lv.gloss.length ? `<div class="rd-pre-sub">📝 單字 Words</div><div class="rd-gloss">${gloss}</div>${rdQuizBtn(r, lv)}` : ""}
       ${rdPhrasesHTML(lv)}
       ${lv.gloss.length >= 2 ? rvSec : ""}
       ${started ? "" : `<div class="rd-pre-go"><button class="btn btn-primary" onclick="rdStartReading()">✓ 背好了，開始閱讀 Step 2 →</button><small>按下後出現文章、跟讀錄音和閱讀測驗</small></div>`}
