@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: leave (v.); meaning: 離開; example: I leave home at seven.; 我七點出門。
+Cell 2: lovely (adj.); meaning: 可愛的；美好的; example: What a lovely day!; 多美好的一天！
+Cell 3: holiday (n.); meaning: 假日; example: We had a great holiday in Kenting.; 我們在墾丁度過了很棒的假期。
+Cell 4: email (n./v.); meaning: 電子郵件；寄電子郵件; example: Please send me an email.; 請寄電子郵件給我。
+Cell 5: round (adj.); meaning: 圓的; example: The Earth is round.; 地球是圓的。
+Cell 6: plan (n./v.); meaning: 計畫; example: What are your plans for the weekend?; 你週末有什麼計畫？
+Cell 7: language (n.); meaning: 語言; example: How many languages can you speak?; 你會說幾種語言？
+Cell 8: nose (n.); meaning: 鼻子; example: Elephants have long noses.; 大象有長鼻子。
+Cell 9: enjoy (v.); meaning: 享受；喜愛; example: I enjoy reading books.; 我喜歡看書。
+Cell 10: soup (n.); meaning: 湯; example: This soup is hot.; 這湯很燙。
+Cell 11: kid (n.); meaning: 小孩; example: The kids are playing outside.; 孩子們在外面玩。
+Cell 12: hen (n.); meaning: 母雞; example: The hen lays an egg every day.; 那隻母雞每天下一顆蛋。

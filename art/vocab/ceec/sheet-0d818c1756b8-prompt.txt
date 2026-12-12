@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: mouth (n.); meaning: 嘴巴; example: Open your mouth.; 張開你的嘴巴。
+Cell 2: polite (adj.); meaning: 有禮貌的; example: She is always polite to others.; 她對別人總是很有禮貌。
+Cell 3: chocolate (n.); meaning: 巧克力; example: I love chocolate cake.; 我愛巧克力蛋糕。
+Cell 4: wind (n.); meaning: 風; example: The wind is strong today.; 今天風很大。
+Cell 5: green (adj./n.); meaning: 綠色（的）; example: The grass is green.; 草是綠色的。
+Cell 6: ask (v.); meaning: 問；要求; example: Can I ask you a question?; 我可以問你一個問題嗎？
+Cell 7: ground (n.); meaning: 地面; example: The leaves fell to the ground.; 葉子掉到地上。
+Cell 8: tired (adj.); meaning: 累的; example: I'm tired after school.; 我放學後很累。
+Cell 9: black (adj./n.); meaning: 黑色（的）; example: She has long black hair.; 她有一頭黑色長髮。
+Cell 10: king (n.); meaning: 國王; example: The king lives in a castle.; 國王住在城堡裡。
+Cell 11: vegetable (n.); meaning: 蔬菜; example: Eat more vegetables.; 多吃蔬菜。
+Cell 12: daughter (n.); meaning: 女兒; example: They have one son and two daughters.; 他們有一個兒子和兩個女兒。

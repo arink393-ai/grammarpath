@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v328-word-art";
+const CACHE = "eci-v329-word-art";
 const SHELL = [
   "./",
   "./index.html",
@@ -92,7 +92,7 @@ const SHELL = [
   "./daily.js?v=18",
   "./adventure.js?v=10",
   "./vocab/books.js?v=6",
-  "./vocab/pictures.js?v=1",
+  "./vocab/pictures.js?v=2",
   "./vocab-quest.js?v=20",
   "./english-cat.css?v=ec-c0573933d8c8",
   "./english-cat-rules.js?v=ec-c0573933d8c8",

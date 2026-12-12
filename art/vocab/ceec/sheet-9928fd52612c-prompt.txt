@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: how (adv.); meaning: 如何；多麼; example: How do you go to school?; 你怎麼去上學？
+Cell 2: sky (n.); meaning: 天空; example: The sky is blue.; 天空是藍色的。
+Cell 3: hate (v.); meaning: 討厭; example: I hate rainy days.; 我討厭下雨天。
+Cell 4: appear (v.); meaning: 出現；似乎; example: A rainbow appeared in the sky.; 天空出現了一道彩虹。
+Cell 5: sore (adj.); meaning: 痛的; example: I have a sore throat.; 我喉嚨痛。
+Cell 6: drop (v./n.); meaning: 掉落；一滴; example: Don't drop the glass.; 別讓杯子掉了。
+Cell 7: street (n.); meaning: 街道; example: Be careful when you cross the street.; 過馬路時要小心。
+Cell 8: tidy (adj./v.); meaning: 整齊的；整理; example: Keep your room tidy.; 保持你的房間整齊。
+Cell 9: another (adj./pron.); meaning: 另一個; example: Can I have another cookie?; 我可以再吃一塊餅乾嗎？
+Cell 10: late (adj./adv.); meaning: 遲的；晚的; example: Don't be late for school.; 上學不要遲到。
+Cell 11: worker (n.); meaning: 工人; example: The workers are building a bridge.; 工人們正在建橋。
+Cell 12: run (v.); meaning: 跑; example: He runs every morning.; 他每天早上跑步。
