@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: large (adj.); meaning: 大的; example: I'd like a large Coke.; 我要一杯大杯可樂。
+Cell 2: main (adj.); meaning: 主要的; example: What is the main idea of this story?; 這個故事的主旨是什麼？
+Cell 3: grandmother (n.); meaning: 祖母；外婆; example: My grandmother cooks very well.; 我奶奶很會做菜。
+Cell 4: middle (n./adj.); meaning: 中間; example: The table is in the middle of the room.; 桌子在房間中央。
+Cell 5: drive (v.); meaning: 開車; example: My mom drives me to school.; 我媽媽開車送我上學。
+Cell 6: convenient (adj.); meaning: 方便的; example: It's convenient to live near a MRT station.; 住在捷運站附近很方便。
+Cell 7: clothes (n.); meaning: 衣服; example: I need some new clothes.; 我需要一些新衣服。
+Cell 8: hand (n.); meaning: 手; example: Raise your hand.; 舉起你的手。
+Cell 9: Mrs. (n.); meaning: 太太；夫人; example: Mrs. Chen lives next door.; 陳太太住在隔壁。
+Cell 10: often (adv.); meaning: 常常; example: I often go to the library.; 我常常去圖書館。
+Cell 11: pick (v.); meaning: 挑選；摘；撿; example: Pick a card.; 選一張牌。
+Cell 12: borrow (v.); meaning: 借入; example: Can I borrow your pen?; 我可以跟你借筆嗎？
