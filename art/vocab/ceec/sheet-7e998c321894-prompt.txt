@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: maybe (adv.); meaning: 也許; example: Maybe it will rain tomorrow.; 明天也許會下雨。
+Cell 2: today (adv./n.); meaning: 今天; example: What day is it today?; 今天星期幾？
+Cell 3: jacket (n.); meaning: 夾克；外套; example: Take your jacket with you.; 帶著你的外套。
+Cell 4: sugar (n.); meaning: 糖; example: Don't put too much sugar in your coffee.; 咖啡別加太多糖。
+Cell 5: topic (n.); meaning: 主題; example: What's the topic of your report?; 你報告的主題是什麼？
+Cell 6: total (n./adj.); meaning: 總數；全部的; example: The total is 500 dollars.; 總共是五百元。
+Cell 7: grandfather (n.); meaning: 祖父；外公; example: My grandfather is seventy years old.; 我爺爺七十歲。
+Cell 8: go (v.); meaning: 去; example: Let's go to the park.; 我們去公園吧。
+Cell 9: think (v.); meaning: 想；認為; example: I think it will rain.; 我認為會下雨。
+Cell 10: tall (adj.); meaning: 高的; example: My brother is very tall.; 我哥哥很高。
+Cell 11: train (n.); meaning: 火車; example: We took the train to Taichung.; 我們搭火車去台中。
+Cell 12: shower (n.); meaning: 淋浴；陣雨; example: I take a shower every night.; 我每天晚上淋浴。

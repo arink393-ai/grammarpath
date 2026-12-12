@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: during (prep.); meaning: 在…期間; example: Don't talk during the test.; 考試期間不要說話。
+Cell 2: problem (n.); meaning: 問題; example: No problem!; 沒問題！
+Cell 3: bank (n.); meaning: 銀行; example: The bank is next to the park.; 銀行在公園旁邊。
+Cell 4: science (n.); meaning: 科學; example: Science is my favorite subject.; 科學是我最喜歡的科目。
+Cell 5: rock (n.); meaning: 岩石；搖滾樂; example: He likes rock music.; 他喜歡搖滾樂。
+Cell 6: gray (adj./n.); meaning: 灰色（的）; example: The sky is gray today.; 今天天空灰灰的。
+Cell 7: the (art.); meaning: 這個；那個（特定的）; example: The sun rises in the east.; 太陽從東方升起。
+Cell 8: laugh (v.); meaning: 笑; example: Don't laugh at him.; 不要嘲笑他。
+Cell 9: fine (adj.); meaning: 好的；晴朗的; example: I'm fine, thank you.; 我很好，謝謝。
+Cell 10: city (n.); meaning: 城市; example: Taipei is a big city.; 台北是個大城市。
+Cell 11: near (prep.); meaning: 在…附近; example: My school is near my home.; 我的學校在我家附近。
+Cell 12: rise (v.); meaning: 上升; example: The sun rises in the east.; 太陽從東方升起。
