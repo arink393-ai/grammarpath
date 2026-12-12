@@ -106,7 +106,7 @@ let audio;
 const kSlug = w => String(w).toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const kShard = w => { const s = kSlug(w); return /^[a-z]/.test(s) ? s[0] : '_'; };
 // 記憶圖像（老師字根字首風格剪影）：有圖才顯示，沒圖自動隱藏
-const vImg = w => `<div class="vpic"><img src="img/${kSlug(w)}.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`;
+const vImg = w => (window.VocabPictures&&window.VocabPictures.render(w,'../')) || `<div class="vpic"><img src="img/${kSlug(w)}.png" alt="" loading="lazy" onerror="this.parentElement.remove()"></div>`;
 function speak(text, slow, acc) {
   const accent = acc || settings.accent;
   if (!text) return;

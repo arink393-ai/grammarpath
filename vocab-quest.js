@@ -230,6 +230,7 @@ const vqShard=w=>{ const s=vqSlug(w); return /^[a-z]/.test(s)?s[0]:'_'; };
 // Word-specific pictures; abstract verbs use a contextual scene and caption.
 const VQ_SCENES={pill:[0,'藥片與膠囊'],skip:[1,'跨過中間的石頭：跳過、略過'],neighborhood:[2,'住家周圍的社區'],structure:[3,'支撐房屋的樑柱結構'],rid:[4,'get rid of clutter：清除雜物']};
 function vqImg(w){
+ if(window.VocabPictures){const picture=window.VocabPictures.render(w);if(picture)return picture;}
  const key=vqSlug(w),scene=VQ_SCENES[key];
  const rect=scene&&[[0,0,490,512],[490,0,1000,512],[1000,0,1536,512],[0,512,510,1024],[510,512,1024,1024]][scene[0]];
  const sw=rect?rect[2]-rect[0]:1,sh=rect?rect[3]-rect[1]:1;

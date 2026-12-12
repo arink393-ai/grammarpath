@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: married (adj.); meaning: 已婚的; example: My sister got married last year.; 我姊姊去年結婚了。
+Cell 2: belt (n.); meaning: 皮帶；腰帶; example: This belt is too long.; 這條皮帶太長了。
+Cell 3: read (v.); meaning: 讀；閱讀; example: I read books every night.; 我每天晚上看書。
+Cell 4: father (n.); meaning: 父親; example: My father is a doctor.; 我爸爸是醫生。
+Cell 5: join (v.); meaning: 加入；參加; example: Do you want to join us?; 你想加入我們嗎？
+Cell 6: sick (adj.); meaning: 生病的; example: I'm sick today.; 我今天生病了。
+Cell 7: mistake (n.); meaning: 錯誤; example: Everyone makes mistakes.; 每個人都會犯錯。
+Cell 8: computer (n.); meaning: 電腦; example: I use the computer to do homework.; 我用電腦寫功課。
+Cell 9: housewife (n.); meaning: 家庭主婦; example: My mom is a housewife.; 我媽媽是家庭主婦。
+Cell 10: art (n.); meaning: 藝術；美術; example: Art is my favorite subject.; 美術是我最喜歡的科目。
+Cell 11: please (adv.); meaning: 請; example: Please sit down.; 請坐。
+Cell 12: history (n.); meaning: 歷史; example: I'm interested in history.; 我對歷史有興趣。

@@ -1,0 +1,14 @@
+// Rebuild the complete CEEC illustration queue without losing reviewed assets.
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..');const ctx={BUILTIN_BOOKS:[]};
+for(let n=1;n<=6;n++)vm.runInNewContext(fs.readFileSync(path.join(root,`vocab/data/gsat${n}.js`),'utf8'),ctx);
+const slug=w=>String(w).toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const records=new Map();for(const b of ctx.BUILTIN_BOOKS)for(const w of b.words){if(!records.has(w.w))records.set(w.w,{word:w.w,slug:slug(w.w),levels:[],pos:w.pos||'',meaning:w.zh||'',example:w.ex||'',exampleZh:w.exZh||''});records.get(w.w).levels.push(b.id);}
+const oldPath=path.join(root,'art/vocab/ceec/catalog.json');const old=fs.existsSync(oldPath)?JSON.parse(fs.readFileSync(oldPath)):{};
+const assets=old.assets||{};
+for(const r of records.values()){const file=`vocab/img/${r.slug}.png`;if(!assets[r.word]&&fs.existsSync(path.join(root,file)))assets[r.word]={file,status:'existing',alt:r.meaning};}
+const all=[...records.values()];const pending=all.filter(r=>!assets[r.word]);
+const batches=[];for(let i=0;i<pending.length;i+=12){const words=pending.slice(i,i+12);const id='sheet-'+require('node:crypto').createHash('sha256').update(words.map(w=>w.word).join('\n')).digest('hex').slice(0,12);const prompt=`Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.\n`+words.map((w,j)=>`Cell ${j+1}: ${w.word} (${w.pos}); meaning: ${w.meaning}; example: ${w.example}; ${w.exampleZh}`).join('\n');batches.push({id,words:words.map(w=>w.word),prompt});}
+fs.writeFileSync(oldPath,JSON.stringify({scope:'Existing gsat1–gsat6, exact headwords',total:all.length,assets,words:all},null,2)+'\n');
+fs.writeFileSync(path.join(root,'art/vocab/ceec/queue.json'),JSON.stringify(batches,null,2)+'\n');
+console.log(JSON.stringify({total:all.length,existing:Object.keys(assets).length,pending:pending.length,batches:batches.length}));

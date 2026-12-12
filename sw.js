@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v327-reading-follow";
+const CACHE = "eci-v328-word-art";
 const SHELL = [
   "./",
   "./index.html",
@@ -92,7 +92,8 @@ const SHELL = [
   "./daily.js?v=18",
   "./adventure.js?v=10",
   "./vocab/books.js?v=6",
-  "./vocab-quest.js?v=19",
+  "./vocab/pictures.js?v=1",
+  "./vocab-quest.js?v=20",
   "./english-cat.css?v=ec-c0573933d8c8",
   "./english-cat-rules.js?v=ec-c0573933d8c8",
   "./english-cat-engine.js?v=ec-c0573933d8c8",
@@ -111,7 +112,7 @@ const SHELL = [
   "./offline-content.js?v=9",
   "./vocab/account-storage.js?v=2",
   "./vocab/level-test.js?v=1",
-  "./vocab/app.js?v=18",
+  "./vocab/app.js?v=19",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",

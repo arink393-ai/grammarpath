@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: string (n.); meaning: 細繩；弦; example: Tie it with a string.; 用細繩把它綁起來。
+Cell 2: except (prep.); meaning: 除了…之外; example: Everyone came except Tom.; 除了湯姆，大家都來了。
+Cell 3: pay (v.); meaning: 付錢; example: I'll pay for the tickets.; 我會付票錢。
+Cell 4: wear (v.); meaning: 穿；戴; example: Students wear uniforms at school.; 學生在學校穿制服。
+Cell 5: popcorn (n.); meaning: 爆米花; example: Let's buy popcorn at the movies.; 我們在電影院買爆米花吧。
+Cell 6: simple (adj.); meaning: 簡單的; example: The question is simple.; 這個問題很簡單。
+Cell 7: country (n.); meaning: 國家；鄉下; example: Japan is a beautiful country.; 日本是個美麗的國家。
+Cell 8: doctor (n.); meaning: 醫生; example: You should see a doctor.; 你應該去看醫生。
+Cell 9: helpful (adj.); meaning: 有幫助的; example: Thank you. You're very helpful.; 謝謝，你幫了大忙。
+Cell 10: ice (n.); meaning: 冰; example: Put some ice in my drink.; 在我的飲料裡加些冰塊。
+Cell 11: pin (n.); meaning: 大頭針；別針; example: She wears a pin on her coat.; 她在外套上別了一個胸針。
+Cell 12: east (n.); meaning: 東方; example: The sun rises in the east.; 太陽從東方升起。
