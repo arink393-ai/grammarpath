@@ -253,6 +253,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rg-trans .rg-en b,.rg-trans .rg-zh b{color:var(--good)}
 .rg-follow{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .rg-follow input{accent-color:var(--good)}
+.rg-mean{font:400 12.5px var(--sans);color:var(--good);margin-left:2px}
 .rg-line.rg-speaking{background:#ffe4a5;color:#46351f;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .rg-line .rg-word-speaking{background:#ffc257;color:#372403;border-radius:3px;box-shadow:0 0 0 1px #9a5600;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .rg-bank-h{font:700 13px var(--sans);color:var(--navy);margin-bottom:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
@@ -14019,8 +14020,7 @@ function rgSetFollow(enabled){
   rgFollow = enabled;
   try { localStorage.setItem("eci-rg-follow", enabled ? "on" : "off"); } catch(e){}
   const help = document.getElementById("rgFollowHint");
-  if(help) help.textContent = enabled && tts.ok ? "使用裝置語音逐句跟讀" : "可重複播放";
-  // 已在播的 MP3 沒有句子時間碼，下次播放才切換到裝置語音。
+  if(help) help.textContent = enabled ? "播放時標出正在念的句子（依時間估算）" : "可重複播放";
   rgPaintPlayback();
 }
 function rgBuild(id, lvl, reseed){
@@ -14042,8 +14042,27 @@ function rgSetLevel(lvl){ rgBuild(RG.id, lvl); renderReadGame(RG.id, lvl); }
 function rgSplitLines(p){
   return rgSentenceSegmenter ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p];
 }
+/* 🟨 跟讀底色（Kokoro 音檔沒有時間碼）：音檔＝標題＋全文（tools/gen_audio.mjs），依每句字數＋句間停頓
+   換算出每句在音檔裡的時間比例，播放時標出正在念的句子（.rg-speaking）。可在播放列開關（rgFollow）。 */
 function rgPlay(){
-  if(RG) rdSpeak(RG.id, RG.lvl);
+  if(!RG) return;
+  rdSpeak(RG.id, RG.lvl);
+  const a = rdAudioEl; if(!a) return;
+  const lv = rdById(RG.id).levels[RG.lvl], PAUSE = 6, PARA = 10;
+  const parts = [{len: String(lv.title||"").length + PAUSE + PARA, line: null}];
+  let li = 0;
+  RG.lines.forEach(lines=>lines.forEach((t,k)=>parts.push({len: t.trim().length + PAUSE + (k===lines.length-1 ? PARA : 0), line: li++})));
+  const tot = parts.reduce((x,y)=>x+y.len, 0); let acc = 0;
+  const tl = parts.map(x=>({line:x.line, f1:(acc += x.len)/tot}));
+  const upd = () => {
+    if(rdAudioEl !== a){ if(rgPlayback?.audio === a) rgClearPlayback(); return false; }
+    if(a.duration > 0){ const f = a.currentTime / a.duration, seg = tl.find(x=>f < x.f1) || tl[tl.length-1];
+      if(rgPlayback?.line !== seg.line){ rgPlayback = {line: seg.line, audio: a}; rgPaintPlayback(); } }
+    return true; };
+  const tick = () => { if(!a.ended && upd()) requestAnimationFrame(tick); };
+  a.addEventListener("timeupdate", upd);   // 分頁在背景時 requestAnimationFrame 會暫停
+  a.addEventListener("ended", ()=>{ if(rgPlayback?.audio === a) rgClearPlayback(); });
+  a.addEventListener("playing", ()=>requestAnimationFrame(tick), {once:true});
 }
 // 兩種順序都可以：先點文章裡的錯字再點單字庫（主要玩法），或先點單字再點錯字
 function rgSelectChip(i){
@@ -14074,13 +14093,37 @@ function rgAttempt(segId, correct, chipIdx){
   }
   renderReadGame(RG.id, RG.lvl, true);
 }
-// 手動對應可補上意譯；其他文章沿用本級單字表中與該段譯文相符的詞義。
+/* 譯文裡標出更正字的中文：手動對應（lv.rgZh）→ 本級單字表 → rg-dict.json 字典（tools/build_rg_dict.py 由單字書產生，
+   含簡單的字形還原：-s／-ed／-ing／比較級）。譯文用了別的說法、對不到時，在英文字旁附上字典意思。字典在第一次看翻譯時才載入。 */
+let RG_DICT = null, RG_DICT_LOADING = false;
+function rgLoadDict(){
+  if(RG_DICT || RG_DICT_LOADING) return; RG_DICT_LOADING = true;
+  fetch("rg-dict.json?v=1").then(r=>r.ok ? r.json() : {}).catch(()=>({})).then(d=>{ RG_DICT = d; RG_DICT_LOADING = false;
+    if(RG && document.getElementById("rgTrans")) renderReadGame(RG.id, RG.lvl, true); });
+}
+function rgLemmas(w){ w = w.toLowerCase().replace(/[’']s$/, ""); const o = [w], L = w.length;
+  if(/ies$/.test(w)) o.push(w.slice(0,-3)+"y"); if(/ied$/.test(w)) o.push(w.slice(0,-3)+"y");
+  if(/es$/.test(w)) o.push(w.slice(0,-2)); if(/s$/.test(w)) o.push(w.slice(0,-1));
+  if(/ed$/.test(w)){ o.push(w.slice(0,-2), w.slice(0,-1)); if(L>4 && w[L-3]===w[L-4]) o.push(w.slice(0,-3)); }
+  if(/ing$/.test(w)){ o.push(w.slice(0,-3), w.slice(0,-3)+"e"); if(L>5 && w[L-4]===w[L-5]) o.push(w.slice(0,-4)); }
+  if(/ier$|iest$/.test(w)) o.push(w.replace(/ier$|iest$/, "y"));
+  if(/est$/.test(w)){ o.push(w.slice(0,-3), w.slice(0,-2)); if(L>5 && w[L-4]===w[L-5]) o.push(w.slice(0,-4)); }
+  if(/er$/.test(w)){ o.push(w.slice(0,-2), w.slice(0,-1)); if(L>4 && w[L-3]===w[L-4]) o.push(w.slice(0,-3)); }
+  return o; }
+function rgSenses(zh){ const out = [];
+  String(zh||"").replace(/（[^）]*）|\([^)]*\)/g, "").split(/[；;，,、／/]/).forEach(x=>{
+    x = x.trim().replace(/…|\.\.\./g, ""); if(x.length>2) x = x.replace(/^(使|把|對|被)/, "");
+    if(x.length>=2) out.push(x); if(x.length>=3 && /[的地者]$/.test(x)) out.push(x.slice(0,-1)); });
+  return out; }
+function rgDictZh(word){ if(!RG_DICT) return ""; for(const l of rgLemmas(word)) if(RG_DICT[l]) return RG_DICT[l]; return ""; }
+function rgTermsFor(word, lv){
+  const key = word.toLowerCase(), ls = rgLemmas(word);
+  if(lv.rgZh?.[key]) return lv.rgZh[key];
+  const gloss = (lv.gloss || []).find(([en])=>ls.includes(String(en).toLowerCase()))?.[2];
+  return [...new Set(rgSenses(gloss).concat(rgSenses(rgDictZh(word))))];
+}
 function rgMarkChinese(text, words, lv){
-  const terms = words.flatMap(word=>{
-    const key = word.toLowerCase();
-    const gloss = (lv.gloss || []).find(([en])=>en.toLowerCase()===key)?.[2];
-    return lv.rgZh?.[key] || (gloss || "").split(/[；;、／]/).map(s=>s.trim()).filter(Boolean);
-  });
+  const terms = words.flatMap(word=>rgTermsFor(word, lv));
   const unique = [...new Set(terms)].filter(term=>term && text.includes(term));
   if(!unique.length) return esc(text);
   const re = new RegExp(unique.sort((a,b)=>b.length-a.length).map(rgEscapeRe).join("|"), "g");
@@ -14093,19 +14136,25 @@ function rgMarkChinese(text, words, lv){
 }
 function rgTransHTML(r, lvl){
   const lv = r.levels[lvl], tz = lv.tz || [];
+  if(!RG_DICT) rgLoadDict();
   const body = tz.length === lv.text.length
     ? lv.text.map((p,i)=>{
       const words = RG.paras[i].filter(seg=>RG.fixed[seg.id]).map(seg=>seg.correct);
       const fixedWords = new Set(words.map(w=>w.toLowerCase()));
+      // 譯文裡對不到的字：英文旁附字典意思
+      const tag = {};
+      words.forEach(w=>{ if(!rgTermsFor(w, lv).some(t=>tz[i].includes(t))){
+        const g = (lv.gloss || []).find(([en])=>rgLemmas(w).includes(String(en).toLowerCase()))?.[2] || rgDictZh(w);
+        if(g) tag[w.toLowerCase()] = g.replace(/（[^）]*）|\([^)]*\)/g, "") || g; } });
       const en = esc(p).replace(/[A-Za-z][A-Za-z’'-]*/g, w=>{
         const key = w.toLowerCase().replace(/['’]s$|['’-]+$/g,"");
-        return fixedWords.has(key) ? `<b>${w}</b>` : w;
+        return fixedWords.has(key) ? `<b>${w}</b>${tag[key] ? `<span class="rg-mean">（${esc(tag[key])}）</span>` : ""}` : w;
       });
       return `<div class="rg-tp"><p class="rg-en">${en}</p><p class="rg-zh">${rgMarkChinese(tz[i], words, lv)}</p></div>`;
     }).join("")
     : `<p class="lx-hint" style="margin-top:8px">這篇的全文翻譯還在準備中，先看看文章的單字表吧！</p>`;
   return `<section class="rg-trans" id="rgTrans"><h2>📖 全文翻譯 Translation</h2>
-    <div class="lx-hint">綠色粗體標示更正的英文單字及譯文中可對照的中文詞義。</div>${body}</section>`;
+    <div class="lx-hint">綠色粗體標示更正的英文單字及譯文中可對照的中文詞義；譯文用了別的說法時，英文旁的括號是字典意思。</div>${body}</section>`;
 }
 function renderReadGame(id, lvl, keepScroll){
   if(!rdById(id).levels) return rdNeed(rdById(id), ()=>renderReadGame(id, lvl, keepScroll));
@@ -14152,7 +14201,8 @@ function renderReadGame(id, lvl, keepScroll){
     <p class="lede">仔細聽全文，找出<b>文章裡跟音檔不一樣的字</b>（有虛線底線）：<b>先點文章裡的錯字，再點下方單字庫裡正確的字</b>就會替換上去。全部改完就能看全文翻譯。</p>
     <div class="rd-lv-tabs">${tabs}<button class="btn btn-ghost" onclick="rgShuffle()" style="margin-left:auto">🔀 換一批單字</button></div>
     <div class="rg-playbox">${speakBtn}
-      <span class="lx-hint">Kokoro 朗讀 · 此音檔尚無同步底色時間碼</span></div>
+      <label class="rg-follow"><input type="checkbox" ${rgFollow?"checked":""} onchange="rgSetFollow(this.checked)"> 🟨 跟讀底色</label>
+      <span class="lx-hint" id="rgFollowHint">${rgFollow ? "播放時標出正在念的句子（依時間估算）" : "可重複播放"}</span></div>
     <div class="rg-article">${parasHTML}</div>
     <div class="rg-status ${done===total?"done":""}">${done===total
       ? "🎉 全部更正完畢！聽力超強！"

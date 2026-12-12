@@ -1,12 +1,11 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v333-hana-dialogue";
+const CACHE = "eci-v334-fixit-zh-dict";
 const SHELL = [
   "./",
   "./index.html",
   "./exams.html",
   "./ted.html",
   "./ted-data.js?v=1",
-  "./hana-talk.js?v=2",
   "./art/cat-dex/meme-cats-atlas.webp",
   "./art/cat-dex/meme-cats-atlas-2.webp",
   "./art/cat-dex/meme-cats-atlas-3.webp",
@@ -85,6 +84,7 @@ const SHELL = [
   "./word-checkin.js?v=2",
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=21",
+  "./hana-talk.js?v=2",
   "./homework.js?v=21",
   "./student-info.js?v=11",
   "./usage.js?v=2",
