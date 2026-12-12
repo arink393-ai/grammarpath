@@ -1,11 +1,12 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v332-word-art";
+const CACHE = "eci-v333-hana-dialogue";
 const SHELL = [
   "./",
   "./index.html",
   "./exams.html",
   "./ted.html",
   "./ted-data.js?v=1",
+  "./hana-talk.js?v=2",
   "./art/cat-dex/meme-cats-atlas.webp",
   "./art/cat-dex/meme-cats-atlas-2.webp",
   "./art/cat-dex/meme-cats-atlas-3.webp",
