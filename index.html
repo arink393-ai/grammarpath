@@ -14039,47 +14039,8 @@ function rgSetLevel(lvl){ rgBuild(RG.id, lvl); renderReadGame(RG.id, lvl); }
 function rgSplitLines(p){
   return rgSentenceSegmenter ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p];
 }
-function rgSpeakLines(lines, rate, wordMode = false){
-  if(!tts.ok) return;
-  const playback = rgPlayback = {line:null};
-  const read = i => {
-    if(rgPlayback !== playback) return;
-    if(i === lines.length){ rgClearPlayback(); return; }
-    const sentence = lines[i].trim();
-    if(!sentence){ read(i + 1); return; }
-    tts._one(sentence, rate, null, event=>{
-      if(rgPlayback !== playback) return;
-      if(event.type === "error"){ rgClearPlayback(); return; }
-      playback.line = null;
-      rgPaintPlayback();
-      setTimeout(()=>read(i + 1), 170);
-    }, ()=>{
-      if(rgPlayback !== playback) return;
-      playback.line = i;
-      playback.wordOffset = null;
-      rgPaintPlayback();
-    }, wordMode ? event=>{
-      if(rgPlayback !== playback || (event.name && event.name !== "word")) return;
-      playback.wordOffset = event.charIndex;
-      rgPaintPlayback();
-    } : null);
-  };
-  read(0);
-}
 function rgPlay(){
-  if(!RG) return;
-  tts.stop();                                   // also stops any playing mp3
-  const r = rdById(RG.id), lvl = RG.lvl, lv = r.levels[lvl];
-  const fallback = () => rgSpeakLines(RG.lines.flat(), 0.88);
-  if(rgFollow && tts.ok){ fallback(); return; }
-  const src = RD_AUDIO[r.id] && RD_AUDIO[r.id][lvl];
-  if(src){
-    const a = new Audio(src); rdAudioEl = a;
-    a.onended = () => { if(rdAudioEl===a) rdAudioEl=null; };
-    a.play().catch(() => { if(rdAudioEl===a){ rdAudioEl=null; fallback(); } });
-    return;
-  }
-  fallback();
+  if(RG) rdSpeak(RG.id, RG.lvl);
 }
 // 兩種順序都可以：先點文章裡的錯字再點單字庫（主要玩法），或先點單字再點錯字
 function rgSelectChip(i){
@@ -14188,8 +14149,7 @@ function renderReadGame(id, lvl, keepScroll){
     <p class="lede">仔細聽全文，找出<b>文章裡跟音檔不一樣的字</b>（有虛線底線）：<b>先點文章裡的錯字，再點下方單字庫裡正確的字</b>就會替換上去。全部改完就能看全文翻譯。</p>
     <div class="rd-lv-tabs">${tabs}<button class="btn btn-ghost" onclick="rgShuffle()" style="margin-left:auto">🔀 換一批單字</button></div>
     <div class="rg-playbox">${speakBtn}
-      <label class="rg-follow"><input type="checkbox" onchange="rgSetFollow(this.checked)" ${rgFollow && tts.ok ? "checked" : ""} ${tts.ok ? "" : "disabled"}>同步底色</label>
-      <span class="lx-hint" id="rgFollowHint">${tts.ok ? (rgFollow ? "使用裝置語音逐句跟讀" : "可重複播放") : "此瀏覽器不支援同步底色"}</span></div>
+      <span class="lx-hint">Kokoro 朗讀 · 此音檔尚無同步底色時間碼</span></div>
     <div class="rg-article">${parasHTML}</div>
     <div class="rg-status ${done===total?"done":""}">${done===total
       ? "🎉 全部更正完畢！聽力超強！"
@@ -14628,18 +14588,18 @@ function rdStPanel(lv){
 let rdAudioEl = null;
 function rdStopAudio(){ if(rdAudioEl){ try{ rdAudioEl.pause(); }catch(e){} rdAudioEl.onended=null; try{ rdAudioEl.removeAttribute("src"); rdAudioEl.load(); }catch(e){} rdAudioEl=null; } }
 function rdSpeak(id, li){
-  tts.stop();                                   // also stops any playing mp3 (see tts.stop)
-  const r = rdById(id), lv = r.levels[li];
-  if(rgFollow && tts.ok){ rgSpeakLines(lv.text.flatMap(rgSplitLines), 0.92, true); return; }
-  const fallback = () => tts.speak(lv.title + ". " + lv.text.join(" "), 0.92);
-  const src = RD_AUDIO[id] && RD_AUDIO[id][li];
-  if(src){
-    const a = new Audio(src); rdAudioEl = a;
-    a.onended = () => { if(rdAudioEl===a) rdAudioEl=null; };
-    a.play().catch(() => { if(rdAudioEl===a){ rdAudioEl=null; fallback(); } });  // e.g. file missing
-    return;
-  }
-  fallback();                                   // no mp3 yet → improved browser voice
+  tts.stop();
+  const src = RD_AUDIO[id]?.[li];
+  if(!src){ toast("這篇文章還沒有 Kokoro 音檔。"); return; }
+  const audio = rdAudioEl = new Audio(src);
+  const unavailable = () => {
+    if(rdAudioEl !== audio) return;
+    rdStopAudio();
+    toast("Kokoro 音檔暫時無法播放，請稍後重試。");
+  };
+  audio.onended = () => { if(rdAudioEl === audio) rdAudioEl = null; };
+  audio.onerror = unavailable;
+  audio.play().catch(unavailable);
 }
 /* Printable worksheet: opens a clean, self-contained page (article + glossary +
    MCQs + discussion) with a student/teacher toggle, then the browser print dialog. */
@@ -15531,7 +15491,7 @@ function renderReading(id, keepScroll){
     ? `<div class="rd-score">得分 ${score} / ${total}　${Math.round(score/total*100)}%</div>
        <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>`
     : `<button class="btn btn-primary" ${done<total?"disabled":""} onclick="rdCheck()">${done<total?`還有 ${total-done} 題未作答`:"對答案 Check answers →"}</button>`;
-  const speakBtn = tts.ok ? `<button class="btn btn-ghost" onclick="rdSpeak('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>` : "";
+  const speakBtn = `<button class="btn btn-ghost" onclick="rdSpeak('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`;
   /* Step 1 先背單字片語（見 rdStartReading） */
   const nPh = (lv.ph || []).length, preKey = r.id + "|" + RD_LEVEL;
   const hasPre = lv.gloss.length > 0 || nPh > 0;
@@ -15567,8 +15527,7 @@ function renderReading(id, keepScroll){
       ${lv.st ? `<div class="rd-st-bar"><button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button></div>` : ""}
       ${stOn ? rdStPanel(lv) : ""}
       <div class="rd-tools">${speakBtn}
-        <label class="rg-follow"><input type="checkbox" onchange="rgSetFollow(this.checked)" ${rgFollow && tts.ok ? "checked" : ""} ${tts.ok ? "" : "disabled"}>同步底色</label>
-        <span class="lx-hint" id="rgFollowHint">${rgFollow && tts.ok ? "使用裝置語音逐句跟讀" : ""}</span>
+        <span class="lx-hint">Kokoro 朗讀 · 此音檔尚無同步底色時間碼</span>
       </div>
       ${paras}
       ${translation}
