@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: area (n.); meaning: 地區；區域; example: This area is very quiet.; 這個地區很安靜。
+Cell 2: lead (v.); meaning: 帶領; example: He will lead the team.; 他將帶領這支隊伍。
+Cell 3: woman (n.); meaning: 女人; example: The woman is my aunt.; 那位女士是我阿姨。
+Cell 4: future (n.); meaning: 未來; example: What do you want to be in the future?; 你將來想做什麼？
+Cell 5: comfortable (adj.); meaning: 舒服的; example: This sofa is very comfortable.; 這張沙發很舒服。
+Cell 6: happen (v.); meaning: 發生; example: What happened?; 發生了什麼事？
+Cell 7: sweet (adj.); meaning: 甜的; example: This cake is too sweet.; 這個蛋糕太甜了。
+Cell 8: where (adv./conj.); meaning: 哪裡; example: Where do you live?; 你住在哪裡？
+Cell 9: sing (v.); meaning: 唱歌; example: She can sing very well.; 她很會唱歌。
+Cell 10: nice (adj.); meaning: 好的；親切的; example: Nice to meet you.; 很高興認識你。
+Cell 11: team (n.); meaning: 隊伍; example: Our team won the game.; 我們隊贏了比賽。
+Cell 12: twice (adv.); meaning: 兩次; example: I brush my teeth twice a day.; 我一天刷兩次牙。

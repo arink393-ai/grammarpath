@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: else (adv.); meaning: 其他的；另外; example: What else do you need?; 你還需要什麼？
+Cell 2: pretty (adj./adv.); meaning: 漂亮的；相當; example: She is a pretty girl.; 她是個漂亮的女孩。
+Cell 3: also (adv.); meaning: 也; example: I like dogs. I also like cats.; 我喜歡狗，我也喜歡貓。
+Cell 4: hour (n.); meaning: 小時; example: I sleep eight hours a night.; 我一晚睡八小時。
+Cell 5: want (v.); meaning: 想要; example: I want a new bike.; 我想要一台新腳踏車。
+Cell 6: finger (n.); meaning: 手指; example: I cut my finger.; 我割到手指了。
+Cell 7: baby (n.); meaning: 嬰兒; example: The baby is sleeping.; 嬰兒正在睡覺。
+Cell 8: sheep (n.); meaning: 綿羊; example: There are many sheep on the farm.; 農場上有很多綿羊。
+Cell 9: have (v./aux.); meaning: 有；吃；已經（完成式）; example: I have two sisters.; 我有兩個姊妹。
+Cell 10: touch (v.); meaning: 觸摸; example: Don't touch the paintings.; 不要觸摸畫作。
+Cell 11: friendly (adj.); meaning: 友善的; example: The people here are friendly.; 這裡的人很友善。
+Cell 12: all (adj./pron./adv.); meaning: 全部的；所有; example: All the students passed the test.; 所有學生都通過了考試。
