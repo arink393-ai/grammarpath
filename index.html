@@ -792,6 +792,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-gw::before{content:"";position:absolute;left:50%;bottom:calc(100% + 2px);transform:translateX(-50%);border:5px solid transparent;border-top-color:#2E2620;opacity:0;transition:opacity .12s ease;z-index:30}
 .rd-gw:hover::after,.rd-gw:focus::after,.rd-gw.open::after,.rd-gw:hover::before,.rd-gw:focus::before,.rd-gw.open::before{opacity:1}
 .rd-tools{display:flex;gap:9px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
+.rd-follow-bar{align-items:center}
 .rd-gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:7px 16px;background:var(--teal-bg);border:1.5px solid var(--teal-line);border-radius:12px;padding:12px 14px;margin-top:12px}
 .rd-phm{border-bottom:2px dotted var(--teal);cursor:help}
 /* 🧭 文章結構：主旨句／主題句／支持論述／結論句（資料：levels.x.st） */
@@ -14050,26 +14051,32 @@ function rgSplitLines(p){
   return rgSentenceSegmenter ? Array.from(rgSentenceSegmenter.segment(p), part=>part.segment) : [p];
 }
 /* 🟨 跟讀底色（Kokoro 音檔沒有時間碼）：音檔＝標題＋全文（tools/gen_audio.mjs），依每句字數＋句間停頓
-   換算出每句在音檔裡的時間比例，播放時標出正在念的句子（.rg-speaking）。可在播放列開關（rgFollow）。 */
-function rgPlay(){
-  if(!RG) return;
-  rdSpeak(RG.id, RG.lvl);
-  const a = rdAudioEl; if(!a) return;
-  const lv = rdById(RG.id).levels[RG.lvl], PAUSE = 6, PARA = 10;
-  const parts = [{len: String(lv.title||"").length + PAUSE + PARA, line: null}];
+   換算出每句在音檔裡的時間比例，播放時標出正在念的句子（.rg-speaking，句子標記 data-rg-line 由 rgSplitLines 切）。
+   閱讀文章頁與聽力更正遊戲共用；播放列的「🟨 跟讀底色」可開關（rgFollow，記在 eci-rg-follow）。 */
+function rdFollowAudio(a, lv){
+  if(!a || !lv) return;
+  const PAUSE = 6, PARA = 10;
+  const parts = [{len: String(lv.title||"").replace(/<[^>]*>/g,"").length + PAUSE + PARA, line: null}];
   let li = 0;
-  RG.lines.forEach(lines=>lines.forEach((t,k)=>parts.push({len: t.trim().length + PAUSE + (k===lines.length-1 ? PARA : 0), line: li++})));
+  lv.text.forEach(p=>{ const lines = rgSplitLines(p); lines.forEach((t,k)=>parts.push({len: t.trim().length + PAUSE + (k===lines.length-1 ? PARA : 0), line: li++})); });
   const tot = parts.reduce((x,y)=>x+y.len, 0); let acc = 0;
   const tl = parts.map(x=>({line:x.line, f1:(acc += x.len)/tot}));
   const upd = () => {
     if(rdAudioEl !== a){ if(rgPlayback?.audio === a) rgClearPlayback(); return false; }
     if(a.duration > 0){ const f = a.currentTime / a.duration, seg = tl.find(x=>f < x.f1) || tl[tl.length-1];
-      if(rgPlayback?.line !== seg.line){ rgPlayback = {line: seg.line, audio: a}; rgPaintPlayback(); } }
+      // 換句時更新；頁面重畫（作答、切換單字表）後底色不見了也補回來
+      if(rgPlayback?.line !== seg.line || (rgFollow && seg.line != null && !app.querySelector(".rg-line.rg-speaking"))){ rgPlayback = {line: seg.line, audio: a}; rgPaintPlayback(); } }
     return true; };
   const tick = () => { if(!a.ended && upd()) requestAnimationFrame(tick); };
   a.addEventListener("timeupdate", upd);   // 分頁在背景時 requestAnimationFrame 會暫停
   a.addEventListener("ended", ()=>{ if(rgPlayback?.audio === a) rgClearPlayback(); });
   a.addEventListener("playing", ()=>requestAnimationFrame(tick), {once:true});
+}
+function rdPlayFollow(id, li){ rdSpeak(id, li); rdFollowAudio(rdAudioEl, rdById(id)?.levels?.[li]); }
+function rgPlay(){ if(RG) rdPlayFollow(RG.id, RG.lvl); }
+function rgFollowToggleHTML(){
+  return `<label class="rg-follow"><input type="checkbox" ${rgFollow?"checked":""} onchange="rgSetFollow(this.checked)"> 🟨 跟讀底色</label>
+      <span class="lx-hint" id="rgFollowHint">${rgFollow ? "播放時標出正在念的句子（依時間估算）" : "可重複播放"}</span>`;
 }
 // 兩種順序都可以：先點文章裡的錯字再點單字庫（主要玩法），或先點單字再點錯字
 function rgSelectChip(i){
@@ -14208,8 +14215,7 @@ function renderReadGame(id, lvl, keepScroll){
     <p class="lede">仔細聽全文，找出<b>文章裡跟音檔不一樣的字</b>（有虛線底線）：<b>先點文章裡的錯字，再點下方單字庫裡正確的字</b>就會替換上去。全部改完就能看全文翻譯。</p>
     <div class="rd-lv-tabs">${tabs}<button class="btn btn-ghost" onclick="rgShuffle()" style="margin-left:auto">🔀 換一批單字</button></div>
     <div class="rg-playbox">${speakBtn}
-      <label class="rg-follow"><input type="checkbox" ${rgFollow?"checked":""} onchange="rgSetFollow(this.checked)"> 🟨 跟讀底色</label>
-      <span class="lx-hint" id="rgFollowHint">${rgFollow ? "播放時標出正在念的句子（依時間估算）" : "可重複播放"}</span></div>
+      ${rgFollowToggleHTML()}</div>
     <div class="rg-article">${parasHTML}</div>
     <div class="rg-status ${done===total?"done":""}">${done===total
       ? "🎉 全部更正完畢！聽力超強！"
@@ -15560,7 +15566,7 @@ function renderReading(id, keepScroll){
     ? `<div class="rd-score">得分 ${score} / ${total}　${Math.round(score/total*100)}%</div>
        <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>`
     : `<button class="btn btn-primary" ${done<total?"disabled":""} onclick="rdCheck()">${done<total?`還有 ${total-done} 題未作答`:"對答案 Check answers →"}</button>`;
-  const speakBtn = `<button class="btn btn-ghost" onclick="rdSpeak('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`;
+  const speakBtn = `<button class="btn btn-ghost" onclick="rdPlayFollow('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`;
   /* Step 1 先背單字片語（見 rdStartReading） */
   const nPh = (lv.ph || []).length, preKey = r.id + "|" + RD_LEVEL;
   const hasPre = lv.gloss.length > 0 || nPh > 0;
@@ -15595,8 +15601,8 @@ function renderReading(id, keepScroll){
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
       ${lv.st ? `<div class="rd-st-bar"><button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button></div>` : ""}
       ${stOn ? rdStPanel(lv) : ""}
-      <div class="rd-tools">${speakBtn}
-        <span class="lx-hint">Kokoro 朗讀 · 此音檔尚無同步底色時間碼</span>
+      <div class="rd-tools rd-follow-bar">${speakBtn}
+        ${rgFollowToggleHTML()}
       </div>
       ${paras}
       ${translation}
