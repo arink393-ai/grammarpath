@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tie (n./v.); meaning: 領帶；綁; example: Dad wears a tie to work.; 爸爸打領帶上班。
+Cell 2: small (adj.); meaning: 小的; example: My room is small.; 我的房間很小。
+Cell 3: horse (n.); meaning: 馬; example: He can ride a horse.; 他會騎馬。
+Cell 4: less (adj./adv.); meaning: 較少的; example: You should eat less sugar.; 你應該少吃糖。
+Cell 5: than (conj./prep.); meaning: 比; example: My brother is taller than me.; 我哥比我高。
+Cell 6: sentence (n.); meaning: 句子; example: Make a sentence with this word.; 用這個字造句。
+Cell 7: wonderful (adj.); meaning: 極好的; example: We had a wonderful time.; 我們度過了很美好的時光。
+Cell 8: beach (n.); meaning: 海灘; example: We play on the beach in summer.; 我們夏天在海灘玩。
+Cell 9: happy (adj.); meaning: 快樂的; example: I'm happy today.; 我今天很開心。
+Cell 10: milk (n.); meaning: 牛奶; example: I drink a glass of milk every day.; 我每天喝一杯牛奶。
+Cell 11: joy (n.); meaning: 喜悅; example: She cried for joy.; 她喜極而泣。
+Cell 12: count (v.); meaning: 數；計算; example: Can you count from one to ten in English?; 你會用英文從一數到十嗎？
