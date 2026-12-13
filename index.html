@@ -2044,6 +2044,11 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   .can-pill,.checkin-pill{font-size:12px;padding:5px 11px}
   .unit-locked{flex-direction:column;text-align:center}
 }
+/* 窄手機（360px 等）：右邊的「背單字／領罐罐」按鈕會蓋住站名 → 只留貓咪圖示 */
+@media(max-width:520px){
+  .topbar .brand-name{display:none}
+  .topbar{padding-left:14px;padding-right:14px;gap:8px}
+}
 /* ---- Homework + Teacher dashboard ---- */
 .tc-loading{text-align:center;color:var(--muted);padding:50px 0}
 .hw-list{display:flex;flex-direction:column;gap:18px;max-width:720px;margin:0 auto}
@@ -10894,7 +10899,7 @@ function feedUnit(id){
     toast("餵養成功！小貓「" + cat.zh + " " + cat.en + "」來到你的貓咪島了 🐱🎉");
     route();
   } else {
-    toast(`罐罐不夠囉，還差 ${cost-(store.data.cans||0)} 罐。每天打卡 +10、練習 +3~5 🥫`);
+    toast(`罐罐不夠囉，還差 ${cost-(store.data.cans||0)} 罐。每天背 5 個單字 +10、做練習 +3~5 🥫`);
   }
 }
 function renderLevel(lvl){
@@ -10914,7 +10919,7 @@ function renderLevel(lvl){
       ? `<div class="card unit-locked">
            <div class="ul-icon">🔒</div>
            <div class="ul-txt"><div class="ul-t">${u.level==="advanced"?"進階":"中級"}單元 · 餵養解鎖 Unlock with cans</div>
-             <div class="ul-s">花 ${unlockCost(u.id)} 個罐罐 🥫 餵養貓咪，就能打開這個單元的所有課程（解鎖後永久保留）。<br>你現在有 <b>${store.data.cans||0}</b> 罐${(store.data.cans||0)>=unlockCost(u.id)?"，夠了！":`，還差 <b>${unlockCost(u.id)-(store.data.cans||0)}</b> 罐（每天打卡 +10、做練習 +3~5）`}</div></div>
+             <div class="ul-s">花 ${unlockCost(u.id)} 個罐罐 🥫 餵養貓咪，就能打開這個單元的所有課程（解鎖後永久保留）。<br>你現在有 <b>${store.data.cans||0}</b> 罐${(store.data.cans||0)>=unlockCost(u.id)?"，夠了！":`，還差 <b>${unlockCost(u.id)-(store.data.cans||0)}</b> 罐（每天背 5 個單字 +10、做練習 +3~5）`}</div></div>
            <button class="btn btn-navy" onclick="feedUnit('${u.id}')">🥫 餵養 ${unlockCost(u.id)} 解鎖</button>
          </div>`
       : `<div class="card">${rows}</div>${ur}`;
