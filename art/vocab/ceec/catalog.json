@@ -3697,6 +3697,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "to": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "到；向；（不定詞）去做",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "singer": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "歌手",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soon": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "很快地；不久",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "game": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "遊戲；比賽",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "really": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "真的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bread": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "麵包",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lose": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "遺失；輸",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "leg": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "腿",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "even": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "甚至",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "robot": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "機器人",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "save": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "節省；拯救",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "new": {
+      "file": "art/vocab/ceec/sheet-2c1c6d8d805c.webp",
+      "status": "reviewed",
+      "alt": "新的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fight": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "打架；對抗",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "example": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "例子",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pen": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "筆",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nature": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "自然",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "table": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "桌子",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "while": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "當…的時候",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "white": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "白色（的）",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "show": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "給…看；展示；節目",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surprised": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "感到驚訝的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "follow": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "跟隨；遵守",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "correct": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "正確的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "circle": {
+      "file": "art/vocab/ceec/sheet-e913d46e1446.webp",
+      "status": "reviewed",
+      "alt": "圓圈；圈起來",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "this": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "這個",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "help": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "幫助",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fruit": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "水果",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "online": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "線上的；在網路上",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mine": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "我的（東西）；礦坑",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "week": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "週",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "knock": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "敲",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "box": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "箱子；盒子",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "type": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "類型；打字",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "word": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "字；話",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "second": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "第二的；秒",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tomorrow": {
+      "file": "art/vocab/ceec/sheet-2ca46193c683.webp",
+      "status": "reviewed",
+      "alt": "明天",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "number": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "數字；號碼",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "medium": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "中等的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bird": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "鳥",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eraser": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "橡皮擦",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "weekend": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "週末",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blind": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "瞎的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kitchen": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "廚房",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "play": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "玩；打（球）；演奏",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "angry": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "生氣的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "try": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "嘗試",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "afraid": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "害怕的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "secretary": {
+      "file": "art/vocab/ceec/sheet-34c34ef31e4a.webp",
+      "status": "reviewed",
+      "alt": "秘書",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

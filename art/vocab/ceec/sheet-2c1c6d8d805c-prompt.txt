@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: to (prep.); meaning: 到；向；（不定詞）去做; example: I want to go to the beach.; 我想去海邊。
+Cell 2: singer (n.); meaning: 歌手; example: She is a famous singer.; 她是一位有名的歌手。
+Cell 3: soon (adv.); meaning: 很快地；不久; example: See you soon.; 待會見。
+Cell 4: game (n.); meaning: 遊戲；比賽; example: Let's play a game.; 我們來玩遊戲吧。
+Cell 5: really (adv.); meaning: 真的; example: I really like this song.; 我真的很喜歡這首歌。
+Cell 6: bread (n.); meaning: 麵包; example: I have bread and milk for breakfast.; 我早餐吃麵包配牛奶。
+Cell 7: lose (v.); meaning: 遺失；輸; example: Don't lose your key.; 別弄丟你的鑰匙。
+Cell 8: leg (n.); meaning: 腿; example: A dog has four legs.; 狗有四條腿。
+Cell 9: even (adv.); meaning: 甚至; example: He didn't even say goodbye.; 他甚至沒有說再見。
+Cell 10: robot (n.); meaning: 機器人; example: The robot can talk.; 這個機器人會說話。
+Cell 11: save (v.); meaning: 節省；拯救; example: Turn off the lights to save energy.; 關燈來節省能源。
+Cell 12: new (adj.); meaning: 新的; example: I have a new bike.; 我有一台新腳踏車。

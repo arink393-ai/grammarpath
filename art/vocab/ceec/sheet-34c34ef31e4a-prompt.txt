@@ -1,0 +1,14 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: number (n.); meaning: 數字；號碼; example: What's your phone number?; 你的電話號碼是多少？
+Cell 2: medium (adj.); meaning: 中等的; example: I'd like a medium Coke.; 我要一杯中杯可樂。
+Cell 3: bird (n.); meaning: 鳥; example: A bird is singing in the tree.; 一隻鳥在樹上唱歌。
+Cell 4: eraser (n.); meaning: 橡皮擦; example: May I borrow your eraser?; 我可以借你的橡皮擦嗎？
+Cell 5: weekend (n.); meaning: 週末; example: What do you do on weekends?; 你週末都做什麼？
+Cell 6: blind (adj.); meaning: 瞎的; example: The blind man has a guide dog.; 那位盲人有一隻導盲犬。
+Cell 7: kitchen (n.); meaning: 廚房; example: Mom is cooking in the kitchen.; 媽媽在廚房煮飯。
+Cell 8: play (v.); meaning: 玩；打（球）；演奏; example: Let's play soccer.; 我們去踢足球吧。
+Cell 9: angry (adj.); meaning: 生氣的; example: Mom is angry with me.; 媽媽在生我的氣。
+Cell 10: try (v.); meaning: 嘗試; example: Try again.; 再試一次。
+Cell 11: afraid (adj.); meaning: 害怕的; example: I'm afraid of the dark.; 我怕黑。
+Cell 12: secretary (n.); meaning: 秘書; example: The secretary answers the phone.; 秘書負責接電話。
+Cell 1 must show a phone keypad with a finger dialing and question mark, no phone number, absolutely NO DIGITS anywhere. Cell 2 put a bright halo on middle cup.
