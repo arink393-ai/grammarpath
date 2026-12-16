@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: person (n.); meaning: 人; example: She is a kind person.; 她是個好人。
+Cell 2: excited (adj.); meaning: 興奮的; example: I'm excited about the trip.; 我對這趟旅行感到興奮。
+Cell 3: after (prep.); meaning: 在…之後; example: I do my homework after dinner.; 我晚餐後寫功課。
+Cell 4: plate (n.); meaning: 盤子; example: Put the cake on the plate.; 把蛋糕放在盤子上。
+Cell 5: music (n.); meaning: 音樂; example: I listen to music every night.; 我每天晚上聽音樂。
+Cell 6: everything (pron.); meaning: 每件事；一切; example: Everything is ready.; 一切都準備好了。
+Cell 7: bright (adj.); meaning: 明亮的；聰明的; example: The room is bright and clean.; 這房間明亮又乾淨。
+Cell 8: heat (n./v.); meaning: 熱；加熱; example: Heat the soup before you eat it.; 喝湯前先加熱。
+Cell 9: dress (n.); meaning: 洋裝; example: She is wearing a red dress.; 她穿著一件紅色洋裝。
+Cell 10: police (n.); meaning: 警察; example: Call the police!; 快報警！
+Cell 11: which (pron./adj.); meaning: 哪一個；（關係代名詞）; example: Which color do you like?; 你喜歡哪個顏色？
+Cell 12: mail (n./v.); meaning: 郵件；郵寄; example: Did you get any mail today?; 你今天有收到信嗎？

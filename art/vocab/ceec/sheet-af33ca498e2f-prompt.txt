@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ruler (n.); meaning: 尺; example: Can I borrow your ruler?; 我可以借你的尺嗎？
+Cell 2: tool (n.); meaning: 工具; example: A computer is a useful tool.; 電腦是很有用的工具。
+Cell 3: pie (n.); meaning: 派; example: Mom makes an apple pie.; 媽媽做了一個蘋果派。
+Cell 4: ant (n.); meaning: 螞蟻; example: An ant is very small.; 螞蟻很小。
+Cell 5: order (v./n.); meaning: 點餐；命令；順序; example: May I take your order?; 可以幫您點餐了嗎？
+Cell 6: raise (v.); meaning: 舉起；飼養；募集; example: Raise your hand if you have a question.; 有問題就舉手。
+Cell 7: money (n.); meaning: 錢; example: I don't have much money.; 我沒有很多錢。
+Cell 8: dark (adj.); meaning: 黑暗的；深色的; example: It's getting dark.; 天色漸漸暗了。
+Cell 9: north (n.); meaning: 北方; example: Keelung is in the north of Taiwan.; 基隆在台灣北部。
+Cell 10: son (n.); meaning: 兒子; example: They have two sons.; 他們有兩個兒子。
+Cell 11: insect (n.); meaning: 昆蟲; example: An ant is an insect.; 螞蟻是昆蟲。
+Cell 12: tape (n.); meaning: 膠帶; example: Use tape to fix the paper.; 用膠帶把紙黏好。

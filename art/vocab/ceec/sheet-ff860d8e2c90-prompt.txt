@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: noisy (adj.); meaning: 吵鬧的; example: The classroom is very noisy.; 教室裡非常吵。
+Cell 2: lonely (adj.); meaning: 寂寞的; example: He felt lonely in the new city.; 他在新城市感到寂寞。
+Cell 3: noon (n.); meaning: 中午; example: We have lunch at noon.; 我們中午吃午餐。
+Cell 4: radio (n.); meaning: 收音機；廣播; example: My grandpa listens to the radio.; 我爺爺聽廣播。
+Cell 5: since (prep./conj.); meaning: 自從；既然; example: I have lived here since 2020.; 我從 2020 年起就住在這裡。
+Cell 6: under (prep.); meaning: 在…下面; example: The cat is under the table.; 貓在桌子下面。
+Cell 7: lucky (adj.); meaning: 幸運的; example: You are so lucky!; 你真幸運！
+Cell 8: terrible (adj.); meaning: 可怕的；糟糕的; example: The weather is terrible today.; 今天天氣很糟。
+Cell 9: mad (adj.); meaning: 生氣的；瘋狂的; example: Mom is mad at me.; 媽媽在生我的氣。
+Cell 10: outside (adv./prep.); meaning: 在外面; example: Let's play outside.; 我們去外面玩吧。
+Cell 11: heart (n.); meaning: 心；心臟; example: She has a kind heart.; 她有一顆善良的心。
+Cell 12: office (n.); meaning: 辦公室; example: My mom works in an office.; 我媽媽在辦公室工作。
