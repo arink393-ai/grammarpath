@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v343-word-art";
+const CACHE = "eci-v344-read-listen-kokoro";
 const SHELL = [
   "./",
   "./index.html",
