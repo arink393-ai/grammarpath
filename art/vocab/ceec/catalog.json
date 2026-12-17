@@ -5425,6 +5425,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "deal": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "交易；處理",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "however": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "然而",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "engineer": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "工程師",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inside": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "在…裡面",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "leader": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "領導者",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pet": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "寵物",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "file": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "檔案",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "die": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "死亡",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hospital": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "醫院",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strong": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "強壯的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hope": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "希望",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "as": {
+      "file": "art/vocab/ceec/sheet-9e90aced9430.webp",
+      "status": "reviewed",
+      "alt": "當…時；如同；作為",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "red": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "紅色（的）",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yard": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "院子",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "by": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "被；藉由；在…旁邊",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "other": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "其他的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wet": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "濕的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "life": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "生活；生命",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slim": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "苗條的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bring": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "帶來",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "far": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "遠的；遠地",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "busy": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "忙碌的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "these": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "這些",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hot": {
+      "file": "art/vocab/ceec/sheet-3ea2b78eb4fc.webp",
+      "status": "reviewed",
+      "alt": "熱的；辣的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "listen": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "聽",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "in": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "在…裡面；在（月份、年）",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "officer": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "警官；官員",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "past": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "過去；經過",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "work": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "工作",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "repeat": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "重複",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corner": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "角落；轉角",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "I": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "我",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "matter": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "事情；要緊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lunch": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "午餐",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "with": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "和；用；帶有",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "quarter": {
+      "file": "art/vocab/ceec/sheet-f86999b5761c.webp",
+      "status": "reviewed",
+      "alt": "四分之一；十五分鐘",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "man": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "男人",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dirty": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "髒的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "body": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "身體",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "what": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "什麼",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "here": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "這裡",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goodbye": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "再見",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "along": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "沿著",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reporter": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "記者",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "feel": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "覺得；感覺",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beautiful": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "美麗的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nurse": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "護理師",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bed": {
+      "file": "art/vocab/ceec/sheet-ecb1b57707b5.webp",
+      "status": "reviewed",
+      "alt": "床",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
