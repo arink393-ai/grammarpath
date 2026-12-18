@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: envelope (n.); meaning: 信封; example: Put the letter in the envelope.; 把信放進信封裡。
+Cell 2: eat (v.); meaning: 吃; example: I eat breakfast at seven.; 我七點吃早餐。
+Cell 3: glove (n.); meaning: 手套; example: Wear your gloves. It's cold.; 戴上你的手套，天氣很冷。
+Cell 4: orange (n./adj.); meaning: 柳橙；橘色（的）; example: I like orange juice.; 我喜歡柳橙汁。
+Cell 5: little (adj.); meaning: 小的；少的; example: I have a little brother.; 我有一個弟弟。
+Cell 6: out (adv.); meaning: 出去；在外; example: Let's go out for dinner.; 我們出去吃晚餐吧。
+Cell 7: note (n.); meaning: 筆記；便條; example: Take notes in class.; 上課要做筆記。
+Cell 8: relative (n.); meaning: 親戚; example: We visit our relatives during Chinese New Year.; 我們過年時去拜訪親戚。
+Cell 9: shout (v.); meaning: 大叫; example: Don't shout at me.; 不要對我大吼。
+Cell 10: case (n.); meaning: 盒子；情況; example: Put your glasses in the case.; 把你的眼鏡放進盒子裡。
+Cell 11: notice (v./n.); meaning: 注意到；公告; example: Did you notice anything strange?; 你有注意到什麼奇怪的事嗎？
+Cell 12: tip (n.); meaning: 小費；訣竅; example: Here are some tips for learning English.; 這是一些學英文的訣竅。
