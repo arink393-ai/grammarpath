@@ -96,6 +96,14 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .btn-primary{background:var(--teal);color:#fff}
 .btn-primary:hover{background:#D3754E}
 .btn-ghost{border:1.5px solid var(--line);color:var(--navy);background:var(--paper)}
+/* 首頁「離線教材」卡（內容由 offline-content.js 產生，按鈕只有 .btn，要在這裡補外觀） */
+#offline-content-panel{padding:18px 22px;margin:22px 0}
+#offline-content-panel h2{font:700 19px var(--serif);color:var(--navy);margin:0 0 6px}
+#offline-content-panel .small{font-size:13.5px;line-height:1.65;color:var(--muted);margin:0 0 12px}
+#offline-content-panel .btn{border:1.5px solid var(--teal);color:var(--teal);background:var(--paper)}
+#offline-content-panel .btn:hover:not(:disabled){background:var(--teal);color:#fff}
+#offline-content-panel .btn:disabled{opacity:.55;cursor:wait}
+#offline-content-panel [role=status]{font-size:13px;color:var(--muted);margin:10px 0 0}
 .btn-ghost:hover{border-color:var(--teal-line);background:var(--teal-bg)}
 .btn-navy{background:var(--navy);color:#fff}
 .btn-navy:hover{background:var(--navy2)}
