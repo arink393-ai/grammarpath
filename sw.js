@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v346-weekly-qa";
+const CACHE = "eci-v347-shadow-timing";
 const SHELL = [
   "./",
   "./index.html",

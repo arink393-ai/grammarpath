@@ -15899,6 +15899,7 @@ function raSentences(lv){
   return out;
 }
 function raState(){
+  raLoadTiming();
   const key = rdCurId+"|"+RD_LEVEL;
   if(RA && RA.srcId!==key) raAbort();
   if(!RA){ const lv=rdById(rdCurId).levels[RD_LEVEL]; RA={srcId:key, id:rdCurId, lvl:RD_LEVEL, sents:raSentences(lv), view:"practice", takes:{}, recIdx:null, rec:null, stream:null, take:{state:"idle", step:0}, asg:null, asgErr:null, pass:{}}; }
@@ -16053,7 +16054,30 @@ function raCheck(i){
     raRender();
   });
 }
-function raSay(i){ const R=raState(); if(R.rec) return; raStopPlayer(); tts.speak(R.sents[i], 0.88); }
+/* 逐句跟讀示範：用整篇 Kokoro 真人音檔（RD_AUDIO），依 ra-timing.json 的逐句時間碼
+   seek 到該句播放，播完該句即停；沒有時間碼（或音檔載入失敗）時退回瀏覽器語音。
+   時間碼由 tools/gen_read_timings.mjs 以 Kokoro 字級時間戳 + 字詞對齊算出，容量極小。 */
+let RA_TIMING=null, RA_TIMING_LOADING=false;
+function raLoadTiming(){ if(RA_TIMING||RA_TIMING_LOADING) return; RA_TIMING_LOADING=true;
+  fetch("ra-timing.json?v=1").then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>{ RA_TIMING=d||{}; RA_TIMING_LOADING=false; }); }
+function raSegFor(i){ const t=RA_TIMING&&RA_TIMING[rdCurId]&&RA_TIMING[rdCurId][RD_LEVEL]; const s=t&&t[i]; return (s&&s.length===2)?s:null; }
+function raPlaySeg(src, start, end, fallback){
+  raStopPlayer(); tts.stop();
+  const a = rdAudioEl = new Audio(src); let done=false, seeked=false;
+  const stopHere=()=>{ if(rdAudioEl===a){ try{ a.pause(); }catch(e){} rdAudioEl=null; } };
+  const doSeek=()=>{ if(seeked) return; seeked=true; try{ a.currentTime=start; }catch(e){} };
+  a.preload="auto";
+  a.addEventListener("loadedmetadata", doSeek);
+  a.addEventListener("timeupdate", ()=>{ if(rdAudioEl!==a) return; if(a.currentTime>=end){ done=true; stopHere(); } });
+  a.addEventListener("ended", ()=>{ if(rdAudioEl===a) rdAudioEl=null; });
+  a.onerror=()=>{ if(rdAudioEl===a && !done){ stopHere(); if(fallback) fallback(); } };
+  a.play().then(doSeek).catch(()=>{ if(rdAudioEl===a && !done){ stopHere(); if(fallback) fallback(); } });
+}
+function raSay(i){ const R=raState(); if(R.rec) return; raStopPlayer();
+  const seg=raSegFor(i), src=(typeof RD_AUDIO!=="undefined"&&RD_AUDIO[rdCurId])?RD_AUDIO[rdCurId][RD_LEVEL]:null;
+  if(seg && src) raPlaySeg(src, seg[0], seg[1], ()=>tts.speak(R.sents[i], 0.88));
+  else tts.speak(R.sents[i], 0.88);
+}
 /* 發音檢查成績：逐句命中率 → 本篇平均，存到裝置看進步 */
 function raScoreGet(){ const m=(store.data&&store.data.raScores)||{}; return (m[rdCurId]&&m[rdCurId][RD_LEVEL]) || {best:0, attempts:[]}; }
 function raScoreStore(){ store.data.raScores=store.data.raScores||{}; const m=store.data.raScores; m[rdCurId]=m[rdCurId]||{}; m[rdCurId][RD_LEVEL]=m[rdCurId][RD_LEVEL]||{best:0, attempts:[]}; return m[rdCurId][RD_LEVEL]; }
