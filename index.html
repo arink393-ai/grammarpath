@@ -15194,9 +15194,9 @@ function vqSentence(lv, it){   // 文章裡含這個字詞的句子 → {before,
   }
   return null;
 }
-function vqHint(en){   // 中翻英提示：每個字的首字母，括號註明字母數（單字）或字數（片語）
-  const toks = en.split(/\s+/), n = toks.filter(w=>/[A-Za-z]/.test(w)).length;   // 「not only … but also」的 … 原樣保留
-  return toks.length > 1 ? toks.map(w=>/[A-Za-z]/.test(w) ? w.match(/[A-Za-z]/)[0] + "＿" : w).join(" ") + `（${n} 字）` : en[0] + "＿＿（" + en.length + "）";
+function vqHint(en){   // 中翻英不給首字母；只有片語標出共幾個字（「not only … but also」的 … 不算）
+  const n = en.split(/\s+/).filter(w=>/[A-Za-z]/.test(w)).length;
+  return n > 1 ? `（${n} 個字）` : "";
 }
 function vqSheetHTML(r, lv, label){
   const {p1, rest} = vqItems(lv);
@@ -15240,7 +15240,7 @@ function vqSheetHTML(r, lv, label){
   <div class="cz-bank">${bank.map(w=>`<span>${rdEsc(w)}</span>`).join("")}</div>
   <ul class="vq-use">${sents}</ul>
   <h2>三、中翻英 中文 → English${pt("每題 8 分")}</h2>
-  <p class="ws-tip">依中文意思寫出英文字詞。提示：首字母與字母數（片語則標出字數）。</p>
+  <p class="ws-tip">依中文意思寫出英文字詞。片語會標出共幾個字。</p>
   ${t3}
 </section>`;
 }
