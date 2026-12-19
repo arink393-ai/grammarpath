@@ -536,6 +536,9 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rdw-print-btns .btn{padding:6px 12px;font-size:13px}
 .rdw-print-cb{font-size:13px;color:var(--body);display:flex;align-items:center;gap:5px;cursor:pointer}
 .rdw-print small{flex-basis:100%;color:var(--muted);font-size:12px}
+.rdw-quiz{border-color:var(--teal-line);background:var(--teal-bg)}
+.rd-quiz-bar{align-items:center}
+.rd-quiz-h{font:700 14px var(--sans);color:var(--navy)}
 .rd-dw-note{margin:10px 0 0;font-size:13.5px;color:var(--body);background:var(--teal-bg);border-radius:10px;padding:8px 12px}
 .rdw-old{color:var(--muted);font-size:14px;background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:14px;text-align:center}
 .rd-card-zh{font:500 13px var(--sans);color:var(--teal)}
@@ -14507,7 +14510,11 @@ function rdWeekHTML(weekKey){
   const printBar = !hasDaily ? "" : `<div class="rdw-print"><span class="rdw-print-h">🖨 一鍵列印本週 7 天學習單</span>
       <span class="rdw-print-btns">${[["a","A1–A2 初級"],["b","B1–B2 中級"],["c","C1–C2 高級"],["all","三級全印"]].map(([k,t])=>`<button class="btn btn-ghost" onclick="rdPrintWeek('${mon}','${k}')">${t}</button>`).join("")}</span>
       ${feat?`<label class="rdw-print-cb"><input type="checkbox" id="rdw-feat-cb"> 加印 ⭐ 本週重點</label>`:""}
-      <small>每天一份：文章、單字、填字、閱讀測驗、討論與寫作（附作答格線）；預覽頁可切換「顯示解答」印教師版。</small></div>`;
+      <small>每天一份：文章、單字、填字、閱讀測驗、討論與寫作（附作答格線）；預覽頁可切換「顯示解答」印教師版。</small></div>
+    <div class="rdw-print rdw-quiz"><span class="rdw-print-h">📝 一鍵列印本週單字考卷</span>
+      <span class="rdw-print-btns">${[["a","A1–A2 初級"],["b","B1–B2 中級"],["c","C1–C2 高級"],["all","三級全印"]].map(([k,t])=>`<button class="btn btn-ghost" onclick="rdPrintWeek('${mon}','${k}',true)">${t}</button>`).join("")}</span>
+      ${feat?`<label class="rdw-print-cb"><input type="checkbox" id="rdw-feat-cb-q"> 加印 ⭐ 本週重點</label>`:""}
+      <small>每天一張單字小考：英翻中（5 題）、實戰應用（文章原句填空）、中翻英（5 題）；和學習單分開印，預覽頁可切換「顯示解答」印教師版。</small></div>`;
   return `<section class="rdw">${nav}${printBar}${featHTML}
     <h2 class="rdw-h">📅 每日閱讀 Daily Reading<small>每天一篇・主題混合</small></h2>
     <div class="rdw-days">${rows}</div></section>`;
@@ -15158,10 +15165,109 @@ function rdPrint(id, li){ const r = rdById(id); if(!r?.levels[li]){ toast("找�
 function rdPrintLevels(id){ const r = rdById(id); const secs = ["a","b","c"].filter(k=>r.levels[k]).map(k=>({r, lv:r.levels[k]})); rdOpenWorksheet(secs, r.topic+"（三種難度）"); }
 /* Every reading article, all three levels — a full packet */
 /* 🖨 one click: the whole week's daily readings (+ optional ⭐ highlight) at one level, or all three */
-async function rdPrintWeek(mon, lvKey){
+/* ================= 📝 單字考卷 Vocabulary Quiz（和學習單分開列印） =================
+   每篇每級一張：一、英翻中（5 題橫向表格）二、實戰應用（同一批字，文章原句挖空＋字庫）三、中翻英（另外 5 個字詞，橫向表格，給首字母提示）。
+   字詞來源：levels.x.gloss（單字）＋ levels.x.ph（片語）。英翻中、實戰應用用前 5 個單字；中翻英用剩下的單字與片語，不足才重複。
+   沿用每週閱讀的列印預覽（rdOpenWorksheet），勾「顯示解答（教師版）」會印出答案。 */
+function vqItems(lv){
+  const G = (lv.gloss||[]).map(g=>({en:String(g[0]), pos:g[1]||"", zh:g[2]||"", ph:null}));
+  const seen = new Set(G.map(g=>g.en.toLowerCase()));
+  const P = (lv.ph||[]).filter(x=>!seen.has(String(x.p).toLowerCase())).map(x=>({en:x.p, pos:x.k||"片語", zh:x.zh||"", ph:x}));
+  const pool = G.concat(P);
+  // 英翻中／實戰應用優先用「文章裡找得到原句」的單字，實戰應用才湊得滿 5 句
+  const hasS = it => !!vqSentence(lv, it);
+  const p1 = G.filter(hasS).concat(G.filter(it=>!hasS(it)), P.filter(hasS), P.filter(it=>!hasS(it))).slice(0, 5);
+  const rest = pool.filter(it=>!p1.includes(it));
+  return {p1, rest};
+}
+function vqRe(it){ return it.ph ? rdPhRe(it.ph).source : "\\b(?:" + wsRe(it.en) + ")\\b"; }
+function vqSentence(lv, it){   // 文章裡含這個字詞的句子 → {before, ans, after}
+  if(it.ph){
+    const s = rdPhSentence(lv, it.ph); if(!s) return null;
+    const re = rdPhRe(it.ph); re.lastIndex = 0; const m = re.exec(s); if(!m) return null;
+    return {before:s.slice(0, m.index), ans:m[0], after:s.slice(m.index + m[0].length)};
+  }
+  const re = new RegExp("\\b(" + wsRe(it.en) + ")\\b", "i");
+  for(const para of lv.text){
+    const sents = para.match(/[^.!?]+[.!?]+["”’']?\s*|[^.!?]+$/g) || [para];
+    for(const s of sents){ const m = re.exec(s); if(m) return {before:s.slice(0, m.index).trimStart(), ans:m[0], after:s.slice(m.index + m[0].length).trimEnd()}; }
+  }
+  return null;
+}
+function vqHint(en){   // 中翻英提示：每個字的首字母，括號註明字母數（單字）或字數（片語）
+  const toks = en.split(/\s+/), n = toks.filter(w=>/[A-Za-z]/.test(w)).length;   // 「not only … but also」的 … 原樣保留
+  return toks.length > 1 ? toks.map(w=>/[A-Za-z]/.test(w) ? w.match(/[A-Za-z]/)[0] + "＿" : w).join(" ") + `（${n} 字）` : en[0] + "＿＿（" + en.length + "）";
+}
+function vqSheetHTML(r, lv, label){
+  const {p1, rest} = vqItems(lv);
+  // 實戰應用：每個句子只出現一次；句子裡出現的考題字詞全部挖空（同一句可能有兩格），以免某句洩漏另一題的答案
+  const use = p1.map(it=>({it, s:vqSentence(lv, it)})).filter(x=>x.s).map((x,i)=>({...x, n:i+1,
+    re: vqRe(x.it), full: x.s.before + x.s.ans + x.s.after}));
+  const bank = use.map(x=>x.it.en).sort((a,b)=>a.localeCompare(b));
+  const lines = [...new Set(use.map(t=>t.full))];
+  // 中翻英：優先選「不會出現在上面句子裡」的字詞；選不開的，在句子裡用灰色空格遮住
+  const inLines = it => { const re = new RegExp(vqRe(it), "i"); return lines.some(l=>re.test(l)); };
+  let p3 = rest.filter(it=>!inLines(it)).concat(rest.filter(inLines)).slice(0, 5);
+  const full = p1.length===5 && use.length===5 && p3.length===5;   // 題數齊全才標配分（合計 100）
+  const pt = x => full ? ` <small>（${x}）</small>` : "";
+  const masks = p3.filter(it=>inLines(it)).map(it=>({re: vqRe(it), mask:true}));
+  const all = use.concat(masks);
+  const big = all.length ? new RegExp(all.map(t=>"(" + t.re + ")").join("|"), "gi") : null;
+  const sents = lines.map(line=>{
+    let out = "", last = 0;
+    for(const m of line.matchAll(big)){ const t = all[m.slice(1).findIndex(g=>g!==undefined)];
+      out += rdEsc(line.slice(last, m.index)) + (t.mask ? `<span class="vq-mask">＿＿＿</span>`
+        : `<span class="vq-blank">(${t.n}) ________<span class="ak-inline"> ${rdEsc(m[0])}</span></span>`); last = m.index + m[0].length; }
+    return `<li>${out + rdEsc(line.slice(last))}</li>`;
+  }).join("");
+  const tbl = (head, rows) => `<table class="vq-t"><tr>${head.map((h,i)=>`<th>${i+1}</th>`).join("")}</tr>${rows.map(row=>`<tr>${row.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
+  const t1 = tbl(p1, [
+    p1.map(it=>`<div class="vq-en">${rdEsc(it.en)}</div><div class="vq-pos">${rdEsc(it.pos)}</div>`),
+    p1.map(it=>`<div class="vq-box"><span class="ak-inline">${rdEsc(it.zh)}</span></div>`)]);
+  const t3 = tbl(p3, [
+    p3.map(it=>`<div class="vq-zh">${rdEsc(it.zh)}</div><div class="vq-pos">${rdEsc(it.pos)}</div>`),
+    p3.map(it=>`<div class="vq-box"><div class="vq-hint">${rdEsc(vqHint(it.en))}</div><span class="ak-inline">${rdEsc(it.en)}</span></div>`)]);
+  return `<section class="sheet vq-sheet">
+  <div class="name-row"><span>Name 姓名: ____________</span><span>Class 班級: ________</span><span>No. 座號: ______</span><span>Score 分數: ______</span></div>
+  ${label?`<div class="day-tag">${rdEsc(label)}</div>`:""}
+  <h1>單字小考 Vocabulary Quiz</h1>
+  <div class="meta"><span class="cefr">${rdEsc(lv.cefr)}</span>${rdEsc(r.topic)} · ${rdPlain(lv.title)}</div>
+  <h2>一、英翻中 English → 中文${pt("每題 4 分")}</h2>
+  <p class="ws-tip">寫出英文字詞的中文意思。</p>
+  ${t1}
+  <h2>二、實戰應用 Use It${pt("每格 8 分")}</h2>
+  <p class="ws-tip">句子都出自本篇文章。從字庫選出適當的字詞填入空格，<b>必要時改成正確的形式</b>（時態、單複數）。${masks.length ? "灰色空格是第三大題的答案，這裡不用填。" : ""}</p>
+  <div class="cz-bank">${bank.map(w=>`<span>${rdEsc(w)}</span>`).join("")}</div>
+  <ul class="vq-use">${sents}</ul>
+  <h2>三、中翻英 中文 → English${pt("每題 8 分")}</h2>
+  <p class="ws-tip">依中文意思寫出英文字詞。提示：首字母與字母數（片語則標出字數）。</p>
+  ${t3}
+</section>`;
+}
+const VQ_STYLE = `<style>
+#rd-print-preview .vq-sheet h2 small{font-weight:400;color:#888;font-size:9.5pt}
+#rd-print-preview table.vq-t{width:100%;border-collapse:collapse;table-layout:fixed;margin:4px 0 6px;font:11pt system-ui,sans-serif}
+#rd-print-preview table.vq-t th{background:#F4EBDD;color:#79401F;font:700 10pt system-ui,sans-serif;padding:3px;text-align:center;border:1px solid #CDB89E}
+#rd-print-preview table.vq-t td{border:1px solid #CDB89E;padding:6px 6px;vertical-align:top;text-align:center;overflow-wrap:anywhere}
+#rd-print-preview .vq-en{font:700 12pt Georgia,serif;color:#111}
+#rd-print-preview .vq-zh{font:600 11pt system-ui,sans-serif;color:#111}
+#rd-print-preview .vq-pos{font:italic 9pt system-ui,sans-serif;color:#777;margin-top:2px}
+#rd-print-preview .vq-box{min-height:46px;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
+#rd-print-preview .vq-hint{font:10pt system-ui,sans-serif;color:#999;letter-spacing:1px}
+#rd-print-preview.show-answers .vq-box .ak-inline{display:block;font-weight:700}
+#rd-print-preview ul.vq-use{list-style:none;padding-left:4px;font:11pt/2.1 Georgia,serif}
+#rd-print-preview ul.vq-use li{margin-bottom:4px;break-inside:avoid}
+#rd-print-preview ul.vq-use li::before{content:"▸ ";color:#B4623B}
+#rd-print-preview .vq-mask{color:#bbb;letter-spacing:1px}
+#rd-print-preview .vq-blank{font:700 10.5pt system-ui,sans-serif;color:#79401F;white-space:nowrap}
+#rd-print-preview .vq-sheet h2{margin:18px 0 6px}
+</style>`;
+function rdPrintQuiz(id, li){ const r = rdById(id); if(!r?.levels[li]) return; rdOpenWorksheet([], "單字小考 — "+rdPlain(r.levels[li].title), VQ_STYLE + vqSheetHTML(r, r.levels[li])); }
+function rdPrintQuizLevels(id){ const r = rdById(id); rdOpenWorksheet([], "單字小考 — "+r.topic+"（三種難度）", VQ_STYLE + ["a","b","c"].filter(k=>r.levels[k]).map(k=>vqSheetHTML(r, r.levels[k])).join("")); }
+async function rdPrintWeek(mon, lvKey, quiz){   // quiz：改印單字考卷
   try{ toast("準備學習單中…"); await rdEnsure(READINGS.filter(r=>r.day ? r.day>=mon && r.day<=rdShift(mon,6) : rdFeatMonday(r)===mon)); }
   catch(e){ toast("文章載入失敗，請確認網路後再試"); return; }
-  const withFeat = !!document.getElementById("rdw-feat-cb")?.checked;
+  const withFeat = !!document.getElementById(quiz ? "rdw-feat-cb-q" : "rdw-feat-cb")?.checked;
   const keys = lvKey==="all" ? ["a","b","c"] : [lvKey];
   const secs = [];
   const add = (r, label) => keys.forEach(k=>{ if(r.levels[k]) secs.push({r, lv:r.levels[k], label}); });
@@ -15172,7 +15278,10 @@ async function rdPrintWeek(mon, lvKey){
     if(!r) continue; if(!rdOpen(d)){ skipped++; continue; }
     add(r, `📅 ${rdMD(d)}（週${RD_WD[i]}）`); }
   if(skipped) toast(`還沒開放的 ${skipped} 天先不印`);
-  rdOpenWorksheet(secs, `本週閱讀學習單 ${rdMD(mon)}–${rdMD(rdShift(mon,6))}${lvKey==="all"?"（三級）":"（"+({a:"A1–A2",b:"B1–B2",c:"C1–C2"}[lvKey])+"）"}`);
+  const lvName = lvKey==="all"?"（三級）":"（"+({a:"A1–A2",b:"B1–B2",c:"C1–C2"}[lvKey])+"）";
+  if(quiz){ if(!secs.length){ toast("找不到可列印的閱讀內容"); return; }
+    rdOpenWorksheet([], `本週單字小考 ${rdMD(mon)}–${rdMD(rdShift(mon,6))}${lvName}`, VQ_STYLE + secs.map(x=>vqSheetHTML(x.r, x.lv, x.label)).join("")); return; }
+  rdOpenWorksheet(secs, `本週閱讀學習單 ${rdMD(mon)}–${rdMD(rdShift(mon,6))}${lvName}`);
 }
 async function rdPrintAll(){
   try{ toast("準備全部文章中…"); await rdEnsure(READINGS); }catch(e){ toast("文章載入失敗，請確認網路後再試"); return; }
@@ -15658,6 +15767,10 @@ function renderReading(id, keepScroll){
         <button class="btn btn-ghost" onclick="rdPrint('${r.id}','${RD_LEVEL}')">🖨 列印練習卷 Print</button>
         <button class="btn btn-ghost" onclick="rdPrintLevels('${r.id}')">🖨 三級合印</button>
         <button class="btn btn-primary" onclick="location.hash='#/readgame/${r.id}/${RD_LEVEL}'">🎮 聽力更正遊戲 Fix-it Game</button></div>
+      <div class="rd-tools rd-quiz-bar"><span class="rd-quiz-h">📝 單字考卷</span>
+        <button class="btn btn-ghost" onclick="rdPrintQuiz('${r.id}','${RD_LEVEL}')">🖨 列印本級單字考卷</button>
+        <button class="btn btn-ghost" onclick="rdPrintQuizLevels('${r.id}')">🖨 三級合印</button>
+        <span class="lx-hint">英翻中・實戰應用・中翻英，一張 A4</span></div>
       ${RD_GLOSS?`<div class="rd-gloss">${gloss}</div>`:""}
     </div>
     ${preOpen ? "" : rdPhrasesHTML(lv) + rvSec}
