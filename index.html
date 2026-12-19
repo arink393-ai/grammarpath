@@ -13034,7 +13034,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=43d27007", "2026-08": "readings/2026-08.json?v=e1353e21", "2026-09": "readings/2026-09.json?v=8cf04711", "2026-10": "readings/2026-10.json?v=e71f4b40", "2026-11": "readings/2026-11.json?v=37d9d4e0", "2026-12": "readings/2026-12.json?v=1758af2b", "2027-01": "readings/2027-01.json?v=73aeda91"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=80c00425", "2026-08": "readings/2026-08.json?v=1c069b4e", "2026-09": "readings/2026-09.json?v=97d67890", "2026-10": "readings/2026-10.json?v=377a4d42", "2026-11": "readings/2026-11.json?v=8dd57ac6", "2026-12": "readings/2026-12.json?v=11fe0d8e", "2027-01": "readings/2027-01.json?v=ebb88efc"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -14787,7 +14787,7 @@ function dwStarter(q, lk){
   return lk==="a" ? "I think … because …" : "In my opinion, … because … .";
 }
 /* ---- Worksheet extras: A1–A2 guided translation, B1–B2 cloze (文意選填) + sentence translation ----
-   Data: levels.a.gt = [{en, zh, b:[words to blank]}], levels.b.tr = [{en, zh}] (readings/*.json).
+   Data: levels.a.gt = [{en, zh, b:[words to blank]}], levels.b.tr = [{en, zh, sv:"英文主詞動詞標註|中文標註"}] (readings/*.json；sv 格式見 wsSvMark).
    The cloze needs no extra data: it blanks the A1–A2 version's key words (a text the B1–B2 sheet does not show)
    and fills the word bank with that article's B/C words as tempting distractors. */
 const WS_LET = "ABCDEFGHIJKL";
@@ -14818,6 +14818,26 @@ function wsCloze(r){
   const html=paras.map((p,pi)=>{ let out="", last=0; (byP[pi]||[]).sort((x,y)=>x.at-y.at).forEach(f=>{ out+=rdEsc(p.slice(last,f.at))+`<span class="cz-b">(${f.n+1})<span class="ak-inline"> ${key[f.n]} ${rdEsc(f.w)}</span></span>`; last=f.at+f.w.length; }); return `<p>${out+rdEsc(p.slice(last))}</p>`; }).join("");
   return {html, bank, key, ans};
 }
+/* 整句翻譯的主詞／動詞標註：levels.b.tr[].sv = "英文標註|中文標註"，每段 "S:文字;V:文字"，照句中順序；
+   "文字#2" = 游標之後第 2 次出現。學生版不顯示，教師版（.show-answers）主詞藍底線、動詞紅底線。 */
+function wsSvMark(text, spec, en){
+  const spans=[]; let cur=0;
+  for(const part of String(spec||"").split(";")){
+    const m=part.trim().match(/^([SV]):(.+?)(?:#(\d+))?$/); if(!m) continue;
+    let pos=-1, c=cur;
+    for(let k=0;k<(+m[3]||1);k++){
+      if(en){ const r=new RegExp("(?<![A-Za-z])"+m[2].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![A-Za-z])","g"); r.lastIndex=c; const h=r.exec(text); pos=h?h.index:-1; }
+      else pos=text.indexOf(m[2], c);
+      if(pos<0) break; c=pos+m[2].length;
+    }
+    if(pos<0) continue;
+    spans.push({s:pos, e:pos+m[2].length, k:m[1].toLowerCase()}); cur=pos+m[2].length;
+  }
+  let out="", last=0;
+  spans.forEach(x=>{ out+=rdEsc(text.slice(last,x.s))+`<span class="sv-${x.k}">${rdEsc(text.slice(x.s,x.e))}</span>`; last=x.e; });
+  return out+rdEsc(text.slice(last));
+}
+function wsSv(x){ const [e,z]=String(x.sv||"").split("|"); return {en:wsSvMark(x.en, e, true), zh:wsSvMark(x.zh, z, false)}; }
 function wsHints(en, gloss){ return (gloss||[]).map(g=>g[0]).filter(w=>new RegExp("\\b"+wsRe(w)+"\\b","i").test(en)); }
 /* 片語填空：用文章原句把片語挖空，學生從片語庫選出並寫成句子裡正確的形式（時態、單複數） */
 // 片語原形的字 pw 和本文的字 mw 是否「同一個字的變化」：時態／單複數／不規則過去式／be 動詞／所有格
@@ -14935,9 +14955,10 @@ function rdSheetHTML(r, lv, label){
   const czAns = cz ? `<div class="ak-sec"><b>Cloze 文意選填</b><div class="ak">${cz.key.map((k,i)=>`(${i+1}) ${k} ${rdEsc(cz.ans[i])}`).join("　")}</div></div>` : "";
   const tr = lk==="b" && lv.tr && lv.tr.length ? lv.tr : null;
   const trSec = tr ? `<div class="tr-sec"><h2>Sentence Translation 整句翻譯</h2>
-    <p class="ws-tip">把中文翻成<b>完整的英文句子</b>。提示字可以用，記得注意時態和單複數。</p>
-    <ol class="tr">${tr.map(x=>{ const h=wsHints(x.en, lv.gloss); return `<li><div class="gt-zh">${rdEsc(x.zh)}</div>${h.length?`<div class="tr-hint">提示：${h.map(rdEsc).join("、")}</div>`:""}<div class="wl"></div><div class="wl"></div><div class="ak-inline">✓ ${rdEsc(x.en)}</div></li>`; }).join("")}</ol></div>` : "";
-  const trAns = tr ? `<div class="ak-sec"><b>Sentence Translation 整句翻譯（參考答案）</b>${tr.map((x,i)=>`<div class="ak">${i+1}. ${rdEsc(x.en)}</div>`).join("")}</div>` : "";
+    <p class="ws-tip">① 先在<b>中文題目</b>找出主詞和動詞：<span class="sv-key sv-key-s">主詞</span>用<b>藍筆</b>劃線，<span class="sv-key sv-key-v">動詞</span>用<b>紅筆</b>劃線。② 再翻成<b>完整的英文句子</b>，寫完後在<b>你的英文句子</b>裡也劃出主詞（藍）和動詞（紅）。<span class="sv-mono">（沒有色筆：主詞劃直線、動詞劃波浪線。）</span>提示字可以用，記得注意時態和單複數。</p>
+    <div class="ak-inline sv-legend">教師版標示：<span class="sv-s">主詞</span>藍線、<span class="sv-v">動詞</span>紅線<span class="sv-mono">（黑白列印：主詞直線、動詞波浪線）</span>（每個子句都標；中文用形容詞當述語時也標紅，例如「很常見」，英文要補 be 動詞）。</div>
+    <ol class="tr">${tr.map(x=>{ const h=wsHints(x.en, lv.gloss), m=wsSv(x); return `<li><div class="gt-zh">${m.zh}</div>${h.length?`<div class="tr-hint">提示：${h.map(rdEsc).join("、")}</div>`:""}<div class="wl"></div><div class="wl"></div><div class="ak-inline">✓ ${m.en}</div></li>`; }).join("")}</ol></div>` : "";
+  const trAns = tr ? `<div class="ak-sec"><b>Sentence Translation 整句翻譯（參考答案；<span class="sv-s">主詞</span>藍線、<span class="sv-v">動詞</span>紅線<span class="sv-mono">；黑白列印：主詞直線、動詞波浪線</span>）</b>${tr.map((x,i)=>`<div class="ak">${i+1}. ${wsSv(x).en}</div>`).join("")}</div>` : "";
   return `<section class="sheet">
   <div class="name-row"><span>Name 姓名: ____________</span><span>Class 班級: ________</span><span>Date 日期: ${label?`<b>${rdEsc(label)}</b>`:"________"}</span><span>Score 分數: ______</span></div>
   ${label?`<div class="day-tag">${rdEsc(label)}</div>`:""}
@@ -15049,6 +15070,13 @@ function rdOpenWorksheet(sections, docTitle, html){   // html：已組好的學�
 #rd-print-preview .ak-inline{display:none;color:#2E7D4F;font-weight:700}
 #rd-print-preview.show-answers .ak-inline{display:inline}
 #rd-print-preview.show-answers .tr .ak-inline{display:block;margin-top:2px}
+#rd-print-preview .sv-key-s,#rd-print-preview.show-answers .sv-s,#rd-print-preview .ak .sv-s{text-decoration:underline 2.5px #1D4ED8;text-underline-offset:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#rd-print-preview .sv-key-v,#rd-print-preview.show-answers .sv-v,#rd-print-preview .ak .sv-v{text-decoration:underline 2.5px #DC2626;text-underline-offset:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#rd-print-preview.show-answers .sv-legend{display:block;font:600 9.5pt system-ui,sans-serif;color:#444;margin:-2px 0 6px}
+#rd-print-preview .sv-mono{display:none}
+#rd-print-preview.ink-saving .sv-mono{display:inline}
+#rd-print-preview.ink-saving .sv-key-s,#rd-print-preview.ink-saving.show-answers .sv-s,#rd-print-preview.ink-saving .ak .sv-s{text-decoration:underline 2px #111!important}
+#rd-print-preview.ink-saving .sv-key-v,#rd-print-preview.ink-saving.show-answers .sv-v,#rd-print-preview.ink-saving .ak .sv-v{text-decoration:underline wavy 1.5px #111!important}
 #rd-print-preview .wl-s span{font:italic 10.5pt Georgia,'Times New Roman',serif;color:#9a7a63}
 #rd-print-preview .dw-how{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font:9.5pt system-ui,sans-serif;color:#333;margin:-4px 0 6px}
 #rd-print-preview .dw-when{white-space:nowrap}
