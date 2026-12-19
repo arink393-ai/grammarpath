@@ -15214,13 +15214,21 @@ function vqSheetHTML(r, lv, label){
   const full = p1.length===5 && use.length===5 && p3.length===5;   // 題數齊全才標配分（合計 100）
   const pt = x => full ? ` <small>（${x}）</small>` : "";
   const masks = p3.filter(it=>inLines(it)).map(it=>({re: vqRe(it), mask:true}));
-  const all = use.concat(masks);
-  const big = all.length ? new RegExp(all.map(t=>"(" + t.re + ")").join("|"), "gi") : null;
+  // 先標出考題字（優先），灰色遮蓋只用在沒有和考題字重疊的地方；同一格只在第一次出現時挖空，之後照原文顯示
+  const shown = new Set();
   const sents = lines.map(line=>{
+    const spans = [];
+    const take = (list, mask) => list.forEach(t=>{ for(const m of line.matchAll(new RegExp(t.re, "gi"))){
+      const s0 = m.index, e0 = s0 + m[0].length;
+      if(!spans.some(x=>s0 < x.e && x.s < e0)) spans.push({s:s0, e:e0, t, mask, txt:m[0]}); } });
+    take(use, false); take(masks, true);
+    spans.sort((x,y)=>x.s-y.s);
     let out = "", last = 0;
-    for(const m of line.matchAll(big)){ const t = all[m.slice(1).findIndex(g=>g!==undefined)];
-      out += rdEsc(line.slice(last, m.index)) + (t.mask ? `<span class="vq-mask">＿＿＿</span>`
-        : `<span class="vq-blank">(${t.n}) ________<span class="ak-inline"> ${rdEsc(m[0])}</span></span>`); last = m.index + m[0].length; }
+    spans.forEach(x=>{
+      const first = !x.mask && !shown.has(x.t.n); if(first) shown.add(x.t.n);
+      out += rdEsc(line.slice(last, x.s)) + (x.mask ? `<span class="vq-mask">＿＿＿</span>`
+        : first ? `<span class="vq-blank">(${x.t.n}) ________<span class="ak-inline"> ${rdEsc(x.txt)}</span></span>` : rdEsc(x.txt));
+      last = x.e; });
     return `<li>${out + rdEsc(line.slice(last))}</li>`;
   }).join("");
   const tbl = (head, rows) => `<table class="vq-t"><tr>${head.map((h,i)=>`<th>${i+1}</th>`).join("")}</tr>${rows.map(row=>`<tr>${row.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
