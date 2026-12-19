@@ -1,50 +1,27 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<script>
-  // 每日單字已整併到「暖陽單字 BusStop 7000」：學生一律轉過去（老師出書頁 #teacher 保留）
-  var toBus = function () { if (!/^#teacher/.test(location.hash)) location.replace('../busstop/' + location.search + location.hash); };
-  toBus(); window.addEventListener('hashchange', toBus);
-</script>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f7a63">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="每日單字">
-<title>每日單字</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f7a63'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700'>W</text></svg>">
-<link rel="apple-touch-icon" href="icons/apple-touch-180.png">
-<script>try{var _t=localStorage.getItem('vr:theme');if(_t&&_t!=='auto')document.documentElement.setAttribute('data-theme',_t);}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=5">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>背單字已搬到暖陽單字 BusStop 7000</title>
+<meta http-equiv="refresh" content="0; url=../busstop/">
+<link rel="canonical" href="../busstop/">
+<script>location.replace("../busstop/" + location.search);</script>
+<style>
+  html{color-scheme:light dark}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;
+    font-family:system-ui,-apple-system,"PingFang TC","Noto Sans TC",sans-serif;
+    background:#fff7ea;color:#3a2e1e;padding:24px;text-align:center}
+  @media (prefers-color-scheme:dark){body{background:#17171c;color:#f0e9dc}}
+  a{color:#e08a2e;font-weight:700}
+  .cat{font-size:44px}
+</style>
 </head>
 <body>
-<main id="app" aria-live="polite"></main>
-<nav id="tabbar">
-  <a href="#home" data-tab="home"><span class="ic">🐾</span>今日</a>
-  <a href="#quiz" data-tab="quiz"><span class="ic">🐟</span>測驗</a>
-  <a href="#list" data-tab="list"><span class="ic">📖</span>單字本</a>
-  <a href="#me" data-tab="me"><span class="ic">🧶</span>設定</a>
-</nav>
-<div id="toast" role="status"></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-  // 與 English Cat Island 主站同一個 Supabase 專案（anon key 可公開，資料由 RLS 保護）
-  window.VR_SUPABASE = {
-    url: "https://ygmtpcrnoqxziiyrnmmq.supabase.co",
-    key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlnbXRwY3Jub3F4emlpeXJubW1xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODk5MzIzMjYsImV4cCI6MjEwNTUwODMyNn0.a_o8Hgbbf2pawUc_eSN0y7lF4MXcpg6iOe-akigjcOM"
-  };
-</script>
-<script src="books.js"></script>
-<script src="catalog.js?v=3"></script>
-<script src="book-loader.js?v=3"></script>
-<script src="../offline-content.js?v=9"></script>
-<script src="account-storage.js?v=2"></script>
-<script src="level-test.js?v=1"></script>
-<script src="pictures.js?v=12"></script>
-<script src="app.js?v=19"></script>
+  <div>
+    <div class="cat">🚌🐱</div>
+    <p>「每日單字」已整併到 <b>暖陽單字 BusStop 7000</b>。</p>
+    <p>若沒有自動跳轉，請點 <a href="../busstop/">這裡前往暖陽單字 →</a></p>
+  </div>
 </body>
 </html>

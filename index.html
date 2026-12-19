@@ -2489,12 +2489,10 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="student-info.js?v=11"></script>
 <script src="usage.js?v=2"></script>
 <script src="ving-game.js?v=1"></script>
-<script src="offline-content.js?v=19"></script>
-<script src="daily.js?v=18"></script>
+<script src="offline-content.js?v=20"></script>
+<script src="daily.js?v=19"></script>
 <script src="adventure.js?v=10"></script>
 <script src="vocab/books.js?v=6"></script>
-<script src="vocab/pictures.js?v=12"></script>
-<script src="vocab-quest.js?v=20"></script>
 <link rel="stylesheet" href="english-cat.css?v=ec-c0573933d8c8">
 <script src="english-cat-rules.js?v=ec-c0573933d8c8"></script>
 <script src="english-cat-engine.js?v=ec-c0573933d8c8"></script>
@@ -18895,7 +18893,7 @@ let WB = null, WB_P = null;
 function loadWordBank(){
   if(WB) return Promise.resolve(WB);
   if(WB_P) return WB_P;
-  const V = (typeof VQ_DATA_V!=="undefined") ? VQ_DATA_V : 1;
+  const V = 3;
   const has = id => (typeof BUILTIN_BOOKS!=="undefined") && BUILTIN_BOOKS.some(b=>b.id===id);
   const one = id => has(id) ? Promise.resolve() : new Promise((ok,no)=>{
     const el=document.createElement("script"); el.src="vocab/data/"+id+".js?v="+V; el.onload=ok; el.onerror=()=>no(new Error(id)); document.head.appendChild(el);
@@ -19692,38 +19690,13 @@ function paintTeacher(){
     ${tabBar}<div class="tc-body">${body}</div>
   </div>`;
 }
-/* ---- 每日單字（vocab/）進度 ---- */
+/* ---- 背單字進度（暖陽單字 BusStop 7000） ---- */
 function tcVocabBody(students){
   if(TDATA.vocabErr) return `<div class="card" style="padding:18px">還讀不到背單字資料：${esc(TDATA.vocabErr)}<br><span class="tc-sub">請到 Supabase → SQL Editor 執行 <code>supabase/vocab.sql</code> 建立資料表。</span></div>`;
   const d0 = new Date(), T = Math.floor((d0.getTime() - d0.getTimezoneOffset()*60000)/86400000);
-  const byUser = {}; (TDATA.vocab||[]).filter(r=>r.book_id!=='busstop7000').forEach(r=>(byUser[r.user_id]=byUser[r.user_id]||[]).push(r));
   // 這些欄位來自學生端同步的資料，一律轉成數字再顯示（避免被塞入 HTML）
   const num = v => { const n = Number(v); return Number.isFinite(n) ? n : 0; };
-  const sumDays = (rows, from) => rows.reduce((a,r)=>a+Object.entries(r.days||{}).reduce((b,[d,x])=>b+(+d>=from&&x?num(x.n)+num(x.r):0),0),0);
-  const streakOf = rows => { const on = new Set(); rows.forEach(r=>Object.entries(r.days||{}).forEach(([d,x])=>{ if(x && num(x.n)+num(x.r)>0) on.add(+d); })); let t=T; if(!on.has(t)) t--; let n=0; while(on.has(t)){ n++; t--; } return n; };
-  const activeWeek = students.filter(p=>byUser[p.id] && sumDays(byUser[p.id], T-6)>0).length;
-  const rows = students.map(p=>{
-    const rs = (byUser[p.id]||[]).slice().sort((a,b)=>String(b.last_active).localeCompare(String(a.last_active)));
-    const pg = (TDATA.progress||[]).find(x=>x.user_id===p.id), vq = (pg && pg.data && pg.data.vocabQuests) || {};
-    const vqDone = Object.values(vq).filter(x=>x && x.done).length;
-    const name = `<td rowspan="${Math.max(1,rs.length)}">${esc(p.name||"")}<div class="tc-sub">${esc(p.email||"")}</div><div class="tc-sub">連續 ${streakOf(rs)} 天 🔥 · 每日背單字任務 ${vqDone} 天</div></td>`;
-    if(!rs.length) return `<tr>${name}<td colspan="7" style="color:var(--muted)">${vqDone?'只做過每日背單字任務，還沒打開每日單字 App':'還沒開始背單字'}</td></tr>`;
-    return rs.map((r,i)=>{
-      const w = Object.entries(r.words||{}).filter(([,x])=>x&&typeof x==='object');
-      const learned = w.length, mastered = w.filter(([,x])=>x.s>=5).length;
-      const due = w.filter(([,x])=>x.s<99 && x.due<=T).length;
-      const weak = w.filter(([,x])=>(x.l||0)>0).sort((a,b)=>(b[1].l||0)-(a[1].l||0)).slice(0,4).map(([k,x])=>`${esc(k)}<sup>${num(x.l)}</sup>`).join("、") || "—";
-      const total = num(r.total), pct = total ? Math.min(100, Math.round(learned/total*100)) : 0;
-      return `<tr>${i===0?name:""}<td>${esc(r.book_title||r.book_id)}</td>
-        <td class="num">${learned} / ${total||"?"}<div class="tc-vbar"><i style="width:${pct}%"></i></div></td>
-        <td class="num">${mastered}</td><td class="num">${due}</td>
-        <td class="num">${sumDays([r],T)}</td><td class="num">${sumDays([r],T-6)}</td>
-        <td class="tc-weak">${weak}</td></tr>`;
-    }).join("");
-  }).join("") || `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:20px">還沒有學生資料。</td></tr>`;
-  return `<p class="tc-sub" style="margin:0 0 12px">學生在 <a href="vocab/" target="_blank" rel="noopener">每日單字</a> 登入後的背單字進度。近 7 天有背單字：<b>${activeWeek} / ${students.length}</b> 人。<br>「待複習」＝今天該複習但還沒複習的字；「常忘的字」上標是忘記次數。</p>
-    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>單字書</th><th>已學</th><th>熟記</th><th>待複習</th><th>今日</th><th>近7天</th><th>常忘的字</th></tr></thead><tbody>${rows}</tbody></table></div>
-    ${tcBusStopBody(students, T, num)}`;
+  return tcBusStopBody(students, T, num);
 }
 /* ---- 暖陽單字 BusStop 7000（busstop/）進度：vocab_progress 表 book_id = busstop7000 ---- */
 function tcBusStopBody(students, T, num){
