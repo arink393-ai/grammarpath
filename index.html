@@ -539,6 +539,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rdw-quiz{border-color:var(--teal-line);background:var(--teal-bg)}
 .rd-quiz-bar{align-items:center}
 .rd-quiz-h{font:700 14px var(--sans);color:var(--navy)}
+.vq-comp-row{margin-top:12px}
 .rd-dw-note{margin:10px 0 0;font-size:13.5px;color:var(--body);background:var(--teal-bg);border-radius:10px;padding:8px 12px}
 .rdw-old{color:var(--muted);font-size:14px;background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:14px;text-align:center}
 .rd-card-zh{font:500 13px var(--sans);color:var(--teal)}
@@ -5695,6 +5696,7 @@ function renderCompanion(s){
     </section>
     <section class="sb-comp-sec"><h2>🎯 目標單字 · Target Words</h2>
       <div class="sb-vocab-grid">${vocab}</div>
+      <div class="vq-comp-row"><button class="btn btn-ghost" onclick="vqPrintStory('${s.id}')">📝 列印單字考卷（英翻中・實戰應用・中翻英）</button></div>
     </section>
     <section class="sb-comp-sec"><h2>${guideLabel}</h2>
       <ul class="sb-tips">${tips}</ul>
@@ -5820,6 +5822,7 @@ function renderStory(id){
         <button class="sb-read-btn" onclick="sbPlayAll('${s.id}',0.65)">🐢 慢速連續 Play Slow</button>
         <button class="sb-read-btn" onclick="sbStop()">⏹ 停止朗讀 Stop</button>
         ${isFable ? `<button class="sb-read-btn" onclick="location.hash='#/fableworksheet/${s.id}'">🖨 列印學習單 Worksheet</button>` : ""}
+        <button class="sb-read-btn" onclick="vqPrintStory('${s.id}')">📝 列印單字考卷 Quiz</button>
       </div>
     </header>
     ${s.intro ? `<div class="sb-intro">
@@ -15264,6 +15267,74 @@ const VQ_STYLE = `<style>
 </style>`;
 function rdPrintQuiz(id, li){ const r = rdById(id); if(!r?.levels[li]) return; rdOpenWorksheet([], "單字小考 — "+rdPlain(r.levels[li].title), VQ_STYLE + vqSheetHTML(r, r.levels[li])); }
 function rdPrintQuizLevels(id){ const r = rdById(id); rdOpenWorksheet([], "單字小考 — "+r.topic+"（三種難度）", VQ_STYLE + ["a","b","c"].filter(k=>r.levels[k]).map(k=>vqSheetHTML(r, r.levels[k])).join("")); }
+/* 其他閱讀（故事屋、單元題組閱讀）也能印單字考卷：轉成每週閱讀的格式（text／gloss）再用 vqSheetHTML。
+   單字不到 10 個的篇章，在 VQ_EXTRA 補上「課文裡真的出現」的字；網站上沒有原文的繪本／章節書（導讀伴讀頁），
+   實戰應用改用 VQ_SENT 的自編例句（每句含一個目標字）。 */
+const VQ_EXTRA = {
+  "aesop-frogs-ox":[["drink","v.","喝"],["splash","v.","濺起水花；嘩啦地走"],["declare","v.","宣稱"],["young","adj.","幼小的"],["become","v.","變成"],["brother","n.","兄弟"]],
+  "aesop-belling-cat":[["meeting","n.","會議"],["decide","v.","決定"],["constant","adj.","持續不斷的"],["hardly","adv.","幾乎不"],["successful","adj.","成功的"]],
+  "aesop-fox-grapes":[["bunch","n.","一串"],["juice","n.","汁液"],["branch","n.","樹枝"],["distance","n.","距離"]],
+  "aesop-lion-mouse":[["asleep","adj.","睡著的"],["forest","n.","森林"],["creature","n.","生物"],["generous","adj.","慷慨的"]],
+  "aesop-crow-pitcher":[["reach","v.","碰到；構到"],["idea","n.","點子；主意"],["enough","adj.","足夠的"],["weather","n.","天氣"],["drink","v.","喝"]],
+  "aesop-hare-tortoise":[["laugh","v.","笑"],["ridiculous","adj.","荒謬的"],["meanwhile","adv.","同時；在這期間"],["distance","n.","距離"]],
+  "aesop-fox-crow":[["cheese","n.","起司"],["attention","n.","注意"],["search","n./v.","尋找"],["overhead","adv.","在頭頂上"]],
+  "aesop-bundle-sticks":[["father","n.","父親"],["family","n.","家人"],["example","n.","例子"],["misfortune","n.","不幸"],["break","v.","折斷"]],
+  "aesop-shepherd-wolf":[["sheep","n.","綿羊"],["village","n.","村莊"],["attack","v.","攻擊"],["laughter","n.","笑聲"]],
+  "aesop-goose-golden-egg":[["goose","n.","鵝"],["wonderful","adj.","極好的"],["imagine","v.","想像"],["golden","adj.","金色的"],["market","n.","市場"],["single","adj.","單一的；一個"]],
+  "aesop-milkmaid-pail":[["cream","n.","鮮奶油"],["butter","n.","奶油"],["market","n.","市場"],["dress","n.","洋裝"],["plenty","n.","大量"]],
+  "aesop-wind-sun":[["traveler","n.","旅人"],["agree","v.","同意"],["gentle","adj.","溫和的"],["warmth","n.","溫暖"]],
+  "paper-bag-princess":[["ashes","n.","灰燼"],["paper bag","n.","紙袋"]],
+  "three-little-pigs-wolf":[["neighbor","n.","鄰居"],["newspaper","n.","報紙"]],
+  "officer-buckle-gloria":[["police dog","n.","警犬"],["audience","n.","觀眾"]],
+  "chloe-and-the-lion":[["publish","v.","出版"],["character","n.","角色"]],
+  "battle-bunny":[["rewrite","v.","改寫"],["hero","n.","英雄"]],
+  "pigeon-drive-bus":[["bus driver","n.","公車司機"],["promise","v.","答應；保證"]],
+  "harry-potter-1":[["owl","n.","貓頭鷹"],["spell","n.","咒語"]],
+  "holes":[["lizard","n.","蜥蜴"],["shovel","n.","鏟子"]],
+  "princess-diaries":[["crown","n.","王冠"],["palace","n.","宮殿"]],
+  "babel":[["language","n.","語言"]],
+  "pentecost":[["language","n.","語言"]],
+  "helen-keller":[["understand","v.","了解"]],
+  "u1":[["welcome","v.","歡迎"],["different","adj.","不同的"],["quiet","adj.","安靜的"],["usually","adv.","通常"],["friendly","adj.","友善的"],["kitchen","n.","廚房"]],
+  "u2":[["plate","n.","盤子"],["honey","n.","蜂蜜"],["smell","n.","氣味"],["bowl","n.","碗"],["soup","n.","湯"],["closed","adj.","休息的；未營業的"]],
+  "u7":[["join","v.","加入"],["map","n.","地圖"],["beach","n.","海灘"],["hill","n.","山丘"],["rock","n.","岩石"],["forest","n.","森林"]],
+  "u3":[["diary","n.","日記"],["windy","adj.","風大的"],["already","adv.","已經"],["weather","n.","天氣"],["outside","adv.","在外面"]],
+  "u4":[["weekend","n.","週末"],["market","n.","市場"],["website","n.","網站"],["ticket","n.","票"],["bring","v.","帶來"]],
+  "u8":[["famous","adj.","有名的"],["harbor","n.","港口"],["empty","adj.","空的"],["however","adv.","然而"],["review","n.","評論"]],
+  "u5":[["project","n.","計畫"],["glass","n.","玻璃"],["moment","n.","片刻"],["badly","adv.","嚴重地"]],
+  "u6":[["mistake","n.","錯誤"],["travel","v.","旅行"],["friendship","n.","友誼"],["letter","n.","信"],["plant","n.","植物"],["angry","adj.","生氣的"]],
+  "u9":[["thief","n.","小偷"],["upset","adj.","難過的"],["alone","adv.","獨自"],["building","n.","建築物"]]
+};
+const VQ_SENT = {
+  "paper-bag-princess":["The dragon flew around the world in just ten seconds.","The fierce dragon burned the forest with its fiery breath.","The prince lived in a beautiful castle on a hill.","Elizabeth came up with a clever plan to trick the dragon.","After so much flying, the dragon was too exhausted to move."],
+  "three-little-pigs-wolf":["The wolf says he only wanted to bake a cake for his grandmother.","He had a bad cold, so he couldn't stop sneezing.","He went next door to borrow a cup of sugar.","The whole story was just a big misunderstanding.","The wolf insists that he is innocent."],
+  "officer-buckle-gloria":["Officer Buckle visits schools to teach children about safety.","His most useful tip was to always tie your shoelaces.","Nobody was hurt in the accident, but the bus was damaged.","The whole school gathered in the hall for a morning assembly.","The students began to pay attention when Gloria started to dance."],
+  "chloe-and-the-lion":["The author wrote the words of the story.","The illustrator drew all the pictures in the book.","Use your imagination to picture a lion in the park.","The two friends began to argue about who was right.","Chloe rode the merry-go-round again and again."],
+  "battle-bunny":["Alex used his imagination to change the whole book.","In his version, the sweet bunny becomes an evil villain.","With a pencil, Alex transformed a quiet book into an action story.","The bunny builds a secret weapon in the forest.","His friends were planning a surprise party for his birthday."],
+  "pigeon-drive-bus":["The pigeon really wants to drive the bus.","He begs the reader again and again to let him drive.","When that doesn't work, he pleads with us to say yes.","He even tries to bargain with the reader.","Finally, he throws a big tantrum on the floor."],
+  "harry-potter-1":["On his eleventh birthday, Harry learns that he is a wizard.","Harry is an orphan who lives with his aunt and uncle.","At his new school, students study magic instead of math.","Harry is a natural at flying on a broomstick.","It takes courage to stand up to your friends."],
+  "holes":["Stanley's family believes they are under a curse.","Every day, the boys must dig a hole five feet deep.","The camp is in the middle of a dry desert.","Stanley was sent to the camp even though he was innocent.","Was it bad luck or fate that brought Stanley there?"],
+  "princess-diaries":["Mia finds out that she is really a princess.","As the only heir, she will one day rule the country.","Mia writes about her feelings in her diary every day.","Her grandmother gives her royal lessons on how to behave.","Before that, Mia was just an ordinary high school student."]
+};
+function vqStrip(t){ return String(t||"").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(); }
+function vqGlossOf(lists){
+  const seen = new Set(), out = [];
+  lists.forEach(list=>(list||[]).forEach(g=>{ if(!g || !g[0]) return; const k = String(g[0]).toLowerCase(); if(seen.has(k)) return; seen.add(k);
+    out.push(g.length > 2 ? [g[0], g[1]||"", g[2]||""] : [g[0], "", g[1]||""]); }));
+  return out;
+}
+function vqFromStory(s){
+  const text = VQ_SENT[s.id] || [s.intro?.en, ...(s.scenes||[]).map(x=>x.en), s.aside?.en, s.close?.en].filter(Boolean).map(vqStrip);
+  const cat = {fable:"伊索寓言", picturebook:"繪本", chapterbook:"章節書", lore:"歷史與經典"}[s.category] || "故事";
+  return {r:{topic:s.title}, lv:{title:s.zh||"", cefr:cat, text, gloss:vqGlossOf([s.vocab, s.gloss, STORY_GLOSS[s.id], VQ_EXTRA[s.id]]), ph:[]}};
+}
+function vqFromUnit(uid){
+  const u = UNIT_READS[uid];
+  const text = u.text || (u.menu ? [u.menu.head, ...u.menu.items.map(i=>i[2]), ...(u.menu.foot||[])] : u.chat ? u.chat.map(c=>c[1]) : []);
+  return {r:{topic:u.title}, lv:{title:u.zh||"", cefr:u.genre||"題組閱讀", text:text.map(vqStrip), gloss:vqGlossOf([u.gloss, VQ_EXTRA[uid]]), ph:[]}};
+}
+function vqPrintStory(id){ const s = storyById(id); if(!s) return; const {r, lv} = vqFromStory(s); rdOpenWorksheet([], "單字小考 — " + s.title, VQ_STYLE + vqSheetHTML(r, lv)); }
+function vqPrintUnit(uid){ if(!UNIT_READS[uid]) return; const {r, lv} = vqFromUnit(uid); rdOpenWorksheet([], "單字小考 — " + UNIT_READS[uid].title, VQ_STYLE + vqSheetHTML(r, lv)); }
 async function rdPrintWeek(mon, lvKey, quiz){   // quiz：改印單字考卷
   try{ toast("準備學習單中…"); await rdEnsure(READINGS.filter(r=>r.day ? r.day>=mon && r.day<=rdShift(mon,6) : rdFeatMonday(r)===mon)); }
   catch(e){ toast("文章載入失敗，請確認網路後再試"); return; }
@@ -17158,6 +17229,7 @@ function renderUnitRead(uid, keepScroll){
       <div class="rd-tools">${tts.ok?`<button class="btn btn-ghost" onclick="tts.speak(${JSON.stringify("PLACEHOLDER")},0.92)" id="urSpeakBtn">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`:""}
       </div>
       <div class="rd-gloss">${gloss}</div>
+      <div class="rd-tools rd-quiz-bar"><span class="rd-quiz-h">📝 單字考卷</span><button class="btn btn-ghost" onclick="vqPrintUnit('${uid}')">🖨 列印單字考卷</button><span class="lx-hint">英翻中・實戰應用・中翻英，一張 A4</span></div>
     </div>
     <h2 class="section" style="margin-top:22px">Questions<span class="zh-term">題組</span></h2>
     ${qs}
