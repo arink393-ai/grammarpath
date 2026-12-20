@@ -73,15 +73,22 @@ function clipsOf(s) {
   return [];
 }
 const AUD = new Audio(); let PLAY = 0;
+/* onState(k, i, m)：k = 'playing' | 'done' | 'blocked'（瀏覽器擋自動播放，要學生按 ▶） */
 function playSet(s, onState) {
   const my = ++PLAY, list = clipsOf(s); let i = 0;
   const next = () => {
     if (my !== PLAY) return;
     if (i >= list.length) { onState && onState('done'); return; }
-    const c = list[i++]; onState && onState('playing', i, list.length);
-    AUD.onended = () => setTimeout(next, s.p === 3 ? 350 : 700);
-    AUD.onerror = () => { try { const u = new SpeechSynthesisUtterance(c.text); u.lang = 'en-US'; u.rate = .95; u.onend = () => setTimeout(next, 500); speechSynthesis.speak(u); } catch (e) { setTimeout(next, 300); } };
-    AUD.src = c.src; AUD.play().catch(AUD.onerror);
+    const c = list[i++]; let moved = false, dog = 0;
+    const go = ms => { if (moved || my !== PLAY) return; moved = true; clearTimeout(dog); setTimeout(next, ms); };
+    onState && onState('playing', i, list.length);
+    const tts = () => { try { const u = new SpeechSynthesisUtterance(c.text); u.lang = 'en-US'; u.rate = .95; u.onend = () => go(500); speechSynthesis.speak(u);
+        dog = setTimeout(() => go(0), 3000 + c.text.length * 120);   // iOS 偶爾不觸發 onend，保底往下走
+      } catch (e) { go(300); } };
+    AUD.onended = () => go(s.p === 3 ? 350 : 700);
+    AUD.onerror = tts;
+    AUD.src = c.src;
+    AUD.play().catch(err => { if (my !== PLAY) return; if (err && err.name === 'NotAllowedError') { PLAY++; onState && onState('blocked'); } else tts(); });
   };
   next();
 }
@@ -104,8 +111,8 @@ function stem(s, reveal) {
   if (s.p === 7) return s.docs.map(docHTML).join('');
   return '';
 }
-/* 一個題組的作答介面。mode: 'practice'（每題立即對答案）或 'mock'（交卷才看） */
-function setHTML(s, mode, picks) {
+/* 一個題組的作答介面。mode: 'practice'（每題立即對答案）或 'mock'（交卷才看）；heard：音檔已播完 */
+function setHTML(s, mode, picks, pst, heard) {
   const qs = qsOf(s), listen = s.p <= 4, letterOnly = s.p <= 2;
   const showQ = (q, i) => {
     const pk = picks[q.qid], done = mode === 'practice' && pk !== undefined;
@@ -116,10 +123,10 @@ function setHTML(s, mode, picks) {
       ${done ? `<div class="ex ${pk === q.a ? '' : 'no'}"><b>${pk === q.a ? '答對了！' : `正確答案是 (${L[q.a]})。`}</b> ${esc(q.ex)}</div>` : ''}</div>`;
   };
   const allDone = qs.every(q => picks[q.qid] !== undefined);
-  return `${listen ? `<div class="player"><button data-act="play" aria-label="播放音檔">▶</button><div class="st grow" id="pst">${mode === 'mock' ? '音檔會自動播放一次（正式考試不能重播）' : '按 ▶ 播放，可重聽'}</div></div>` : ''}
+  return `${listen ? `<div class="player"><button data-act="play" aria-label="播放音檔">▶</button><div class="st grow" id="pst">${esc(pst || (mode === 'mock' ? '音檔會自動播放一次（正式考試不能重播）' : '按 ▶ 播放，可重聽'))}</div></div>` : ''}
     <div style="margin-top:14px">${stem(s)}</div>
     ${qs.map(showQ).join('')}
-    ${listen && mode === 'practice' && allDone ? `<div class="script"><b class="small muted">聽力原文 Transcript</b>${transcript(s)}</div>` : ''}`;
+    ${listen && mode === 'practice' && allDone && heard ? `<div class="script"><b class="small muted">聽力原文 Transcript</b>${transcript(s)}</div>` : ''}`;
 }
 
 /* ---------- 頁面 ---------- */
@@ -134,8 +141,8 @@ function home() {
     <p class="lede">新制多益題型的原創練習題。可以分 Part 練習、每題立即看解析，也可以做計時模擬測驗，算出估計分數。答錯的題目會自動收進錯題本。</p>
     <div class="bank"><span>🎧 聽力題庫 <b class="mono">${lq.length}</b> / ${TARGET} 題</span><span>📖 閱讀題庫 <b class="mono">${rq.length}</b> / ${TARGET} 題</span><span class="muted">題庫持續擴充中</span></div></section>
     <section class="sec"><div class="sec-h"><h2>⏱ 模擬測驗</h2>${last ? `<span class="small muted">上次估計：聽力 ${last.Ls}・閱讀 ${last.Rs}・總分 ${last.Ls + last.Rs}</span>` : ''}</div>
-      <div class="mock">${TESTS.map(t => `<button class="part" data-act="mock" data-t="${t.id}" data-sec="L"><span class="pn">${esc(t.title)}</span><b>🎧 聽力 ${allQ('L').length} 題</b><span class="small muted">約 45 分鐘・音檔各播一次・交卷才看答案</span></button>
-        <button class="part" data-act="mock" data-t="${t.id}" data-sec="R"><span class="pn">${esc(t.title)}</span><b>📖 閱讀 ${allQ('R').length} 題</b><span class="small muted">計時 75 分鐘・可前後翻頁・交卷才看答案</span></button>`).join('')}</div></section>
+      <div class="mock">${TESTS.map(t => { const ln = t.L.flatMap(qsOf).length, rn = t.R.flatMap(qsOf).length;
+        return `<button class="part" data-act="mock" data-t="${t.id}"><span class="pn">${esc(t.title)}・一整回</span><b>🎧 聽力 ${ln} 題 ＋ 📖 閱讀 ${rn} 題</b><span class="small muted">約 2 小時：聽力音檔各播一次 → 中場 → 閱讀計時 75 分鐘，最後一起交卷看分數</span></button>`; }).join('')}</div></section>
     <section class="sec"><div class="sec-h"><h2>🎧 聽力練習</h2><span class="small muted mono">${ls.done}/${ls.total} 題${ls.done ? `・答對 ${Math.round(ls.ok / ls.done * 100)}%` : ''}</span></div><div class="parts">${[1, 2, 3, 4].map(partCard).join('')}</div></section>
     <section class="sec"><div class="sec-h"><h2>📖 閱讀練習</h2><span class="small muted mono">${rs.done}/${rs.total} 題${rs.done ? `・答對 ${Math.round(rs.ok / rs.done * 100)}%` : ''}</span></div><div class="parts">${[5, 6, 7].map(partCard).join('')}</div></section>
     <section class="sec"><button class="part" data-act="wrong" style="width:100%"><span class="pn">REVIEW</span><b>📕 錯題本（${wrong} 組）</b><span class="small muted">答錯過的題組再練一次；重新答對就會自動移出。</span></button></section>
@@ -144,39 +151,89 @@ function home() {
 
 /* 練習：一次一個題組 */
 let RUN = null;
+const newRun = o => ({ i: 0, picks: {}, played: {}, heard: {}, pst: {}, ...o });
 function startPractice(list, title) {
   if (!list.length) { toast('這裡還沒有題目'); return; }
   const firstNew = list.findIndex(s => qsOf(s).some(q => !S.ans[q.qid]));
-  RUN = { mode: 'practice', list, i: Math.max(0, firstNew), title, picks: {} };
+  RUN = newRun({ mode: 'practice', list, i: Math.max(0, firstNew), title });
   go('run');
 }
-function startMock(tid, sec) {
-  const t = TESTS.find(x => x.id === tid), list = (sec === 'L' ? t.L : t.R).map(s => ({ ...s, test: tid }));
-  RUN = { mode: 'mock', sec, tid, list, i: 0, title: `${t.title}・${sec === 'L' ? '聽力' : '閱讀'}`, picks: {}, start: Date.now(), limit: sec === 'R' ? 75 * 60 : 0 };
+/* 模擬測驗＝一整回：聽力 100 題（音檔各播一次）→ 中場 → 閱讀 100 題（計時 75 分鐘），最後一起交卷 */
+function startMock(tid) {
+  const t = TESTS.find(x => x.id === tid);
+  const list = [...t.L.map(s => ({ ...s, test: tid, sec: 'L' })), ...t.R.map(s => ({ ...s, test: tid, sec: 'R' }))];
+  RUN = newRun({ mode: 'mock', tid, list, title: t.title, limit: 75 * 60, firstR: t.L.length });
+  if (!t.L.length) RUN.brk = true;
   go('run');
 }
 /* 直接在點擊當下畫面＋播音（iOS 要求音檔在使用者手勢內開始播放），不等 hashchange */
 function go(h) { if (location.hash !== '#' + h) history.pushState(null, '', '#' + h); route(); }
+const secOf = s => s.sec || PARTS[s.p].sec;
+/* 聽力題要把音檔聽完才能往下（檢討模式除外）；練習還要每題都作答 */
+function canNext() {
+  const R = RUN, s = R.list[R.i];
+  if (s.p <= 4 && !R.review && !R.heard[s.id]) return false;
+  return R.mode === 'mock' || qsOf(s).every(q => R.picks[q.qid] !== undefined);
+}
+function startAudio(s) {
+  const R = RUN, id = s.id;
+  if (R.mode === 'mock') R.played[id] = 1;
+  playSet(s, (k, i, m) => {
+    if (RUN !== R || R.list[R.i].id !== id) return;
+    if (k === 'done') R.heard[id] = 1;
+    if (k === 'blocked' && R.mode === 'mock') delete R.played[id];
+    R.pst[id] = k === 'done' ? (R.mode === 'mock' ? '播放完畢，請作答' : '播放完畢，可按 ▶ 重聽')
+      : k === 'blocked' ? '請按 ▶ 開始播放' : `播放中…（${i}/${m}）　選好答案也會播到完`;
+    const el = $('#pst'); if (el) el.textContent = R.pst[id];
+    if (k === 'done') paintKeep();   // 解鎖「下一組」、練習模式顯示原文
+  });
+}
 let TICK = 0;
+/* 只重畫畫面，不動音檔（作答時用，音檔繼續播） */
+function paint() {
+  const R = RUN;
+  if (R.brk) {
+    const t = TESTS.find(x => x.id === R.tid), rn = t.R.flatMap(qsOf).length;
+    app.innerHTML = `<section class="hero"><div class="eyebrow">${esc(R.title)}・中場</div><h1>聽力部分結束</h1>
+      <p class="lede">接下來是閱讀部分：${rn} 題，限時 75 分鐘。按下開始就計時，可以前後翻頁；時間到會自動交卷。</p></section>
+      <div class="nav"><button class="btn primary" data-act="startR">開始閱讀 ›</button></div>`;
+    return;
+  }
+  const s = R.list[R.i], sec = secOf(s), mock = R.mode === 'mock';
+  const pool = mock ? R.list.filter(x => x.sec === sec) : R.list, k = pool.indexOf(s);
+  const qsDone = pool.slice(0, k).reduce((a, x) => a + qsOf(x).length, 0), total = pool.reduce((a, x) => a + qsOf(x).length, 0);
+  const timed = mock && sec === 'R', last = R.i + 1 >= R.list.length;
+  const ok = canNext(), wait = s.p <= 4 && !R.review && !R.heard[s.id];
+  app.innerHTML = `<div class="qbar"><button class="btn" data-act="quit" style="min-height:38px;padding:6px 12px">✕</button>
+      <span class="chip">${mock ? (sec === 'L' ? '聽力・' : '閱讀・') : ''}${esc(PARTS[s.p].name)}</span><div class="bar"><i style="width:${Math.round(qsDone / total * 100)}%"></i></div>
+      <span class="small mono">${qsDone + 1}–${qsDone + qsOf(s).length} / ${total}</span>${timed ? '<span class="timer" id="timer"></span>' : ''}</div>
+    <p class="small muted">${esc(R.title)}・${esc(PARTS[s.p].tip)}</p>
+    <article class="card" style="margin-top:10px">${setHTML(s, R.mode, R.picks, R.pst[s.id], R.review || R.heard[s.id])}</article>
+    <div class="nav">${timed && R.i > R.firstR ? '<button class="btn" data-act="prev">‹ 上一組</button>' : ''}
+      ${!last ? `<button class="btn primary" data-act="next" ${ok ? '' : 'disabled'}>${wait ? '音檔播完才能往下' : '下一組 ›'}</button>`
+        : `<button class="btn terra" data-act="finish" ${ok ? '' : 'disabled'}>${mock ? '交卷，看成績' : '完成這一回'}</button>`}</div>`;
+  if (timed) tickNow();
+}
+function paintKeep() { const y = window.scrollY; paint(); window.scrollTo(0, y); }
+function tickNow() {
+  if (!RUN || !RUN.rStart) return clearInterval(TICK);
+  const R = RUN, left = R.limit - Math.floor((Date.now() - R.rStart) / 1000), t = $('#timer');
+  if (left <= 0) { clearInterval(TICK); toast('時間到！自動交卷'); return finish(); }
+  if (t) t.textContent = `⏱ ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+}
+/* 換題組：停掉上一組的音檔，畫新畫面，聽力題自動播放 */
 function runView() {
   if (!RUN) { location.hash = '#home'; return; }
-  stopAudio(); clearInterval(TICK);
-  const R = RUN, s = R.list[R.i], n = R.list.length, qsDone = R.list.slice(0, R.i).reduce((a, x) => a + qsOf(x).length, 0);
-  const total = R.list.reduce((a, x) => a + qsOf(x).length, 0);
-  const allPicked = qsOf(s).every(q => R.picks[q.qid] !== undefined);
-  app.innerHTML = `<div class="qbar"><button class="btn" data-act="quit" style="min-height:38px;padding:6px 12px">✕</button>
-      <span class="chip">${esc(PARTS[s.p].name)}</span><div class="bar"><i style="width:${Math.round(qsDone / total * 100)}%"></i></div>
-      <span class="small mono">${qsDone + 1}–${qsDone + qsOf(s).length} / ${total}</span>${R.limit ? '<span class="timer" id="timer"></span>' : ''}</div>
-    <p class="small muted">${esc(R.title)}・${esc(PARTS[s.p].tip)}</p>
-    <article class="card" style="margin-top:10px">${setHTML(s, R.mode, R.picks)}</article>
-    <div class="nav">${R.mode === 'mock' && R.sec === 'R' && R.i > 0 ? '<button class="btn" data-act="prev">‹ 上一組</button>' : ''}
-      ${R.i + 1 < n ? `<button class="btn primary" data-act="next" ${R.mode === 'practice' && !allPicked ? 'disabled' : ''}>下一組 ›</button>` : `<button class="btn terra" data-act="finish">${R.mode === 'mock' ? '交卷，看成績' : '完成這一回'}</button>`}</div>`;
-  if (s.p <= 4) {
-    const st = (k, i, m) => { const el = $('#pst'); if (el) el.textContent = k === 'done' ? (R.mode === 'mock' ? '播放完畢，請作答' : '播放完畢，可按 ▶ 重聽') : `播放中…（${i}/${m}）`; };
-    if (R.mode === 'mock') { if (!R.played) R.played = {}; if (!R.played[s.id]) { R.played[s.id] = 1; playSet(s, st); } else $('#pst').textContent = '這組已播放過'; }
-    R._st = st;
+  stopAudio();
+  const R = RUN;
+  paint();
+  if (!R.brk) {
+    const s = R.list[R.i];
+    if (s.p <= 4) {
+      if (R.mode === 'mock' && R.played[s.id]) { if (!R.heard[s.id]) R.heard[s.id] = 1; }
+      else if (!R.review) startAudio(s);
+    }
   }
-  if (R.limit) { const upd = () => { const left = R.limit - Math.floor((Date.now() - R.start) / 1000), t = $('#timer'); if (!t) return clearInterval(TICK); if (left <= 0) { clearInterval(TICK); toast('時間到！自動交卷'); return finish(); } t.textContent = `⏱ ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`; }; upd(); TICK = setInterval(upd, 1000); }
   window.scrollTo(0, 0);
 }
 function pick(qid, j) {
@@ -184,7 +241,7 @@ function pick(qid, j) {
   if (R.mode === 'practice' && R.picks[qid] !== undefined) return;
   R.picks[qid] = j;
   if (R.mode === 'practice') record(qid, j, j === q.a);
-  const y = window.scrollY; runView(); window.scrollTo(0, y);
+  paintKeep();   // 不呼叫 runView：音檔要繼續播完
 }
 function scale(sec, raw) {   // 粗略換算（非官方）
   const pts = sec === 'L' ? [[0, 5], [25, 110], [50, 260], [75, 390], [90, 465], [96, 495], [100, 495]] : [[0, 5], [25, 85], [50, 215], [75, 345], [90, 440], [97, 495], [100, 495]];
@@ -194,49 +251,56 @@ function scale(sec, raw) {   // 粗略換算（非官方）
 function finish() {
   const R = RUN; clearInterval(TICK); stopAudio();
   if (R.mode === 'practice') { RUN = null; toast('這一回練習完成！'); go('home'); return; }
-  const qs = R.list.flatMap(qsOf); let ok = 0; const byPart = {};
-  qs.forEach(q => { const pk = R.picks[q.qid], good = pk === q.a; if (pk !== undefined) record(q.qid, pk, good); if (good) ok++; });
+  const byPart = {}, res = {};
+  ['L', 'R'].forEach(sec => {
+    const qs = R.list.filter(s => s.sec === sec).flatMap(qsOf); let ok = 0;
+    qs.forEach(q => { const pk = R.picks[q.qid], good = pk === q.a; if (pk !== undefined) record(q.qid, pk, good); if (good) ok++; });
+    res[sec] = { ok, n: qs.length, sc: qs.length ? scale(sec, Math.round(ok / qs.length * 100)) : 0 };
+  });
   R.list.forEach(s => qsOf(s).forEach(q => { const b = byPart[s.p] = byPart[s.p] || [0, 0]; b[1]++; if (R.picks[q.qid] === q.a) b[0]++; }));
-  const raw = Math.round(ok / qs.length * 100), sc = scale(R.sec, raw);
-  const prev = S.mocks.filter(m => m.t === R.tid).pop() || {};
-  const m = { at: Date.now(), t: R.tid, Ls: R.sec === 'L' ? sc : (prev.Ls || 0), Rs: R.sec === 'R' ? sc : (prev.Rs || 0), [R.sec + 'raw']: ok };
-  S.mocks.push(m); save();
-  R.result = { ok, n: qs.length, sc, byPart }; go('result');
+  S.mocks.push({ at: Date.now(), t: R.tid, Ls: res.L.sc, Rs: res.R.sc, Lraw: res.L.ok, Rraw: res.R.ok }); save();
+  R.result = { res, byPart }; go('result');
 }
 function resultView() {
   const R = RUN; if (!R || !R.result) { location.hash = '#home'; return; }
-  const { ok, n, sc, byPart } = R.result;
+  const { res, byPart } = R.result, ok = res.L.ok + res.R.ok, n = res.L.n + res.R.n;
+  const box = (lab, v, sub) => `<div class="grow"><div class="small muted">${lab}</div><div class="score mono">${v}</div><div class="small muted">${sub}</div></div>`;
   app.innerHTML = `<section class="hero"><div class="eyebrow">${esc(R.title)}</div><h1>答對 ${ok} / ${n} 題</h1></section>
-    <article class="card stack"><div class="row"><div class="grow"><div class="small muted">估計${R.sec === 'L' ? '聽力' : '閱讀'}分數（滿分 495）</div><div class="score mono">${sc}</div></div></div>
+    <article class="card stack"><div class="row">${box('估計總分', res.L.sc + res.R.sc, '滿分 990')}${box('聽力', res.L.sc, `答對 ${res.L.ok}/${res.L.n}`)}${box('閱讀', res.R.sc, `答對 ${res.R.ok}/${res.R.n}`)}</div>
       ${Object.entries(byPart).map(([p, [a, b]]) => `<div class="prow"><span>Part ${p}</span><div class="bar"><i style="width:${Math.round(a / b * 100)}%"></i></div><b>${a}/${b}</b></div>`).join('')}
       <p class="small muted">估計分數依答對率粗略換算，僅供參考，非 ETS 官方換算。</p></article>
     <div class="nav"><button class="btn primary" data-act="review">看詳解（逐題檢討）</button><a class="btn" href="#home">回首頁</a></div>`;
 }
-function reviewMock() { const R = RUN; RUN = { mode: 'practice', list: R.list, i: 0, title: R.title + '・檢討', picks: { ...R.picks } }; go('run'); }
+function reviewMock() { const R = RUN; RUN = newRun({ mode: 'practice', review: true, list: R.list, title: R.title + '・檢討', picks: { ...R.picks } }); go('run'); }
 
 /* ---------- 路由與互動 ---------- */
 function route() {
   const h = location.hash.slice(1) || 'home';
   if (h === 'run') return runView();
   if (h === 'result') return resultView();
-  RUN = h === 'home' ? null : RUN; home();
+  RUN = h === 'home' ? null : RUN; clearInterval(TICK); home();
 }
 window.addEventListener('hashchange', route);
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act;
   if (a === 'part') { const p = +el.dataset.p; return startPractice(SETS.filter(s => s.p === p), PARTS[p].name); }
-  if (a === 'mock') return startMock(el.dataset.t, el.dataset.sec);
+  if (a === 'mock') return startMock(el.dataset.t);
   if (a === 'wrong') return startPractice(wrongList(), '錯題本');
   if (a === 'pick') return pick(el.dataset.q, +el.dataset.j);
-  if (a === 'play') { const s = RUN.list[RUN.i]; if (RUN.mode === 'mock') return toast('模擬測驗的音檔只播一次'); return playSet(s, RUN._st); }
-  if (a === 'next') { RUN.i++; return runView(); }
+  if (a === 'play') { const s = RUN.list[RUN.i]; if (RUN.mode === 'mock' && RUN.played[s.id]) return toast('模擬測驗的音檔只播一次'); return startAudio(s); }
+  if (a === 'next') {
+    if (!canNext()) return;
+    RUN.i++;
+    if (RUN.mode === 'mock' && RUN.i === RUN.firstR && !RUN.rStart) { stopAudio(); RUN.brk = true; paint(); return window.scrollTo(0, 0); }
+    return runView();
+  }
+  if (a === 'startR') { RUN.brk = false; RUN.rStart = Date.now(); clearInterval(TICK); TICK = setInterval(tickNow, 1000); return runView(); }
   if (a === 'prev') { RUN.i--; return runView(); }
   if (a === 'finish') { if (RUN.mode === 'mock') { const left = RUN.list.flatMap(qsOf).filter(q => RUN.picks[q.qid] === undefined).length; if (left && !confirm(`還有 ${left} 題沒作答，確定要交卷嗎？`)) return; } return finish(); }
   if (a === 'review') return reviewMock();
-  if (a === 'quit') { if (!RUN || RUN.mode !== 'mock' || confirm('確定要離開模擬測驗嗎？這次的作答不會保留。')) { RUN = null; go('home'); } }
+  if (a === 'quit') { if (!RUN || RUN.mode !== 'mock' || confirm('確定要離開模擬測驗嗎？這次的作答不會保留。')) { clearInterval(TICK); RUN = null; go('home'); } }
 });
-
 (async function boot() {
   loadS();
   await cloudInit();
