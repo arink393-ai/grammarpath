@@ -65,7 +65,7 @@ async function cloudPush() {
 
 /* ---------- 聽力播放：一個題組＝一串音檔，依序播放 ---------- */
 function clipsOf(s) {
-  const f = n => `audio/${s.id}-${n}.mp3`;
+  const f = n => `audio/${s.id}-${n}.mp3${s.av ? '?v=' + s.av : ''}`;   // av：重錄過的題組換版號，避免舊快取
   if (s.p === 1) return s.opts.map((o, i) => ({ src: f(i + 1), text: `${L[i]}. ${o}` }));
   if (s.p === 2) return [{ src: f(0), text: s.q }, ...s.opts.map((o, i) => ({ src: f(i + 1), text: `${L[i]}. ${o}` }))];
   if (s.p === 3) return s.lines.map((ln, i) => ({ src: f(i + 1), text: ln[1] }));
@@ -97,7 +97,7 @@ function transcript(s) {
 }
 const docHTML = d => `<div class="doc"><span class="dh">${esc(d.kind)}</span>${d.title ? `<span class="dt">${esc(d.title)}</span>` : ''}${esc(d.text)}</div>`;
 function stem(s, reveal) {
-  if (s.p === 1) return `<img class="photo" src="img/${esc(s.img)}" alt="${esc(s.alt)}">`;
+  if (s.p === 1) return `<figure class="pfig"><img class="photo" src="img/${esc(s.img)}" alt="${esc(s.alt)}">${s.src ? `<figcaption><a href="${esc(s.src)}" target="_blank" rel="noopener">照片：Pexels</a></figcaption>` : ''}</figure>`;
   if (s.p === 2) return `<p class="muted small">Mark your answer on your answer sheet.（題目與選項只會念出來，不印在題本上）</p>`;
   if (s.p === 5) return `<p class="qtext">${esc(s.q).replace('-------', '<span class="blank">______</span>')}</p>`;
   if (s.p === 6) return `<div class="doc"><span class="dh">${esc(s.kind)}</span>${s.head ? `<span class="dt">${esc(s.head)}</span>` : ''}${esc(s.text).replace(/\[(\d)\]/g, (m, n) => `<span class="blank">(${n}) ______</span>`)}</div>`;
@@ -139,7 +139,7 @@ function home() {
     <section class="sec"><div class="sec-h"><h2>🎧 聽力練習</h2><span class="small muted mono">${ls.done}/${ls.total} 題${ls.done ? `・答對 ${Math.round(ls.ok / ls.done * 100)}%` : ''}</span></div><div class="parts">${[1, 2, 3, 4].map(partCard).join('')}</div></section>
     <section class="sec"><div class="sec-h"><h2>📖 閱讀練習</h2><span class="small muted mono">${rs.done}/${rs.total} 題${rs.done ? `・答對 ${Math.round(rs.ok / rs.done * 100)}%` : ''}</span></div><div class="parts">${[5, 6, 7].map(partCard).join('')}</div></section>
     <section class="sec"><button class="part" data-act="wrong" style="width:100%"><span class="pn">REVIEW</span><b>📕 錯題本（${wrong} 組）</b><span class="small muted">答錯過的題組再練一次；重新答對就會自動移出。</span></button></section>
-    <p class="small muted" style="margin-top:22px">本區題目、對話與文章皆為 English Cat Island 原創，題型比照新制多益；估計分數僅供參考，非 ETS 官方換算。</p>`;
+    <p class="small muted" style="margin-top:22px">本區題目、對話與文章皆為 English Cat Island 原創，題型比照新制多益；Part 1 照片來自 Pexels（Pexels 授權，可免費商用）；估計分數僅供參考，非 ETS 官方換算。</p>`;
 }
 
 /* 練習：一次一個題組 */
