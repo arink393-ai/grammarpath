@@ -112,3 +112,39 @@ p { margin: 0; }
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: var(--ink); color: var(--cream); padding: 10px 18px; border-radius: 99px; font-size: 14px; opacity: 0; pointer-events: none; transition: .25s; max-width: calc(100vw - 32px); text-align: center; }
 #toast.show { opacity: 1; transform: translateX(-50%); }
 @media (prefers-reduced-motion: reduce) { #toast { transition: none; } }
+
+/* 學習模式／模擬考模式切換 */
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 5px; border-radius: 18px; background: var(--cream); border: 1px solid var(--line); }
+.modes button { display: grid; gap: 2px; text-align: left; padding: 11px 14px; border: 1px solid transparent; border-radius: 14px; background: transparent; color: var(--body); font: inherit; cursor: pointer; }
+.modes button b { font: 700 15.5px var(--sans); color: var(--navy); }
+.modes button span { font-size: 12.5px; color: var(--muted); }
+.modes button.on { background: var(--paper); border-color: var(--terra-line); box-shadow: var(--shadow); }
+.modes button.on b { color: var(--ink); }
+.modes button:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; }
+.modedesc { margin: 14px 2px 0; font-size: 14px; color: var(--body); max-width: 62ch; }
+/* 模擬考：每一回一張卡，列出小階段 */
+.tests { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 16px; }
+.tcard h2 { margin: 0; }
+.pred { margin: -2px 0 10px; padding: 8px 12px; border-radius: 12px; background: var(--sage-bg); border: 1px solid var(--sage-line); color: var(--body); }
+.pred b { color: var(--ink); }
+.stages { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.stages li { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; font-size: 14.5px; color: var(--ink); }
+.stages li small { display: block; font-size: 12px; color: var(--muted); }
+.stages .sn { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 600 12.5px var(--mono); background: var(--cream); color: var(--muted); border: 1px solid var(--line); }
+.stages li.done .sn { background: var(--sage); border-color: var(--sage); color: #fff; }
+.stages li.next { background: var(--terra-bg); }
+.stages li.next .sn { background: var(--terra); border-color: var(--terra); color: #fff; }
+.stages .sc { font-size: 13.5px; color: var(--sage); font-weight: 600; font-variant-numeric: tabular-nums; }
+.tcard .nav { margin-top: 12px; }
+/* 階段成績 */
+.stats { display: flex; gap: 10px; flex-wrap: wrap; }
+.stat { flex: 1; min-width: 88px; display: grid; gap: 2px; padding: 12px 14px; border-radius: 14px; background: var(--cream); border: 1px solid var(--line); }
+.stat span { font-size: 13px; color: var(--muted); }
+.stat b { font: 700 32px var(--serif); color: var(--ink); font-variant-numeric: tabular-nums; }
+.stat.ok { background: var(--sage-bg); border-color: var(--sage-line); } .stat.ok b { color: var(--sage); }
+.stat.no { background: var(--bad-bg); border-color: var(--bad-bg); } .stat.no b { color: var(--bad); }
+.strip { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.strip i { width: 22px; height: 7px; border-radius: 99px; background: var(--line); }
+.strip i.d { background: var(--sage); }
+.strip span { margin-left: 6px; }
+.row.top { align-items: flex-start; }
