@@ -6,10 +6,11 @@
 （--check 只檢查不改檔，有不一致時回傳 1，可放進測試）
 
 規則：
-  - index.html、vocab/index.html 裡的 <script src> 與 stylesheet <link href>（同網域）全部列入
+  - index.html（及 exams.html、ted.html）裡的 <script src> 與 stylesheet <link href>（同網域）全部列入
   - curriculum/*.json 的版本取自 curriculum-loader.js
-  - 單字書資料版本取自 vocab/book-loader.js，並檢查 vocab-quest.js 的 VQ_DATA_V 一致
-  - 單字補充資料（vocab/info/*.js）版本取自 vocab/app.js 的 INFO_V
+  - 單字書資料（vocab/data/*.js）版本取自 busstop/app.js，並檢查 index.html loadWordBank 的 V 一致
+  - 單字補充資料（vocab/info/*.js）版本取自 busstop/app.js
+  - vocab/index.html 已改成轉址到 busstop/（每日單字 2026-12-19 退役），只快取轉址頁本身
   - 課程詳解（curriculum/notes/*.json）版本取自 lesson-notes.js 的 LN_V
 """
 import glob, os, re, sys
@@ -30,14 +31,17 @@ def main():
     check = '--check' in sys.argv
     errs = []
     cur_v = re.search(r"curriculum/'\+id\+'\.json\?v=(\d+)", rd('curriculum-loader.js')).group(1)
-    data_v = re.search(r"data/'\+id\+'\.js\?v=(\d+)", rd('vocab/book-loader.js')).group(1)
-    vq_v = re.search(r'const VQ_DATA_V = (\d+);', rd('vocab-quest.js')).group(1)
-    if vq_v != data_v: errs.append(f'vocab-quest.js VQ_DATA_V={vq_v} 與 book-loader.js 的 v={data_v} 不一致')
-    info_v = re.search(r'const INFO_V = (\d+);', rd('vocab/app.js')).group(1)
+    # 單字資料由暖陽單字 BusStop 7000（busstop/app.js）讀取；首頁的單字遊戲（loadWordBank）也讀同一份
+    bs = rd('busstop/app.js')
+    data_v = re.search(r"vocab/data/' \+ id \+ '\.js\?v=(\d+)", bs).group(1)
+    info_v = re.search(r"vocab/info/' \+ c \+ '\.js\?v=(\d+)", bs).group(1)
+    wb = re.search(r'function loadWordBank\(\)\{.*?const V = (\d+);', rd('index.html'), re.S)
+    if not wb: errs.append('index.html 找不到 loadWordBank 的 const V')
+    elif wb.group(1) != data_v: errs.append(f'index.html loadWordBank V={wb.group(1)} 與 busstop/app.js 的 vocab/data v={data_v} 不一致')
     notes_v = re.search(r'const LN_V = (\d+);', rd('lesson-notes.js')).group(1)
     shards = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(REPO, 'vocab', 'info', '*.js')))
 
-    idx, voc = page_assets('index.html'), page_assets('vocab/index.html')
+    idx = page_assets('index.html')
     # 獨立子頁（歷屆試題、TED 專區）：自成一頁，需各自列入離線清單與 SHELL，否則離線打不開
     EXTRA_PAGES = ['exams.html', 'ted.html']
     extra = list(dict.fromkeys(pp for pg in EXTRA_PAGES for pp in [pg] + page_assets(pg)))
@@ -46,13 +50,13 @@ def main():
     art += sorted(os.path.relpath(p, REPO) for p in glob.glob(os.path.join(REPO, 'art/writing/*.jpg')))
     # 課程貓咪圖（原本 base64 內嵌在 index.html，2026-10-27 抽成檔案，index 改版時不必重下載）
     art += sorted('art/breeds/'+os.path.basename(f) for f in glob.glob(os.path.join(REPO, 'art', 'breeds', '*.webp')))
-    core = ['index.html'] + extra + art + idx + [f'curriculum/{l}.json?v={cur_v}' for l in ('basic', 'intermediate', 'advanced')] + [f'curriculum/notes/{l}.json?v={notes_v}' for l in ('basic', 'intermediate', 'advanced')] + ['vocab/'] + voc
+    core = ['index.html'] + extra + art + idx + [f'curriculum/{l}.json?v={cur_v}' for l in ('basic', 'intermediate', 'advanced')] + [f'curriculum/notes/{l}.json?v={notes_v}' for l in ('basic', 'intermediate', 'advanced')] + ['vocab/']
     # 閱讀文章內文（readings/<YYYY-MM>.json，打開文章才下載）也要能離線
     m = re.search(r'const READINGS_FILES = (\{[^}]*\});', rd('index.html'))
     if m: core += list(__import__('json').loads(m.group(1)).values())
     else: errs.append('index.html 找不到 READINGS_FILES（請執行 python3 tools/build_readings.py）')
     core = list(dict.fromkeys(core)) + ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2']
-    shell = ['./', './index.html'] + ['./' + a for a in extra] + ['./' + a for a in art] + ['./' + a for a in idx] + ['./manifest.webmanifest', './vocab/'] + ['./' + a for a in voc] + \
+    shell = ['./', './index.html'] + ['./' + a for a in extra] + ['./' + a for a in art] + ['./' + a for a in idx] + ['./manifest.webmanifest', './vocab/'] + \
             ['./icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-180.png']
     shell = list(dict.fromkeys(shell))
 

@@ -1,6 +1,5 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const {createCurriculumLoader}=require('../curriculum-loader.js');
-const {createBookLoader}=require('../vocab/book-loader.js');
 const {createManager,CORE,INFO,CACHE}=require('../offline-content.js');
 function metadata(){const text=fs.readFileSync('index.html','utf8');return vm.runInNewContext(text.slice(text.indexOf('const DATA ='),text.indexOf('\n\n/* =====================================================\n   Store'))+';DATA');}
 test('curriculum loads one requested level, preserving catalog object identities',async()=>{
@@ -14,11 +13,6 @@ test('incomplete curriculum is rejected without partially mutating lessons and c
  const loader=createCurriculumLoader(data,async()=>({ok:true,json:async()=>fail?[]:JSON.parse(fs.readFileSync('curriculum/basic.json'))}));
  await assert.rejects(loader.load('basic'));assert.equal(loader.loaded.size,0);assert.equal(data.lessons[0].q,undefined);fail=false;await loader.load('basic');assert.ok(data.lessons[0].q);
 });
-test('word books are loaded once on demand and a failed download can retry',async()=>{
- const books=[],catalog=[{id:'jh7'},{id:'jh8'}];let fail=true,calls=0;
- const loader=createBookLoader(books,catalog,async()=>{calls++;if(fail)throw Error('offline');books.push({id:'jh7',words:[{w:'cat'}]})});
- assert.equal(calls,0);await assert.rejects(loader.load('jh7'));fail=false;await Promise.all([loader.load('jh7'),loader.load('jh7')]);assert.equal(calls,2);await loader.load('jh7');assert.equal(calls,2);assert.equal(books.length,1);
-});
 function cacheStore(){const stores=new Map();return {stores,keys:async()=>[...stores.keys()],delete:async k=>stores.delete(k),open:async name=>{if(!stores.has(name))stores.set(name,new Map());const m=stores.get(name);return {match:async url=>m.get(new URL(typeof url==='string'?url:url.url,'https://example.test/grammarpath/').href),put:async(url,response)=>m.set(new URL(url,'https://example.test/grammarpath/').href,response)}}};}
 test('offline downloads use Pages subpath and include only selected large word book',async()=>{
  const caches=cacheStore(),seen=[],manager=createManager('https://example.test/grammarpath/',caches,async url=>{seen.push(url);return new Response('ok')});
@@ -30,8 +24,8 @@ test('failed offline download never reports complete and can retry',async()=>{
  const caches=cacheStore();let failed=true;const manager=createManager('https://example.test/grammarpath/',caches,async url=>new Response('',{status:failed&&url.includes('curriculum/basic')?503:200}));
  await assert.rejects(manager.download({}));assert.equal(await manager.ready({}),false);failed=false;await manager.download({});assert.equal(await manager.ready({}),true);
 });
-test('offline manifest includes exact script and stylesheet versions used by both entry pages',()=>{
- for(const file of ['index.html','vocab/index.html']){const base=new URL(file,'https://example.test/grammarpath/');for(const match of fs.readFileSync(file,'utf8').matchAll(/<(?:script[^>]*src|link[^>]*rel="stylesheet"[^>]*href)="([^"]+)"/g)){
+test('offline manifest includes exact script and stylesheet versions used by every cached page',()=>{
+ for(const file of ['index.html','exams.html','ted.html']){const base=new URL(file,'https://example.test/grammarpath/');for(const match of fs.readFileSync(file,'utf8').matchAll(/<(?:script[^>]*src|link[^>]*rel="stylesheet"[^>]*href)="([^"]+)"/g)){
  const url=new URL(match[1],base);if(url.origin!==base.origin)continue;
  assert.ok(CORE.some(path=>new URL(path,'https://example.test/grammarpath/').href===url.href),'Missing '+match[1]);
  }}

@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v356-toeic";
+const CACHE = "eci-v357-sync-assets";
 const SHELL = [
   "./",
   "./index.html",
@@ -104,8 +104,6 @@ const SHELL = [
   "./gc-coach.js?v=2",
   "./manifest.webmanifest",
   "./vocab/",
-  "./vocab/books.js",
-  "./offline-content.js?v=9",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/maskable-512.png",
