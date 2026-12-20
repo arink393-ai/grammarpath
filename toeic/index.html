@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>多益刷題區 TOEIC Practice</title>
+<meta name="description" content="新制多益聽力（Part 1–4）與閱讀（Part 5–7）原創練習題：分 Part 練習、計時模擬測驗、錯題本與估計分數。">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="topbar"><a class="crumb" href="../#/home">‹ English Cat Island</a><span id="acct" class="acct"></span></header>
+<main id="app" class="wrap" aria-live="polite"><p class="loading">題庫載入中…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  // 與 English Cat Island 主站同一個 Supabase 專案（anon key 可公開，資料由 RLS 保護）
+  window.VR_SUPABASE = {
+    url: "https://ygmtpcrnoqxziiyrnmmq.supabase.co",
+    key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlnbXRwY3Jub3F4emlpeXJubW1xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODk5MzIzMjYsImV4cCI6MjEwNTUwODMyNn0.a_o8Hgbbf2pawUc_eSN0y7lF4MXcpg6iOe-akigjcOM"
+  };
+</script>
+<script src="data/t1-listening.js?v=1"></script>
+<script src="data/t1-reading.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

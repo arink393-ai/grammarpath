@@ -3197,6 +3197,7 @@ function renderHome(){
       <button class="btn btn-ghost" onclick="location.hash='#/resources'">🔤 Resources 發音·片語·慣用語</button>
       <a class="btn btn-ghost" href="busstop/">🚌 背單字・暖陽單字 BusStop 7000</a>
       <a class="btn btn-ghost" href="exams.html">📝 歷屆試題 Past Papers</a>
+      <a class="btn btn-ghost" href="toeic/">🎧 多益刷題區 TOEIC Practice</a>
       <a class="btn btn-ghost" href="ted.html">🎬 TED 教育專區 TED Talks</a>
     </div>
     <section class="card" id="offline-content-panel"></section>
@@ -19616,7 +19617,7 @@ function tName(id){ const p = TDATA.profiles.find(x=>x.id===id); return p ? (p.n
 function paintTeacher(){
   const students = TDATA.profiles.filter(p=>p.role!=="teacher" && !(typeof siArchived==="function" && siArchived(p.id)));   // 已封存的學生不列入（「學生進度」分頁自己另外顯示）
   const progById = {}; TDATA.progress.forEach(p=>progById[p.user_id]=p);
-  const tabs = [["students","👧 學生進度"],["homework","📝 作業繳交"],["groups","👥 分組"],["fables","🦊 寓言練習"],["vocab","🧠 背單字"],["reflect","📓 反思／每日"],["stats","📊 全班統計"],["prep","📚 備課錦囊"]];
+  const tabs = [["students","👧 學生進度"],["homework","📝 作業繳交"],["groups","👥 分組"],["fables","🦊 寓言練習"],["vocab","🧠 背單字・多益"],["reflect","📓 反思／每日"],["stats","📊 全班統計"],["prep","📚 備課錦囊"]];
   const tabBar = `<div class="tc-tabs">${tabs.map(([k,l])=>`<button class="tc-tab ${TTAB===k?'active':''}" onclick="TTAB='${k}';paintTeacher()">${l}</button>`).join("")}</div>`;
   let body = "";
 
@@ -19696,7 +19697,23 @@ function tcVocabBody(students){
   const d0 = new Date(), T = Math.floor((d0.getTime() - d0.getTimezoneOffset()*60000)/86400000);
   // 這些欄位來自學生端同步的資料，一律轉成數字再顯示（避免被塞入 HTML）
   const num = v => { const n = Number(v); return Number.isFinite(n) ? n : 0; };
-  return tcBusStopBody(students, T, num);
+  return tcBusStopBody(students, T, num) + tcToeicBody(students, num);
+}
+/* ---- 多益刷題區（toeic/）進度：vocab_progress 表 book_id = toeic；words＝每題作答、days.meta＝聽讀統計、days.mocks＝模擬測驗 ---- */
+function tcToeicBody(students, num){
+  const byUser = {}; (TDATA.vocab||[]).filter(r=>r.book_id==='toeic').forEach(r=>{ byUser[r.user_id]=r; });
+  const used = students.filter(p=>byUser[p.id]).length;
+  const sec = x => { const d = num(x&&x.done), t = num(x&&x.total), ok = num(x&&x.ok); return `${d} / ${t||"?"}<div class="tc-sub">${d ? `答對 ${Math.round(ok/d*100)}%` : "—"}</div>`; };
+  const rows = students.filter(p=>byUser[p.id]).map(p=>{
+    const r = byUser[p.id], meta = (r.days && r.days.meta) || {}, mocks = (r.days && Array.isArray(r.days.mocks)) ? r.days.mocks : [];
+    const m = mocks[mocks.length-1], wrong = Object.values(r.words||{}).filter(x=>x && typeof x==='object' && !x.ok).length;
+    const last = r.last_active ? new Date(r.last_active).toLocaleDateString("zh-TW",{month:"numeric",day:"numeric"}) : "—";
+    const mk = m ? `聽 ${num(m.Ls)}・讀 ${num(m.Rs)}<div class="tc-sub">合計 ${num(m.Ls)+num(m.Rs)}・${new Date(num(m.at)).toLocaleDateString("zh-TW",{month:"numeric",day:"numeric"})}</div>` : "—";
+    return `<tr><td>${esc(p.name||"")}<div class="tc-sub">${esc(p.email||"")}</div></td><td class="num">${sec(meta.L)}</td><td class="num">${sec(meta.R)}</td><td class="num">${mk}</td><td class="num">${mocks.length}</td><td class="num">${wrong}</td><td class="num">${last}</td></tr>`;
+  }).join("") || `<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:20px">還沒有學生用過多益刷題區。</td></tr>`;
+  return `<h3 style="margin:30px 0 6px">📝 多益刷題區 TOEIC</h3>
+    <p class="tc-sub" style="margin:0 0 12px">學生在 <a href="toeic/" target="_blank" rel="noopener">多益刷題區</a> 登入後的作答紀錄。用過的學生：<b>${used} / ${students.length}</b> 人（只列出用過的學生）。<br>估計分數依答對率粗略換算，僅供參考；「錯題」＝最近一次作答仍答錯的題數。</p>
+    <div class="tc-tablewrap"><table class="tc-table"><thead><tr><th>學生 Student</th><th>聽力已做</th><th>閱讀已做</th><th>最近模擬測驗（估計）</th><th>模考次數</th><th>錯題</th><th>最後使用</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 /* ---- 暖陽單字 BusStop 7000（busstop/）進度：vocab_progress 表 book_id = busstop7000 ---- */
 function tcBusStopBody(students, T, num){

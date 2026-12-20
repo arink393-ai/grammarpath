@@ -934,7 +934,7 @@ async function migrateFromVocab() {
         else if (rest === 'vr:settings') bookId = (JSON.parse(localStorage.getItem(key) || '{}') || {}).bookId; } catch (_) {}
     }
     if (CLOUD.user && CLOUD.sb) {
-      const { data } = await CLOUD.sb.from('vocab_progress').select('book_id,words,book_data').eq('user_id', CLOUD.user.id).neq('book_id', BOOK_ID);
+      const { data } = await CLOUD.sb.from('vocab_progress').select('book_id,words,book_data').eq('user_id', CLOUD.user.id).neq('book_id', BOOK_ID).neq('book_id', 'toeic');   // 多益刷題區的作答紀錄不是單字
       for (const r of data || []) { prog[r.book_id] = { ...(r.words || {}), ...(prog[r.book_id] || {}) }; if (r.book_data && !custom.some(b => b.id === r.book_id)) custom.push(r.book_data); }
     }
   } catch (e) { return; }   // 讀不到就下次再搬

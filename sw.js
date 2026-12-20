@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v355-remove-daily-vocab";
+const CACHE = "eci-v356-toeic";
 const SHELL = [
   "./",
   "./index.html",
