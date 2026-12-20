@@ -279,3 +279,12 @@ body.focus #tabbar { display: none; }
 .ygcap { margin-top: 8px; font-size: 15px; }
 .ygcap mark { background: var(--caramel-soft); color: inherit; }
 #tabbar a span { white-space: nowrap; }
+
+/* 英文解釋（本站自寫）＋劍橋字典連結 */
+.edef { display: flex; align-items: baseline; gap: 8px; width: 100%; text-align: left; border: 0; background: var(--card-2); border-radius: 12px; padding: 9px 12px; margin-top: 10px; font: inherit; color: var(--ink); cursor: pointer; line-height: 1.45; }
+.edef[hidden] { display: none; }
+.edef-tag { flex: none; font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid currentColor; border-radius: 6px; padding: 0 5px; }
+.edef-t { font-size: 15.5px; }
+.camb-row { margin: 8px 0 0; font-size: 13.5px; }
+.camb { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.camb-btn { margin-top: 8px; color: var(--ink); text-align: center; }

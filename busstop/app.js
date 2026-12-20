@@ -1,6 +1,6 @@
 /* 暖陽單字 BusStop 7000 — 通勤 12 分鐘學測單字
    資料：../vocab/data/gsat1–6.js（大考中心高中英文參考詞彙表 1–6 級，首頁單字遊戲也讀同一份、共用快取）
-   音標：../vocab/info/<字首>.js；真人發音：../vocab/audio/<字首>/<slug>.mp3（單字與例句）
+   音標、英文解釋：../vocab/info/<字首>.js；真人發音：../vocab/audio/<字首>/<slug>.mp3（單字與例句）
    進度存在這台裝置的 localStorage（bs7:state）。 */
 'use strict';
 const $ = s => document.querySelector(s);
@@ -121,10 +121,17 @@ const levelLabel = w => w.vf ? `第 ${w.vf.g} 組・${w.vf.gt}` : ROUTE && ROUTE
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
-  return loadScript('../vocab/info/' + c + '.js?v=13').catch(() => {});
+  return loadScript('../vocab/info/' + c + '.js?v=14').catch(() => {});
 }
-function fillPh(w) { loadInfo(w.w).then(() => { const p = $('#ph'); if (p && p.dataset.k === w.k && !p.textContent) p.textContent = ph(w); }); }   // 只補「目前畫面上那個字」的音標
+function fillPh(w) { loadInfo(w.w).then(() => {   // 只補「目前畫面上那個字」的音標與英文解釋
+  const p = $('#ph'); if (p && p.dataset.k === w.k && !p.textContent) p.textContent = ph(w);
+  const d = $('#edef'); if (d && d.dataset.k === w.k && d.hidden && edef(w)) { d.querySelector('.edef-t').textContent = edef(w); d.dataset.w = edef(w); d.hidden = false; }
+}); }
 const ph = w => { const e = INFO[w.k] || INFO[w.w]; return e ? (e.us || e.uk || '') : ''; };
+/* 英文解釋：本站自寫的學習者版解釋（tools/vocab-src/defs/）；完整解釋連到劍橋字典 */
+const edef = w => { const e = INFO[w.k] || INFO[w.w]; return (e && e.def) || ''; };
+const cambUrl = w => 'https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q=' + encodeURIComponent(String(w.w).split('/')[0].replace(/\(.*?\)/g, '').trim());
+const cambLink = (w, cls) => `<a class="${cls}" href="${esc(cambUrl(w))}" target="_blank" rel="noopener">📖 劍橋字典查完整英文解釋 ↗</a>`;
 const POSZH = { 'n.': '名詞', 'v.': '動詞', 'adj.': '形容詞', 'adv.': '副詞', 'prep.': '介係詞', 'conj.': '連接詞', 'pron.': '代名詞', 'art.': '冠詞', 'aux.': '助動詞', 'interj.': '感嘆詞' };
 const posZh = p => String(p || '').split('/').map(x => POSZH[x.replace(/[()]/g, '')] || '').filter(Boolean).slice(0, 2).join('、');
 const zh1 = w => String(w.zh).split(/[；;]/)[0];
@@ -499,7 +506,9 @@ function news() {
       <div class="ex"><div class="exlabel">過去式 V2</div><div class="en">${esc(w.vf.past.split('_')[0])}<mark>${esc(w.vf.v2.split('/')[0])}</mark>${esc(w.vf.past.split('_').slice(1).join('_'))}</div>
         <div class="exlabel" style="margin-top:10px">完成式／被動 V3</div><div class="en">${esc(w.vf.perf.split('_')[0])}<mark>${esc(w.vf.v3.split('/').pop())}</mark>${esc(w.vf.perf.split('_').slice(1).join('_'))}</div></div>` : `
       <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
-      <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>`}
+      <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
+      <button class="edef" id="edef" data-k="${esc(w.k)}" data-act="sayw" data-w="${esc(edef(w))}"${edef(w) ? '' : ' hidden'}><span class="edef-tag">EN</span><span class="edef-t">${esc(edef(w))}</span></button>
+      <p class="camb-row">${cambLink(w, 'camb')}</p>`}
       ${w.ex && !w.vf ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
       ${w.col && w.col.length ? `<p class="small" style="margin-top:12px"><b class="muted">搭配詞</b>　${w.col.slice(0, 2).map(c => `${esc(c[0])}（${esc(c[1])}）`).join('、')}</p>` : ''}
       <div class="shadow-note">${I('head', 'sm')}<span>播報完自動留白 2 秒跟讀</span><span class="gap">2.0s</span></div>
@@ -848,13 +857,15 @@ function wordDetail(box, k) {
   const paint = () => { const d = INFO[k] || INFO[w.w] || {};
     const row = (en, sub) => `<button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(sub || '')}</span>${I('vol', 'sm')}</button>`;
     box.innerHTML = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
+      ${d.def ? `<div class="colh">英文解釋</div><button class="edef" data-act="sayw" data-w="${esc(d.def)}"><span class="edef-tag">EN</span><span class="edef-t">${esc(d.def)}</span></button>` : ''}
       <div class="phrow"><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">英 <span class="mono">${esc(d.uk || '')}</span> ${I('vol', 'sm')}</button><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">美 <span class="mono">${esc(d.us || '')}</span> ${I('vol', 'sm')}</button></div>
       ${w.ex ? `<div class="ex" data-act="sayw" data-w="${esc(w.ex)}" style="cursor:pointer"><div class="en">${markEx(w)} ${I('vol', 'sm')}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
       ${w.col && w.col.length ? `<div class="colh">常見搭配</div>${w.col.map(([en, zh]) => row(en, zh)).join('')}` : ''}
       ${d.der && d.der.length ? `<div class="colh">派生詞</div>${d.der.map(([en, pos, zh]) => row(en, (pos ? pos + ' ' : '') + zh)).join('')}` : ''}
       ${d.rt ? `<div class="colh">詞根拆解</div><p class="rt">${esc(d.rt)}</p>` : ''}
       ${d.syn && d.syn.length ? `<div class="colh">同義詞</div><div class="syns">${d.syn.map(([en, zh]) => `<button class="chip" data-act="sayw" data-w="${esc(en)}" style="cursor:pointer"><b>${esc(en)}</b> ${esc(zh || '')}</button>`).join('')}</div>` : ''}
-      <div class="ygbox" data-w="${esc(w.w)}"><button class="btn block" data-act="yg" style="margin-top:12px">🎬 聽真人怎麼說<span class="small muted">（YouGlish 影片片段）</span></button></div>`; };
+      <div class="ygbox" data-w="${esc(w.w)}"><button class="btn block" data-act="yg" style="margin-top:12px">🎬 聽真人怎麼說<span class="small muted">（YouGlish 影片片段）</span></button></div>
+      ${cambLink(w, 'btn block camb-btn')}`; };
   paint(); loadInfo(w.w).then(() => { if (box.isConnected) paint(); });
 }
 

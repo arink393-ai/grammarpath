@@ -32,3 +32,4 @@
 - Level 4（`gsat4` 985 字）已完成（2026-09-30）；Level 5（`gsat5` 999 字）、Level 6（`gsat6` 986 字）已完成（2026-10-04）。
 - 驗證另會擋「兩個介系詞黏成一個選項」（如 `at of`）——曾一次修掉 170 題。
 - 音標、派生、詞根、同義詞等補充資料在 `vocab/info/<字首>.js`；真人發音在 `vocab/audio/`。
+- 英文解釋（暖陽單字單字卡上的 EN 框）：`tools/vocab-src/defs/*.txt`，每行「單字 || 英文解釋」，本站自寫的學習者版解釋（不可抄劍橋等字典原文），由 `python3 tools/build_wordinfo.py` 併進 `vocab/info/`；工具會擋解釋裡出現單字本身、長度不對或非英文字元。目前完成 Level 1–2（2,002 字）。每個字另有「劍橋字典 ↗」連結可查完整解釋。改完 `vocab/info/` 要把 `busstop/app.js` 的 `vocab/info/…?v=` 加一版，再跑 `python3 tools/sync_assets.py`。

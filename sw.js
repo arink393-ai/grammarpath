@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v358-cleanup-vocab-leftovers";
+const CACHE = "eci-v359-busstop-en-defs";
 const SHELL = [
   "./",
   "./index.html",
@@ -88,7 +88,7 @@ const SHELL = [
   "./student-info.js?v=11",
   "./usage.js?v=2",
   "./ving-game.js?v=1",
-  "./offline-content.js?v=20",
+  "./offline-content.js?v=21",
   "./daily.js?v=19",
   "./adventure.js?v=10",
   "./vocab/books.js?v=6",

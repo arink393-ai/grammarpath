@@ -8,6 +8,10 @@
       詞根拆解：沒有可拆的寫 -
       同義詞：以「;」分隔；字庫裡有的字只寫英文（中文自動帶入），其他寫成 英文=中文；沒有寫 -
       例：accommodate || ac-（=ad 往）+ com-（加強）+ mod（尺寸、方式）+ -ate（動詞）→ 調整成合適的大小 → 容納、使適應 || hold; house=提供住處; adapt
+  tools/vocab-src/defs/*.txt           人工撰寫的學習者版英文解釋：每行「單字 || 英文解釋」
+      本站自行編寫（不可抄劍橋等字典的原文）；用簡單字彙、配合字庫的中文意思；
+      解釋裡不可出現單字本身；單字卡另有「劍橋字典 ↗」連結可查完整解釋
+      例：tablet || a small, flat computer that you use by touching the screen
 
 用法：python3 tools/build_wordinfo.py      （會檢查格式並印出覆蓋率）
 """
@@ -17,6 +21,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(ROOT)
 OUT = os.path.join(REPO, 'vocab', 'info')
 PLACEHOLDER = re.compile(r'TODO|待補|請見|同上')
+DEF_OK = re.compile(r"^[A-Za-z0-9 ,;:'’()/.\-!?]+$")
 
 def bank():
     d = {}
@@ -70,6 +75,25 @@ def main():
                     if e.get('der'):                                    # 已列為同義詞就不重複列在派生詞
                         e['der'] = [d for d in e['der'] if d[0].lower() not in syns]
                         if not e['der']: del e['der']
+    n_def, dseen = 0, {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'vocab-src', 'defs', '*.txt'))):
+        for i, line in enumerate(open(f, encoding='utf-8'), 1):
+            line = line.strip()
+            if not line or line.startswith('#'): continue
+            where = f'defs/{os.path.basename(f)}:{i}'
+            c = [x.strip() for x in line.split(' || ')]
+            if len(c) != 2: errs.append(f'{where} 欄位數 {len(c)}（要 2 欄：單字 || 英文解釋）'); continue
+            w, df = c
+            k = w.lower()
+            if k not in B: errs.append(f'{where} {w}：字庫沒有這個字'); continue
+            if k in dseen: errs.append(f'{where} {w}：重複（{dseen[k]}）'); continue
+            dseen[k] = where
+            if PLACEHOLDER.search(df) or not DEF_OK.match(df): errs.append(f'{where} {w}：英文解釋只能用英文字母與標點'); continue
+            if not 8 <= len(df) <= 160: errs.append(f'{where} {w}：英文解釋長度 {len(df)}（要 8–160 字元）'); continue
+            head = re.sub(r'\(.*?\)|/.*', '', w).strip().lower()
+            if len(head) >= 3 and re.search(r'(?<![a-z])' + re.escape(head) + r'(?![a-z])', df.lower()):
+                errs.append(f'{where} {w}：英文解釋裡不可出現單字本身'); continue
+            info.setdefault(k, {})['def'] = df; n_def += 1
     os.makedirs(OUT, exist_ok=True)
     shards = {}
     for k, v in info.items():
@@ -78,11 +102,11 @@ def main():
         shards.setdefault(c, {})[k] = v
     for old in glob.glob(os.path.join(OUT, '*.js')): os.remove(old)
     for c, d in sorted(shards.items()):
-        js = '/* 自動產生：python3 tools/build_wordinfo.py — 音標、派生詞來自 ECDICT／ipa-dict／WordNet；詞根與同義詞為本站編寫 */\n'
+        js = '/* 自動產生：python3 tools/build_wordinfo.py — 音標、派生詞來自 ECDICT／ipa-dict／WordNet；詞根、同義詞與英文解釋為本站編寫 */\n'
         js += 'VOCAB_INFO_ADD(%s,%s);\n' % (json.dumps(c), json.dumps(d, ensure_ascii=False, separators=(',', ':'), sort_keys=True))
         open(os.path.join(OUT, c + '.js'), 'w', encoding='utf-8').write(js)
     tot = len(B)
-    print(f'字庫 {tot} 字｜音標 {sum(1 for k in B if info.get(k,{}).get("uk"))}｜派生 {sum(1 for k in B if info.get(k,{}).get("der"))}｜詞根 {n_rt}｜同義 {n_syn}｜已寫 {len(seen)}｜錯誤 {len(errs)}')
+    print(f'字庫 {tot} 字｜音標 {sum(1 for k in B if info.get(k,{}).get("uk"))}｜派生 {sum(1 for k in B if info.get(k,{}).get("der"))}｜詞根 {n_rt}｜同義 {n_syn}｜英文解釋 {n_def}｜已寫 {len(seen)}｜錯誤 {len(errs)}')
     for e in errs[:40]: print('  ✗', e)
     missing = [B[k][0] for k in B if k not in seen]
     if '--todo' in sys.argv: print('未寫：', ' '.join(missing[:int(sys.argv[sys.argv.index('--todo')+1])]))
