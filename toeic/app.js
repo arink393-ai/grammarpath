@@ -11,7 +11,10 @@ const today = () => { const d = new Date(); return Math.floor((d.getTime() - d.g
 let toastT; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
 
 /* ---------- 題庫 ---------- */
-const TESTS = [{ id: 't1', title: '模擬測驗 1', L: window.TOEIC_L1 || [], R: window.TOEIC_R1 || [] }];
+const TESTS = [
+  { id: 't1', title: '模擬測驗 1', L: window.TOEIC_L1 || [], R: window.TOEIC_R1 || [] },
+  { id: 't2', title: '模擬測驗 2', L: window.TOEIC_L2 || [], R: window.TOEIC_R2 || [] }
+].filter(t => t.L.length || t.R.length);
 const SETS = TESTS.flatMap(t => [...t.L, ...t.R].map(s => ({ ...s, test: t.id })));
 const PARTS = {
   1: { name: 'Part 1 照片描述', en: 'Photographs', sec: 'L', tip: '看照片，聽四個描述，選出最符合的一個（選項不印在題本上）。' },

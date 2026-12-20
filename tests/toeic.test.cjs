@@ -27,10 +27,17 @@ test('every question is well-formed and ids are unique', () => {
   }
 });
 
-test('mock test 1 follows the real TOEIC layout (100 listening + 100 reading)', () => {
+test('every mock test follows the real TOEIC layout (100 listening + 100 reading)', () => {
   const count = arr => arr.reduce((m, s) => (m[s.p] = (m[s.p] || 0) + qsOf(s).length, m), {});
-  assert.deepEqual(count(load('t1-listening.js')), { 1: 6, 2: 25, 3: 39, 4: 30 });
-  assert.deepEqual(count(load('t1-reading.js')), { 5: 30, 6: 16, 7: 54 });
+  const tests = files.filter(f => /^t\d+-listening\.js$/.test(f)).map(f => f.split('-')[0]);
+  assert.ok(tests.length >= 2, 'mock tests found: ' + tests);
+  for (const t of tests) {
+    assert.deepEqual(count(load(t + '-listening.js')), { 1: 6, 2: 25, 3: 39, 4: 30 }, t);
+    assert.deepEqual(count(load(t + '-reading.js')), { 5: 30, 6: 16, 7: 54 }, t);
+    const html = fs.readFileSync(path.join(ROOT, 'toeic', 'index.html'), 'utf8'), app = fs.readFileSync(path.join(ROOT, 'toeic', 'app.js'), 'utf8');
+    assert.ok(html.includes(`data/${t}-listening.js`) && html.includes(`data/${t}-reading.js`), t + ' script tags');
+    assert.ok(app.includes(`id: '${t}'`), t + ' in TESTS');
+  }
 });
 
 test('answer positions are balanced (no letter used for more than 40%)', () => {
