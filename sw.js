@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v357-sync-assets";
+const CACHE = "eci-v358-cleanup-vocab-leftovers";
 const SHELL = [
   "./",
   "./index.html",
@@ -34,7 +34,6 @@ const SHELL = [
   "./art/fables/aesop-milkmaid-pail.webp",
   "./art/fables/aesop-shepherd-wolf.webp",
   "./art/fables/aesop-wind-sun.webp",
-  "./art/vocab/unit42.webp",
   "./art/writing/beach.jpg",
   "./art/writing/classroom.jpg",
   "./art/writing/dinner.jpg",
@@ -74,14 +73,14 @@ const SHELL = [
   "./art/breeds/tonkinese.webp",
   "./art/breeds/turkish-angora.webp",
   "./art/breeds/turkish-van.webp",
-  "./daily.css?v=17",
+  "./daily.css?v=18",
   "./adventure.css?v=10",
   "./lesson-notes.css?v=3",
   "./homework.css?v=14",
   "./nouns-art.css?v=4",
   "./academic-challenge.js?v=1",
   "./progress-sync.js?v=2",
-  "./word-checkin.js?v=2",
+  "./word-checkin.js?v=3",
   "./curriculum-loader.js?v=15",
   "./lesson-notes.js?v=21",
   "./hana-talk.js?v=2",

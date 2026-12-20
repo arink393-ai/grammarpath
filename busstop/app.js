@@ -1,5 +1,5 @@
 /* 暖陽單字 BusStop 7000 — 通勤 12 分鐘學測單字
-   資料：../vocab/data/gsat1–6.js（大考中心高中英文參考詞彙表 1–6 級，與「每日單字」共用、共用快取）
+   資料：../vocab/data/gsat1–6.js（大考中心高中英文參考詞彙表 1–6 級，首頁單字遊戲也讀同一份、共用快取）
    音標：../vocab/info/<字首>.js；真人發音：../vocab/audio/<字首>/<slug>.mp3（單字與例句）
    進度存在這台裝置的 localStorage（bs7:state）。 */
 'use strict';

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-合併單字補充資料 → vocab/info/<字首>.js（每日單字 App 點開單字時才載入）
+合併單字補充資料 → vocab/info/<字首>.js（暖陽單字 BusStop 7000 顯示音標時才載入）
 
 來源：
   tools/vocab-src/wordinfo-auto.json   英式／美式音標、派生詞（gen_wordinfo_auto.py 產生）

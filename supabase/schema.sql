@@ -165,7 +165,7 @@ create policy p_hw_read on storage.objects for select to authenticated
 --  (turn off email confirmation).
 -- ============================================================
 
--- 每日單字（vocab/）的進度表另見 supabase/vocab.sql（也可直接執行那個檔）
+-- 背單字（暖陽單字 BusStop 7000，busstop/）的進度表另見 supabase/vocab.sql（也可直接執行那個檔）
 
 -- Account and grading protections (also shipped as an incremental migration).
 -- Protect privileged fields without changing existing students or submissions.

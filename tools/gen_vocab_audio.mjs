@@ -13,7 +13,7 @@
   Env:    KOKORO_URL (default http://localhost:8880), VOICE (af_heart),
           CONC (parallel requests, default 6), SPEED (default 0.95)
 
-  The slug/shard scheme MUST match the browser (vocab/app.js vqAudioUrl & app speak).
+  The slug/shard scheme MUST match the browser (busstop/app.js slug() & mp3()).
 */
 import fs from "fs";
 import path from "path";

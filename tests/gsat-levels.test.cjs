@@ -1,4 +1,4 @@
-/* 大考中心 1–6 級單字書（暖陽單字 BusStop 7000 與每日單字共用）：資料完整、目錄字數一致 */
+/* 大考中心 1–6 級單字書（暖陽單字 BusStop 7000 與首頁單字遊戲共用）：資料完整、目錄字數一致 */
 const test=require('node:test'), assert=require('node:assert');
 const fs=require('fs'), path=require('path'), vm=require('vm'), ROOT=path.join(__dirname,'..');
 const ctx={BUILTIN_BOOKS:[]}; vm.createContext(ctx);

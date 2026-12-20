@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""每日單字大字庫：驗證 tools/vocab-src/<book>/*.txt 並產生 vocab/data/<book>.js
+"""單字大字庫（暖陽單字 BusStop 7000 與首頁單字遊戲共用）：驗證 tools/vocab-src/<book>/*.txt 並產生 vocab/data/<book>.js
 
 每行 10 欄（Tab 或「 || 」分隔）：
   單字  詞性  中文  例句  例句中譯  搭配詞(en=中; en=中)  文法題(含一個 ___)  選項(正解|誘答|誘答)  解析  文法題中譯

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""檢定考試單字書（多益／托福／雅思／GRE／劍橋／全民英檢）＋程度測驗題庫
+"""檢定考試單字書（多益／托福／雅思／GRE／劍橋／全民英檢），供暖陽單字 BusStop 7000 的「換路線」使用
 
 - tools/vocab-src/exam/<book>.txt：一行一個字（可用 # 註解）
 - 字的資料：國中／學測字庫（vocab/data/jh*.js、gsat*.js）已有的字直接沿用；
   沒有的字寫在 tools/vocab-src/exam/extra/*.txt，6 欄：
     單字 || 詞性 || 中文 || 例句 || 例句中譯 || 搭配詞(en=中; en=中)
-- 產生 vocab/data/<book>.js、更新 vocab/catalog.js（檢定書加上 group），
-  並產生 vocab/data/placement.js（程度測驗：每個級別抽固定的候選字）
+- 產生 vocab/data/<book>.js、更新 vocab/catalog.js（檢定書加上 group）
+  （舊每日單字的程度測驗題庫 placement.js 已於 2026-12 退役；BusStop 有自己的程度快篩）
 用法：python3 tools/build_exam_books.py
 """
 import json, os, re, glob, random, sys
@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'tools', 'vocab-src', 'exam')
 DATA = os.path.join(ROOT, 'vocab', 'data')
 NOTE = '依常見考題與教材整理的高頻字，非官方字表'
-EXAMS = [  # id, 標題, 說明, CEFR（程度測驗推薦用）
+EXAMS = [  # id, 標題, 說明, CEFR
  ('gept-int',  '全民英檢 中級 常考字',        '日常生活、校園與時事主題的高頻字（約 CEFR B1）', 'B1'),
  ('cambridge', '劍橋英檢 PET／FCE 常考字',    '情緒形容詞、日常動詞與常考片語動詞（CEFR B1–B2）', 'B1–B2'),
  ('toeic',     '多益 TOEIC 常考字',           '職場、商務、出差與客服情境的高頻字', 'B1–B2'),
@@ -93,17 +93,6 @@ def main():
     cat = [b for b in cat if b['id'] not in ids] + catalog_exam
     open(cpath, 'w', encoding='utf-8').write('const VOCAB_CATALOG = ' + json.dumps(cat, ensure_ascii=False, separators=(',', ':')) + ';\n')
 
-    # 程度測驗：國中七年級 → 學測 L6 → GRE，每級 30 個固定候選字（測驗時再隨機抽）
-    def pick(words, bid, n=30):
-        ws = [w for w in words if ' ' not in w['w'] and '-' not in w['w'] and w.get('zh') and len(w['w']) > 2]
-        random.Random('placement-' + bid).shuffle(ws)
-        return [[w['w'], w.get('pos', ''), re.split(r'[；;，,]', w['zh'])[0].strip()] for w in ws[:n]]
-    gre = load_js(os.path.join(DATA, 'gre.js'))['words']
-    bands = [{'id': b, 'words': pick(school[b], b)} for b in SCHOOL] + [{'id': 'gre', 'words': pick(gre, 'gre')}]
-    open(os.path.join(DATA, 'placement.js'), 'w', encoding='utf-8').write(
-        '/* 自動產生：python3 tools/build_exam_books.py — 每日單字「程度測驗」題庫 */\nvar VR_PLACEMENT=' +
-        json.dumps(bands, ensure_ascii=False, separators=(',', ':')) + ';\n')
-    print('placement:', ', '.join(f"{b['id']} {len(b['words'])}" for b in bands))
     for e in errs: print('  ✗', e)
     sys.exit(1 if errs else 0)
 
