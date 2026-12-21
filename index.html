@@ -2369,6 +2369,33 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .vf-qfoot{margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .vf-score{font:600 14px var(--sans);color:var(--navy)}
 .vf-print{margin:14px 0}
+.tenses .tn-base{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px}
+.tenses .tn-base label{font:600 13.5px var(--sans);color:var(--ink)}
+.tenses .tn-base input{flex:1 1 220px;max-width:360px;font:15px var(--sans);padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.tenses .tn-base input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.tenses table.tn-use,.tenses table.tn-grid{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5px}
+.tenses .tn-use th,.tenses .tn-use td,.tenses .tn-grid th,.tenses .tn-grid td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink)}
+.tenses .tn-use thead th,.tenses .tn-grid thead th{background:var(--bg);font:700 13px var(--sans);text-align:center;vertical-align:middle}
+.tenses thead th em{display:block;font-style:normal;font-weight:400;font-size:11.5px;color:var(--muted)}
+.tenses thead th span{font-weight:400;font-size:11.5px;color:var(--muted)}
+.tenses .tn-rh{background:var(--teal-bg);font:700 15px var(--sans);text-align:center!important;vertical-align:middle!important;width:64px}
+.tenses .tn-rh span{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.tenses .tn-u{margin:0 0 8px}.tenses .tn-u:last-child{margin:0}
+.tenses .tn-ut{font-weight:700;color:var(--teal);font-size:13px;line-height:1.45}
+.tenses .tn-ex{padding-left:8px;line-height:1.5}.tenses .tn-ex b{color:var(--navy)}
+.tenses .tn-note{font-size:13.5px;line-height:1.6;background:var(--teal-bg);border:1px solid var(--teal-line);border-radius:10px;padding:10px 14px;margin:12px 0 0;color:var(--ink)}
+.tenses .tn-adv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px}
+@media (max-width:720px){.tenses .tn-adv{grid-template-columns:1fr}}
+.tenses .tn-advh{font-weight:700;color:var(--teal);margin:0 0 4px}
+.tenses .tn-freq{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.tenses .tn-freq table{width:100%;border-collapse:collapse;font-size:14px}.tenses .tn-freq td{padding:4px 6px;border-bottom:1px solid var(--line);color:var(--ink)}
+.tenses .tn-freq tr:last-child td{border-bottom:0}
+.tenses .tn-pct{width:45%;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tenses .tn-bar{display:inline-block;width:62%;height:8px;background:var(--line);border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.tenses .tn-bar i{display:block;height:100%;background:var(--teal)}
+.tenses .tn-advrow{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--paper);font-size:14px;line-height:1.6;color:var(--ink)}
+.tenses .tn-grid col.c0,.tenses .tn-use col.c0{width:64px}.tenses .tn-grid col.c1{width:80px}
+.tenses .tn-grid td{height:34px}.tenses .tn-grid .tn-ty{font-size:12.5px;color:var(--muted);vertical-align:middle;white-space:nowrap}
+.tenses .tn-grid tr.g0>*{border-top:2px solid var(--muted)}
 .vf-xlink{margin-top:26px;font-size:13.5px;line-height:1.7;color:var(--body);background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:0 12px 12px 0;padding:12px 16px}
 .vf-xlink a{color:var(--teal);font-weight:600;text-decoration:none}
 .vf-xlink a:hover{text-decoration:underline}
@@ -2404,6 +2431,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   <button data-nav="#/level/intermediate">📘 中級 Intermediate</button>
   <button data-nav="#/level/advanced">📕 高級 Advanced</button>
   <button data-nav="#/verbforms">🔁 動詞三態 Verb Forms</button>
+  <button data-nav="#/tenses">⏳ 12 時態 Tenses</button>
   <button data-nav="#/participles">🧩 分詞 Participles</button>
   <button data-nav="#/clauses">📚 子句總覽 Clauses</button>
   <button data-nav="#/writing">✍️ 英文作文 Writing</button>
@@ -3095,6 +3123,7 @@ async function route(){
   else if(h[0]==="present") renderPresentList();
   else if(h[0]==="timemgmt"||h[0]==="planner") renderTimeManage();
   else if(h[0]==="verbforms") renderVerbForms();
+  else if(h[0]==="tenses") renderTenses();
   else if(h[0]==="participles") renderParticiples();
   else if(h[0]==="clauses") renderClauses();
   else if(h[0]==="writing") renderWriting(h);
@@ -7512,6 +7541,127 @@ function vfPrintStudy(){
 function vfSheetAgain(four){ vfPrintWorksheet(!!four); toast("🔀 已換一份新題目"); }
 
 /* =====================================================
+   12 時態總表 Tenses（#/tenses）：時機總表＋空白練習表（可列印，A4 橫式）
+   ===================================================== */
+const TN_COLS = [["簡單式","Simple","V／V-s／V-ed"],["進行式","Progressive","be + V-ing"],["完成式","Perfect","have + p.p."],["完成進行式","Perfect Progressive","have been + V-ing"]];
+const TN_ROWS = [["現在","Present"],["過去","Past"],["未來","Future"]];
+const TN_TYPES = ["肯定句","否定句","疑問句","簡答句","WH 問句"];
+/* 參考答案（以 John sings. 為例）：[時間][時態] = [肯定, 否定, 疑問, 簡答, WH] */
+const TN_KEY = [
+  [["John sings.","John doesn't sing.","Does John sing?","Yes, he does. / No, he doesn't.","What does John sing?"],
+   ["John is singing.","John isn't singing.","Is John singing?","Yes, he is. / No, he isn't.","What is John singing?"],
+   ["John has sung.","John hasn't sung.","Has John sung?","Yes, he has. / No, he hasn't.","What has John sung?"],
+   ["John has been singing.","John hasn't been singing.","Has John been singing?","Yes, he has. / No, he hasn't.","What has John been singing?"]],
+  [["John sang.","John didn't sing.","Did John sing?","Yes, he did. / No, he didn't.","What did John sing?"],
+   ["John was singing.","John wasn't singing.","Was John singing?","Yes, he was. / No, he wasn't.","What was John singing?"],
+   ["John had sung.","John hadn't sung.","Had John sung?","Yes, he had. / No, he hadn't.","What had John sung?"],
+   ["John had been singing.","John hadn't been singing.","Had John been singing?","Yes, he had. / No, he hadn't.","What had John been singing?"]],
+  [["John will sing.","John won't sing.","Will John sing?","Yes, he will. / No, he won't.","What will John sing?"],
+   ["John will be singing.","John won't be singing.","Will John be singing?","Yes, he will. / No, he won't.","What will John be singing?"],
+   ["John will have sung.","John won't have sung.","Will John have sung?","Yes, he will. / No, he won't.","What will John have sung?"],
+   ["John will have been singing.","John won't have been singing.","Will John have been singing?","Yes, he will. / No, he won't.","What will John have been singing?"]]
+];
+/* 時機總表：[時間][時態] = [[用法, 例句…], …]（例句中 <b> 標出動詞） */
+const TN_USE = [
+  [[["永恆不變的真理","The sun <b>rises</b> in the east."],["日常生活習慣","I usually <b>go</b> to school late."],["目前現況","I <b>am</b> a student."],["一般常識","It <b>rains</b> a lot in Keelung."]],
+   [["此刻正在進行的動作","I<b>'m watching</b> TV."],["這段期間正在進行的事情","She<b>'s studying</b> for the GEPT this month."],["已經事先計畫好、打算要去做（可取代未來簡單式）","I<b>'m going</b> to China tomorrow."]],
+   [["已經做完的動作","I <b>have done</b> my homework."],["曾經有過的經驗","I <b>have been</b> to Japan once."],["持續有多久","I <b>have learned</b> English for 10 years."]],
+   [["從以前到現在一直都在做，還要繼續下去","I<b>'ve been learning</b> English for 10 years.","I<b>'ve been waiting</b> for you for an hour."]]],
+  [[["說故事的時候「從前從前」","Long, long ago, there <b>was</b> a beautiful woman."],["過去發生的事情或狀況「以前」","When I <b>was</b> 10 years old, I <b>was</b> short."]],
+   [["過去某個特定時間點「當時正在」","I <b>was watching</b> TV at 8:00 last night."],["when + 過去簡單式／while + 過去進行式","I <b>was sleeping</b> when the phone <b>rang</b>.","When the phone <b>rang</b>, I <b>was sleeping</b>."]],
+   [["比過去簡單式還要早「更早以前」（過去的過去）","When Snow White <b>was</b> 3 years old, her mother <b>had died</b>.","Her father <b>had married</b> another woman, her stepmother."]],
+   [["到過去某個時間點為止，那時一直在做的動作","Lily <b>had been studying</b> for 3 hours before her friend <b>came</b>."],["到那時才剛停下（還看得出結果）","Her eyes were red because she <b>had been crying</b>."]]],
+  [[["未來將要／將會做的事情：will + V ＝ be going to + V","I <b>will go</b> to class tomorrow.","＝ I <b>am going to go</b> to class tomorrow."],["已經事先計畫好、打算去做：be going to + V","We<b>'re going to visit</b> Grandma this weekend."],["當下的決定、願意去做：will + V","The phone is ringing. — I<b>'ll get</b> it."]],
+   [["未來某個特定時間點「將會正在」","I <b>will be watching</b> TV at 8:00 tomorrow night."]],
+   [["到未來某個時間點「將已經做完」","Lily <b>will</b> already <b>have eaten</b> when her friend <b>arrives</b>."]],
+   [["到未來某個時間點「將還會繼續做著」","Lily <b>will have been studying</b> for 3 hours by the time her friend <b>arrives</b>."]]]
+];
+const TN_NOTE = `⚠ 時間、條件副詞子句（when、if、before、after、by the time…）裡，就算說的是未來，也要用<b>現在簡單式</b>代替未來式：If it <b>rains</b> tomorrow, I <b>will bring</b> my umbrella.（不說 if it will rain）`;
+const TN_FREQ = [["always",100],["usually",90],["often / frequently",80],["generally",70],["sometimes / occasionally",50],["seldom",30],["rarely",10],["hardly ever",5],["almost never",1],["never",0]];
+const TN_ADV = [
+  ["現在進行式","right now / now / at the moment / at present / at the present time"],
+  ["過去簡單式","yesterday morning / afternoon / evening・last night・last Monday–Sunday・last January–December・last spring–winter・last weekend / month / year・last season"],
+  ["未來簡單式","tomorrow morning / afternoon / evening・next week / month / year"],
+  ["看語境都可以","this morning / afternoon / evening・tonight・this week・this weekend・this Monday・this October"]
+];
+function tnUseCell(list){
+  return list.map((u,i)=>`<div class="tn-u"><div class="tn-ut">${list.length>1?(i+1)+". ":""}${u[0]}</div>${u.slice(1).map(e=>`<div class="tn-ex">${e}</div>`).join("")}</div>`).join("");
+}
+function tnUseTable(){
+  return `<table class="tn-use"><colgroup><col class="c0"><col><col><col><col></colgroup><thead><tr><th></th>${TN_COLS.map(c=>`<th>${c[0]} <span>${c[1]}</span><em>${c[2]}</em></th>`).join("")}</tr></thead><tbody>${
+    TN_ROWS.map((r,ri)=>`<tr><th class="tn-rh">${r[0]}<span>${r[1]}</span></th>${TN_USE[ri].map(c=>`<td>${tnUseCell(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+function tnAdvBlock(){
+  return `<div class="tn-adv"><div class="tn-freq"><div class="tn-advh">現在簡單式：every day / night / weekend / month / year＋頻率副詞</div>
+    <table><tbody>${TN_FREQ.map(f=>`<tr><td>${f[0]}</td><td class="tn-pct"><span class="tn-bar"><i style="width:${f[1]}%"></i></span>${f[1]}%</td></tr>`).join("")}</tbody></table></div>
+    <div class="tn-other">${TN_ADV.map(a=>`<div class="tn-advrow"><div class="tn-advh">${a[0]}</div><div>${a[1]}</div></div>`).join("")}</div></div>`;
+}
+/* 練習表：answers=false 空白；true 填入 John sings 參考答案 */
+function tnGrid(answers){
+  return `<table class="tn-grid"><colgroup><col class="c0"><col class="c1"><col><col><col><col></colgroup><thead><tr><th colspan="2"></th>${TN_COLS.map(c=>`<th>${c[0]}<em>${c[2]}</em></th>`).join("")}</tr></thead><tbody>${
+    TN_ROWS.map((r,ri)=>TN_TYPES.map((t,ti)=>`<tr class="${ti===0?"g0":""}">${ti===0?`<th class="tn-rh" rowspan="5">${r[0]}<span>${r[1]}</span></th>`:""}<th class="tn-ty">${t}</th>${
+      TN_COLS.map((c,ci)=>`<td>${answers?esc(TN_KEY[ri][ci][ti]):""}</td>`).join("")}</tr>`).join("")).join("")}</tbody></table>`;
+}
+function renderTenses(){
+  app.innerHTML=`<div class="view tenses">
+    <div class="crumb"><a href="#/home">Home</a> › 12 時態總表</div>
+    <div class="eyebrow" style="color:var(--teal)">12 Tenses · 動詞時態</div>
+    <h1 class="display">12 時態總表<span class="zh-term-lg" style="color:var(--teal)">Simple · Progressive · Perfect</span></h1>
+    <p class="lede">英文動詞有 <b>現在、過去、未來</b> 三種時間，每種時間又有 <b>簡單式、進行式、完成式、完成進行式</b> 四種樣子，合起來就是 12 種時態。先看下面的時機總表弄懂「什麼時候用」，再印空白練習表，把同一個句子改寫成 12 時態的肯定、否定、疑問、簡答和 WH 問句。</p>
+    <div class="vf-sec">
+      <h2>🖨 列印 Print</h2>
+      <p class="vf-sub">兩份都是 A4 橫式。練習表的題目句可以先填好再印（例如 <i>She plays tennis.</i>），留空就印成空白橫線，讓學生自己寫。</p>
+      <div class="tn-base"><label for="tnBase">題目句（可留空）</label><input id="tnBase" type="text" maxlength="60" placeholder="例：She plays tennis." autocomplete="off"></div>
+      <div class="vf-print"><button class="btn btn-primary" onclick="tnPrintPractice()">✏️ 12 時態練習表（空白）</button> <button class="btn btn-navy" onclick="tnPrintUsage()">📋 12 時態時機總表（兩頁）</button></div>
+      <p class="vf-sub">練習表的預覽裡勾「顯示解答（教師版）」，會加印一頁以 <i>John sings.</i> 為例的參考答案。</p>
+    </div>
+    <div class="vf-sec"><h2>時機總表 When to Use</h2><p class="vf-sub">粗體是該時態的動詞。</p><div class="vf-tablewrap">${tnUseTable()}</div><p class="tn-note">${TN_NOTE}</p></div>
+    <div class="vf-sec"><h2>時間副詞 Time Expressions</h2><p class="vf-sub">看到這些字，就知道要用哪個時態。</p>${tnAdvBlock()}</div>
+    <div class="vf-sec"><h2>練習表長這樣 Practice Grid</h2><p class="vf-sub">每格寫一句：同一個句子依「時間 × 時態 × 句型」改寫，共 60 句。</p><div class="vf-tablewrap">${tnGrid(false)}</div></div>
+  </div>`;
+}
+const TN_PRINT_CSS = `
+.sheet.tnland{max-width:1060px;padding:26px 30px}
+.sheet .tn-sub{font:9.5pt/1.5 system-ui,sans-serif;color:#555;margin:0 0 8px}
+.sheet .tn-q{font:11pt system-ui,sans-serif;margin:0 0 8px}.sheet .tn-q u{display:inline-block;min-width:110mm;border-bottom:1px solid #000;text-decoration:none;font-weight:700}
+.sheet table{border-collapse:collapse;width:100%;table-layout:fixed}
+.sheet th,.sheet td{border:1px solid #777;padding:2px 5px;vertical-align:middle;text-align:left}
+.sheet thead th{background:#EEF5F3;font:700 10pt system-ui,sans-serif;text-align:center}
+.sheet thead th em{display:block;font:400 8.5pt system-ui,sans-serif;color:#555;font-style:normal}
+.sheet thead th span{font-weight:400;font-size:8.5pt;color:#555}
+.sheet .tn-rh{background:#F7F1E8;font:700 11pt system-ui,sans-serif;text-align:center}
+.sheet .tn-rh span{display:block;font:400 8pt system-ui,sans-serif;color:#666}
+.sheet .tn-grid col.c0{width:15mm}.sheet .tn-grid col.c1{width:17mm}
+.sheet .tn-grid .tn-ty{font:9pt system-ui,sans-serif;color:#333;background:#FCFAF6}
+.sheet .tn-grid td{height:8.6mm;font:9pt Arial,sans-serif}
+.sheet .tn-grid tr.g0>*{border-top:2px solid #333}
+.sheet .tn-use td{vertical-align:top;font:8.6pt/1.4 system-ui,sans-serif;padding:4px 6px}
+.sheet .tn-use col.c0{width:15mm}
+.sheet .tn-u{margin:0 0 4px}.sheet .tn-ut{font-weight:700;color:#7A5B49}
+.sheet .tn-ex{font-family:Arial,sans-serif;color:#222;padding-left:6px}.sheet .tn-ex b{color:#B4623B}
+.sheet .tn-note{font:9pt/1.5 system-ui,sans-serif;background:#F7F1E8;border-radius:6px;padding:6px 10px;margin:8px 0 0}.sheet .tn-note b{color:#B4623B}
+.sheet .tn-adv{display:grid;grid-template-columns:1fr 1.3fr;gap:14px;font:10pt/1.5 system-ui,sans-serif}
+.sheet .tn-advh{font-weight:700;color:#7A5B49;margin:0 0 3px}
+.sheet .tn-freq td{padding:3px 8px;font:10pt Arial,sans-serif}.sheet .tn-pct{width:42%;white-space:nowrap}
+.sheet .tn-bar{display:inline-block;width:60%;height:7px;background:#EEE0D0;border-radius:4px;margin-right:6px;vertical-align:middle;overflow:hidden}.sheet .tn-bar i{display:block;height:100%;background:#B4623B}
+.sheet .tn-advrow{border:1px solid #ccc;border-radius:6px;padding:6px 10px;margin:0 0 8px;font-family:Arial,system-ui,sans-serif}
+`;
+const tnScoped = css => css.replace(/(^|\})\s*\.sheet/g, (m,p)=>`${p}\n#pv-print-preview .pv-doc .sheet`).replace(/,\.sheet/g, ",#pv-print-preview .pv-doc .sheet");
+function tnPrintPractice(){
+  const base = (document.getElementById("tnBase")?.value || "").trim();
+  const q = `<p class="tn-q">題目句：<u>${base ? esc(base) : "&nbsp;"}</u></p>`;
+  const body = `<div class="sheet tnland"><div class="dn"></div><h1>12 種動詞時態變化　練習表</h1>
+    <p class="tn-sub">把題目句依「時間 × 時態」改寫成肯定句、否定句、疑問句、簡答句（Yes／No 各一）和 WH 問句。</p>${q}${tnGrid(false)}</div>
+    <div class="sheet tnland key"><h1>12 種動詞時態變化　參考答案</h1><p class="tn-sub">以 <b>John sings.</b> 為例；WH 問句以 What 發問。</p>${tnGrid(true)}</div>`;
+  printPreview({title:"12 時態練習表", body, css:tnScoped(TN_PRINT_CSS), page:"10mm 12mm", size:"A4 landscape"});
+}
+function tnPrintUsage(){
+  const body = `<div class="sheet tnland"><h1>12 種動詞時態　時機總表</h1><p class="tn-sub">什麼時候用哪一種時態？粗體是該時態的動詞。</p>${tnUseTable()}<p class="tn-note">${TN_NOTE}</p></div>
+    <div class="sheet tnland"><h1>12 種動詞時態　時間副詞</h1><p class="tn-sub">看到這些字，就知道要用哪個時態。頻率副詞依「多常發生」由高到低排列。</p>${tnAdvBlock()}</div>`;
+  printPreview({title:"12 時態時機總表", body, css:tnScoped(TN_PRINT_CSS), page:"10mm 12mm", size:"A4 landscape"});
+}
+
+/* =====================================================
    現在分詞／過去分詞專區 Participles
    ===================================================== */
 const PART_ADJ = [
@@ -10219,8 +10369,8 @@ function pvClose(){
 }
 window.addEventListener("hashchange", pvClose);
 /* title: the document's name (bar + PDF file name); body: sheets as HTML or a fragment; css: extra scoped CSS;
-   page: the @page margin the sheets were laid out for */
-function printPreview({title, hint = "", body, css = "", page = "16mm"}){
+   page: the @page margin the sheets were laid out for; size: the @page size (default A4 portrait, e.g. "A4 landscape") */
+function printPreview({title, hint = "", body, css = "", page = "16mm", size = "A4"}){
   pvClose(); if(typeof rdCloseWorksheet === "function") rdCloseWorksheet();
   const pv = document.createElement("section");
   pv.id = "pv-print-preview";
@@ -10231,7 +10381,7 @@ function printPreview({title, hint = "", body, css = "", page = "16mm"}){
   const tip = (hint ? hint.replace(/[。.]?\s*$/, "。") : "")
     + (answers ? "預設學生版不含解答；勾選「顯示解答（教師版）」會加印解答頁。" : "")
     + "彩色版請在列印視窗開啟「背景圖形」。可按列印按鈕或 Ctrl / ⌘ + P，Esc 關閉。";
-  pv.innerHTML = `<style>${PV_CSS}${css}${PV_THEME}@media print{@page{size:A4;margin:${page}}}</style>
+  pv.innerHTML = `<style>${PV_CSS}${css}${PV_THEME}@media print{@page{size:${size};margin:${page}}}</style>
   <div class="pv-bar">
     <span>🐱 ${esc(title)}${/[A-Za-z!?)]$/.test(title) ? " " : ""}預覽</span>
     <button type="button" id="pv-print-submit">🖨 列印 / 存成 PDF</button>
