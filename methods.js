@@ -1,5 +1,6 @@
 /* 英語教學法專區（老師後台「🎓 教學法」分頁）
-   影片：American English（美國國務院）× Diane Larsen-Freeman「Language Teaching Methods」系列，共 6 支，1990 年製作。
+   影片：前 6 支為 American English（美國國務院）× Diane Larsen-Freeman「Language Teaching Methods」系列（1990）；
+   之後為每週新增（如 University of Oregon「Shaping the Way We Teach English」），可選填 tw（台灣教學現場應用）、cc（字幕說明）。
    摘要與字幕重點為本站重新撰寫（中英對照改寫），不是逐字稿；影片播放器自帶 YouTube 字幕（英文自動字幕）。
    資料與畫面放同一檔：新增方法只改 METHODS 陣列。 */
 (function(){
@@ -94,7 +95,24 @@ const METHODS = [
    cons:"大班管理較難；準確度可能被忽略，需要後續再回頭處理常見錯誤。",
    subs:[["0–1 分", "Larsen-Freeman：前面許多方法的終極目標都是讓學生用目標語溝通；溝通式教學承認結構與字彙重要，但把真實溝通放在課程核心。", "Communication as the primary goal of the communicative approach."], ["1–2 分", "老師說明今天要練『說服別人』的技巧，對學術與日常生活都有用；主題：最適合居住的地方（the best place to live）。", "Skill: persuasion; topic: the best place to live."], ["2–4 分", "老師用自己的家庭做情境：父母 Bill and Sarah 住在南佛羅里達，三個子女分散各地（老師在麻州西部、哥哥 Alex 在費城、妹妹 Lynn 在威斯康辛州的 Madison）；父母想回到孩子身邊住一陣子，要決定去哪裡。", "A family scenario: parents choose which child's place to move to."], ["4–5 分", "角色扮演前先談說服的結構：問學生家鄉是大城市、小城市或鄉村，喜歡哪裡。", "Warm-up: where do students live and what do they like?"], ["5–7 分", "老師示範 making a case：先說明立場，再列理由（例：大城市有更好的工作、更多樣的人），用 besides that / in addition / moreover / furthermore 轉折，最後總結。", "Modeling the structure of making a case."], ["7–8 分", "學生試著為南佛羅里達 make a case；老師說這種結構可用在寫作或商務會議上表達立場。", "Students practice making a case for South Florida."], ["8–10 分", "角色扮演說明：四人一組，三人是子女（費城、Madison、麻州鄉下），一人是父母；先看卡片準備兩分鐘，然後開 family council，子女說服父母，父母決定。", "Role-play rules: three children make a case, one parent decides."], ["10–12 分", "學生移動分組；老師巡視、回答問題，不打斷；組內討論空氣、距離城市遠近、有沒有海或圖書館等理由。", "Group work while the teacher circulates."], ["12–16 分", "各組『父母』報告決定與理由：有人選費城（圖書館、靠海）、有人選鄉下（靠近波士頓、安靜）、有人想出折衷（每年輪流去不同子女家）、有人選擇和長子同住。", "Parents report decisions and creative compromises."], ["16–17 分", "全班點票：鄉下 4、大城市 3、小城市 1。老師預告作業：用公式寫一頁作文，替自己的家鄉說話。", "Votes counted; homework: a one-page composition."], ["17–19 分", "Larsen-Freeman 講解：角色扮演提供社會情境與溝通目的、練習既正確又合宜的語言；小組協商意義；老師是顧問／促進者；報告時學生表達意見；形式錯誤被容忍，之後再回頭處理。", "Analysis: context, purpose, appropriacy, negotiation of meaning, facilitator, tolerance of errors."], ["19–20 分", "結語：請老師想想有哪些技巧對自己有用，也想想為什麼拒絕某些做法，用自己的信念、經驗與學生需求『過濾』各種方法。", "Closing: filter all methods through your own beliefs, experience and learners' needs."]],
    quiz:[["CLT 的 role play 帶來什麼好處？","提供社會情境與溝通目的，讓學生練習既正確又合宜的語言。"],["老師在 CLT 的角色是什麼？","促進者／顧問，巡視各組協助，而不是指揮者。"],["CLT 如何看待學生的形式錯誤？","可容忍，視為溝通發展的自然過程，必要時之後再回頭處理。"]],
-   discuss:[["How could you set up a role play with a limited vocabulary?","字彙有限的學生怎麼做角色扮演？"],["When should accuracy come back into the lesson?","什麼時候要把準確度拉回課堂？"]]}
+   discuss:[["How could you set up a role play with a limited vocabulary?","字彙有限的學生怎麼做角色扮演？"],["When should accuracy come back into the lesson?","什麼時候要把準確度拉回課堂？"]]},
+
+ { id:"yl", vid:"agx2mWqIzzU", dur:"14:35", icon:"🧒",
+   en:"Teaching Young Learners (Younger Learners)", zh:"兒童英語教學", tag:"玩中學・例行公事・動起來",
+   origin:"University of Oregon × 美國國務院師訓系列「Shaping the Way We Teach English」第 12 單元；對象：4–10 歲（幼兒園到小五）。影片中的 TPR 源自 James Asher。",
+   cc:"📺 本片是人工英文字幕（CC），播放器預設開啟。",
+   gist:"小孩主動、愛玩、靠『做』來學，但專注時間短，需要大量重複和清楚指令。影片看三個真實教室：用身體部位的歌學單字、用 chant＋TPR 教三個動詞、幼兒園的學習分站；結論是溫暖的教室、固定的例行公事、多樣但重複的活動，加上能動、能合作、好玩。",
+   teacher:"安排者與示範者：營造溫暖安全的教室，建立清楚的例行公事與轉換訊號，先做給孩子看、再下指令，並在分站時間一對一陪伴個別孩子。",
+   student:"動手做的參與者：唱、跳、做動作、玩，在玩的過程中自己摸索語言規則；也能自己選活動並收拾自己的區域。",
+   steps:["用一首固定的歌開場，讓孩子安靜、聚焦（也是班級經營技巧）","歌曲活動前先複習歌裡的單字、教會旋律","老師摸身體部位、說出單字，孩子跟著說；接著全班邊唱邊做動作，再加快速度","唱完轉到個人紙筆：在字謎中圈出身體部位的字，再替圖片著色","教新動詞：老師先做動作並說 walk／drink／eat，請孩子先『只聽不說』","全班站起來『聽了就做』，用 chant 配上 down and up、向左、向右、轉圈，越來越快","加入真實道具：拿起水杯做 drink、發橘子做 eat","幼兒園：孩子自選學習分站活動，老師逐一陪個別孩子","用收拾歌＋倒數 5、4、3、2、1 讓全班回到地毯坐好","以手勢配合的歌曲收尾，老師把手勢做小，給孩子當示範"],
+   principles:["孩子主動又有創造力，從做中學（learn through doing）","孩子愛社交、愛玩，玩的時候會自己歸納出語言規則","專注時間短 → 活動要短、要換，但同一批語言要重複很多次","教室要溫暖、友善、讓人安心","例行公事、規則、指令和活動之間的轉換都要清楚又簡單","整體地使用語言（holistic），不是拆成孤立的文法點","要有機會走動、合作、玩得開心；孩子在主動、有興趣、投入時學得最好"],
+   techniques:["Songs & chants 歌曲與韻文","Total Physical Response（TPR）聽指令做動作","Realia 真實道具（水杯、橘子）","Activity / learning stations 學習分站","Routines & transition signals 例行公事與轉換訊號（收拾歌、倒數）","Gestures with songs 歌曲配手勢","Word search + coloring 字謎圈字＋著色"],
+   pros:"孩子投入度高、記憶深；同一批單字在歌、動作、紙筆之間反覆出現，重複多卻不無聊；例行公事讓班級經營輕鬆很多。",
+   cons:"需要事前準備（道具、學習單、分站教材）；活動熱絡時秩序較難收；分站需要空間與足夠教具；若只停在唱唱跳跳，讀寫與輸出可能不足，要刻意銜接。",
+   tw:["國小英語節數少：把開場歌、點名、收拾倒數都固定用英文，每節重複，就是最省時的課室英語（classroom English）。","教動詞或指令時先 TPR：用教室現成的東西（水壺、鉛筆盒、課本）當道具，先聽做、再跟說，最後才看字卡。","先動再寫：唱完、做完動作再發學習單（圈字、配圖、著色），別一開始就要求抄寫。","大班或教室小也能做分站：分 3–4 站輪流（聽繪本、字卡配對、和老師對話、塗色寫字），每站時間短、用鈴聲或歌當換站訊號。","一堂課切成幾個短活動：每段換一種參與方式（全班、兩人、個人），但用同一組單字貫穿。"],
+   subs:[["0–1 分", "開場是孩子唱『English is important』的歌。旁白定義：兒童學習者約 4–10 歲（幼兒園到五年級），主動、有創意、從做中學、愛社交愛玩，能在玩語言時自己歸納規則；但專注時間短，需要重複與清楚指令。開場歌本身就是讓孩子聚焦的班級經營技巧。", "Young learners (4–10) are active, creative, social and learn by doing, but have short attention spans; an opening song helps them focus."], ["1–2 分", "給兒童的教室重點清單：溫暖友善安心的環境；簡單清楚的例行公事、規則、指令與轉換；多樣的活動和參與方式並大量重複；整體使用語言；能走動、合作、玩得開心。", "Checklist: a warm classroom, clear routines and transitions, varied activities with repetition, holistic language, movement, cooperation and fun."], ["1–2 分", "第一段教室影片：請觀察活動目的、老師步驟、所花時間與學生反應；老師之前已複習歌裡的單字並教過旋律。", "Segment 1 viewing focus: purpose, steps, time and student response; vocabulary and tune were pre-taught."], ["2–3 分", "老師摸身體部位說 head、shoulders、knees、toes，孩子跟說（一開始很小聲，老師要求再說一次就大聲了）；接著全班邊唱邊摸，最後加快速度。", "Teacher touches and names body parts, children repeat, then everyone sings with actions, faster and faster."], ["3–4 分", "轉成紙筆活動：學習單上有身體部位的圖，請孩子在字謎中把單字圈出來，完成後替圖片著色。", "Worksheet: circle the body-part words in a word search, then color the pictures."], ["4–5 分", "旁白分析：活動目的在於透過重複和身體動作教單字；時間很短但練習量很大，全班一起做又好玩；之後再讓孩子個別讀寫同一批字。", "Analysis: short activity, lots of practice through repetition and movement, followed by individual reading and writing."], ["5–6 分", "第二段：老師用 chant 教三個新動詞。先自己做 walk、drink、eat 的動作，並特別叮嚀孩子先別跟著說，只要聽。", "Segment 2: a chant for three new verbs; the teacher models walk, drink, eat and asks students to just listen."], ["6–7 分", "孩子起立『聽了就做』：down and up、walk walk walk、向左走、向右走、轉圈，老師帶、孩子跟著唸和做，越來越快；做錯時老師笑著提醒。", "Students stand and act out the chant: down and up, walk left, walk right, turn around, getting faster."], ["7–8 分", "加入真實道具：每人拿起水杯，chant 換成 drink drink drink；再發給每人一顆橘子，換成 eat eat eat；最後請孩子回座。", "Real objects: a glass of water for drink, an orange for eat; then back to seats."], ["8–9 分", "旁白分析：指令是簡單清楚又有變化的命令句；老師先和孩子一起做，再只用說的；指令與動作重複很多次。這是全身反應法（TPR）的技巧，對兒童很有效。接著介紹幼兒園教室：用學習分站做個別化、迎合孩子興趣。", "Analysis: simple, clear, varied commands, modeled first and repeated often — a TPR technique; next, kindergarten activity stations."], ["9–10 分", "觀察重點：不同的活動、教室擺設與地毯、桌椅高度、牆上的東西，以及老師在做什麼。畫面中孩子分散在各站自己玩、一起唱。", "Look for activities, room arrangement, rugs, child-height furniture, wall displays and what the teacher does."], ["10–11 分", "收拾時間：老師唱著 clean up 宣布收拾，只有值日的孩子可以站著；倒數五、四、三……請大家盤腿坐在地毯上，並點名謝謝做好的孩子。", "Clean-up routine: a clean-up song, a countdown and sitting on the carpet; the teacher thanks children by name."], ["11–12 分", "旁白分析：六個分站各有放在架上和籃子裡的教具，孩子自己選；地毯劃出區域、桌子併在一起、所有東西都在孩子的高度；老師利用這段時間一對一陪孩子；孩子自己主導活動並收拾。孩子在主動、有興趣、投入時學得最好。", "Analysis: six stations with child-chosen resources, child-height layout, individual teacher time, self-directed children who clean up."], ["12–14 分", "總結重複開頭的重點清單；最後一首歌示範另一個技巧：唱歌配手勢，而且老師刻意把手勢做小，給孩子當榜樣。片尾提醒可參考配套手冊延伸閱讀。", "Summary of key points; final song with gestures, kept small as a model; see the manual for further reading."]],
+   quiz:[["影片說兒童學習者有哪兩個需要老師特別配合的特性？","專注時間短，以及需要大量重複和清楚的指令。"],["教 walk／drink／eat 時，老師為什麼先叫孩子『不要跟著說』？","先讓孩子專心聽、看動作理解意思，再用聽指令做動作（TPR）練習，理解先於開口。"],["幼兒園的學習分站有哪些設計重點？","多個分站各有教具讓孩子自選、地毯劃分區域、桌椅與牆面都在孩子高度、老師一對一陪伴、孩子自己收拾。"]],
+   discuss:[["Which routine (song, signal or countdown) could you start using in English next week?","下週你可以開始用哪一個英文例行公事（開場歌、轉換訊號、倒數）？"],["How would you connect a song or TPR activity to reading and writing in your class?","在你的班上，要怎麼把歌曲或 TPR 活動接到讀寫練習？"]]}
 ];
 
 const COMPARE = [
@@ -104,7 +122,8 @@ const COMPARE = [
  ["TPR 全身反應","指令發出者","動作回應者","理解先於說話","重複指令","動起來再開口"],
  ["Suggestopedia","暗示者／表演者","放鬆投入者","氛圍、音樂、想像","輕描淡寫","放鬆就學得好"],
  ["Silent Way","沉默引導者","自我發現者","自我修正","用手勢讓學生自改","老師少說，學生多練"],
- ["CLT 溝通式","促進者","溝通者","意義與流暢","容忍，之後再處理","為了溝通而學"]
+ ["CLT 溝通式","促進者","溝通者","意義與流暢","容忍，之後再處理","為了溝通而學"],
+ ["YL 兒童英語","安排者／示範者","動手做的參與者","歌謠、動作、例行公事","多示範、多重複（影片未談糾錯）","動起來、玩中學"]
 ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -167,7 +186,7 @@ function card(m, i){
         <button class="mt-player" type="button" aria-label="播放：${esc(m.en)}" onclick="mtPlay(this,'${m.vid}')">
           <img src="https://i.ytimg.com/vi/${m.vid}/hqdefault.jpg" alt="${esc(m.en)}" loading="lazy" width="480" height="360">
           <span class="pb"></span><span class="dur">${m.dur}</span></button>
-        <p class="mt-cc">📺 播放器預設開啟英文字幕（YouTube 自動產生）。要中文：設定 ⚙ → 字幕 → 自動翻譯 → 中文。　<a href="${yt}" target="_blank" rel="noopener">YouTube ↗</a></p>
+        <p class="mt-cc">${m.cc?esc(m.cc):"📺 播放器預設開啟英文字幕（YouTube 自動產生）。"}要中文：設定 ⚙ → 字幕 → 自動翻譯 → 中文。　<a href="${yt}" target="_blank" rel="noopener">YouTube ↗</a></p>
       </div>
       <div>
         <p class="mt-gist">${esc(m.gist)}</p>
@@ -182,6 +201,7 @@ function card(m, i){
       <div><h4>🛠 常見技巧 Techniques</h4><ul>${m.techniques.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>
         <h4>⚖️ 優點 · 限制</h4><ul><li><b>優點：</b>${esc(m.pros)}</li><li><b>限制：</b>${esc(m.cons)}</li></ul></div>
     </div>
+    ${m.tw?`<h4>🇹🇼 台灣教學現場怎麼用</h4><ul>${m.tw.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>`:""}
     <details open><summary>📝 字幕重點（依影片時間，中英對照）</summary>
       <div class="mt-subs">${m.subs.map(s=>`<div class="mt-sub"><button type="button" class="t" title="從這裡開始播放" onclick="mtSeek('${m.id}','${m.vid}',${parseInt(s[0],10)||0})">▶ ${esc(s[0])}</button><span>${esc(s[1])}<span class="en">${esc(s[2])}</span></span></div>`).join("")}</div>
       <p class="mt-cc">時間為影片中的大約分鐘，內容是依字幕整理的重點改寫，不是逐字稿；完整字幕請在播放器開啟 CC。</p></details>
@@ -204,13 +224,13 @@ window.mtPlay = function(el, id, start){
 
 window.tcMethodsBody = function(){
   injectCss();
-  return `<p class="mt-intro">影片來自 American English（美國國務院）× Diane Larsen-Freeman「Language Teaching Methods」六集系列（1990），共約 2 小時，示範六種經典英語教學法，且都用「房子」當共同主題，方便比較。　<a href="${PLAYLIST}" target="_blank" rel="noopener">整個播放清單 ↗</a></p>
-    <div class="mt-nav">${METHODS.map((m,i)=>`<a href="#mt-${m.id}" onclick="event.preventDefault();document.getElementById('mt-${m.id}').scrollIntoView({behavior:'smooth',block:'start'})">${m.icon} ${i+1}. ${esc(m.zh)}</a>`).join("")}<a href="#mt-compare" onclick="event.preventDefault();document.getElementById('mt-compare').scrollIntoView({behavior:'smooth',block:'start'})">📊 六法比較</a></div>
+  return `<p class="mt-intro">影片來自 American English（美國國務院）× Diane Larsen-Freeman「Language Teaching Methods」六集系列（1990），共約 2 小時，示範六種經典英語教學法，且都用「房子」當共同主題，方便比較。　<a href="${PLAYLIST}" target="_blank" rel="noopener">整個播放清單 ↗</a>　第 7 個起為每週新增的主題，來源寫在各卡片的 🕰 說明裡。</p>
+    <div class="mt-nav">${METHODS.map((m,i)=>`<a href="#mt-${m.id}" onclick="event.preventDefault();document.getElementById('mt-${m.id}').scrollIntoView({behavior:'smooth',block:'start'})">${m.icon} ${i+1}. ${esc(m.zh)}</a>`).join("")}<a href="#mt-compare" onclick="event.preventDefault();document.getElementById('mt-compare').scrollIntoView({behavior:'smooth',block:'start'})">📊 方法比較</a></div>
     ${METHODS.map(card).join("")}
-    <section class="card mt-card" id="mt-compare"><h3 style="margin:0 0 10px">📊 六種方法一次比較 Side by side</h3>
+    <section class="card mt-card" id="mt-compare"><h3 style="margin:0 0 10px">📊 各種方法一次比較 Side by side</h3>
       <div class="mt-wrap"><table class="mt-cmp"><thead><tr>${COMPARE[0].map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead>
       <tbody>${COMPARE.slice(1).map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-      <p class="mt-cc">系列結尾的提醒（Larsen-Freeman）：這些只是選項，請用你自己的信念、經驗與學生的需求去「過濾」，連你不喜歡的技巧也能幫你釐清自己為何那樣教。</p></section>`;
+      <p class="mt-cc">Language Teaching Methods 系列結尾的提醒（Larsen-Freeman）：這些只是選項，請用你自己的信念、經驗與學生的需求去「過濾」，連你不喜歡的技巧也能幫你釐清自己為何那樣教。</p></section>`;
 };
 window.METHODS_DATA = METHODS;
 })();
