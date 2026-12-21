@@ -50,7 +50,7 @@ test('answer positions are balanced (no letter used for more than 40%)', () => {
 
 test('Part 1 photos and every listening clip exist', () => {
   for (const f of files.filter(f => f.includes('listening'))) for (const s of load(f)) {
-    const has = n => assert.ok(fs.existsSync(path.join(ROOT, 'toeic', 'audio', `${s.id}-${n}.mp3`)), `audio ${s.id}-${n}`);
+    const has = n => { const f = path.join(ROOT, 'toeic', 'audio', `${s.id}-${n}.mp3`); assert.ok(fs.existsSync(f), `audio ${s.id}-${n}`); assert.ok(fs.statSync(f).size > 2000, `audio ${s.id}-${n} is empty`); };
     if (s.p === 1) { assert.ok(fs.existsSync(path.join(ROOT, 'toeic', 'img', s.img)), 'img ' + s.img); [1, 2, 3, 4].forEach(has); }
     if (s.p === 2) [0, 1, 2, 3].forEach(has);
     if (s.p === 3) s.lines.forEach((_, i) => has(i + 1));
