@@ -2488,6 +2488,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="homework.js?v=21"></script>
 <script src="student-info.js?v=11"></script>
 <script src="usage.js?v=2"></script>
+<script src="methods.js?v=1"></script>
 <script src="ving-game.js?v=1"></script>
 <script src="offline-content.js?v=22"></script>
 <script src="daily.js?v=19"></script>
@@ -19632,7 +19633,7 @@ function tName(id){ const p = TDATA.profiles.find(x=>x.id===id); return p ? (p.n
 function paintTeacher(){
   const students = TDATA.profiles.filter(p=>p.role!=="teacher" && !(typeof siArchived==="function" && siArchived(p.id)));   // 已封存的學生不列入（「學生進度」分頁自己另外顯示）
   const progById = {}; TDATA.progress.forEach(p=>progById[p.user_id]=p);
-  const tabs = [["students","👧 學生進度"],["homework","📝 作業繳交"],["groups","👥 分組"],["fables","🦊 寓言練習"],["vocab","🧠 背單字・多益"],["reflect","📓 反思／每日"],["stats","📊 全班統計"],["prep","📚 備課錦囊"]];
+  const tabs = [["students","👧 學生進度"],["homework","📝 作業繳交"],["groups","👥 分組"],["fables","🦊 寓言練習"],["vocab","🧠 背單字・多益"],["reflect","📓 反思／每日"],["stats","📊 全班統計"],["prep","📚 備課錦囊"],["methods","🎓 教學法"]];
   const tabBar = `<div class="tc-tabs">${tabs.map(([k,l])=>`<button class="tc-tab ${TTAB===k?'active':''}" onclick="TTAB='${k}';paintTeacher()">${l}</button>`).join("")}</div>`;
   let body = "";
 
@@ -19685,6 +19686,10 @@ function paintTeacher(){
       ${[["班級人數 Students",n],["近7天活躍 Active",activeN],["平均完成單元 Avg units",avgDone],["平均 XP",avgXp],["作業數 Assignments",TDATA.assignments.length],["總繳交數 Submissions",totalSubs]]
         .map(([l,v])=>`<div class="card tc-stat"><div class="n">${v}</div><div class="l">${l}</div></div>`).join("")}
     </div>`;
+  }
+
+  else if(TTAB==="methods"){
+    body = (typeof tcMethodsBody==="function") ? tcMethodsBody() : `<div class="card" style="padding:20px;color:var(--muted)">教學法專區載入失敗，請重新整理。</div>`;
   }
 
   else if(TTAB==="prep"){

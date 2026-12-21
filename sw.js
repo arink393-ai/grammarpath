@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v361-busstop-en-defs-l3-6";
+const CACHE = "eci-v362-methods-tab";
 const SHELL = [
   "./",
   "./index.html",
@@ -91,6 +91,7 @@ const SHELL = [
   "./homework.js?v=21",
   "./student-info.js?v=11",
   "./usage.js?v=2",
+  "./methods.js?v=1",
   "./ving-game.js?v=1",
   "./offline-content.js?v=22",
   "./daily.js?v=19",
