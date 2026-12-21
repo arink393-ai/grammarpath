@@ -121,7 +121,7 @@ const levelLabel = w => w.vf ? `第 ${w.vf.g} 組・${w.vf.gt}` : ROUTE && ROUTE
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
-  return loadScript('../vocab/info/' + c + '.js?v=14').catch(() => {});
+  return loadScript('../vocab/info/' + c + '.js?v=15').catch(() => {});
 }
 function fillPh(w) { loadInfo(w.w).then(() => {   // 只補「目前畫面上那個字」的音標與英文解釋
   const p = $('#ph'); if (p && p.dataset.k === w.k && !p.textContent) p.textContent = ph(w);

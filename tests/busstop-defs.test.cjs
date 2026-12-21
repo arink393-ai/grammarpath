@@ -2,9 +2,9 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 function info(){const all={};const c={VOCAB_INFO_ADD:(_,d)=>Object.assign(all,d)};for(const f of fs.readdirSync(path.join(root,'vocab/info')))vm.runInNewContext(fs.readFileSync(path.join(root,'vocab/info',f),'utf8'),c);return all;}
-test('every Level 1–2 headword has a learner English definition that does not use the word itself',()=>{
- const I=info(),c={BUILTIN_BOOKS:[]};for(const n of [1,2])vm.runInNewContext(fs.readFileSync(path.join(root,`vocab/data/gsat${n}.js`),'utf8'),c);
- const words=c.BUILTIN_BOOKS.flatMap(b=>b.words);assert.equal(words.length,2002);
+test('every Level 1–6 headword has a learner English definition that does not use the word itself',()=>{
+ const I=info(),c={BUILTIN_BOOKS:[]};for(const n of [1,2,3,4,5,6])vm.runInNewContext(fs.readFileSync(path.join(root,`vocab/data/gsat${n}.js`),'utf8'),c);
+ const words=c.BUILTIN_BOOKS.flatMap(b=>b.words);const uniq=new Set(words.map(w=>w.w.toLowerCase()));assert.equal(uniq.size,5960);
  for(const w of words){const d=(I[w.w.toLowerCase()]||{}).def;assert.ok(d&&d.length>=8&&d.length<=160,'missing or bad definition: '+w.w);
   const head=w.w.replace(/\(.*?\)|\/.*/g,'').trim().toLowerCase();if(head.length>=3)assert.ok(!new RegExp('(?<![a-z])'+head.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![a-z])').test(d.toLowerCase()),'definition uses the word itself: '+w.w);}
 });
