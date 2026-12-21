@@ -17,12 +17,7 @@ const METHODS = [
    techniques:["Dialogue memorization 對話背誦","Backward build-up drill 倒推式練習","Substitution drill 替換練習","Question-and-answer drill 問答練習","Chain / choral repetition 全班或分組跟讀"],
    pros:"短時間內建立準確的發音與基本句型，適合初學與大班。",
    cons:"偏機械、缺少真實溝通；學生背得出但不一定會變化使用。",
-   subs:[["①","Larsen-Freeman 介紹整個系列：六種方法、以「房子」為共同主題；呼籲看的時候保持開放心態——別因為班級太大就先否定，要問『我能怎麼改編？』","Series intro: six methods, one shared theme (a house). Stay open; ask how a technique could be adapted, not whether it fits perfectly."],
-         ["②","老師演出推銷員與家庭主婦的對話，學生先不開口只聽","The teacher models the whole salesman–housewife dialogue; students only listen first."],
-         ["③","逐句跟讀，換組別、換個人重複；卡住的長句用倒推式練習","Choral and individual repetition; a stubborn line is rebuilt from the end backward."],
-         ["④","學生上台角色扮演；文法練習：Would you like to have the cleanest house in town? → prettiest / greenest","Volunteers act it out; then a grammar drill swapping one word in the pattern."],
-         ["⑤","直到操練結束才給學生看文字；作業是背熟並把吸塵器「賣給別人」","Print appears only at the very end; homework: memorize it and try to sell the vacuum cleaner."],
-         ["結尾講解","Larsen-Freeman：老師是語言榜樣；學習＝習慣；防錯；overlearning 帶來自動化；good 是增強；口語先於書寫","Analysis: teacher as model; habit formation; error prevention; overlearning; reinforcement; speech before writing."]],
+   subs:[["0–1 分", "Larsen-Freeman（SIT 師資訓練）說明系列用意：像在師訓課程裡讓學員『親身體驗』各種方法，這個系列提供間接的體驗；示範學生是志願者、老師都是有經驗的師資。", "Intro: the series lets teachers vicariously experience methods; the students are volunteers and the instructors experienced."], ["1–3 分", "六種方法：聽說、社群語言學習、理解式、暗示、沉默、溝通式；課程都以「房子」為共同主題，內容是濃縮版但保留所有步驟；先介紹方法 → 看示範 → 講解技巧與原則。叮嚀：保持開放，別因為班級人數就先否定，要問『我能怎麼改編？』", "Six methods, one theme (a house), condensed lessons; intro → demo → analysis. Stay open and ask how to adapt, not whether it fits."], ["3–5 分", "Michael Jerald 開場問候，說明今天的主題是吸塵器推銷員與家庭主婦，先請學生只看只聽；他一人分飾兩角演出：按門鈴、Would you like to have the cleanest house in town? Yes, of course I would…", "Teacher greets, announces the salesman/housewife topic and plays both roles while students only watch."], ["5–6 分", "再完整演一遍，明確要求學生這次不要說話，只專心聽（No, I don't. → What? Why not? → Because my husband does the cleaning in our house）。", "He performs it again; students must listen without speaking."], ["6–10 分", "開始逐句跟讀：Good morning → the cleanest house in town → Would you like to have the cleanest house in town? 分全班、半班、小組、個別輪流，並提醒 Yes, of course I would 要『說出感情』。", "Line-by-line repetition in whole class, halves, groups and individuals, with feeling."], ["10–13 分", "Then Madam you need the amazing Hoover vacuum cleaner 同樣練；老師說明對話不會寫在黑板上，先靠聲音記憶，課後才給文字。What? Why not? 搭配手勢、肩膀、表情；because my husband does the cleaning in our house 卡住時，用『倒推式』從句尾加起。", "Next lines drilled; no writing on the board; gestures added; a hard line is built backward from the end."], ["13–14 分", "角色互換：老師當推銷員、全班當主婦；再換成全班當推銷員、老師當主婦。", "Role swap: teacher vs whole class, then reversed."], ["14–17 分", "請志願者兩人一組上台演完整對話，過程中老師鼓勵並提醒說錯的地方；後面還有第二組志願者。", "Pairs of volunteers perform the dialogue."], ["17–19 分", "文法操練（grammar practice）：替換句型中的單字——the cleanest → the prettiest house、the greenest lawn、the biggest car；先全班，再個別。", "Single-slot substitution: cleanest → prettiest / greenest / biggest."], ["19–20 分", "問答操練：老師問 Would you like to have…? 學生答 Yes, of course I would；再換學生當發問者。", "Question-and-answer drill, then roles reversed."], ["20–21 分", "到這時才首次給學生看書面對話；老師先念、學生跟著念。", "Only now do students see the written dialogue; teacher reads, students repeat."], ["21–22 分", "回家作業：把對話背熟，明天不看紙要說得完全正確；另外要把吸塵器『賣給別人』。", "Homework: memorize it perfectly and try selling the vacuum cleaner to someone."], ["22–23 分", "Larsen-Freeman 講解：老師是語言榜樣；語言學習＝習慣養成；倒推式練習；防止犯錯；替換與問答操練讓句型 overlearning→自動化；good 是正向增強；口語先於書寫。", "Analysis: model, habit formation, backward build-up, error prevention, drills, reinforcement, speech first."]],
    quiz:[["ALM 為什麼要預防學生犯錯？","因為錯誤會被重複而形成壞習慣（行為主義）。"],["什麼是 backward build-up drill？","從句尾開始、一段一段往前加，直到能流暢說出整句。"],["為什麼最後才給學生看文字？","主張口語比書寫更基本，先靠聽與說建立語感。"]],
    discuss:[["Where would drilling still be useful in your own class?","在你的班上，哪些內容適合用操練？（例如固定句型、發音、課文背誦）"],["How could you make a drill less mechanical?","怎麼讓操練不那麼機械？（加情境、角色、遊戲）"]]},
 
@@ -37,12 +32,7 @@ const METHODS = [
    techniques:["Human computer 人形電腦","Recast 重述式更正","Feedback session 感受回饋","Time limit 時限（增加安全感）","Student-generated vocabulary 學生自選字彙"],
    pros:"低焦慮、學生有掌控感、詞彙來自學生真實需求，適合小班或焦慮型學生。",
    cons:"較依賴老師的語言與帶領能力；不易系統化覆蓋文法，學生會擔心「文法在哪裡」（影片中就有學生問）。",
-   subs:[["①","老師告訴學生今天的流程，讓學生知道會發生什麼","Teacher announces the lesson plan so students feel secure."],
-         ["②","想像並描述自己的家（有時間限制），再列出需要的字","Students visualize and describe their homes under a time limit, then list words they need."],
-         ["③","學生問字義、練發音；老師站在後面念；學生挑要重複的字（人形電腦）","Meaning and pronunciation practice; teacher stands behind; students control the 'human computer'."],
-         ["④","用新字造句，老師用重述更正","Students build sentences; the teacher recasts to correct non-threateningly."],
-         ["⑤","回饋討論：學生說放鬆、字彙從同學身上學到、也有人問文法在哪裡","Debrief: students feel relaxed and learn vocabulary from peers; one asks where the grammar is."],
-         ["結尾講解","安全感、時限、學生負責、老師站後面、人形電腦、非威脅更正、回饋＝被接納","Analysis: security, time limits, learner responsibility, teacher behind, human computer, accepted as whole persons."]],
+   subs:[["0–1 分", "Larsen-Freeman 介紹 Charles Curran 的社群語言學習（來自 counseling-learning 的成人教育取向）：老師要成為『善於理解學生的人』，看見並接受學生內化新語言時的掙扎。示範教師 Bonnie Minnell。", "Intro to Curran's CLL: the teacher as skillful understander of learners as whole persons."], ["0–2 分", "老師說明接下來兩天的主題是『我們的家』，先請學生回想自己國家的家，閉上眼睛看見房子周圍、溫度、氣味，再走進每個房間。", "Teacher announces a two-day theme (our homes) and guides a visualization."], ["2–4 分", "想像房間裡的物件與人帶來的感覺；接著兩人（或三人）一組，向旁邊的人描述自己的家，讓對方腦中出現相同畫面。學生分享：和朋友合住、三間臥室、非洲大家庭等。", "Pairs describe their homes to each other."], ["4–5 分", "老師請大家回到教室，在紙上列出描述家時需要的特別字（房間名稱、感覺、外觀），越多越好。", "Students list the special words they need."], ["5–7 分", "全班把字喊出來由老師寫在黑板：clean、fence、peaceful、warm、comfortable、cozy、location/located、quiet、large、huge、big…；有人說 Pacific，老師確認是 peaceful。", "Words collected on the board, with gentle confirmation of meaning."], ["7–9 分", "學生先默讀所有字，有不懂的再問：fence（圍籬，樹叢做的叫 hedge）、cozy（溫暖、通常小、很放鬆）。", "Meaning clarified: fence vs hedge, cozy."], ["9–11 分", "老師說明發音練習方式與一般不同：學生是說的人，老師是重複的人；先全班（choral）逐字念，老師站在學生後面，學生只聽老師的聲音。", "Choral pronunciation; teacher repeats after students and stands behind them."], ["11–12 分", "個別練習：學生舉手挑一個字說，老師像電腦一樣用正常方式重複，要重複幾次由學生決定、隨時能叫停——這就是『人形電腦』（human computer）。", "Human computer: students control repetition."], ["12–14 分", "每人寫一句關於家的句子；老師照學生的句子重述，學生可再說一遍。示範句：My apartment has two huge bedrooms, a living room, and a cozy kitchen. / We share a small yard with neighbors.", "Students write one sentence; teacher repeats them, modeling a corrected form."], ["14–15 分", "預告：收走詞彙與句子，明天課堂就用它們當教材（沒輪到的也會用到）。", "Words and sentences will become tomorrow's lesson material."], ["15–19 分", "回饋時間：學生說放鬆、知道課程目的所以安心、很實用、字彙從同學身上學到、沒有壓力；也有學生問『文法在哪裡』，老師回應這是安全感的一部分；一位學生說這種練習方式很『美式』。", "Feedback: relaxed, practical, vocabulary from peers; one student asks where grammar is."], ["19–20 分", "Larsen-Freeman 講解：事先告知流程提供安全感；時間限制；學生決定要學的語言；老師站後面降低威脅；人形電腦訓練聆聽辨別；不直接指錯的更正；回饋時間讓學生被當成完整的人。", "Analysis: security, time limits, learner-chosen language, teacher behind, human computer, non-threatening correction, feedback."]],
    quiz:[["Human computer 是什麼？","學生決定要老師重複哪個字／句，像控制電腦的開關。"],["為什麼老師站在學生後面？","老師的權威和優勢可能讓人有壓力，站後面能減輕威脅。"],["最後的回饋時間有什麼用？","讓學生被理解與接納，也反思自己的學習。"]],
    discuss:[["What makes students feel safe or unsafe in your class?","什麼會讓你的學生在課堂上覺得安全或不安全？"],["Is it realistic to let students choose the vocabulary?","在你的教學脈絡中，讓學生自選字彙可行嗎？"]]},
 
@@ -57,11 +47,7 @@ const METHODS = [
    techniques:["Imperative drill 指令練習","Role reversal 學生當發令者","Command combination 新組合指令","Action sequence 連續動作","Non-threatening correction 非威脅式更正"],
    pros:"低壓力、易上手、很適合初學者與兒童，也適合教動詞與方位詞。",
    cons:"抽象概念與較複雜的句子不容易用動作表達；長期只靠指令句型範圍有限。",
-   subs:[["①","老師帶領做打掃動作，學生跟著動，先不用說話","Students respond physically to the teacher's cleaning commands."],
-         ["②","指令從單一動作變成連續動作，並加入 carefully／quickly","Commands grow longer and add adverbs."],
-         ["③","學生互相下指令；用 stop + V-ing 讓同學停下動作","Students give each other commands, including stop + V-ing."],
-         ["④","簡單提問：誰喜歡打掃？用舉手、指人來回答","Simple questions answered by raising hands and pointing."],
-         ["結尾講解","命令句有用；動作增強記憶；循序增難；成就感、低焦慮；非威脅更正；順序要變；說話晚點出現","Analysis: imperatives are useful; movement aids retention; gradual difficulty; success; errors tolerated; speaking comes later."]],
+   subs:[["0–1 分", "承接前面：感受很重要。介紹 James Asher 的 TPR，屬於更廣的『理解式教學法』Comprehension Approach——重視學生理解目標語、強調聽力。", "TPR as an example of the comprehension approach, which prizes listening comprehension."], ["1–2 分", "Asher 的觀察：大人對小孩說的語言有很多命令句，孩子先聽懂、用身體回應。示範教師 Kathleen Graves 宣布今天主題：打掃房子。", "Asher observed that child-directed speech contains many commands; Kathleen Graves presents cleaning the house."], ["2–3 分", "志願者 Hassan 上台；老師說指令請他指出 vacuum cleaner、sponge、brush、broom、dust cloth，順序反覆打亂。", "Volunteer points to cleaning tools on command."], ["3–4 分", "介紹動作：用海綿擦檯面；老師邊做邊說 I'm sweeping the floor / vacuuming the rug / scrubbing the sink / wiping the counter。", "Teacher demonstrates the actions while describing them."], ["4–5 分", "志願者 Gideon 上台一起做：sweep the kitchen floor → wipe off the counter → scrub the sink → vacuum the rug（不用實物，假裝動作）。", "A student joins in, miming a sequence of chores."], ["5–6 分", "更多學生一起做；指令順序打亂、兩步驟連接：sweep the floor then vacuum the rug / dust the bookshelf then wipe the counter。", "Commands reordered and chained."], ["6–7 分", "學生坐下，改由學生指揮同學：『Enda, tell Gideon to scrub the sink』。", "Students begin giving commands to classmates."], ["7–9 分", "加入副詞 quickly / carefully：scrub the sink quickly、wipe the counter carefully；再變成『scrub the sink quickly and then vacuum the floor carefully』。有人做錯時，用新指令讓學生自己修正。", "Adverbs added; commands combined; errors fixed by new commands."], ["9–10 分", "同時進行的動作：Sonia wipe the counter carefully… while Yudi sweeps…；學生下指令讓同學停下：stop wiping / stop vacuuming / stop dusting。", "Simultaneous actions and stop + V-ing."], ["10–11 分", "簡單問答帶入說話：Who likes to clean the house? 學生舉手；Point to someone who doesn't like to clean the house。", "Simple questions answered by hands and pointing."], ["11–13 分", "複習今天字彙：scrub the sink with a brush、wipe the counter with a sponge；學生問 dust cloth 與 duster 的差別，老師說明 duster（羽毛撢子）很難買到，通常用 dust cloth。", "Vocabulary review and a question about dust cloth vs duster."], ["13 分", "作業：發字彙講義，下一堂換學生彼此下指令。", "Vocabulary handout; next lesson students give commands."], ["13–14:41", "Larsen-Freeman 講解：命令句可以用動作傳達意義；身體回應增強記憶；指令逐步增加複雜度但不要太快；成就感與低焦慮；非威脅更正；改變順序與新組合；學生之後才開始說話，一開始先下指令；容忍錯誤、細節文法晚點再談。", "Analysis: imperatives, physical response, gradual complexity, success, gentle correction, novelty, delayed speaking."]],
    quiz:[["TPR 為什麼先不要求學生說話？","主張先理解、動作回應，準備好再說，能降低焦慮並累積理解。"],["老師為什麼要改變指令順序？","避免學生背固定流程，確認真的聽懂。"],["學生出錯時老師怎麼處理？","用重複指令等不具威脅的方式，讓學生自我修正。"]],
    discuss:[["Which parts of your curriculum could be taught through actions?","你的課程中哪些內容可以用動作來教？"],["How could TPR work with teenagers?","對青少年怎麼做 TPR 才不會幼稚？（例如任務、遊戲、廚房／實驗指令）"]]},
 
@@ -76,12 +62,7 @@ const METHODS = [
    techniques:["Concert reading 音樂朗讀","Dramatization 戲劇演出","Game with a ball 傳球遊戲","Dictation 聽寫","Positive suggestion 正向暗示"],
    pros:"氣氛輕鬆、記憶深刻，特別適合課文記誦、詞彙與朗讀；對焦慮學生友善。",
    cons:"需要準備音樂與場地；較耗時，也需要老師有表演力。",
-   subs:[["①","教室布置：音樂、海報、植物，語氣溫和","Pleasant décor, music and a reassuring tone."],
-         ["②","文本是 Sarah 搬家的故事，老師引導學生想像","The reading is the story of Sarah moving in; students use imagination."],
-         ["③","音樂演奏會 (concert phase)：老師演出故事，學生放鬆聆聽","Concert phase: the teacher acts out the text with music while students relax."],
-         ["④","志願者演 Sarah，全班朗讀；傳球遊戲活化詞彙","A volunteer plays Sarah while the class reads; ball game activates vocabulary."],
-         ["⑤","聽寫：字彙熟悉、句子是新的；作業是核對拼字並輕鬆再讀","Dictation with familiar words in new sentences; light review as homework."],
-         ["結尾講解","氛圍、安心語氣、想像、concert phase、兩個層面、半被動狀態、戲劇與遊戲的活化","Analysis: atmosphere, reassurance, imagination, concert phase, two planes, pseudo-passive state, playful activation."]],
+   subs:[["0–2 分", "Larsen-Freeman 介紹第二卷（兩卷系列的第二集）：Suggestopedia、Silent Way、Communicative 三種方法；再次提醒保持開放，例如別因為這是多國學生的 ESL 班就否定同質 EFL 班的適用性。", "Second tape: three methods; stay open, ask what you can adapt."], ["2–3 分", "介紹 Suggestopedia：目標是幫助學生相信自己能成功、克服學習障礙；留意課中的直接與間接暗示。示範教師 Lisa Sparrow 開場：今天要讀一篇文章，請大家放鬆。", "Goal: help students believe they can succeed; direct and indirect suggestions."], ["3–4 分", "請學生深呼吸、感謝這個美好的早晨，配著音樂想像在公寓過週六早晨；老師演出 Sarah 的角色開始說故事。", "Breathing, music and imagination set the mood."], ["4–7 分", "第一次 concert 朗讀：老師配音樂朗讀並用動作演出 Sarah 搬進新公寓的早晨——伸懶腰、燒水沖咖啡、整理書、掛衣服、洗碗；最後看著日曆：明天室友就來，但今天她擁有自己的家。", "First concert reading: teacher acts out Sarah's morning in her new apartment."], ["7–9 分", "換另一種音樂，用正常語速再讀一次；請學生放鬆、回想畫面，並暗示『英文會變得很容易』。", "Second reading with different music at normal speed."], ["9–11 分", "發講義；全班站起來邊念邊做動作演出（stretched lazily、placed her feet…），動作幫助記動詞。", "Handout; class stands, reads and acts it out."], ["11–12 分", "老師說『很簡單吧，piece of cake』，接著練習發音：過去式動詞以顏色標記。", "'Piece of cake'; coded verbs for pronunciation."], ["12–14 分", "發粉紅卡（d）與藍卡（t）：老師念過去式動詞（stretched、placed、glanced…），學生用聽的判斷尾音是 /d/ 或 /t/ 並舉卡；老師提醒『放鬆又保持專注』。", "Pink/blue cards for -ed endings /d/ vs /t/."], ["14–15 分", "傳球遊戲活化動詞：傳到的人說出動詞的形式（例如 wake → woke、take）；氣氛輕鬆，答錯也不尷尬。", "Ball game to activate verbs in a playful way."], ["15–17 分", "兩人一組看綠色講義：一人念、另一人演，練發音與字彙。", "Pairs: one reads, one acts."], ["17–18 分", "志願者上台演 Sarah，全班一起念。", "A volunteer plays Sarah while the class reads."], ["18–20 分", "聽寫：用故事中熟悉的字、但是全新的句子（例如 Sarah looked over the dishes her mother had sent her）。", "Dictation of new sentences using familiar words."], ["20–21 分", "作業：1) 對照正確拼字檢查聽寫，帶問題來上課；2) 睡前輕鬆讀一遍講義，回想發音與語調。", "Homework: check spelling; reread lightly before bed."], ["21–23 分", "Larsen-Freeman 講解：氛圍（音樂、海報、植物）、安心的語氣、想像力；concert phase 的兩個層面理論；半被動狀態有助克服心理障礙；用戲劇、遊戲、聽寫多樣活化教材；遊戲暗示學習也可以好玩。", "Analysis: atmosphere, tone, imagination, concert phase, two planes, pseudo-passive state, playful activation."]],
    quiz:[["Suggestopedia 的 concert phase 是什麼？","老師配音樂有感情地朗讀或演出文本，學生放鬆聆聽。"],["『兩個層面』指什麼？","語言訊息本身，加上動作、音樂等輔助因素；兩者一致時學習更好。"],["為什麼要用遊戲和聽寫活化教材？","避免單調重複，並暗示學習是好玩的、降低心理障礙。"]],
    discuss:[["What music or atmosphere could you realistically add?","你能實際加入什麼音樂或教室氛圍？"],["Is relaxation compatible with exam pressure?","放鬆的學習與考試壓力能並存嗎？"]]},
 
@@ -96,11 +77,7 @@ const METHODS = [
    techniques:["Cuisenaire rods 彩色積木","Fidel charts 發音色彩表","Silent modeling 沉默引導","Self-correction gestures 手勢引導自我修正","Student feedback 學生回饋"],
    pros:"學生高度專注與自主，特別適合發音、介系詞與結構的探索；錯誤成為教學資料。",
    cons:"沒有示範可能讓初學者挫折；教具和課程設計要事先準備得很好。",
-   subs:[["①","先用發音表複習熟悉的音，從已知出發","Starts with a familiar sound-color chart (Fidel)."],
-         ["②","用積木搭房子平面圖，學生說出需要的字","Rods used to build a floor plan; students supply the words."],
-         ["③","學生描述家具位置，老師用手勢／圖表讓他們自己修正（in front of 不一定是門的方向）","Students describe furniture positions; the teacher prompts self-correction with gestures and charts."],
-         ["④","寫句子、說說學到什麼（如 end table、place）","Students write sentences and say what they learned."],
-         ["結尾講解","從已知到未知；尊重學生智力；內在標準；錯誤很重要；自我修正；沉默；同儕學習；回饋","Analysis: known → unknown, respect, inner criteria, errors, self-correction, silence, peers, feedback."]],
+   subs:[["0–1 分", "介紹 Gattegno（影片字幕誤寫成 Katana）：他相信語言學習可以比一般更快，但常見問題是『教』妨礙了『學』。Silent Way 核心：教學要服從學習；老師根據學生已經會的來設計課程。", "Gattegno: teaching must be subordinated to learning."], ["1–2 分", "以學生熟悉的 Fidel 發音表開場，練習 a 與 the 的發音差異（The 要更開口、聲音更大）。", "Warm-up with the sound chart, contrasting a / the."], ["2–3 分", "學生圍著桌子；老師說今天要描述房子，用積木（Cuisenaire rods）搭平面圖，學生說出 floor plan 這個詞。", "Rods on the table become a floor plan."], ["3–5 分", "學生說出需要的字並擺放積木：door → front door → front hall / back hall；kitchen、dining room、living room、bedroom（練 bedroom 發音）。", "Students name rooms and place rods."], ["5–6 分", "牆面：the front wall of the living room、the side wall、the back wall of the kitchen；老師要求用完整詞組。", "Walls described with full phrases."], ["6–8 分", "擺家具：sofa 靠牆（close to / near / next to the front wall）；學生輪流擺放，老師用手勢與提問讓他們自己找出更精確的說法。", "Placing a sofa with prepositions of place."], ["8–10 分", "coffee table in front of the sofa；椅子 around the table；near one end of the sofa、next to the side wall。", "More furniture; students refine their sentences."], ["10–11 分", "dining room table、the chairs around the table；老師用提問讓學生補足名詞組。", "Dining furniture practiced."], ["11–12 分", "請每人寫一個『學到新東西』的句子；Hassan 寫了 The dining room table，老師指出這不是完整句子，引導他補完。", "Each student writes a sentence; incomplete ones are shaped by the teacher."], ["12–14 分", "學生念句子並討論用法：in front of 不一定是門口方向；The coffee table is located between the sofa and the armchair；recorder 放在 end table（side table 的另一種說法）。", "Sentences discussed: in front of, located, end table."], ["14 分", "老師問『你們學到什麼？』學生說：介系詞的用法、把家具放對位置（right place）。", "Teacher asks what students learned: prepositions, right place."], ["14–17 分", "Larsen-Freeman 講解：從已知（Fidel 表）出發；尊重學生智力、只給必要協助；內在標準；老師與學生一起『工作』，學生處理語言；錯誤是重要資訊；用手勢、圖表、同學讓學生自我修正；沉默＝學生才是練習的人；用寫的句子與口頭回饋了解學到什麼。", "Analysis: known → unknown, inner criteria, errors, self-correction, silence, peer learning, feedback."]],
    quiz:[["Silent Way 的老師真的完全不說話嗎？","不是，只是盡量不示範語言，改用手勢、圖表、積木引導學生說。"],["什麼是 inner criteria？","學生自己對『正確』的內在判斷標準。"],["為什麼要讓學生自我修正？","自己找到答案比被告知更能記住。"]],
    discuss:[["What parts of correction could you hand over to students?","你能把哪些更正的責任交給學生？"],["What is the risk of too little modeling for beginners?","對初學者來說，太少示範有什麼風險？"]]},
 
@@ -115,11 +92,7 @@ const METHODS = [
    techniques:["Role play 角色扮演","Small-group discussion 小組討論","Information / opinion exchange 意見交換","Report back 報告","Writing task 回家寫作"],
    pros:"最貼近真實使用，提升口語流暢度與參與度；容易和任務式教學結合。",
    cons:"大班管理較難；準確度可能被忽略，需要後續再回頭處理常見錯誤。",
-   subs:[["①","先導入如何『表達立場、說服』的公式","Introduces a formula for making a case."],
-         ["②","小組角色扮演：家庭要選大城市、小城市或鄉下","Small-group role play: where should the family live?"],
-         ["③","各組報告決定，例如輪流住在不同子女家","Groups report back, some with creative compromises."],
-         ["④","全班點票；作業是用公式寫一頁作文","Votes are counted; homework is a one-page composition."],
-         ["結尾講解","情境與目的、符合場合的語言、小組協商意義、老師是促進者、錯誤被容忍；最後呼籲老師用自己的信念過濾各種方法","Analysis: context and purpose, appropriacy, negotiation of meaning, facilitator role, tolerance of errors; teachers should filter methods through their own beliefs."]],
+   subs:[["0–1 分", "Larsen-Freeman：前面許多方法的終極目標都是讓學生用目標語溝通；溝通式教學承認結構與字彙重要，但把真實溝通放在課程核心。", "Communication as the primary goal of the communicative approach."], ["1–2 分", "老師說明今天要練『說服別人』的技巧，對學術與日常生活都有用；主題：最適合居住的地方（the best place to live）。", "Skill: persuasion; topic: the best place to live."], ["2–4 分", "老師用自己的家庭做情境：父母 Bill and Sarah 住在南佛羅里達，三個子女分散各地（老師在麻州西部、哥哥 Alex 在費城、妹妹 Lynn 在威斯康辛州的 Madison）；父母想回到孩子身邊住一陣子，要決定去哪裡。", "A family scenario: parents choose which child's place to move to."], ["4–5 分", "角色扮演前先談說服的結構：問學生家鄉是大城市、小城市或鄉村，喜歡哪裡。", "Warm-up: where do students live and what do they like?"], ["5–7 分", "老師示範 making a case：先說明立場，再列理由（例：大城市有更好的工作、更多樣的人），用 besides that / in addition / moreover / furthermore 轉折，最後總結。", "Modeling the structure of making a case."], ["7–8 分", "學生試著為南佛羅里達 make a case；老師說這種結構可用在寫作或商務會議上表達立場。", "Students practice making a case for South Florida."], ["8–10 分", "角色扮演說明：四人一組，三人是子女（費城、Madison、麻州鄉下），一人是父母；先看卡片準備兩分鐘，然後開 family council，子女說服父母，父母決定。", "Role-play rules: three children make a case, one parent decides."], ["10–12 分", "學生移動分組；老師巡視、回答問題，不打斷；組內討論空氣、距離城市遠近、有沒有海或圖書館等理由。", "Group work while the teacher circulates."], ["12–16 分", "各組『父母』報告決定與理由：有人選費城（圖書館、靠海）、有人選鄉下（靠近波士頓、安靜）、有人想出折衷（每年輪流去不同子女家）、有人選擇和長子同住。", "Parents report decisions and creative compromises."], ["16–17 分", "全班點票：鄉下 4、大城市 3、小城市 1。老師預告作業：用公式寫一頁作文，替自己的家鄉說話。", "Votes counted; homework: a one-page composition."], ["17–19 分", "Larsen-Freeman 講解：角色扮演提供社會情境與溝通目的、練習既正確又合宜的語言；小組協商意義；老師是顧問／促進者；報告時學生表達意見；形式錯誤被容忍，之後再回頭處理。", "Analysis: context, purpose, appropriacy, negotiation of meaning, facilitator, tolerance of errors."], ["19–20 分", "結語：請老師想想有哪些技巧對自己有用，也想想為什麼拒絕某些做法，用自己的信念、經驗與學生需求『過濾』各種方法。", "Closing: filter all methods through your own beliefs, experience and learners' needs."]],
    quiz:[["CLT 的 role play 帶來什麼好處？","提供社會情境與溝通目的，讓學生練習既正確又合宜的語言。"],["老師在 CLT 的角色是什麼？","促進者／顧問，巡視各組協助，而不是指揮者。"],["CLT 如何看待學生的形式錯誤？","可容忍，視為溝通發展的自然過程，必要時之後再回頭處理。"]],
    discuss:[["How could you set up a role play with a limited vocabulary?","字彙有限的學生怎麼做角色扮演？"],["When should accuracy come back into the lesson?","什麼時候要把準確度拉回課堂？"]]}
 ];
@@ -168,8 +141,8 @@ function injectCss(){
 .mt-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:820px){.mt-two{grid-template-columns:1fr}}
 .mt-subs{border-top:1px dashed var(--line,#e6dccd);margin-top:12px}
-.mt-sub{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line,#e6dccd);font-size:14px;line-height:1.55}
-.mt-sub .t{font-weight:700;color:var(--brick,#c0583f);font-size:12.5px}
+.mt-sub{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line,#e6dccd);font-size:14px;line-height:1.55}
+.mt-sub .t{font-weight:700;color:var(--brick,#c0583f);font-size:12.5px;background:none;border:0;padding:0;text-align:left;cursor:pointer;font-family:inherit;text-decoration:underline dotted}
 .mt-sub .en{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
 .mt-card details{margin:10px 0 0;border:1px solid var(--line,#e6dccd);border-radius:10px;padding:8px 12px}
 .mt-card summary{cursor:pointer;font-weight:700;font-size:14px}
@@ -209,9 +182,9 @@ function card(m, i){
       <div><h4>🛠 常見技巧 Techniques</h4><ul>${m.techniques.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>
         <h4>⚖️ 優點 · 限制</h4><ul><li><b>優點：</b>${esc(m.pros)}</li><li><b>限制：</b>${esc(m.cons)}</li></ul></div>
     </div>
-    <details open><summary>📝 字幕重點（依影片順序，中英對照改寫）</summary>
-      <div class="mt-subs">${m.subs.map(s=>`<div class="mt-sub"><span class="t">${esc(s[0])}</span><span>${esc(s[1])}<span class="en">${esc(s[2])}</span></span></div>`).join("")}</div>
-      <p class="mt-cc">這是依字幕內容整理的重點改寫（依影片順序），不是逐字稿。完整字幕請在播放器開啟 CC。</p></details>
+    <details open><summary>📝 字幕重點（依影片時間，中英對照）</summary>
+      <div class="mt-subs">${m.subs.map(s=>`<div class="mt-sub"><button type="button" class="t" title="從這裡開始播放" onclick="mtSeek('${m.id}','${m.vid}',${parseInt(s[0],10)||0})">▶ ${esc(s[0])}</button><span>${esc(s[1])}<span class="en">${esc(s[2])}</span></span></div>`).join("")}</div>
+      <p class="mt-cc">時間為影片中的大約分鐘，內容是依字幕整理的重點改寫，不是逐字稿；完整字幕請在播放器開啟 CC。</p></details>
     <details><summary>✅ 複習小測 Quick review（點開看答案）</summary>
       ${m.quiz.map(q=>`<div class="mt-qa">Q：${esc(q[0])}<span class="a">A：${esc(q[1])}</span></div>`).join("")}</details>
     <details><summary>💬 反思問題 Reflect</summary>
@@ -219,8 +192,13 @@ function card(m, i){
   </section>`;
 }
 
-window.mtPlay = function(el, id){
-  el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en&hl=zh-TW" title="Language Teaching Methods" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;fullscreen" allowfullscreen></iframe>`;
+window.mtSeek = function(mid, vid, min){
+  const el = document.querySelector("#mt-"+mid+" .mt-player"); if(!el) return;
+  mtPlay(el, vid, min*60);
+  el.scrollIntoView({behavior:"smooth", block:"center"});
+};
+window.mtPlay = function(el, id, start){
+  el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1${start?"&start="+start:""}&rel=0&cc_load_policy=1&cc_lang_pref=en&hl=zh-TW" title="Language Teaching Methods" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;fullscreen" allowfullscreen></iframe>`;
   el.style.cursor = "default"; el.onclick = null;
 };
 
