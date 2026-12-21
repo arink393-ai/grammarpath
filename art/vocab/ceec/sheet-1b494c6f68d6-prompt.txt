@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: prepare (v.); meaning: 準備; example: She is preparing for the exam.; 她正在準備考試。
+Cell 2: quite (adv.); meaning: 相當; example: The movie was quite good.; 那部電影相當好看。
+Cell 3: card (n.); meaning: 卡片; example: I made a birthday card for Mom.; 我做了一張生日卡給媽媽。
+Cell 4: left (adj./n.); meaning: 左邊（的）; example: Turn left at the corner.; 在轉角左轉。
+Cell 5: spring (n.); meaning: 春天; example: Flowers bloom in spring.; 春天花開。
+Cell 6: hit (v.); meaning: 打；撞; example: The ball hit the window.; 球打到窗戶。
+Cell 7: baseball (n.); meaning: 棒球; example: Baseball is popular in Taiwan.; 棒球在台灣很受歡迎。
+Cell 8: big (adj.); meaning: 大的; example: Your house is very big.; 你的房子很大。
+Cell 9: rule (n.); meaning: 規則; example: Follow the rules.; 遵守規則。
+Cell 10: whose (pron./adj.); meaning: 誰的; example: Whose bag is this?; 這是誰的包包？
+Cell 11: grade (n.); meaning: 年級；成績; example: I'm in the eighth grade.; 我讀八年級。
+Cell 12: restaurant (n.); meaning: 餐廳; example: Let's eat at that restaurant.; 我們去那家餐廳吃吧。

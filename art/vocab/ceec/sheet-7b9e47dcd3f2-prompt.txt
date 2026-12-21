@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: lot (n.); meaning: 許多；一塊地; example: I have a lot of homework today.; 我今天有很多功課。
+Cell 2: food (n.); meaning: 食物; example: Taiwanese food is delicious.; 台灣的食物很好吃。
+Cell 3: she (pron.); meaning: 她; example: She plays the piano very well.; 她鋼琴彈得很好。
+Cell 4: tooth (n.); meaning: 牙齒; example: I have a bad tooth.; 我有一顆蛀牙。
+Cell 5: bathroom (n.); meaning: 浴室；廁所; example: Where is the bathroom?; 廁所在哪裡？
+Cell 6: place (n.); meaning: 地方; example: This is a nice place.; 這是個好地方。
+Cell 7: fall (n./v.); meaning: 秋天；落下; example: Leaves fall in autumn.; 秋天樹葉會落下。
+Cell 8: photo (n.); meaning: 照片; example: Let's take a photo.; 我們來拍張照吧。
+Cell 9: third (adj./adv./n.); meaning: 第三的；三分之一; example: She lives on the third floor.; 她住在三樓。
+Cell 10: blue (adj./n.); meaning: 藍色（的）; example: The sky is blue today.; 今天天空是藍色的。
+Cell 11: dance (v./n.); meaning: 跳舞; example: Let's dance together.; 我們一起跳舞吧。
+Cell 12: because (conj.); meaning: 因為; example: I stayed home because I was sick.; 我待在家因為我生病了。

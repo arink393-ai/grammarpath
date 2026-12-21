@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: carrot (n.); meaning: 紅蘿蔔; example: Rabbits like carrots.; 兔子喜歡紅蘿蔔。
+Cell 2: shoulder (n.); meaning: 肩膀; example: My shoulder hurts.; 我的肩膀好痛。
+Cell 3: lip (n.); meaning: 嘴唇; example: My lips are dry.; 我的嘴唇好乾。
+Cell 4: more (adj./adv.); meaning: 更多的; example: Can I have some more cake?; 我可以再吃一點蛋糕嗎？
+Cell 5: camp (n./v.); meaning: 營隊；露營; example: We go to a summer camp every year.; 我們每年去參加夏令營。
+Cell 6: they (pron.); meaning: 他們; example: They are playing basketball.; 他們正在打籃球。
+Cell 7: car (n.); meaning: 汽車; example: My father drives a car to work.; 我爸爸開車上班。
+Cell 8: whether (conj.); meaning: 是否; example: I don't know whether he will come.; 我不知道他是否會來。
+Cell 9: turn (v./n.); meaning: 轉；輪到; example: Turn left at the corner.; 在轉角左轉。
+Cell 10: throw (v.); meaning: 丟；扔; example: Don't throw trash on the ground.; 不要亂丟垃圾。
+Cell 11: river (n.); meaning: 河; example: We swim in the river.; 我們在河裡游泳。
+Cell 12: well (adv.); meaning: 很好地; example: She sings well.; 她唱得很好。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: long (adj.); meaning: 長的; example: The river is very long.; 那條河很長。
+Cell 2: moment (n.); meaning: 片刻；時刻; example: Just a moment, please.; 請稍等一下。
+Cell 3: station (n.); meaning: 車站; example: Where is the train station?; 火車站在哪裡？
+Cell 4: church (n.); meaning: 教堂; example: They go to church on Sundays.; 他們星期天上教堂。
+Cell 5: pocket (n.); meaning: 口袋; example: He put his hands in his pockets.; 他把手放進口袋裡。
+Cell 6: question (n.); meaning: 問題; example: May I ask you a question?; 我可以問你一個問題嗎？
+Cell 7: ever (adv.); meaning: 曾經; example: Have you ever been to Japan?; 你曾經去過日本嗎？
+Cell 8: quiet (adj.); meaning: 安靜的; example: Please be quiet in class.; 上課請安靜。
+Cell 9: boat (n.); meaning: 船; example: We take a boat to the island.; 我們搭船去那個島。
+Cell 10: honey (n.); meaning: 蜂蜜; example: Bees make honey.; 蜜蜂釀蜂蜜。
+Cell 11: loud (adj.); meaning: 大聲的; example: The music is too loud.; 音樂太大聲了。
+Cell 12: healthy (adj.); meaning: 健康的; example: Eating fruit keeps you healthy.; 吃水果讓你保持健康。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dig (v.); meaning: 挖; example: The dog is digging a hole.; 狗正在挖洞。
+Cell 2: cat (n.); meaning: 貓; example: My cat likes to sleep on the sofa.; 我的貓喜歡睡在沙發上。
+Cell 3: actor (n.); meaning: 男演員; example: The actor is very famous.; 那位演員很有名。
+Cell 4: up (adv.); meaning: 向上; example: Stand up, please.; 請站起來。
+Cell 5: bottom (n.); meaning: 底部; example: The coin is at the bottom of the pool.; 硬幣在泳池底部。
+Cell 6: basket (n.); meaning: 籃子; example: Put the apples in the basket.; 把蘋果放進籃子裡。
+Cell 7: define (v.); meaning: 下定義; example: Can you define this word?; 你可以解釋這個字的意思嗎？
+Cell 8: coat (n.); meaning: 外套；大衣; example: Put on your coat. It's cold.; 穿上你的外套，天氣很冷。
+Cell 9: farm (n.); meaning: 農場; example: My grandpa lives on a farm.; 我爺爺住在農場。
+Cell 10: and (conj.); meaning: 和；而且; example: My brother and I like pizza.; 我和我哥都喜歡披薩。
+Cell 11: pool (n.); meaning: 游泳池; example: We swim in the pool.; 我們在游泳池游泳。
+Cell 12: bean (n.); meaning: 豆子; example: I don't like green beans.; 我不喜歡四季豆。

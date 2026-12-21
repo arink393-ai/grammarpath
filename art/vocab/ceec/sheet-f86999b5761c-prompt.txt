@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: listen (v.); meaning: 聽; example: Listen to me.; 聽我說。
+Cell 2: in (prep./adv.); meaning: 在…裡面；在（月份、年）; example: My birthday is in May.; 我的生日在五月。
+Cell 3: officer (n.); meaning: 警官；官員; example: The police officer helped the old man.; 那位警官幫助了那位老人。
+Cell 4: past (n./prep.); meaning: 過去；經過; example: It's ten past three.; 現在三點十分。
+Cell 5: work (v./n.); meaning: 工作; example: My parents work hard.; 我的父母工作很努力。
+Cell 6: repeat (v.); meaning: 重複; example: Please repeat after me.; 請跟著我唸。
+Cell 7: corner (n.); meaning: 角落；轉角; example: Turn left at the corner.; 在轉角左轉。
+Cell 8: I (pron.); meaning: 我; example: I like reading on the bus.; 我喜歡在公車上看書。
+Cell 9: matter (n./v.); meaning: 事情；要緊; example: What's the matter?; 怎麼了？
+Cell 10: lunch (n.); meaning: 午餐; example: We have lunch at noon.; 我們中午吃午餐。
+Cell 11: with (prep.); meaning: 和；用；帶有; example: I live with my grandparents.; 我和祖父母住在一起。
+Cell 12: quarter (n.); meaning: 四分之一；十五分鐘; example: It's a quarter past six.; 現在六點十五分。

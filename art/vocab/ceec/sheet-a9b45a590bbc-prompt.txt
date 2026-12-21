@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: animal (n.); meaning: 動物; example: The panda is my favorite animal.; 貓熊是我最喜歡的動物。
+Cell 2: a/an (art.); meaning: 一個（a 接子音、an 接母音開頭的字）; example: I have a cat and an egg.; 我有一隻貓和一顆蛋。
+Cell 3: date (n.); meaning: 日期；約會; example: What's the date today?; 今天幾月幾號？
+Cell 4: zero (n./adj.); meaning: 零; example: The temperature fell below zero.; 氣溫降到零度以下。
+Cell 5: tea (n.); meaning: 茶; example: Would you like some tea?; 你要喝點茶嗎？
+Cell 6: side (n.); meaning: 邊；側; example: Walk on the right side of the road.; 走在路的右側。
+Cell 7: button (n.); meaning: 按鈕；鈕扣; example: Push the red button.; 按紅色按鈕。
+Cell 8: television (n.); meaning: 電視; example: I watch television after dinner.; 我晚餐後看電視。
+Cell 9: report (n./v.); meaning: 報告；報導; example: I have to write a report on pollution.; 我得寫一份關於污染的報告。
+Cell 10: bug (n.); meaning: 蟲子; example: There is a bug on your shirt.; 你的襯衫上有一隻蟲。
+Cell 11: cheap (adj.); meaning: 便宜的; example: This T-shirt is cheap.; 這件 T 恤很便宜。
+Cell 12: visit (v.); meaning: 拜訪；參觀; example: We visit Grandma every Sunday.; 我們每個星期天去看奶奶。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: serious (adj.); meaning: 嚴肅的；嚴重的; example: Are you serious?; 你是認真的嗎？
+Cell 2: expensive (adj.); meaning: 昂貴的; example: This bag is too expensive.; 這個包包太貴了。
+Cell 3: paper (n.); meaning: 紙; example: I need a piece of paper.; 我需要一張紙。
+Cell 4: above (prep.); meaning: 在…上方; example: The clock is above the door.; 時鐘在門的上方。
+Cell 5: door (n.); meaning: 門; example: Please open the door.; 請開門。
+Cell 6: first (adj./adv./n.); meaning: 第一的；首先; example: This is my first time in Japan.; 這是我第一次來日本。
+Cell 7: hat (n.); meaning: 帽子; example: Put on your hat. It's sunny.; 戴上你的帽子，太陽很大。
+Cell 8: bite (v./n.); meaning: 咬; example: The dog didn't bite me.; 那隻狗沒有咬我。
+Cell 9: chair (n.); meaning: 椅子; example: Please sit on the chair.; 請坐在椅子上。
+Cell 10: fool (n./v.); meaning: 傻瓜；愚弄; example: Don't be a fool.; 別當傻瓜。
+Cell 11: enough (adj./adv.); meaning: 足夠的; example: We have enough time.; 我們有足夠的時間。
+Cell 12: no (adv./adj./n.); meaning: 不；沒有; example: There is no milk in the fridge.; 冰箱裡沒有牛奶。

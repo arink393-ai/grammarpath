@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: welcome (v./adj.); meaning: 歡迎; example: Welcome to Taiwan!; 歡迎來到台灣！
+Cell 2: who (pron.); meaning: 誰；（關係代名詞）…的人; example: Who is that boy?; 那個男生是誰？
+Cell 3: across (prep.); meaning: 橫越；在…對面; example: The bank is across the street.; 銀行在街道對面。
+Cell 4: safe (adj.); meaning: 安全的; example: It's not safe to swim here.; 在這裡游泳不安全。
+Cell 5: later (adv.); meaning: 稍後; example: See you later.; 待會見。
+Cell 6: must (aux.); meaning: 必須；一定; example: You must wear a helmet.; 你必須戴安全帽。
+Cell 7: noise (n.); meaning: 噪音；聲音; example: Don't make noise.; 不要製造噪音。
+Cell 8: toilet (n.); meaning: 馬桶；廁所; example: Where is the toilet?; 廁所在哪裡？
+Cell 9: dozen (n.); meaning: 一打（十二個）; example: I bought a dozen eggs.; 我買了一打雞蛋。
+Cell 10: rose (n.); meaning: 玫瑰; example: He gave her a red rose.; 他送她一朵紅玫瑰。
+Cell 11: earth (n.); meaning: 地球; example: We live on the Earth.; 我們住在地球上。
+Cell 12: height (n.); meaning: 身高；高度; example: What's your height?; 你身高多少？

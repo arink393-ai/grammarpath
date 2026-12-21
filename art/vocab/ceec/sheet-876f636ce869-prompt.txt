@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: if (conj.); meaning: 如果；是否; example: If it rains, we will stay home.; 如果下雨，我們就待在家。
+Cell 2: easy (adj.); meaning: 簡單的; example: The test is easy.; 考試很簡單。
+Cell 3: again (adv.); meaning: 再一次; example: Please say it again.; 請再說一次。
+Cell 4: band (n.); meaning: 樂團; example: My brother plays in a band.; 我哥哥在樂團裡演奏。
+Cell 5: root (n.); meaning: 根; example: Plants take in water through their roots.; 植物透過根吸收水分。
+Cell 6: house (n.); meaning: 房子; example: My house is near the park.; 我家在公園附近。
+Cell 7: spend (v.); meaning: 花費（時間、金錢）; example: I spend two hours on homework every day.; 我每天花兩小時寫功課。
+Cell 8: bat (n.); meaning: 蝙蝠；球棒; example: A bat can fly at night.; 蝙蝠會在晚上飛。
+Cell 9: write (v.); meaning: 寫; example: Write your name here.; 在這裡寫你的名字。
+Cell 10: foot (n.); meaning: 腳; example: I go to school on foot.; 我走路上學。
+Cell 11: over (prep./adv.); meaning: 在…上方；結束; example: The class is over.; 下課了。
+Cell 12: ability (n.); meaning: 能力; example: She has the ability to speak three languages.; 她有說三種語言的能力。

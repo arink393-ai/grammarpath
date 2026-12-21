@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: stupid (adj.); meaning: 愚蠢的; example: That was a stupid mistake.; 那是個愚蠢的錯誤。
+Cell 2: shall (aux.); meaning: 將；（提議）…好嗎; example: Shall we go for a walk?; 我們去散個步好嗎？
+Cell 3: bowl (n.); meaning: 碗; example: I want a bowl of rice.; 我要一碗飯。
+Cell 4: shoes (n.); meaning: 鞋子; example: These shoes are new.; 這雙鞋是新的。
+Cell 5: enter (v.); meaning: 進入; example: Please knock before you enter.; 進來之前請敲門。
+Cell 6: gate (n.); meaning: 大門; example: Meet me at the school gate.; 在學校大門跟我碰面。
+Cell 7: different (adj.); meaning: 不同的; example: My hobbies are different from my sister's.; 我的嗜好和我姊姊的不同。
+Cell 8: at (prep.); meaning: 在（地點、時間點）; example: Let's meet at the station at noon.; 我們中午在車站碰面吧。
+Cell 9: shorts (n.); meaning: 短褲; example: He is wearing shorts.; 他穿著短褲。
+Cell 10: until (prep./conj.); meaning: 直到; example: Wait here until I come back.; 在這裡等到我回來。
+Cell 11: pleasure (n.); meaning: 樂趣；榮幸; example: It's my pleasure.; 這是我的榮幸。
+Cell 12: list (n.); meaning: 清單; example: Make a shopping list.; 列一張購物清單。

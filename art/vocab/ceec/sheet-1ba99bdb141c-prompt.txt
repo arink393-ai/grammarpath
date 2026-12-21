@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: airport (n.); meaning: 機場; example: My dad picked me up at the airport.; 爸爸到機場接我。
+Cell 2: interview (n./v.); meaning: 面試；訪問; example: I have a job interview tomorrow.; 我明天有一個工作面試。
+Cell 3: every (adj.); meaning: 每一; example: I go jogging every morning.; 我每天早上去慢跑。
+Cell 4: cap (n.); meaning: 帽子（有帽舌的）; example: He is wearing a blue cap.; 他戴著一頂藍色的帽子。
+Cell 5: kill (v.); meaning: 殺死; example: The fire killed many trees.; 那場火燒死了很多樹。
+Cell 6: habit (n.); meaning: 習慣; example: Reading is a good habit.; 閱讀是個好習慣。
+Cell 7: each (adj./pron.); meaning: 每一；每個; example: Each student has a book.; 每個學生都有一本書。
+Cell 8: kick (v.); meaning: 踢; example: Don't kick the chair.; 不要踢椅子。
+Cell 9: come (v.); meaning: 來; example: Come here, please.; 請過來。
+Cell 10: allow (v.); meaning: 允許; example: Smoking is not allowed here.; 這裡不准抽菸。
+Cell 11: party (n.); meaning: 派對; example: Come to my birthday party.; 來參加我的生日派對。
+Cell 12: about (prep.); meaning: 關於；大約; example: This story is about a brave boy.; 這個故事是關於一個勇敢的男孩。

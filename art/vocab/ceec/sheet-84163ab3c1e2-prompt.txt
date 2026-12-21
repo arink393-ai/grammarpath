@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sharp (adj.); meaning: 鋒利的；（時間）整; example: The knife is very sharp.; 這把刀很鋒利。
+Cell 2: around (prep./adv.); meaning: 在…周圍；大約; example: We walked around the lake.; 我們繞著湖散步。
+Cell 3: walk (v./n.); meaning: 走路；散步; example: I walk to school.; 我走路上學。
+Cell 4: sight (n.); meaning: 視力；景象; example: The sunset was a beautiful sight.; 夕陽是一幅美麗的景象。
+Cell 5: Ms. (n.); meaning: 女士; example: Ms. Lee is the new manager.; 李女士是新經理。
+Cell 6: rest (n./v.); meaning: 休息；其餘; example: You should get some rest.; 你應該休息一下。
+Cell 7: know (v.); meaning: 知道；認識; example: I know the answer.; 我知道答案。
+Cell 8: finish (v.); meaning: 完成; example: Have you finished your homework?; 你寫完功課了嗎？
+Cell 9: lion (n.); meaning: 獅子; example: The lion is the king of animals.; 獅子是萬獸之王。
+Cell 10: meal (n.); meaning: 一餐; example: We have three meals a day.; 我們一天吃三餐。
+Cell 11: need (v.); meaning: 需要; example: I need your help.; 我需要你的幫忙。
+Cell 12: but (conj./prep.); meaning: 但是; example: The bag is nice but expensive.; 這個包包很好看但很貴。

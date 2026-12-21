@@ -507,6 +507,7 @@ function news() {
         <div class="exlabel" style="margin-top:10px">完成式／被動 V3</div><div class="en">${esc(w.vf.perf.split('_')[0])}<mark>${esc(w.vf.v3.split('/').pop())}</mark>${esc(w.vf.perf.split('_').slice(1).join('_'))}</div></div>` : `
       <div class="word" style="margin-top:12px">${esc(w.w)}</div><div class="ph" id="ph" data-k="${esc(w.k)}">${esc(ph(w))}</div>
       <div class="meaning"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</div>
+      ${LEVELS.includes(w.b) ? window.VocabPictures?.render(w.w, "../") || "" : ""}
       <button class="edef" id="edef" data-k="${esc(w.k)}" data-act="sayw" data-w="${esc(edef(w))}"${edef(w) ? '' : ' hidden'}><span class="edef-tag">EN</span><span class="edef-t">${esc(edef(w))}</span></button>
       <p class="camb-row">${cambLink(w, 'camb')}</p>`}
       ${w.ex && !w.vf ? `<div class="ex"><div class="exlabel">學測高頻例句</div><div class="en">${markEx(w)}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
@@ -857,6 +858,7 @@ function wordDetail(box, k) {
   const paint = () => { const d = INFO[k] || INFO[w.w] || {};
     const row = (en, sub) => `<button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(sub || '')}</span>${I('vol', 'sm')}</button>`;
     box.innerHTML = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
+      ${LEVELS.includes(w.b) ? window.VocabPictures?.render(w.w, "../") || "" : ""}
       ${d.def ? `<div class="colh">英文解釋</div><button class="edef" data-act="sayw" data-w="${esc(d.def)}"><span class="edef-tag">EN</span><span class="edef-t">${esc(d.def)}</span></button>` : ''}
       <div class="phrow"><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">英 <span class="mono">${esc(d.uk || '')}</span> ${I('vol', 'sm')}</button><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">美 <span class="mono">${esc(d.us || '')}</span> ${I('vol', 'sm')}</button></div>
       ${w.ex ? `<div class="ex" data-act="sayw" data-w="${esc(w.ex)}" style="cursor:pointer"><div class="en">${markEx(w)} ${I('vol', 'sm')}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}

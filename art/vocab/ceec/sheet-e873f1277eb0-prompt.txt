@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: check (v.); meaning: 檢查; example: Please check your answers.; 請檢查你的答案。
+Cell 2: short (adj.); meaning: 短的；矮的; example: My brother is short.; 我弟弟個子矮。
+Cell 3: tomato (n.); meaning: 番茄; example: I don't like tomatoes.; 我不喜歡番茄。
+Cell 4: egg (n.); meaning: 蛋; example: I have an egg for breakfast.; 我早餐吃一顆蛋。
+Cell 5: care (v./n.); meaning: 在乎；照顧; example: I care about you.; 我在乎你。
+Cell 6: proud (adj.); meaning: 驕傲的；自豪的; example: I'm proud of you.; 我以你為榮。
+Cell 7: weak (adj.); meaning: 虛弱的; example: I feel weak today.; 我今天覺得很虛弱。
+Cell 8: salad (n.); meaning: 沙拉; example: I have a salad for lunch.; 我午餐吃沙拉。
+Cell 9: program (n.); meaning: 節目；程式; example: My favorite TV program is on now.; 我最喜歡的電視節目正在播。
+Cell 10: fly (v.); meaning: 飛; example: Birds can fly.; 鳥會飛。
+Cell 11: below (prep.); meaning: 在…下方; example: Write your name below the line.; 把你的名字寫在線的下面。
+Cell 12: fun (n.); meaning: 樂趣; example: Swimming is fun.; 游泳很好玩。

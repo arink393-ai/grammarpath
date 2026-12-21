@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: Mr. (n.); meaning: 先生; example: Mr. Lin is our math teacher.; 林先生是我們的數學老師。
+Cell 2: banana (n.); meaning: 香蕉; example: Monkeys like bananas.; 猴子喜歡香蕉。
+Cell 3: call (v./n.); meaning: 打電話；叫; example: Please call me later.; 請晚點打電話給我。
+Cell 4: cut (v.); meaning: 切；剪; example: Please cut the cake.; 請切蛋糕。
+Cell 5: it (pron.); meaning: 它；牠; example: It is a cute little dog.; 牠是一隻可愛的小狗。
+Cell 6: expect (v.); meaning: 預期；期待; example: I didn't expect to see you here.; 我沒想到會在這裡見到你。
+Cell 7: monkey (n.); meaning: 猴子; example: The monkey is eating a banana.; 猴子正在吃香蕉。
+Cell 8: wave (v./n.); meaning: 揮手；波浪; example: She waved goodbye to us.; 她向我們揮手道別。
+Cell 9: pot (n.); meaning: 鍋子；壺; example: Mom is cooking soup in a pot.; 媽媽用鍋子煮湯。
+Cell 10: hard (adj./adv.); meaning: 困難的；努力地; example: He studies hard.; 他很用功。
+Cell 11: foreign (adj.); meaning: 外國的; example: Can you speak any foreign languages?; 你會說任何外語嗎？
+Cell 12: ride (v.); meaning: 騎；搭乘; example: I ride my bike to school.; 我騎腳踏車上學。

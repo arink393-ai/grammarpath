@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: agree (v.); meaning: 同意; example: I agree with you.; 我同意你的看法。
+Cell 2: dry (adj.); meaning: 乾的; example: The clothes are dry now.; 衣服現在乾了。
+Cell 3: gift (n.); meaning: 禮物; example: This gift is for you.; 這份禮物是給你的。
+Cell 4: member (n.); meaning: 成員; example: She is a member of the club.; 她是社團的成員。
+Cell 5: smart (adj.); meaning: 聰明的; example: She is a smart girl.; 她是個聰明的女孩。
+Cell 6: water (n.); meaning: 水; example: Drink more water.; 多喝水。
+Cell 7: bow (v./n.); meaning: 鞠躬；蝴蝶結; example: The students bowed to the teacher.; 學生們向老師鞠躬。
+Cell 8: block (n.); meaning: 街區; example: The bookstore is two blocks away.; 書店在兩個街區外。
+Cell 9: once (adv.); meaning: 一次；曾經; example: I go swimming once a week.; 我一週游泳一次。
+Cell 10: only (adj./adv.); meaning: 唯一的；只; example: I only have ten dollars.; 我只有十元。
+Cell 11: dinner (n.); meaning: 晚餐; example: We have dinner at six.; 我們六點吃晚餐。
+Cell 12: dollar (n.); meaning: 元（貨幣）; example: This pen costs ten dollars.; 這支筆十元。
