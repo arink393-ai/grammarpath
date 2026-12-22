@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: great (adj.); meaning: 很棒的；偉大的; example: That's a great idea!; 那是個很棒的主意！
+Cell 2: perhaps (adv.); meaning: 也許; example: Perhaps it will rain tomorrow.; 明天也許會下雨。
+Cell 3: glass (n.); meaning: 玻璃杯；玻璃; example: I drink a glass of water every morning.; 我每天早上喝一杯水。
+Cell 4: take (v.); meaning: 拿；帶；搭乘；花費; example: I take the bus to school.; 我搭公車上學。
+Cell 5: though (conj.); meaning: 雖然; example: Though it was raining, we went out.; 雖然在下雨，我們還是出去了。
+Cell 6: tail (n.); meaning: 尾巴; example: The dog is wagging its tail.; 那隻狗在搖尾巴。
+Cell 7: hurt (v.); meaning: 受傷；傷害; example: I hurt my leg.; 我的腿受傷了。
+Cell 8: subject (n.); meaning: 科目; example: What's your favorite subject?; 你最喜歡的科目是什麼？
+Cell 9: before (prep./conj.); meaning: 在…之前; example: Wash your hands before dinner.; 晚餐前洗手。
+Cell 10: close (v.); meaning: 關上; example: Please close the door.; 請關門。
+Cell 11: fact (n.); meaning: 事實; example: In fact, I don't like coffee.; 事實上，我不喜歡咖啡。
+Cell 12: low (adj.); meaning: 低的; example: The price is low.; 價格很低。
