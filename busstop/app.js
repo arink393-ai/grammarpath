@@ -820,6 +820,12 @@ async function routesView() {
       ${on ? '<span class="chip sage">搭乘中</span>' : `<button class="btn" data-act="rt-use" data-id="${esc(id)}" style="min-height:44px">搭這條</button>`}
       ${id.startsWith('c_') || (S.custom || []).some(b => b.id === id) ? `<button class="iconbtn" data-act="rt-del" data-id="${esc(id)}" aria-label="移除這本書" style="width:40px;height:40px">${I('close', 'sm')}</button>` : ''}</div>`; };
   const school = catalog().filter(b => /^jh\d$/.test(b.id)), exam = catalog().filter(b => b.group === 'exam');
+  const lungteng = catalog().filter(b => b.group === 'lungteng');
+  const ltVols = [...new Set(lungteng.map(b => b.vol))];
+  const ltSection = lungteng.length ? `<h3 class="grp">📕 龍騰課本單字（B1–B5 各課）</h3>
+    <p class="small muted">照龍騰普高英文課本進度上車，一課就是一條路線。背過的字會和學測主線共用，換課本不會重背。</p>
+    ${ltVols.map(v => `<div class="small muted mono" style="margin:12px 0 2px">${esc(v)} 第${['一','二','三','四','五'][v.slice(1) - 1] || v.slice(1)}冊</div>` +
+      lungteng.filter(b => b.vol === v).map(b => row(b.id, b.title.replace(/^B\d\s*/, ''), b.desc, b.count)).join('')).join('')}` : '';
   const small = (SMALL || []), custom = S.custom || [];
   app.innerHTML = `<div class="fade stack"><div class="row"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><h1>換路線</h1></div>
     <p class="small muted">每條路線就是一本單字書。背過的字會跨路線記住，換路線不會重背。</p>
@@ -827,6 +833,7 @@ async function routesView() {
     <a class="btn ghost block" href="#placement">不知道從哪裡開始？做程度快篩</a>
     <h3 class="grp">🔁 文法單字</h3>${row('verbs', '不規則動詞三態', '105 個常用不規則動詞，依母音變化分 16 組，一組一組背 V1・V2・V3', (await loadVerbs()).words.length)}
     <h3 class="grp">📘 國中</h3>${school.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
+    ${ltSection}
     <h3 class="grp">🎯 檢定考試常考字</h3>${exam.map(b => row(b.id, b.title, b.desc, b.count)).join('')}
     ${small.length ? `<h3 class="grp">🧪 Language Lab 與精選小書</h3>${small.map(b => row(b.id, b.title, b.desc, b.words.length)).join('')}` : ''}
     <h3 class="grp">🧑‍🏫 老師分享的單字書</h3>${custom.length ? custom.map(b => row(b.id, b.title, b.desc || '老師分享的單字書', b.words.length)).join('') : '<p class="small muted">點老師給的單字書連結，就會出現在這裡。</p>'}
@@ -1069,7 +1076,7 @@ document.addEventListener('visibilitychange', () => {
 (async function boot() {
   loadState();
   try {
-    await Promise.all([cloudInit(), loadScript('../vocab/catalog.js?v=3').catch(() => {})]);
+    await Promise.all([cloudInit(), loadScript('../vocab/catalog.js?v=4').catch(() => {})]);
     await migrateFromVocab();
     const q = new URLSearchParams(location.search).get('book');   // ?book=<id>：從外部連結指定路線（例如 Language Lab 章節）
     if (q) { await loadSmall(); if (routeDef(q)) S.route = q; history.replaceState(null, '', location.pathname + location.hash); }
