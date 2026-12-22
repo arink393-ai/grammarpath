@@ -578,11 +578,13 @@ function newsDone() {
   const d = D(); d.newKeys.forEach(markLearned); d.news = 1; S.snap = null; save(); const stamped = maybeStamp();
   RUN++; MOD = null;
   if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = 'none'; } catch (e) {}
+  const moreN = nextNewWords(S.set.newN).length;
   app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">🎧</div><h1>今日 ${d.newKeys.length} 個新字聽完了！</h1>
     <p class="muted" style="margin-top:6px">${d.newKeys.map(k => esc(BY[k].w)).join('・')}</p></div>
-    ${d.cloze ? '' : `<a class="btn primary block" href="#cloze">${I('quiz')} 下一站：實戰驗收</a>`}
-    <a class="btn ${d.cloze ? 'primary' : 'ghost'} block" href="#home">回路線首頁</a></div>`;
-  if (stamped) setTimeout(home, 1200);
+    ${moreN ? `<button class="btn primary block" data-act="news-more">${I('spark')} 還有時間？再學 ${moreN} 個新字</button>` : `<div class="card center" style="padding:16px"><p class="muted">🚌 這條路線的新字都背完了！到「換路線」挑下一課，背過的字不會重背。</p><a class="btn ghost block" href="#routes" style="margin-top:10px">換一條路線</a></div>`}
+    ${d.cloze ? '' : `<a class="btn ${moreN ? 'ghost' : 'primary'} block" href="#cloze">${I('quiz')} 下一站：實戰驗收</a>`}
+    <a class="btn ${d.cloze && !moreN ? 'primary' : 'ghost'} block" href="#home">回路線首頁</a></div>`;
+  if (stamped && !moreN) setTimeout(home, 1200);
 }
 
 /* ================= 3. 實戰驗收（情境克漏字 2 ＋ 詞彙選擇 3） ================= */
@@ -1028,6 +1030,15 @@ document.addEventListener('click', e => {
   if (a === 'push-later') { try { sessionStorage.setItem('bs7:pushLater', '1'); } catch (_) {} closeSheet(); return; }
   if (a === 'rt-use') { const id = el.dataset.id; app.innerHTML = '<p class="loading">🚌 換車中…</p>'; useRoute(id).then(() => { save(); toast(`🚌 換到「${ROUTE.title}」`); location.hash = '#home'; route(); }); return; }
   if (a === 'rt-del') { const b = (S.custom || []).find(x => x.id === el.dataset.id); if (b && confirm(`移除「${b.title}」？背過的字的紀錄會保留。`)) { S.custom = S.custom.filter(x => x.id !== b.id); LOADED.delete(b.id); if (S.route === b.id) useRoute('gsat').then(() => { save(); routesView(); }); else { save(); routesView(); } } return; }
+  if (a === 'news-more') {   // 學完今日新字後，還有時間就再學一批新字
+    const d = D(), extra = nextNewWords(S.set.newN).map(w => w.k);
+    if (!extra.length) { toast('這條路線的新字都學完了 🎉'); return; }
+    const startI = d.newKeys.length;
+    d.newKeys = d.newKeys.concat(extra); S.snap = null; save();
+    MOD = { mod: 'news', items: d.newKeys, i: startI, playing: false, phase: '', resumed: false };
+    toast(`再出發！這批 ${extra.length} 個新字`);
+    return news();
+  }
   if (a === 'lf') { LF = el.dataset.f; LMAX = 60; return listView(); }
   if (a === 'lmore') { LMAX += 60; return listView(); }
   if (a === 'lx') { const box = el.nextElementSibling, w = BY[el.dataset.k]; box.hidden = !box.hidden; if (!box.hidden && !box.dataset.done) { box.dataset.done = 1; wordDetail(box, el.dataset.k); } say(w.vf ? vfForms(w) : w.w, S.set.rate); return; }
