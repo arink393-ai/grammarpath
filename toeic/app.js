@@ -15,7 +15,8 @@ const TESTS = [
   { id: 't1', title: '模擬測驗 1', L: window.TOEIC_L1 || [], R: window.TOEIC_R1 || [] },
   { id: 't2', title: '模擬測驗 2', L: window.TOEIC_L2 || [], R: window.TOEIC_R2 || [] },
   { id: 't3', title: '模擬測驗 3', L: window.TOEIC_L3 || [], R: window.TOEIC_R3 || [] },
-  { id: 't4', title: '模擬測驗 4', L: window.TOEIC_L4 || [], R: window.TOEIC_R4 || [] }
+  { id: 't4', title: '模擬測驗 4', L: window.TOEIC_L4 || [], R: window.TOEIC_R4 || [] },
+  { id: 't5', title: '模擬測驗 5', L: window.TOEIC_L5 || [], R: window.TOEIC_R5 || [] }
 ].filter(t => t.L.length || t.R.length);
 const SETS = TESTS.flatMap(t => [...t.L, ...t.R].map(s => ({ ...s, test: t.id })));
 const PARTS = {
