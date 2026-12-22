@@ -133,7 +133,48 @@
     information:['some information','some informations'],advice:['a piece of advice','advices'],
     receive:['receive','recieve'],the:['the','teh'],'capital-i':['My friend and I','My friend and i'],
     'light-on':['Please turn on the light.','Please open the light.'],photo:['Let\'s take a photo.','Let\'s make a photo.'],
-    'heavy-rain':['heavy rain','big rain'],'make-decision':['make a decision','do a decision']
+    'heavy-rain':['heavy rain','big rain'],'make-decision':['make a decision','do a decision'],
+    '主詞＋be 動詞':['I am. You are. He is. They were.','I is. You was. He are. They was.'],
+    '少了 be 動詞':['I am very happy. She is tired. I am reading.','I very happy. She tired. I reading.'],
+    '多餘的 be 動詞':['I agree with you. I go to school every day.','I am agree with you. I am go to school every day.'],
+    '連接詞重複':['Although it rained, we went out. ／ Because I was tired, I slept.','Although it rained, but we went out. ／ Because I was tired, so I slept.'],
+    '動詞＋to V':['I want to go. I like to play (playing) games.','I want go. I like play games.'],
+    '動詞＋V-ing':['I enjoy swimming. I look forward to seeing you.','I enjoy to swim. I look forward to see you.'],
+    '使役動詞':['Mom made me clean my room. I saw him cross the street.','Mom made me to clean my room. I saw him to cross the street.'],
+    '不可數名詞':['some information, a lot of homework','some informations, a lot of homeworks'],
+    '多餘的介係詞':['We discussed the plan.','We discussed about the plan.'],
+    '主詞動詞一致':['People are friendly. My brother and my sister like pandas.','People is friendly. My brother and my sister likes pandas.'],
+    '比較級':['He is taller than me. She is the tallest. It is better.','He is more tall than me. She is the most tall. It is gooder.'],
+    '名詞單複數':['every student, each day','every students, each days'],
+    '代名詞主格／受格':['She is my sister. He and I are friends. I saw her.','Her is my sister. Me and him are friends. I saw she.'],
+    'this／these':['this book, these books, Those are my friends.','this books, Those is my friends.'],
+    '不規則動詞':['I went home. She taught us.','I goed home. She teached us.'],
+    'used to':['I used to play the piano.','I use to play the piano.'],
+    '假設語氣':['If I were you, I would go. I wish I could fly.','If I was you, I would go. I wish I can fly.'],
+    '條件句時態':['If it rains, I will stay home.','If it will rain, I will stay home.'],
+    'for／since':['for three years, since 2020','since three years, for 2020'],
+    '過去時間':['two days ago, last night','before two days, yesterday night'],
+    '時間介係詞':['on Monday, in May, at 3 o\'clock, next week','at Monday, on May, in 3 o\'clock, in next week'],
+    '介係詞':['arrive in Taipei, agree with you, at home','arrive to Taipei, agree you, in home'],
+    '不及物動詞':['The accident happened last night.','The accident was happened last night.'],
+    '連接詞':['because I missed the bus ／ neither A nor B','because of I missed the bus ／ neither A or B'],
+    '搭配詞':['make a mistake, do homework, take a photo, turn on the light, take medicine, lend me','do a mistake, make homework, make a photo, open the light, eat medicine, borrow me'],
+    '冠詞':['I am a student. I play basketball.','I am student. I play the basketball.'],
+    'so／such':['such a cold day, so many people','a so cold day, such many people'],
+    enough:['old enough, too tired','enough old, too much tired'],
+    '間接問句':['Tell me where the station is.','Tell me where is the station.'],
+    '問句順序':['What do you want? Where is she?','What you want? Where she is?'],
+    '形容詞／副詞':['She sings beautifully. The soup tastes good.','She sings beautiful. The soup tastes well.'],
+    '所有格':['This is my book. This book is mine.','This is me book. This book is my.'],
+    '雙重否定':['I don\'t have anything. I never lie.','I don\'t have nothing. I don\'t never lie.'],
+    '否定句':['I don\'t like it. He wasn\'t here.','I no like it. He no was here.'],
+    '關係代名詞':['the man who lives next door','the man which lives next door'],
+    'to V':['I came here to study. I know how to swim.','I came here for study. I know how swim.'],
+    '少了主詞':['It is important to rest. I find it hard to sleep.','Is important to rest. I find hard to sleep.'],
+    '片語動詞':['Turn it off. Pick them up.','Turn off it. Pick up them.'],
+    '動詞用法':['He told me. He explained the rule to me.','He said me. He explained me the rule.'],
+    '字序':['I like pizza very much.','I like very much pizza.'],
+    '專有名詞大寫':['We study English on Monday in Taiwan.','We study english on monday in taiwan.']
   };
   const CONTR={"don't":'do not',"doesn't":'does not',"didn't":'did not',"can't":'cannot',"won't":'will not',"isn't":'is not',"aren't":'are not',"wasn't":'was not',"weren't":'were not',"haven't":'have not',"hasn't":'has not',"wouldn't":'would not',"couldn't":'could not',"shouldn't":'should not',"I'm":'I am',"I've":'I have',"you're":'you are',"they're":'they are',"that's":'that is',"what's":'what is'};
   function letterDiff(a,b){
@@ -205,7 +246,12 @@
         return `<b>${esc(aux)}</b> 是助動詞，後面的動詞一律用<b>原形</b>。${add}${F} → ${T}`;
       }
       case 'to＋原形': return `<b>to</b> 後面接動詞時要用<b>原形</b>（to＋原形動詞）。前面的動詞已經是過去式就夠了，to 後面不跟著變：${F} → ${T}。`;
-      case '名詞複數': return `前面有 <b>${esc(prev)}</b>，表示不只一個，名詞要變複數：${F} → ${T}。${pluralRule(from.toLowerCase(),to.toLowerCase())}`;
+      case '名詞複數': {
+        if(/^one of/.test(it.msg)) return `「<b>one of</b>＋複數名詞」是「…<b>之中</b>的一個」，既然是從好幾個裡面挑一個，後面的名詞要用複數：${F} → ${T}。${pluralRule(from.toLowerCase(),to.toLowerCase())}`;
+        if(/的複數是|複數和單數一樣|本身就是複數/.test(it.msg)) return esc(it.msg)+'<br>'+pluralRule(to.toLowerCase().replace(/(ies|es|s)$/,''),to.toLowerCase());
+        const q=(it.msg.match(/^(.+?) 後面的名詞要用複數/)||[])[1]||prev;
+        return `前面有 <b>${esc(q)}</b>，表示不只一個，名詞要變複數：${F} → ${T}。${pluralRule(from.toLowerCase(),to.toLowerCase())}`;
+      }
       case 'very＋動詞': return `<b>very</b>（非常）只能修飾形容詞或副詞（very good、very fast），不能直接放在動詞 <b>${esc(next)}</b> 前面。想說「很喜歡」可以說 <b>I really like it.</b> 或 <b>I like it very much.</b>`;
       case 'listen to': return `<b>listen</b> 只是「聽」這個動作。後面要接「聽什麼」的時候，中間一定要有 <b>to</b>：listen <b>to</b> music、listen <b>to</b> me。`;
       case '不加 to': { const place=(it.snip.match(/(home|there|here)$/i)||[])[1]||''; return `<b>${esc(place)}</b> 本身就有「到那裡／到這裡／回家」的意思，前面不用再加 <b>to</b>：go home、go there、come here。`; }

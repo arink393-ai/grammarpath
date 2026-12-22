@@ -2550,8 +2550,8 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="english-cat-ui.js?v=ec-c0573933d8c8"></script>
 <script src="academic-challenge-ui.js?v=1"></script>
 <script src="gc-dict.js?v=2" defer></script>
-<script src="gc-tips.js?v=1"></script>
-<script src="gc-coach.js?v=2"></script>
+<script src="gc-tips.js?v=2"></script>
+<script src="gc-coach.js?v=3"></script>
 <script>
 /* Supabase backend (teacher dashboard + progress sync + homework).
    The anon key is meant to be public; Row Level Security protects the data. */
@@ -9236,15 +9236,19 @@ function exwPick(type,k){ EXW[type]=k; renderExamWriting(); }
    ===================================================== */
 const LegacyGC = (function(){
   const MISSPELL = {becuase:"because",beacuse:"because",becasue:"because",recieve:"receive",definately:"definitely",definatly:"definitely",seperate:"separate",tommorow:"tomorrow",tomorow:"tomorrow",freind:"friend",wich:"which",thier:"their",untill:"until",occured:"occurred",teh:"the",adn:"and",taht:"that",waht:"what",hte:"the",beutiful:"beautiful",beatiful:"beautiful",realy:"really",enviroment:"environment",goverment:"government",alot:"a lot",didnt:"didn't",dont:"don't",doesnt:"doesn't",cant:"can't",wont:"won't",isnt:"isn't",arent:"aren't",wasnt:"wasn't",werent:"weren't",havent:"haven't",hasnt:"hasn't",wouldnt:"wouldn't",couldnt:"couldn't",shouldnt:"shouldn't",im:"I'm",ive:"I've",youre:"you're",theyre:"they're",thats:"that's",whats:"what's"};
-  const BASE = ["go","eat","play","like","want","have","do","make","take","see","come","run","walk","read","write","study","work","watch","help","love","need","get","give","say","talk","sleep","sing","dance","swim","jump","look","feel","think","know","live","speak","listen","buy","cook","clean","open","close","start","finish","use","call","ask","try","wait","stop","drink","learn","teach","wash","fix","enjoy","meet","leave","bring","put","keep","begin","win","lose","sit","stand","fall","fly","draw","ride","drive","wear","cry","smile","worry","carry","hurry","visit","travel","move","stay","turn","grow","show","tell","hope","plan"];
+  const BASE = ["go","eat","play","like","want","have","do","make","take","see","come","run","walk","read","write","study","work","watch","help","love","need","get","give","say","talk","sleep","sing","dance","swim","jump","look","feel","think","know","live","speak","listen","buy","cook","clean","open","close","start","finish","use","call","ask","try","wait","stop","drink","learn","teach","wash","fix","enjoy","meet","leave","bring","put","keep","begin","win","lose","sit","stand","fall","fly","draw","ride","drive","wear","cry","smile","worry","carry","hurry","visit","travel","move","stay","turn","grow","show","tell","hope","plan","pass","fail","miss","check","change","decide","explain","follow","happen","improve","join","laugh","invite","pick","pull","push","rain","remember","answer","arrive","believe","borrow","brush","climb","collect","describe","die","explore","fill","guess","hate","kick","knock","marry","paint","practice","prepare","protect","receive","repeat","return","save","share","shout","solve","spell","taste","thank","touch","wish","wonder","relax","agree","allow","copy","earn","kiss","belong","compare","complete","continue","discuss","imagine","include","introduce","notice","pray","prefer","pretend","produce","provide","reach","realize","reply","report","search","suggest","support","trust","warn","waste","graduate","solve","order","dress","cross","hike"];
   const BASE_SET = new Set(BASE);
   const PLURAL_SET = new Set(["books","friends","people","things","students","apples","cars","dogs","cats","toys","words","boys","girls","teachers","children","ideas","questions","photos","songs","games","shoes","classes","hours","days","years"]);
   const UNCOUNT_SET = new Set(["water","money","time","rice","milk","bread","homework","information","music","food","fun","work","news","advice","weather","sugar","salt","tea","coffee","paper","air","love","help"]);
   const CONS_SOUND = new Set(["university","unicorn","unique","european","one","once","uniform","useful","user","unit","used","euro","ukulele","utah"]);
   const VOWEL_SOUND_H = new Set(["hour","honest","honor","honour","heir","hourly","honestly"]);
   function thirdPerson(v){ const irr={have:"has",do:"does",go:"goes",be:"is"}; if(irr[v])return irr[v]; if(/(s|sh|ch|x|z|o)$/.test(v))return v+"es"; if(/[^aeiou]y$/.test(v))return v.slice(0,-1)+"ies"; return v+"s"; }
-  function vingForm(v){ if(/ie$/.test(v))return v.slice(0,-2)+"ying"; if(/[^aeiou]e$/.test(v)&&v!=="be")return v.slice(0,-1)+"ing"; return v+"ing"; }
-  function shouldBeAn(w){ const lw=w.toLowerCase(); if(CONS_SOUND.has(lw))return false; if(VOWEL_SOUND_H.has(lw))return true; return /^[aeiou]/.test(lw); }
+  const ING_DOUBLE=new Set(["swim","run","sit","get","put","begin","win","cut","hit","set","forget","let","shut","dig","stop","plan","shop","drop","hop","chat","jog","hug","rob","nod","beg","clap","skip","rub","step","tap","grab"]);
+  function vingForm(v){ if(/ie$/.test(v))return v.slice(0,-2)+"ying"; if(ING_DOUBLE.has(v))return v+v.slice(-1)+"ing"; if(/[^aeiou]e$/.test(v)&&v!=="be")return v.slice(0,-1)+"ing"; return v+"ing"; }
+  function shouldBeAn(w){ const lw=w.toLowerCase();
+    if(/^[A-Z]{2,}s?$/.test(w)) return null;   /* 縮寫看怎麼唸（an MRT、a NASA），不判斷 */
+    if(CONS_SOUND.has(lw)||/^(uni(?!n|mp|nt|nv|mm|ns)|use|usu|uti|euro|eu|ewe|once|one(?!r))/.test(lw))return false;
+    if(VOWEL_SOUND_H.has(lw)||/^(hour|honest|honou?r|heir)/.test(lw))return true; return /^[aeiou]/.test(lw); }
   /* 不規則動詞沿用「動詞三態學習單」題庫 VF_SHEET：[V1, 中文, V2, V3, …] */
   let IRR=null;
   function irr(){ if(IRR) return IRR; IRR={base:{},v2:{},v3:{}};
@@ -9259,8 +9263,8 @@ const LegacyGC = (function(){
   function baseOfPast(w){ const I=irr(); if(I.v2[w]&&!I.base[w]) return I.v2[w];
     if(/ed$/.test(w)){ const c=[w.slice(0,-2),w.slice(0,-1),w.slice(0,-3),w.replace(/ied$/,"y")]; return c.find(x=>BASE_SET.has(x)&&pastOf(x)===w)||null; } return null; }
   const cap=(src,w)=>/^[A-Z]/.test(src)?w.charAt(0).toUpperCase()+w.slice(1):w;
-  const AUX_BEFORE=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|may|might|let|make|makes|made|help|helps|helped|see|saw|watch|watched|hear|heard|to)\s*$/i;
-  const COUNT_NOUNS={dog:"dogs",cat:"cats",book:"books",friend:"friends",student:"students",apple:"apples",car:"cars",toy:"toys",boy:"boys",girl:"girls",teacher:"teachers",idea:"ideas",question:"questions",photo:"photos",song:"songs",game:"games",shoe:"shoes",class:"classes",hour:"hours",day:"days",year:"years",week:"weeks",month:"months",minute:"minutes",egg:"eggs",pen:"pens",pencil:"pencils",bird:"birds",tree:"trees",flower:"flowers",house:"houses",room:"rooms",chair:"chairs",desk:"desks",box:"boxes",bus:"buses",bag:"bags",cup:"cups",bottle:"bottles",kid:"kids",player:"players",animal:"animals",brother:"brothers",sister:"sisters",cookie:"cookies",banana:"bananas",orange:"oranges",window:"windows",door:"doors",picture:"pictures",story:"stories",country:"countries",city:"cities",baby:"babies",potato:"potatoes",tomato:"tomatoes",knife:"knives",leaf:"leaves",sandwich:"sandwiches",dish:"dishes",dollar:"dollars",child:"children",man:"men",woman:"women",foot:"feet",tooth:"teeth",mouse:"mice",person:"people",lesson:"lessons",subject:"subjects",ticket:"tickets",page:"pages",dress:"dresses",hat:"hats",shirt:"shirts",sock:"socks",hand:"hands",eye:"eyes",ear:"ears",leg:"legs"};
+  const AUX_BEFORE=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|may|might|let|make|makes|made|help|helps|helped|see|saw|watch|watched|hear|heard|keep|keeps|kept|leave|leaves|left|find|finds|found|to)\s*$/i;
+  const COUNT_NOUNS={dog:"dogs",cat:"cats",book:"books",friend:"friends",student:"students",apple:"apples",car:"cars",toy:"toys",boy:"boys",girl:"girls",teacher:"teachers",idea:"ideas",question:"questions",photo:"photos",song:"songs",game:"games",shoe:"shoes",class:"classes",hour:"hours",day:"days",year:"years",week:"weeks",month:"months",minute:"minutes",egg:"eggs",pen:"pens",pencil:"pencils",bird:"birds",tree:"trees",flower:"flowers",house:"houses",room:"rooms",chair:"chairs",desk:"desks",box:"boxes",bus:"buses",bag:"bags",cup:"cups",bottle:"bottles",kid:"kids",player:"players",animal:"animals",brother:"brothers",sister:"sisters",cookie:"cookies",banana:"bananas",orange:"oranges",window:"windows",door:"doors",picture:"pictures",story:"stories",country:"countries",city:"cities",baby:"babies",potato:"potatoes",tomato:"tomatoes",knife:"knives",leaf:"leaves",sandwich:"sandwiches",dish:"dishes",dollar:"dollars",child:"children",man:"men",woman:"women",foot:"feet",tooth:"teeth",mouse:"mice",person:"people",lesson:"lessons",subject:"subjects",ticket:"tickets",page:"pages",dress:"dresses",hat:"hats",shirt:"shirts",sock:"socks",hand:"hands",eye:"eyes",ear:"ears",leg:"legs",place:"places",movie:"movies",restaurant:"restaurants",school:"schools",park:"parks",sport:"sports",hobby:"hobbies",color:"colors",colour:"colours",souvenir:"souvenirs",gift:"gifts",singer:"singers",team:"teams",word:"words",sentence:"sentences",language:"languages",festival:"festivals",trip:"trips",museum:"museums",store:"stores",shop:"shops",building:"buildings",temple:"temples",beach:"beaches",mountain:"mountains",river:"rivers",island:"islands",member:"members",problem:"problems",reason:"reasons",example:"examples",dream:"dreams",goal:"goals",rule:"rules",test:"tests",exam:"exams",job:"jobs",video:"videos",phone:"phones",computer:"computers",cake:"cakes",snack:"snacks",train:"trains",bike:"bikes",road:"roads",street:"streets",town:"towns",parent:"parents",cousin:"cousins",uncle:"uncles",aunt:"aunts",neighbor:"neighbors",classmate:"classmates",doctor:"doctors",monkey:"monkeys",elephant:"elephants",tiger:"tigers",lion:"lions",rabbit:"rabbits",horse:"horses",panda:"pandas",duck:"ducks",bear:"bears",star:"stars",plant:"plants",kilometer:"kilometers",meter:"meters"};
   const TO_V2=new Set("went ate took wrote came ran did gave bought brought thought taught caught spoke drank swam sang knew grew drove wore chose forgot began flew drew threw rode hid stole woke slept became told sold heard met sent built understood stood held rang showed got made said paid kept sat".split(" "));
   function check(text){
     const issues=[]; if(!text) return issues;
@@ -9271,9 +9275,17 @@ const LegacyGC = (function(){
     const reSent=/[^.!?\n]+[.!?]*/g; let sm;
     while((sm=reSent.exec(text))){ const s=sm[0], off=sm.index;
       const mk=s.match(/\b(yesterday|last\s+(?:night|week|month|year|weekend|summer|winter|spring|time|sunday|monday|tuesday|wednesday|thursday|friday|saturday)|\w+\s+ago|when\s+(?:i|he|she|we|they)\s+(?:was|were))\b/i);
-      if(!mk || /\b(tomorrow|next|will|going to|now|every|usually|always|often)\b/i.test(s)) continue;
+      if(!mk || /\b(tomorrow|next|will|going to|now|every|usually|always|often|today|tonight|nowadays|these days)\b/i.test(s)) continue;
       const reP=/\b(I|you|he|she|it|we|they|my (?:mom|dad|mother|father|brother|sister|teacher|friend|family|parents|friends))\s+([a-z]+)\b/gi; let pm, hasPast=false;
       while((pm=reP.exec(s))){ const w=pm[2].toLowerCase(), b=isVerbBase(w)?w:baseOf3rd(w); if(!b||b==="be") continue;
+        const mki=s.search(new RegExp(mk[0].replace(/\s+/g,"\\s+"),"i")); if(b!=="have"&&mki>pm.index&&s.slice(pm.index+pm[0].length,mki).split(/\s+/).some(x=>{ x=x.toLowerCase().replace(/[^a-z]/g,""); return x&&(x.length>4&&/ed$/.test(x)||I.v2[x]||I.v3[x]&&!I.base[x]); })) continue;   /* 時間詞屬於後面另一個過去動詞 */
+        if(b==="have"){ /* I have visited Japan last year → visited：現在完成式不能配明確的過去時間 */
+          const nx=/^\s+((?:already|just|never|ever)\s+)?([a-z]+)\b/i.exec(s.slice(pm.index+pm[0].length));
+          const v3=nx&&nx[2].toLowerCase(), vb=v3&&(v3==="been"?"be":I.v3[v3]||(/ed$/.test(v3)?baseOfPast(v3)||v3:null));
+          if(vb){ const hi=off+pm.index+pm[0].length-pm[2].length, he=off+pm.index+pm[0].length+nx[0].length;
+            const toPl=v3==="been"&&/^\s+to\b/i.test(s.slice(pm.index+pm[0].length+nx[0].length));
+            const sj=pm[1].toLowerCase(), v2=v3==="been"?(toPl?"went":(/^(i|he|she|it)$/.test(sj)||/^my /.test(sj)?"was":"were")):(I.base[vb]?I.base[vb].p:v3);
+            add(hi,he,"err","有明確的過去時間「"+mk[0]+"」，不能用現在完成式 have／has＋V3，要改成過去式："+text.slice(hi,he)+" → "+v2,v2,"過去式"); hasPast=true; continue; } }
         const p=pastOf(b); if(!p||p===w) continue;
         if(AUX_BEFORE.test(text.slice(Math.max(0,off+pm.index-14), off+pm.index))) continue;
         const vi=off+pm.index+pm[0].length-pm[2].length;
@@ -9281,10 +9293,356 @@ const LegacyGC = (function(){
       }
       if(!hasPast) hasPast=/\b(?:I|you|he|she|it|we|they)\s+([a-z]+)/gi.test(s) && [...s.matchAll(/\b(?:I|you|he|she|it|we|they)\s+([a-z]+)/gi)].some(x=>baseOfPast(x[1].toLowerCase()));
       if(hasPast){ const reAnd=/\band\s+([a-z]+)\b/gi; let am;
-        while((am=reAnd.exec(s))){ const w=am[1].toLowerCase(); if(!isVerbBase(w)||/^(work|love|help|fall|light|ring|set|cost|fight|sleep|be|have)$/.test(w)) continue;
+        while((am=reAnd.exec(s))){ const w=am[1].toLowerCase(); if(!isVerbBase(w)||/^(work|love|fall|light|ring|set|cost|fight|sleep|be|have|drink|dance|walk|call|show)$/.test(w)) continue;
           const p=pastOf(w); if(!p||p===w) continue; const vi=off+am.index+am[0].length-am[1].length;
           add(vi,vi+w.length,"err","句子裡有過去的時間「"+mk[0]+"」，and 後面的動詞也要用過去式："+am[1]+" → "+p,p,"過去式"); } }
     }
+
+    /* —— 中文母語學生最常見的錯（2026-12 加強）—— */
+    const PAST_RE=/\b(yesterday|last\s+(?:night|week|month|year|weekend|summer|winter|spring|time)|\w+\s+ago)\b/i;
+    const sentOf=i=>{ const a=Math.max(text.lastIndexOf(".",i-1),text.lastIndexOf("!",i-1),text.lastIndexOf("?",i-1),text.lastIndexOf("\n",i-1))+1; let b=text.slice(i).search(/[.!?\n]/); b=b<0?text.length:i+b; return text.slice(a,b); };
+    const COMPOUND=/(?:^|[.!?;,]\s*|\b(?:and|but|so|because|when|if|that|then)\s+)(?:(?:my|his|her|our|their|the|your|a|an)\s+)?[A-Za-z]+\s+(?:and|or|nor)\s+$/i;
+    const V_INF=new Set("go eat play buy see watch be have do make take come get read write study become know find leave live visit meet learn travel sing swim ride tell say ask give run fly drive cook finish keep sit stand bring put speak talk listen draw wear stay try win fix wash teach send catch climb join pay sell spend open close".split(" "));
+    const BE_FORM={i:["am","was"],you:["are","were"],we:["are","were"],they:["are","were"],he:["is","was"],she:["is","was"],it:["is","was"]};
+    /* 主詞和 be 動詞不一致：They was / I is / She are */
+    const reSB=/\b(I|you|he|she|we|they)\s+(am|is|are|was|were)\b/gi;
+    while((m=reSB.exec(text))){ const sj=m[1].toLowerCase(), be=m[2].toLowerCase(), ok=BE_FORM[sj]; if(ok.includes(be)) continue;
+      if(/\b(?:and|or|nor)\s+$/i.test(text.slice(0,m.index))) continue;
+      if(be==="were"&&/^(i|he|she|it)$/.test(sj)&&/\b(if|wish|as if|as though|suppose|imagine)\b/i.test(sentOf(m.index))) continue;
+      const want=ok[(be==="was"||be==="were")?1:0], vi=m.index+m[0].length-m[2].length;
+      add(vi,vi+m[2].length,"err","主詞是 "+m[1]+"，be 動詞要用 "+want+"："+m[1]+" "+m[2]+" → "+m[1]+" "+want,cap(m[2],want),"主詞＋be 動詞"); }
+    /* 形容詞前少了 be 動詞：I very happy / She very beautiful */
+    const ADJ_BE="happy|sad|tired|hungry|thirsty|busy|angry|sick|ready|afraid|sorry|late|excited|bored|interested|scared|nervous|beautiful|cute|tall|short|smart|lazy|friendly|kind|careful|healthy|lonely|sleepy|famous|rich|poor|young|old|fat|thin|strong|weak|handsome|pretty|shy|brave|lucky|worried|surprised|glad|proud|full|good|bad|fine|right|wrong|hot|cold|happier|taller";
+    const reNoBe=new RegExp("\\b(I|you|he|she|it|we|they)\\s+((?:very|so|really|too|always|often|sometimes|usually|never|not|also|still)\\s+)?("+ADJ_BE+")\\b(?![-'])(?=\\s*[.,!?;:]|\\s*$|\\s+(?:and|but|because|so|to|at|in|on|about|of|with|for|when|now|today|tonight|yesterday|than|after|before|every|all|this|that|then|again|too|enough|if)\\b)","gi");
+    while((m=reNoBe.exec(text))){ const pre=text.slice(0,m.index);
+      if(/(?:n't|\b(?:am|is|are|was|were|do|does|did|will|would|can|could|should|shall|must|may|might|make|makes|made|making|keep|keeps|kept|let|lets|find|finds|found|feel|feels|felt|get|gets|got|want|wants|wanted|like|likes|leave|leaves|left|see|saw|consider|considered|call|called|wish|wishes|how|so|as))\s+$/i.test(pre)) continue;
+      const sj=m[1].toLowerCase(), be=BE_FORM[sj][PAST_RE.test(sentOf(m.index))?1:0], sw=m[1]==="i"?"I":m[1];
+      add(m.index,m.index+m[1].length,"err","英文的形容詞前面一定要有 be 動詞（中文說「我很累」，英文要說 I am very tired）："+m[0]+" → "+sw+" "+be+" "+m[0].slice(m[1].length).trim(),sw+" "+be,"少了 be 動詞"); }
+    /* There have／There has → There are／There is（中文的「有」） */
+    const reTH=/\b(there)\s+(have|has)\b(?!\s+(?:been|got|to)\b)/gi;
+    while((m=reTH.exec(text))){ const nx=(text.slice(m.index+m[0].length).trim().split(/\s+/)[0]||"").toLowerCase();
+      const fx=/^(a|an|one|much|no|only)$/.test(nx)?"is":/^(many|several|some|lots|two|three|four|five|six|seven|eight|nine|ten|\d+)$/.test(nx)?"are":(m[2].toLowerCase()==="has"?"is":"are");
+      add(m.index,m.index+m[0].length,"err","中文說「有…」，但英文表示「某個地方有某樣東西」要用 there is／there are，不用 have／has："+m[0]+" → "+m[1]+" "+fx,m[1]+" "+fx,"there is／are"); }
+    /* 雖然…但是／因為…所以：英文只能用一個連接詞 */
+    const reS2=/[^.!?\n]+/g; let sx;
+    while((sx=reS2.exec(text))){ const s=sx[0], off=sx.index;
+      [[/\b(although|though|even though)\b/i,/,\s*(but)\s+([A-Za-z']+)/gi,"雖然…但是","Although it rained, we went out. 或 It rained, but we went out."],
+       [/\b(because|since)\b/i,/,\s*(so)\s+(?!that\b|much\b|many\b)([A-Za-z']+)/gi,"因為…所以","Because I was tired, I went to bed. 或 I was tired, so I went to bed."]].forEach(([head,re,zh,ex])=>{
+        const p=s.search(head); if(p<0) return; const c=s.indexOf(",",p); if(c<0) return; re.lastIndex=c; const mm=re.exec(s); if(!mm||mm.index!==c) return;
+        const i0=off+mm.index+mm[0].indexOf(mm[1]), j0=off+mm.index+mm[0].length;
+        const mine=(s.slice(0,mm.index)+", "+s.slice(mm.index+mm[0].length-mm[2].length)).trim();
+        add(i0,j0,"err","中文說「"+zh+"」，英文只能用其中一個連接詞。把 "+mm[1]+" 拿掉："+mine+"（或者拿掉前面的連接詞，留下 "+mm[1]+"）",mm[2],"連接詞重複"); }); }
+    /* I am agree / She is want：本身就是動詞，不加 be */
+    const STATIVE=new Set(["want","need","know","love","hate","hope","agree","disagree","think","understand","remember","believe","prefer"]);
+    const BE_ADJ=new Set(["open","close","clean","like","free","fine","right","wrong","dry","clear","slow","fast","cool","warm","light","short","well","still","complete","open","close","clean","perfect","welcome","alone","alive","awake","asleep","free","ready"]);
+    const BE_NOUNY=new Set(["work","help","love","plan","show","use","fall","play","walk","call","drink","dance","run","talk","visit","stay","wait","turn","stop","start","fix","move","win","sleep","cook","ride","smile","cry","look","try","hope","need","swim","fly","jump","travel","study","finish","answer","dream","fun","rest"]);
+    const beSeen=new Set();
+    function beVerb(bi,beFull,pron,neg,v,vi,lead){
+      const lv=v.toLowerCase(), stat=STATIVE.has(lv);
+      if(!(stat||BASE_SET.has(lv)||(I.base[lv]&&lv!=="be"))||BE_ADJ.has(lv)) return;
+      if(I.base[lv]&&I.base[lv].pp===lv) return;   /* are cut / was hurt / is spread：被動語態，V3 和原形一樣 */
+      if(!pron) return;   /* The answer is love／One factor was trust：主詞不是人稱代名詞時多半是名詞或形容詞 */
+      beSeen.add(vi);
+      if(stat){ const past=beFull==="was"||beFull==="were";
+        const fx=neg?(past?"didn't":beFull==="is"?"doesn't":"don't")+" "+lv:(past?pastOf(lv):beFull==="is"?thirdPerson(lv):lv);
+        add(bi,vi+v.length,"err","「"+lv+"」本身就是動詞，前面不加 be 動詞（英文不說 I am "+lv+"，直接說 I "+lv+"）："+text.slice(bi,vi+v.length).trim()+" → "+fx,lead+fx,"多餘的 be 動詞");
+        return; }
+      if(/\b(every|usually|always|often|sometimes|never|seldom)\b/i.test(sentOf(vi))&&!neg&&!/^(was|were)$/.test(beFull)){ const fx=beFull==="is"?thirdPerson(lv):lv;
+        add(bi,vi+v.length,"err","說「平常、每天都會做」用現在簡單式，不需要 be 動詞："+text.slice(bi,vi+v.length).trim()+" → "+fx+"（如果是「正在做」才用 "+text.slice(bi,vi).trim()+" "+vingForm(lv)+"）",lead+fx,"多餘的 be 動詞"); return; }
+      add(vi,vi+v.length,"err","be 動詞後面動詞要用進行式 (-ing)，或拿掉 be 動詞："+text.slice(bi,vi+v.length).trim()+" → "+text.slice(bi,vi).trim()+" "+vingForm(lv),vingForm(lv),"be＋動詞"); }
+    const reBeF=/\b(am|is|are|was|were)\s+(not\s+)?([a-z]+)\b(?![-'])/gi;
+    while((m=reBeF.exec(text))){ const pre=text.slice(0,m.index);
+      const pron=/\b(I|you|he|she|we|they)\s+$/i.test(pre)||/\b(my|his|her|our|their|your)\s+(?:mom|dad|mother|father|brother|sister|teacher|friend|friends|parents|family|classmate|classmates)\s+$/i.test(pre);
+      beVerb(m.index,m[1].toLowerCase(),pron,!!m[2],m[3],m.index+m[0].length-m[3].length,""); }
+    const reBeC=/\b(I|you|we|they|he|she)'(m|re|s)\s+(not\s+)?([a-z]+)\b(?![-'])/gi;
+    while((m=reBeC.exec(text))){ const be={m:"am",re:"are",s:"is"}[m[2].toLowerCase()]; if(be==="is"&&/^(I|you|we|they)$/i.test(m[1])) continue;
+      beVerb(m.index+m[1].length,be,true,!!m[3],m[4],m.index+m[0].length-m[4].length," "); }
+    /* want go / like play：動詞後面再接動詞要加 to */
+    const reWant=/\b(want|wants|wanted|need|needs|needed|hope|hopes|hoped|decide|decides|decided|plan|plans|planned|try|tries|tried|forget|forgets|forgot|learn|learns|learned|like|likes|liked|love|loves|loved|hate|hates|hated)\s+([a-z]+)\b(?![-'])/gi;
+    while((m=reWant.exec(text))){ const w=m[2].toLowerCase(); if(!V_INF.has(w)) continue; const lk=/^(like|love|hate)/i.test(m[1]);
+      if(/^(needs|plans|hopes|likes|loves|hates)$/i.test(m[1])&&!/\b(he|she|it|everyone|everybody|someone|somebody|my\s+\w+)\s+$/i.test(text.slice(0,m.index))) continue;
+      if(lk&&/(?:\b(?:feel|feels|felt|look|looks|looked|sound|sounds|seem|seems|seemed|just|is|are|was|were|am)|'s|'re|'m)\s+$/i.test(text.slice(Math.max(0,m.index-12),m.index))) continue;
+      const vi=m.index+m[0].length-m[2].length;
+      add(vi,vi+w.length,"err",lk?m[1]+" 後面接動詞要用 to＋原形 或 V-ing："+m[0]+" → "+m[1]+" to "+w+"（或 "+m[1]+" "+vingForm(w)+"）":m[1]+" 後面接動詞要加 to："+m[0]+" → "+m[1]+" to "+w,"to "+w,"動詞＋to V"); }
+    /* enjoy to swim / enjoy play / look forward to see → V-ing */
+    const reIngV=/\b(enjoy|enjoys|enjoyed|enjoying|finish|finishes|finished|practice|practices|practiced|practise|mind|minds|avoid|avoids|avoided|keep|keeps|kept|(?:look|looks|looked|looking)\s+forward\s+to)\s+(to\s+)?([a-z]+)\b(?![-'])/gi;
+    while((m=reIngV.exec(text))){ const w=m[3].toLowerCase(), hasTo=!!m[2], lookF=/forward/i.test(m[1]);
+      if(lookF?!(V_INF.has(w)||BASE_SET.has(w)):!V_INF.has(w)) continue; if(/^keep|^kept/i.test(m[1])&&hasTo) continue;
+      const vi=m.index+m[0].length-m[3].length, si=hasTo?vi-m[2].length:vi;
+      add(si,vi+w.length,"err",(lookF?"look forward to 的 to 是介係詞，後面要接 V-ing：":m[1]+" 後面接動詞要用 V-ing：")+text.slice(m.index,vi+w.length)+" → "+text.slice(m.index,si).trim()+" "+vingForm(w),vingForm(w),"動詞＋V-ing"); }
+    /* My brother and my sister likes → like（兩個人是複數） */
+    const reCS=/\b((?:[Mm]y|[Hh]is|[Hh]er|[Oo]ur|[Tt]heir|[Tt]he)\s+[a-z]+|[A-Z][a-z]+|[Hh]e|[Ss]he|I|[Yy]ou)\s+and\s+((?:my|his|her|our|their|the)\s+[a-z]+|[A-Z][a-z]+|I|he|she|me)\s+([a-z]+)\b(?![-'])/g;
+    while((m=reCS.exec(text))){ if(!/(?:^|[.!?;:]\s*|,\s*|\b(?:because|when|if|that|so|but)\s+)$/i.test(text.slice(0,m.index))) continue;
+      const w=m[3].toLowerCase(), fx={is:"are",was:"were",has:"have",does:"do"}[w]||baseOf3rd(w); if(!fx||fx===w) continue; const vi=m.index+m[0].length-m[3].length;
+      add(vi,vi+w.length,"err","主詞是「"+m[1]+" and "+m[2]+"」兩個人（複數），動詞不加 s："+m[3]+" → "+fx,fx,"主詞動詞一致"); }
+    /* you will happy → will be happy */
+    const reMod=new RegExp("\\b(will|can|would|could|should|must|may|might|won't|can't|cannot)\\s+((?:very|so|really|not|always|never|also)\\s+)?("+ADJ_BE+")\\b(?![-'])(?=\\s*[.,!?;:]|\\s*$|\\s+(?:and|but|because|so|to|at|in|on|about|of|with|for|when|if|than|after|before|again|too|enough)\\b)","gi");
+    while((m=reMod.exec(text))){ add(m.index,m.index+m[1].length,"err","形容詞前面要有 be：助動詞＋be＋形容詞："+m[0]+" → "+m[1]+" be "+m[0].slice(m[1].length).trim(),m[1]+" be","少了 be 動詞"); }
+    /* ask them put → ask them to put */
+    const reAskO=/\b(ask|asks|asked|tell|tells|told|want|wants|wanted|allow|allows|allowed|encourage|encourages|encouraged|teach|teaches|taught|remind|reminds|reminded|invite|invites|invited|expect|expects|expected)\s+(me|you|him|her|us|them)\s+([a-z]+)\b(?![-'])/gi;
+    while((m=reAskO.exec(text))){ const w=m[3].toLowerCase(); if(!V_INF.has(w)) continue; const vi=m.index+m[0].length-m[3].length;
+      add(vi,vi+w.length,"err",m[1]+" ＋人＋to＋原形動詞："+m[0]+" → "+m[1]+" "+m[2]+" to "+w,"to "+w,"動詞＋to V"); }
+    /* made me to clean / let him to go：使役動詞後面接原形 */
+    const reMk=/\b(make|makes|made|making|let|lets|letting)\s+(me|you|him|her|us|them|students|people|kids|children|everyone|(?:my|his|her|our|their|the)\s+(?:mom|dad|mother|father|parents|teacher|teachers|friend|friends|brother|sister|students|classmates|children|kids|son|daughter))\s+to\s+([a-z]+)\b/gi;
+    while((m=reMk.exec(text))){ const w=m[3].toLowerCase(); if(!(V_INF.has(w)||isVerbBase(w))) continue; const ti=m.index+m[0].length-m[3].length-3;
+      add(ti,ti+3+w.length,"err",m[1]+"（使役動詞）＋人＋原形動詞，中間不加 to："+m[0]+" → "+m[1]+" "+m[2]+" "+w,m[3],"使役動詞"); }
+    /* informations / advices / homeworks：不可數名詞沒有複數 */
+    const UNC_PL={informations:"information",advices:"advice",homeworks:"homework",furnitures:"furniture",equipments:"equipment",luggages:"luggage",baggages:"baggage",knowledges:"knowledge",feedbacks:"feedback",softwares:"software",sceneries:"scenery",traffics:"traffic",jewelries:"jewelry",musics:"music"};
+    const reUnc=/\b[A-Za-z]+s\b/g;
+    while((m=reUnc.exec(text))){ const fx=UNC_PL[m[0].toLowerCase()]; if(!fx) continue;
+      const ag=text.slice(m.index+m[0].length).match(/^\s+(are|were)\b/i); if(ag){ add(m.index,m.index+m[0].length+ag[0].length,"err","「"+fx+"」是不可數名詞，沒有複數，動詞也用單數："+m[0]+ag[0]+" → "+fx+" "+(ag[1].toLowerCase()==="are"?"is":"was"),cap(m[0],fx)+" "+(ag[1].toLowerCase()==="are"?"is":"was"),"不可數名詞"); continue; }
+      add(m.index,m.index+m[0].length,"err","「"+fx+"」是不可數名詞，沒有複數，不加 s（很多可以說 a lot of "+fx+"）",cap(m[0],fx),"不可數名詞"); }
+    /* discuss about / mention about / emphasize on / contact with you */
+    const reDisc=/\b(discuss|discusses|discussed|discussing|mention|mentions|mentioned|mentioning)\s+about\s+([A-Za-z']+)|\b(emphasize|emphasizes|emphasized|emphasizing|emphasise|emphasised)\s+on\s+([A-Za-z']+)|\b(contact|contacted)\s+with\s+(me|you|him|her|us|them)\b/gi;
+    while((m=reDisc.exec(text))){ const v=m[1]||m[3]||m[5], obj=m[2]||m[4]||m[6]; if(m[5]&&!/\b(I|you|we|they|he|she|will|can|please|to|should|could|would|must)\s+$/i.test(text.slice(0,m.index))) continue;
+      add(m.index,m.index+m[0].length,"err",v+" 後面直接接受詞，不用再加介係詞："+m[0]+" → "+v+" "+obj,v+" "+obj,"多餘的介係詞"); }
+    /* People is / Everyone are */
+    const reAgr=/\b(people|children)\s+(?:(?:there|here|in\s+[A-Za-z]+|from\s+[A-Za-z]+)\s+)?(is|was|has)\b|\b(everyone|everybody|someone|somebody|nobody|no one)\s+(are|were|have)\b/gi;
+    while((m=reAgr.exec(text))){ if(!/(?:^|[.!?;:,]\s*|\b(?:and|but|so|because|when|if|that|then)\s+)(?:(?:the|these|those|many|some|most|other|young|old|local|all|our|my)\s+)?$/i.test(text.slice(0,m.index))) continue;
+      const pl=!!m[1], v=(m[2]||m[4]).toLowerCase(), fx=pl?{is:"are",was:"were",has:"have"}[v]:{are:"is",were:"was",have:"has"}[v], vi=m.index+m[0].length-v.length;
+      add(vi,vi+v.length,"err",pl?m[1]+" 是複數，動詞要用 "+fx+"："+m[0]+" → "+m[1]+" "+fx:m[3]+" 當單數用，動詞要用 "+fx+"："+m[0]+" → "+m[3]+" "+fx,fx,"主詞動詞一致"); }
+    /* more tall / the most big → taller / biggest */
+    const COMP={tall:"taller",big:"bigger",small:"smaller",short:"shorter",long:"longer",fast:"faster",slow:"slower",old:"older",young:"younger",high:"higher",low:"lower",cheap:"cheaper",nice:"nicer",large:"larger",cold:"colder",hot:"hotter",warm:"warmer",strong:"stronger",easy:"easier",happy:"happier",busy:"busier",heavy:"heavier",pretty:"prettier",early:"earlier",hard:"harder",smart:"smarter",rich:"richer",poor:"poorer",cool:"cooler",great:"greater",new:"newer",safe:"safer",fat:"fatter",thin:"thinner",near:"nearer",cute:"cuter",lazy:"lazier",funny:"funnier",angry:"angrier",dirty:"dirtier",healthy:"healthier",lucky:"luckier",kind:"kinder"};
+    const reCmp=/\b(more|the most)\s+([a-z]+)\b(?=\s+than\b|\s*[.,!?;]|\s*$|\s+(?:and|but|in|of)\b)/gi;
+    while((m=reCmp.exec(text))){ const c=COMP[m[2].toLowerCase()]; if(!c) continue; const sup=/most/i.test(m[1]), fx=sup?c.replace(/er$/,"est"):c, si=m.index+(sup?m[0].indexOf(m[1].split(/\s+/)[1]):0);
+      add(si,m.index+m[0].length,"err","「"+m[2]+"」是短的形容詞，"+(sup?"最高級直接加 -est：the most "+m[2]+" → the "+fx:"比較級直接加 -er：more "+m[2]+" → "+fx),sup?fx:cap(m[1],fx),"比較級"); }
+    /* one of my friend → friends；every students → student */
+    const PL2SG={}; Object.keys(COUNT_NOUNS).forEach(k=>{ if(COUNT_NOUNS[k]!==k) PL2SG[COUNT_NOUNS[k]]=k; });
+    const reOne=/\bone\s+of\s+(?:my|the|his|her|our|their|your|these|those|its)\s+(?:(?:best|good|favorite|favourite|close|old|new|little|big|older|younger)\s+)?([a-z]+)\b(?![-'])/gi;
+    while((m=reOne.exec(text))){ const w=m[1].toLowerCase(); if(!COUNT_NOUNS[w]) continue; const vi=m.index+m[0].length-m[1].length;
+      add(vi,vi+w.length,"err","one of ＋複數名詞（「…之中的一個」）："+m[0]+" → "+m[0].slice(0,m[0].length-m[1].length)+COUNT_NOUNS[w],COUNT_NOUNS[w],"名詞複數"); }
+    const reEvery=/\b(every|each)\s+([a-z]+)\b(?![-'])/gi;
+    while((m=reEvery.exec(text))){ const sg=PL2SG[m[2].toLowerCase()]; if(!sg) continue; const vi=m.index+m[0].length-m[2].length;
+      add(vi,vi+m[2].length,"err",m[1]+" 後面接單數名詞："+m[0]+" → "+m[1]+" "+sg,sg,"名詞單複數"); }
+    /* I am boring（我很無聊）→ bored：提醒，不算錯 */
+    const reBor=/\b(?:I\s+am|I'm|I\s+was|we\s+are|we're|we\s+were)\s+(?:so\s+|very\s+|really\s+|too\s+)?(boring|exciting|tiring|confusing|interesting)\b(?!\s+(?:in|about|with|at)\b)/gi;
+    while((m=reBor.exec(text))){ const fx={boring:"bored",exciting:"excited",tiring:"tired",confusing:"confused",interesting:"interested"}[m[1].toLowerCase()], vi=m.index+m[0].length-m[1].length;
+      add(vi,vi+m[1].length,"warn","如果你的意思是「我覺得"+{bored:"無聊",excited:"興奮",tired:"累",confused:"困惑",interested:"有興趣"}[fx]+"」，要用 "+fx+"；"+m[1]+" 是「讓人覺得…」（I am boring＝我是個無聊的人）",fx,"-ed／-ing 形容詞"); }
+    /* —— 課程「常見錯誤」裡教過的錯，文法檢查也要抓得到（2026-12）—— */
+    const each=(re,fn)=>{ re.lastIndex=0; let mm; while((mm=re.exec(text))){ fn(mm); if(!mm[0]) re.lastIndex++; } };
+    const isV=w=>isVerbBase(w)||V_INF.has(w);
+    const ingBase=w=>{ if(!/ing$/.test(w)||w.length<5) return null; const r=w.slice(0,-3); return [r,r+"e",/(.)\1$/.test(r)?r.slice(0,-1):"",/y$/.test(r)?r.slice(0,-1)+"ie":""].find(x=>x&&isV(x))||null; };
+    const clauseStart=i=>/(?:^|[.!?;:]\s*|,\s*|\b(?:and|but|so|because|when|if|that|then|or)\s+)$/i.test(text.slice(0,i));
+    const ADJ_LIST=new Set("big small little good bad nice new old young beautiful different important famous delicious cute great funny happy sad long short tall red blue green yellow black white cool best favorite favourite lovely wonderful popular special kind smart friendly expensive cheap large huge tiny easy difficult hard healthy strong dangerous clean dirty busy quiet noisy rich poor real true free fresh local traditional modern wild interesting excellent amazing useful honest".split(" "));
+    /* can to swim / must to / Let's to go / Don't to run */
+    each(/\b(can|could|will|would|should|must|may|might|mustn't|can't|cannot|won't|shouldn't|let's|don't|doesn't|didn't)\s+to\s+([a-z]+)\b/gi,mm=>{ const w=mm[2].toLowerCase(); if(!isV(w)||/^will$/i.test(mm[1])&&/\b(the|a|his|her|my|your|their|our|free|good)\s+$/i.test(text.slice(0,mm.index))) return;
+      const ti=mm.index+mm[0].search(/\bto\s/i); add(ti,mm.index+mm[0].length,"err",mm[1]+" 後面直接接原形動詞，不加 to："+mm[0]+" → "+mm[1]+" "+mm[2],mm[2],"助動詞＋原形"); });
+    /* She cans / He shoulds：助動詞不加 s */
+    each(/\b([Hh]e|[Ss]he|[Ii]t|[A-Z][a-z]+)\s+(cans|coulds|wills|woulds|shoulds|musts|mays|mights)\s+([a-z]+)\b/g,mm=>{ if(!isV(mm[3])) return; const vi=mm.index+mm[0].indexOf(mm[2],mm[1].length);
+      add(vi,vi+mm[2].length,"err","助動詞（can、should、may…）不管主詞是誰都不加 s："+mm[1]+" "+mm[2]+" → "+mm[1]+" "+mm[2].slice(0,-1),mm[2].slice(0,-1),"助動詞＋原形"); });
+    /* Can you helping / will going to travel：助動詞後面接原形 */
+    each(/\b(can|could|will|would|should|must|may|might|do|does|did|don't|doesn't|didn't|can't|won't)\s+((?:not\s+)?(?:I|you|he|she|it|we|they)\s+)?([a-z]+ing)\b/gi,mm=>{ const w=mm[3].toLowerCase(), vi=mm.index+mm[0].length-mm[3].length;
+      if(w==="going"&&/^(will|would)$/i.test(mm[1])){ const g=text.slice(vi).match(/^going\s+to\s+([a-z]+)/i); if(g&&isV(g[1].toLowerCase())){ add(vi,vi+g[0].length,"err","will 和 be going to 都表示未來，只要用一個："+mm[1]+" "+g[0]+" → "+mm[1]+" "+g[1],g[1],"助動詞＋原形"); return; } }
+      const b=ingBase(w); if(!b||/^(do|does|did)$/i.test(mm[1])&&!mm[2]) return;
+      if(/^(do|does|did)$/i.test(mm[1])&&mm[2]&&!/not/i.test(mm[2])&&/\b(now|right now|at the moment|look|listen)\b/i.test(sentOf(vi))){ const sj=mm[2].trim(), be=BE_FORM[sj.toLowerCase()][/^did$/i.test(mm[1])?1:0];
+        add(mm.index,vi+w.length,"err","句子說的是「現在正在做」，問句用 be 動詞＋主詞＋V-ing："+text.slice(mm.index,vi+w.length)+" → "+cap(mm[1],be)+" "+sj+" "+w,cap(mm[1],be)+" "+sj+" "+w,"問句順序"); return; }
+      add(vi,vi+w.length,"err",mm[1]+" 後面的動詞要用原形，不用 V-ing："+mm[3]+" → "+b,b,"助動詞＋原形"); });
+    /* I reading a book now → I am reading：進行式少了 be */
+    each(/\b(I|you|he|she|we|they)\s+((?:always|still|now|just|also)\s+)?([a-z]+ing)\b/gi,mm=>{ const b=ingBase(mm[3].toLowerCase()); if(!b) return;
+      if(/(?:n't|\b(?:am|is|are|was|were|be|been|do|does|did|will|would|can|could|should|must|may|might|saw|see|sees|seen|watch|watched|watches|hear|heard|hears|feel|felt|found|find|caught|keep|kept|left|leave|imagine|spend|spent|enjoy|enjoyed|mind|like|love|hate|start|started|stop|stopped|thank|for|of|about|without|by|after|before|than|with|when|while|if|let|have|has|had|get|got|want|wanted|need|needed|help|helped|make|made))\s+$/i.test(text.slice(0,mm.index))) return;
+      const sj=mm[1].toLowerCase(), be=BE_FORM[sj][PAST_RE.test(sentOf(mm.index))?1:0], sw=sj==="i"?"I":mm[1];
+      add(mm.index,mm.index+mm[1].length,"err","進行式是 be 動詞＋V-ing，be 不能省略（中文「我正在讀書」沒有「是」，英文要有 am）："+mm[0]+" → "+sw+" "+be+" "+mm[0].slice(mm[1].length).trim(),sw+" "+be,"少了 be 動詞"); });
+    /* Her is my sister / Me and him are：當主詞要用主格 */
+    const SUBJ={her:"she",him:"he",them:"they",us:"we",me:"I"}, OBJ={she:"her",he:"him",they:"them",we:"us",i:"me"};
+    each(/(?:^|[.!?]\s+)(Me|Him|Her|Them|Us)\s+and\s+([A-Za-z]+)\s+(are|were|have|go|went|like|play|played|is|was|live|study)\b/g,mm=>{ const pi=mm.index+mm[0].indexOf(mm[1]), a=SUBJ[mm[1].toLowerCase()], o=mm[2], b=SUBJ[o.toLowerCase()]||o;
+      const fx=a==="I"?cap("A",b)+" and I":cap("A",a)+" and "+b, pe=pi+mm[1].length+5+o.length;
+      add(pi,pe,"err","當主詞要用主格（I、he、she、we、they），而且禮貌上把自己（I）放在後面："+text.slice(pi,pe)+" → "+fx,fx,"代名詞主格／受格"); });
+    each(/(?:^|[.!?;:]\s+|,\s*|\b(?:and|but|so|because|when|if|that)\s+)(Her|Him|Them|Us|her|him|them|us)\s+(is|are|was|were|has|have|can|will|does|did|likes|loves|wants|goes)\b/g,mm=>{ const pi=mm.index+mm[0].length-mm[2].length-1-mm[1].length, fx=SUBJ[mm[1].toLowerCase()];
+      add(pi,pi+mm[1].length,"err","當主詞（做動作的人）要用主格 "+fx+"，不是受格 "+mm[1]+"："+mm[1]+" "+mm[2]+" → "+cap(mm[1],fx)+" "+mm[2],cap(mm[1],fx),"代名詞主格／受格"); });
+    each(/\band\s+(me|him|her|them|us)\s+(are|were|have|go|went|like|play|played|live|study)\b/gi,mm=>{ if(!clauseStart(mm.index)&&!/(?:^|[.!?]\s+)(?:[A-Z][a-z]+|(?:[Mm]y|[Hh]is|[Hh]er|[Oo]ur|[Tt]heir|[Tt]he)\s+[a-z]+)\s+$/.test(text.slice(0,mm.index))) return; const pi=mm.index+mm[0].indexOf(mm[1],3), fx=SUBJ[mm[1].toLowerCase()];
+      add(pi,pi+mm[1].length,"err","「… and "+mm[1]+"」在這裡當主詞，要用主格 "+fx,fx,"代名詞主格／受格"); });
+    each(/\b(saw|see|sees|met|meet|meets|like|likes|liked|love|loves|loved|help|helps|helped|call|calls|called|ask|asks|asked|tell|tells|told|visit|visits|visited|thank|thanks|thanked|invite|invites|invited|miss|missed|for|with|to|from|about|at|between)\s+(she|he|they|we|I)\b(?=\s*[.,!?;]|\s*$|\s+(?:yesterday|today|tomorrow|now|again|there|here|every|last|very|so|too|a\s+lot|and)\b)/gi,mm=>{
+      const pi=mm.index+mm[0].length-mm[2].length, fx=OBJ[mm[2].toLowerCase()];
+      add(pi,pi+mm[2].length,"err","放在動詞或介係詞後面（被做動作的人）要用受格 "+fx+"："+mm[0]+" → "+mm[1]+" "+fx,fx,"代名詞主格／受格"); });
+    each(/\b(for|with|to|between|from|like|about)\s+(you|him|her|them|[A-Z][a-z]+)\s+and\s+I\b/g,mm=>{ const pi=mm.index+mm[0].length-1;
+      add(pi,pi+1,"err","放在介係詞 "+mm[1]+" 後面要用受格 me："+mm[0]+" → "+mm[0].slice(0,-1)+"me","me","代名詞主格／受格"); });
+    /* Do she like → Does she；Was they → Were they */
+    each(/\b(do|Do|don't|Don't)\s+(he|she)\b/g,mm=>{ const fx=/n't/.test(mm[1])?cap(mm[1],"doesn't"):cap(mm[1],"does"); add(mm.index,mm.index+mm[1].length,"err","主詞 "+mm[2]+" 是第三人稱單數，問句要用 does："+mm[0]+" → "+fx+" "+mm[2],fx,"第三人稱單數加 s"); });
+    each(/(?:^|[.!?]\s+|\b(?:what|where|when|why|how|who)\s+)(was|were|is|are|am|Was|Were|Is|Are|Am)\s+(I|you|he|she|we|they)\b/g,mm=>{ const be=mm[1].toLowerCase(), sj=mm[2].toLowerCase(), ok=BE_FORM[sj]; if(ok.includes(be)||be==="were"&&/^(i|he|she)$/.test(sj)) return;
+      const want=ok[(be==="was"||be==="were")?1:0], bi=mm.index+mm[0].length-mm[2].length-1-mm[1].length;
+      add(bi,bi+mm[1].length,"err","主詞是 "+mm[2]+"，be 動詞要用 "+want+"："+mm[1]+" "+mm[2]+" → "+cap(mm[1],want)+" "+mm[2],cap(mm[1],want),"主詞＋be 動詞"); });
+    /* this books → these books；Those is → Those are；There are much → There is */
+    each(/\b(this|This)\s+([a-z]+)\b(?![-'])/g,mm=>{ const w=mm[2].toLowerCase(); if(!(PL2SG[w]||PLURAL_SET.has(w))||w==="people"&&false) return; add(mm.index,mm.index+4,"err","後面是複數名詞 "+mm[2]+"，this 要改成 these："+mm[0]+" → "+cap(mm[1],"these")+" "+mm[2],cap(mm[1],"these"),"this／these"); });
+    each(/\b(these|those|These|Those)\s+(is|was)\b/g,mm=>{ if(/\bof\s+$/i.test(text.slice(0,mm.index))) return; const vi=mm.index+mm[0].length-mm[2].length, fx=mm[2]==="is"?"are":"were";
+      add(vi,vi+mm[2].length,"err",mm[1]+" 是複數，動詞要用 "+fx+"（只有一個就說 This／That "+mm[2]+"）："+mm[0]+" → "+mm[1]+" "+fx,fx,"this／these"); });
+    each(/\bthere\s+are\s+(much|a little|little)\b/gi,mm=>{ const ai=mm.index+mm[0].search(/\bare\b/i); add(ai,ai+3,"err","much／a little 後面是不可數名詞，要用 there is："+mm[0]+" → there is "+mm[1],"is","there is／are"); });
+    /* childs → children、citys → cities：不規則或拼錯的複數 */
+    each(/\b([a-z]+)s\b/gi,mm=>{ const w=mm[0].toLowerCase(); let base=mm[1].toLowerCase();
+      if(w==="childrens"&&text[mm.index+mm[0].length]==="'"){ add(mm.index,mm.index+mm[0].length+1,"err","children 本身就是複數，所有格是 children's："+mm[0]+"' → children's",cap(mm[0],"children's"),"所有格"); return; }
+      const pl=COUNT_NOUNS[base]||{sheeps:"sheep",deers:"deer",childrens:"children",fishs:"fish"}[w]; if(!pl||pl===w||/^(person|mouse|leaf|knife|man)$/.test(base)) return; if(!COUNT_NOUNS[base]) base=w;
+      add(mm.index,mm.index+w.length,"err",(/^(sheeps|deers|fishs)$/.test(w)?mm[0]+" 的複數和單數一樣：":/^childrens$/.test(w)?"children 本身就是複數，不再加 s：":(base+" 的複數是 "+pl+"：")) +mm[0]+" → "+pl,cap(mm[0],pl),"名詞複數"); });
+    /* goed → went、teached → taught：不規則動詞不加 -ed */
+    const KEEP_ED=/^(dream|leap|learn|burn|spell|spill|smell|kneel|lean|light|dive|hang|shine|prove|strive|weave|fit|wed|broadcast|forecast|knit|speed|bet|lie|show|mow|sew|swell|wake)$/;
+    each(/\b([a-z]+)ed\b/gi,mm=>{ const w=mm[0].toLowerCase(); if(w.length<5||/^(seed|seeds|need|feed|speed|bleed|breed|weed|deed|reed|steed|shed|bred|fled|sled)$/.test(w)) return; const r=w.slice(0,-2), cs=[r,w.slice(0,-1),/(.)\1$/.test(r)?r.slice(0,-1):"",/i$/.test(r)?r.slice(0,-1)+"y":""];
+      const b=cs.find(x=>x&&I.base[x]&&!KEEP_ED.test(x)); if(!b) return; const p=I.base[b].p, pp=I.base[b].pp; if(p===w||pp===w||String(p).split("/").includes(w)) return;
+      const perf=/\b(have|has|had|having|been|be|is|are|was|were|am)\s+(?:(?:not|never|already|just|ever)\s+)?$/i.test(text.slice(0,mm.index)), fx=perf?pp:p;
+      add(mm.index,mm.index+w.length,"err",b+" 是不規則動詞，"+(perf?"過去分詞":"過去式")+"不是加 -ed："+mm[0]+" → "+fx+"（"+b+" → "+p+" → "+pp+"）",cap(mm[0],fx),"不規則動詞"); });
+    /* gooder → better；the most tall → the tallest；as taller as → as tall as */
+    each(/\b(gooder|goodest|badder|baddest|worser|bestest)\b/gi,mm=>{ const fx={gooder:"better",goodest:"best",badder:"worse",baddest:"worst",worser:"worse",bestest:"best"}[mm[1].toLowerCase()];
+      add(mm.index,mm.index+mm[0].length,"err","good／bad 的比較級、最高級是不規則的：good → better → best、bad → worse → worst："+mm[0]+" → "+fx,cap(mm[0],fx),"比較級"); });
+    each(/\bthe\s+most\s+([a-z]+)\b/gi,mm=>{ const c=COMP[mm[1].toLowerCase()]; if(!c) return; const si=mm.index+mm[0].search(/most/i), fx=c.replace(/er$/,"est");
+      add(si,mm.index+mm[0].length,"err","「"+mm[1]+"」是短的形容詞，最高級直接加 -est：the most "+mm[1]+" → the "+fx,fx,"比較級"); });
+    const CMP2B={}; Object.keys(COMP).forEach(k=>CMP2B[COMP[k]]=k);
+    each(/\bas\s+([a-z]+er)\s+as\b/gi,mm=>{ const b=CMP2B[mm[1].toLowerCase()]; if(!b) return; const vi=mm.index+mm[0].indexOf(mm[1],2);
+      add(vi,vi+mm[1].length,"err","as … as 中間用原級，不用比較級："+mm[0]+" → as "+b+" as",b,"比較級"); });
+    /* should of → should have */
+    each(/\b(should|could|would|must|might|may)\s+of\b/gi,mm=>{ const oi=mm.index+mm[0].length-2; add(oi,oi+2,"err","聽起來像 of，其實是 have（should've）："+mm[0]+" → "+mm[1]+" have","have","助動詞＋原形"); });
+    /* I use to play → used to；used to playing → used to play */
+    each(/\b(I|you|he|she|we|they)\s+use\s+to\s+([a-z]+)\b/gi,mm=>{ if(!isV(mm[2].toLowerCase())||/\b(did|didn't|do|does|don't|doesn't)\s+$/i.test(text.slice(0,mm.index))) return; const ui=mm.index+mm[1].length+1;
+      add(ui,ui+3,"err","「以前常常…」是 used to＋原形："+mm[0]+" → "+mm[1]+" used to "+mm[2],"used","used to"); });
+    each(/\bused\s+to\s+([a-z]+ing)\b/gi,mm=>{ const b=ingBase(mm[1].toLowerCase()); if(!b||/\b(am|is|are|was|were|be|been|being|get|gets|got|getting|become|became)\s+(?:not\s+|so\s+|very\s+)?$|'(m|re|s)\s+$/i.test(text.slice(0,mm.index))) return; const vi=mm.index+mm[0].length-mm[1].length;
+      add(vi,vi+mm[1].length,"err","used to（以前常常）後面接原形動詞："+mm[0]+" → used to "+b+"（be used to＋V-ing 是「習慣於」）",b,"used to"); });
+    /* If I was you → If I were you；I wish I am → were */
+    each(/\bif\s+I\s+was\s+you\b/gi,mm=>{ const wi=mm.index+mm[0].search(/was/i); add(wi,wi+3,"err","假設語氣固定說 If I were you（如果我是你）","were","假設語氣"); });
+    each(/\bwish\s+(I|you|he|she|it|we|they)\s+(am|is|are|can|will)\b/gi,mm=>{ const vi=mm.index+mm[0].length-mm[2].length, fx={am:"were",is:"were",are:"were",can:"could",will:"would"}[mm[2].toLowerCase()];
+      add(vi,vi+mm[2].length,"err","wish 表示「真希望（但不是事實）」，要往過去退一格："+mm[0]+" → wish "+mm[1]+" "+fx,fx,"假設語氣"); });
+    /* If it will rain → If it rains（條件、時間子句用現在式表示未來） */
+    const futFix=(sj,v)=>/^(he|she|it)$/i.test(sj)||/^(the|my|your|his|her|our|their)\s+[a-z]+[^s]$/i.test(sj)?thirdPerson(v):v;
+    each(/(?:^|[.!?]\s+)(If|When|Unless|As soon as|After|Before|Once)\s+(I|you|he|she|it|we|they|(?:the|my|your|his|her|our|their)\s+[a-z]+)\s+will\s+([a-z]+)\b/g,mm=>{ const v=mm[3].toLowerCase(); if(!isV(v)) return; const wi=mm.index+mm[0].length-mm[3].length-5;
+      add(wi,mm.index+mm[0].length,"err",mm[1]+" 開頭的子句（條件／時間）要用現在式表示未來，不用 will："+mm[2]+" will "+mm[3]+" → "+mm[2]+" "+futFix(mm[2],v),futFix(mm[2],v),"條件句時態"); });
+    each(/\b(?:will|'ll)\b[^.!?]*?\b(when|after|before|as soon as|until|once)\s+(I|you|he|she|it|we|they)\s+will\s+([a-z]+)\b/gi,mm=>{ const v=mm[3].toLowerCase(); if(!isV(v)) return; const wi=mm.index+mm[0].length-mm[3].length-5;
+      add(wi,mm.index+mm[0].length,"err",mm[1]+" 帶出的時間子句要用現在式表示未來："+mm[2]+" will "+mm[3]+" → "+mm[2]+" "+futFix(mm[2],v),futFix(mm[2],v),"條件句時態"); });
+    /* since five years → for；before two days → two days ago；yesterday night → last night；in next week → next week */
+    const NUMT="(?:two|three|four|five|six|seven|eight|nine|ten|\\d+|many|several|a few)\\s+(?:years?|months?|weeks?|days?|hours?|minutes?)";
+    each(new RegExp("\\bsince\\s+("+NUMT+")\\b","gi"),mm=>{ add(mm.index,mm.index+5,"err","since 後面接「時間點」（since 2020、since May）；接「一段時間」要用 for："+mm[0]+" → for "+mm[1],cap(mm[0],"for"),"for／since"); });
+    each(/\bfor\s+((?:19|20)\d\d)\b(?=\s*[.,!?]|\s*$)/gi,mm=>{ if(!/\b(have|has|had)\b/i.test(sentOf(mm.index))) return; add(mm.index,mm.index+3,"err","for 接「一段時間」（for three years）；接「時間點」要用 since："+mm[0]+" → since "+mm[1],cap(mm[0],"since"),"for／since"); });
+    each(new RegExp("\\bbefore\\s+("+NUMT+")\\b(?=\\s*[.,!?]|\\s*$)","gi"),mm=>{ add(mm.index,mm.index+mm[0].length,"err","「…以前」從現在往回算要用 ago，放在時間後面："+mm[0]+" → "+mm[1]+" ago",mm[1]+" ago","過去時間"); });
+    each(/\byesterday\s+night\b/gi,mm=>{ add(mm.index,mm.index+mm[0].length,"err","英文說「昨天晚上」是 last night（yesterday morning／afternoon／evening 可以，night 不行）",cap(mm[0],"last night"),"過去時間"); });
+    each(/\b(in|on|at)\s+(next|last|this)\s+(week|month|year|weekend|summer|winter|spring|autumn|fall|semester|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/gi,mm=>{ add(mm.index,mm.index+mm[0].length,"err","next／last／this 前面不加介係詞："+mm[0]+" → "+mm[2]+" "+mm[3],cap(mm[0],mm[2].toLowerCase())+" "+mm[3],"時間介係詞"); });
+    /* at Monday → on；on May → in；in 3 o'clock → at */
+    each(/\b(at|in|At|In)\s+(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s?\b/g,mm=>{ add(mm.index,mm.index+mm[1].length,"err","星期幾前面用 on："+mm[0]+" → on "+mm[2],cap(mm[1],"on"),"時間介係詞"); });
+    each(/\b(on|at|On|At)\s+(January|February|March|April|May|June|July|August|September|October|November|December)\b(?!\s+\d)/g,mm=>{ add(mm.index,mm.index+mm[1].length,"err","月份前面用 in（有日期才用 on：on May 5）："+mm[0]+" → in "+mm[2],cap(mm[1],"in"),"時間介係詞"); });
+    each(/\b(in|on)\s+(\d{1,2}(?::\d\d)?\s*(?:o'clock|a\.m\.|p\.m\.|am\b|pm\b))/gi,mm=>{ add(mm.index,mm.index+mm[1].length,"err","幾點鐘前面用 at："+mm[0]+" → at "+mm[2],cap(mm[1],"at"),"時間介係詞"); });
+    /* arrive to → arrive in／at；agree you → agree with you；was happened → happened；because of I → because */
+    each(/\b(arrive|arrives|arrived|arriving)\s+to\s+([A-Za-z]+)/gi,mm=>{ const p=/^[A-Z]/.test(mm[2])?"in":"at", ti=mm.index+mm[1].length+1;
+      add(ti,ti+2,"err","arrive 不接 to：到達城市、國家用 arrive in，到達比較小的地點用 arrive at："+mm[0]+" → "+mm[1]+" "+p+" "+mm[2],p,"介係詞"); });
+    each(/\b(agree|agrees|agreed)\s+(you|him|her|them|me|us)\b/gi,mm=>{ add(mm.index,mm.index+mm[1].length,"err","「同意某人」是 agree with＋人："+mm[0]+" → "+mm[1]+" with "+mm[2],mm[1]+" with","介係詞"); });
+    each(/\b(am|is|are|was|were|be|been|being)\s+(happened|occurred|appeared|disappeared|existed|died|arrived|remained|consisted)\b/gi,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err","「"+mm[2].replace(/e?d$/,"")+"」是不及物動詞（不能「被…」），不用被動式："+mm[0]+" → "+mm[2],mm[2],"不及物動詞"); });
+    each(/\bbecause\s+of\s+(?=(?:I|you|he|she|we|they)\s+[a-z]+)/gi,mm=>{ add(mm.index,mm.index+mm[0].trimEnd().length,"err","because of 後面接名詞；後面是一個句子（主詞＋動詞）就只用 because","because","連接詞"); });
+    /* 中式英文搭配：do a mistake、make homework、make a photo、open the light、eat medicine、borrow me、go to swimming、play the basketball */
+    const vf=(v,forms)=>forms[/ing$/.test(v)?3:/(done|eaten|taken|gone)$/.test(v)?4:/(ed|did|made|took|ate|lent|went|said|told)$/.test(v)?2:/s$/.test(v)&&!/ss$/.test(v)?1:0];
+    each(/\b(do|does|did|doing|done)\s+((?:a|an|many|some|the|lots of|a lot of|so many|no|any)\s+)?(mistakes?)\b/gi,mm=>{ const fx=vf(mm[1].toLowerCase(),["make","makes","made","making","made"]);
+      add(mm.index,mm.index+mm[1].length,"err","「犯錯」的搭配是 make a mistake，不是 do："+mm[0]+" → "+fx+" "+mm[0].slice(mm[1].length).trim(),cap(mm[1],fx),"搭配詞"); });
+    each(/\b(make|makes|made|making)\s+((?:my|his|her|our|your|their|the)\s+)?homework\b/gi,mm=>{ const fx=vf(mm[1].toLowerCase(),["do","does","did","doing","done"]);
+      add(mm.index,mm.index+mm[1].length,"err","「寫功課」的搭配是 do homework："+mm[0]+" → "+fx+" "+mm[0].slice(mm[1].length).trim(),cap(mm[1],fx),"搭配詞"); });
+    each(/\b(make|makes|made|making)\s+((?:a|some|many|lots of|a lot of)\s+)?(photos?)\b(?!\s+(?:[a-z]+s|album|book|booth|frame|shoot|studio)\b)/gi,mm=>{ const fx=vf(mm[1].toLowerCase(),["take","takes","took","taking","taken"]);
+      add(mm.index,mm.index+mm[1].length,"err","「拍照」的搭配是 take a photo："+mm[0]+" → "+fx+" "+mm[0].slice(mm[1].length).trim(),cap(mm[1],fx),"搭配詞"); });
+    each(/\b(open|opens|opened|opening|close|closes|closed|closing)\s+((?:the|my|your)\s+)?(lights?|TV|television|computer|fan|air conditioner|radio)\b/gi,mm=>{ const on=/^open/i.test(mm[1]), fx=vf(mm[1].toLowerCase().replace(/^clos/,"open").replace(/^open/,"turn").replace(/^turnd$/,"turned").replace(/^turned$/,"turned"),["turn","turns","turned","turning","turned"])+(on?" on":" off");
+      add(mm.index,mm.index+mm[1].length,"err","電燈、電視、電腦這類電器要說 turn "+(on?"on（打開）":"off（關掉）")+"，不用 "+(on?"open":"close")+"："+mm[0]+" → "+fx+" "+mm[0].slice(mm[1].length).trim(),cap(mm[1],fx),"搭配詞"); });
+    each(/\b(eat|eats|ate|eaten|eating)\s+((?:the|my|your|his|her|some|this)\s+)?(medicine|pills?)\b/gi,mm=>{ const fx=vf(mm[1].toLowerCase(),["take","takes","took","taking","taken"]);
+      add(mm.index,mm.index+mm[1].length,"err","「吃藥」的搭配是 take medicine："+mm[0]+" → "+fx+" "+mm[0].slice(mm[1].length).trim(),cap(mm[1],fx),"搭配詞"); });
+    each(/\b(borrow|borrows|borrowed|borrowing)\s+(me|him|her|us|them)\b/gi,mm=>{ const fx=vf(mm[1].toLowerCase(),["lend","lends","lent","lending","lent"]);
+      add(mm.index,mm.index+mm[1].length,"err","borrow 是「跟別人借進來」；「借給別人」要用 lend："+mm[0]+" → "+fx+" "+mm[2],cap(mm[1],fx),"搭配詞"); });
+    each(/\b(go|goes|went|going|gone)\s+to\s+(swimming|shopping|fishing|hiking|camping|skiing|jogging|dancing|bowling|running|surfing)\b/gi,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err","「去做某個活動」是 go＋V-ing，中間不加 to："+mm[0]+" → "+mm[1]+" "+mm[2],mm[1]+" "+mm[2],"搭配詞"); });
+    each(/\b(play|plays|played|playing)\s+the\s+(basketball|baseball|football|soccer|tennis|volleyball|badminton|golf|table tennis|dodgeball)\b/gi,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err","打球類運動 play 後面不加 the（樂器才加：play the piano）："+mm[0]+" → "+mm[1]+" "+mm[2],mm[1]+" "+mm[2],"冠詞"); });
+    /* a so cold day → such a cold day；such many → so many；such tall that → so tall that；enough old → old enough；too much tired → too tired */
+    each(/\ba\s+so\s+([a-z]+)\s+([a-z]+)\b/gi,mm=>{ add(mm.index,mm.index+mm[0].length,"err","so 後面接形容詞；有名詞時用 such a＋形容詞＋名詞："+mm[0]+" → such a "+mm[1]+" "+mm[2],cap(mm[0],"such")+" a "+mm[1]+" "+mm[2],"so／such"); });
+    each(/\bsuch\s+(many|much|few|little)\b/gi,mm=>{ add(mm.index,mm.index+4,"err","many／much／few／little 前面要用 so："+mm[0]+" → so "+mm[1],cap(mm[0],"so"),"so／such"); });
+    each(new RegExp("\\bsuch\\s+("+ADJ_BE+")\\b(?=\\s+that\\b|\\s*[.,!?])","gi"),mm=>{ add(mm.index,mm.index+4,"err","後面只有形容詞（沒有名詞）要用 so："+mm[0]+" → so "+mm[1],cap(mm[0],"so"),"so／such"); });
+    each(new RegExp("\\benough\\s+("+ADJ_BE+"|fast|warm|careful|brave)\\b(?!\\s+[a-z]+s\\b)(?=\\s+to\\b|\\s*[.,!?])","gi"),mm=>{ add(mm.index,mm.index+mm[0].length,"err","enough 放在形容詞後面："+mm[0]+" → "+mm[1]+" enough",mm[1]+" enough","enough"); });
+    each(new RegExp("\\btoo\\s+much\\s+("+ADJ_BE+")\\b","gi"),mm=>{ add(mm.index,mm.index+mm[0].length,"err","too 直接修飾形容詞，不加 much："+mm[0]+" → too "+mm[1],cap(mm[0],"too")+" "+mm[1],"enough"); });
+    /* Tell me where is the station → where the station is；I don't know what does she want → what she wants */
+    each(/\b(know|knows|knew|tell me|tell him|tell her|tell us|wonder|wonders|wondered|ask|asks|asked|remember|understand|sure|idea)\s+(what|where|when|why|how|who)\s+(is|are|was|were)\s+((?:the|my|your|his|her|their|our|this|that)\s+[a-z]+|he|she|it|they|you|I|we)\s*(?=[.?!,]|$)/gi,mm=>{
+      const wi=mm.index+mm[0].search(new RegExp("\\b"+mm[2]+"\\b","i")), we=mm.index+mm[0].trimEnd().length;
+      add(wi,we,"err","問句放進句子裡（間接問句）要用直述句的順序：疑問詞＋主詞＋動詞："+text.slice(wi,we)+" → "+mm[2]+" "+mm[4]+" "+mm[3],mm[2]+" "+mm[4]+" "+mm[3],"間接問句"); });
+    each(/\b(know|knows|knew|tell me|wonder|wonders|wondered|ask|asks|asked|remember|understand|sure)\s+(what|where|when|why|how)\s+(do|does|did)\s+(I|you|he|she|it|we|they)\s+([a-z]+)\b/gi,mm=>{ const v=mm[5].toLowerCase(); if(!isV(v)) return;
+      const d=mm[3].toLowerCase(), fv=d==="did"?pastOf(v):d==="does"?thirdPerson(v):v, wi=mm.index+mm[0].search(new RegExp("\\b"+mm[2]+"\\b","i"));
+      add(wi,mm.index+mm[0].length,"err","間接問句不用 do／does／did，用直述句的順序："+text.slice(wi,mm.index+mm[0].length)+" → "+mm[2]+" "+mm[4]+" "+fv,mm[2]+" "+mm[4]+" "+fv,"間接問句"); });
+    /* What you want? → What do you want?；Where she is? → Where is she? */
+    each(/(?:^|[.!?]\s+)(What|Where|When|Why|How|Who|Which)\s+(you|they|we|he|she|I)\s+([a-z]+)\b([^.!?]*)\?/g,mm=>{ const v=mm[3].toLowerCase(), si=mm.index+mm[0].indexOf(mm[1]), ve=si+mm[1].length+1+mm[2].length+1+mm[3].length;
+      if(/^(do|does|did|will|can|could|should|would|must|may|might|don't|doesn't|didn't)$/.test(v)) return;
+      const sj=mm[2].toLowerCase(), sw=sj==="i"?"I":mm[2]; let fx;
+      if(/^(am|is|are|was|were)$/.test(v)) fx=mm[1]+" "+v+" "+sw; else { const pb=baseOfPast(v), b3=baseOf3rd(v), base=pb||b3||(isV(v)?v:null); if(!base) return; fx=mm[1]+" "+(pb?"did":/^(he|she)$/.test(sj)?"does":"do")+" "+sw+" "+base; }
+      add(si,ve,"err","英文問句要把 be 動詞或助動詞（do／does／did）放到主詞前面："+text.slice(si,ve)+" → "+fx,fx,"問句順序"); });
+    /* sings beautiful → beautifully；tastes well → good；made me happily → happy */
+    const ADV={beautiful:"beautifully",quick:"quickly",slow:"slowly",careful:"carefully",quiet:"quietly",bad:"badly",happy:"happily",easy:"easily",clear:"clearly",perfect:"perfectly",serious:"seriously",polite:"politely",careless:"carelessly",good:"well"};
+    each(/\b(sing|sings|sang|run|runs|ran|speak|speaks|spoke|drive|drives|drove|work|works|worked|play|plays|played|dance|dances|danced|write|writes|wrote|walk|walks|walked|swim|swims|swam|cook|cooks|cooked|study|studies|studied)\s+((?:very|so|really|too)\s+)?(beautiful|quick|slow|careful|quiet|bad|happy|easy|clear|perfect|serious|polite|careless|good)\b(?=\s*[.,!?;]|\s*$|\s+(?:and|but|in|at|every|today|yesterday|now|than|on|when|because)\b)/gi,mm=>{
+      const ai=mm.index+mm[0].length-mm[3].length, fx=ADV[mm[3].toLowerCase()]; add(ai,ai+mm[3].length,"err","修飾動詞 "+mm[1]+"（怎麼做）要用副詞："+mm[3]+" → "+fx,fx,"形容詞／副詞"); });
+    const ADJ_OF={beautifully:"beautiful",badly:"bad",nicely:"nice",happily:"happy",sadly:"sad",terribly:"terrible",wonderfully:"wonderful",deliciously:"delicious",well:"good",angrily:"angry",quietly:"quiet"};
+    each(/\b(look|looks|looked|smell|smells|smelled|taste|tastes|tasted|sound|sounds|sounded|seem|seems|seemed|feel|feels|felt|become|becomes|became)\s+((?:very|so|really|too)\s+)?(beautifully|badly|nicely|happily|sadly|terribly|wonderfully|deliciously|well|angrily|quietly)\b(?!\s+(?:at|around|up|out|down|into|over)\b)/gi,mm=>{
+      if(/^well$/i.test(mm[3])&&/^(look|looks|looked|feel|feels|felt|seem|seems|seemed)$/i.test(mm[1])) return; const ai=mm.index+mm[0].length-mm[3].length, fx=ADJ_OF[mm[3].toLowerCase()];
+      add(ai,ai+mm[3].length,"err",mm[1]+" 是連綴動詞（看起來／聞起來／嚐起來…），後面接形容詞，不接副詞："+mm[3]+" → "+fx,fx,"形容詞／副詞"); });
+    each(/\b(make|makes|made|keep|keeps|kept)\s+(me|you|him|her|us|them|it)\s+(happily|sadly|angrily|nervously|comfortably|warmly)\b/gi,mm=>{ const ai=mm.index+mm[0].length-mm[3].length, fx=mm[3].toLowerCase().replace(/ily$/,"y").replace(/ly$/,"");
+      add(ai,ai+mm[3].length,"err",mm[1]+"＋人＋形容詞（讓某人覺得…）："+mm[3]+" → "+fx,fx,"形容詞／副詞"); });
+    each(/\b(a|an|the)\s+(carefully|quickly|slowly|beautifully|badly|happily|quietly|carelessly|politely)\s+([a-z]+)\b/gi,mm=>{ if(!COUNT_NOUNS[mm[3].toLowerCase()]&&!/(er|or|ist)$/.test(mm[3])) return; const ai=mm.index+mm[1].length+1, fx=mm[2].toLowerCase().replace(/ily$/,"y").replace(/ly$/,"");
+      add(ai,ai+mm[2].length,"err","修飾名詞 "+mm[3]+" 要用形容詞："+mm[2]+" → "+fx,fx,"形容詞／副詞"); });
+    /* it's paw → its；Their going → They're；over their → there；There dog → Their */
+    each(/\b(it's|it’s)\s+(own|paw|paws|tail|name|color|colour|head|eyes|food|house|home|body|shape|size|leg|legs|wings|nest|baby|babies|owner|way)\b/gi,mm=>{ add(mm.index,mm.index+mm[1].length,"err","it's = it is；「它的」是 its（沒有撇號）："+mm[0]+" → its "+mm[2],cap(mm[1],"its"),"拼字／縮寫"); });
+    each(/\btheir\s+(is|are|was|were)\b/gi,mm=>{ add(mm.index,mm.index+5,"err","「有…」是 there is／there are；their 是「他們的」："+mm[0]+" → there "+mm[1],cap(mm[0],"there"),"拼字／縮寫"); });
+    each(/\btheir\s+(going|coming|not|always|happy|late|ready)\b(?!\s+(?:away|home|party|out)\b)/gi,mm=>{ add(mm.index,mm.index+5,"err","they're = they are（他們是／正在…）；their 是「他們的」："+mm[0]+" → they're "+mm[1],cap(mm[0],"they're"),"拼字／縮寫"); });
+    each(/\b(over|out|in|from|go|went|goes|get|got|live|lives|lived|stay|stayed|put)\s+their\s*(?=[.,!?]|$)/gi,mm=>{ const ti=mm.index+mm[0].search(/their/i); add(ti,ti+5,"err","「那裡」是 there；their 是「他們的」","there","拼字／縮寫"); });
+    each(/\b(there|they're|There|They're)\s+(own|dog|dogs|cat|cats|house|car|friend|friends|teacher|teachers|mother|father|mom|dad|parents|name|names|bag|bags|book|books|room|family|children|kids|son|daughter)\b(?!\s+(?:is|are|was|were)\s+(?:a|an|some|many|no)\b)/g,mm=>{ if(/^there$/i.test(mm[1])&&/\b(is|are|was|were|be)\s+$/i.test(text.slice(0,mm.index))) return; add(mm.index,mm.index+mm[1].length,"err","「他們的」是 their："+mm[0]+" → "+cap(mm[1],"their")+" "+mm[2],cap(mm[1],"their"),"拼字／縮寫"); });
+    /* This is me book → my book；This book is my. → mine */
+    each(/\b(is|this|that|was|it's)\s+me\s+([a-z]+)\b/gi,mm=>{ if(!COUNT_NOUNS[mm[2].toLowerCase()]) return; const mi=mm.index+mm[1].length+1; add(mi,mi+2,"err","「我的」是 my："+mm[0]+" → "+mm[1]+" my "+mm[2],"my","所有格"); });
+    each(/\b(is|are|was|were)\s+(my|your|our|their|her)\s*(?=[.!?]|$)/gi,mm=>{ const pi=mm.index+mm[1].length+1, fx={my:"mine",your:"yours",our:"ours",their:"theirs",her:"hers"}[mm[2].toLowerCase()];
+      add(pi,pi+mm[2].length,"err","後面沒有名詞時，「我的」要用 mine（yours、ours、theirs、hers）："+mm[0].trim()+" → "+mm[1]+" "+fx,fx,"所有格"); });
+    /* don't never → don't ever；I no like → I don't like */
+    each(/\b(don't|doesn't|didn't|can't|won't|isn't|aren't|wasn't|weren't|haven't|hasn't|couldn't)\s+(never|nothing|nobody|no one|nowhere)\b/gi,mm=>{ const fx={never:"ever",nothing:"anything",nobody:"anybody","no one":"anyone",nowhere:"anywhere"}[mm[2].toLowerCase()], ni=mm.index+mm[0].length-mm[2].length;
+      add(ni,ni+mm[2].length,"err","英文一句話只用一個否定字（雙重否定會變成肯定）："+mm[0]+" → "+mm[1]+" "+fx,fx,"雙重否定"); });
+    each(/\b(I|you|he|she|it|we|they)\s+no\s+(is|are|am|was|were|can|will|could|should|have|has|like|likes|want|wants|know|knows|go|goes|eat|eats|need|needs|understand|understands)\b/gi,mm=>{
+      const v=mm[2].toLowerCase(), third=/^(he|she|it)$/i.test(mm[1]); let fx;
+      if(/^(is|are|am|was|were|can|will|could|should)$/.test(v)) fx=v+" not"; else { const b=v==="has"?"have":baseOf3rd(v)||v; fx=(third?"doesn't ":"don't ")+b; }
+      const ni=mm.index+mm[1].length+1; add(ni,mm.index+mm[0].length,"err","中文說「我不喜歡」，英文的否定要用 not／don't，不用 no："+mm[0]+" → "+mm[1]+" "+fx,fx,"否定句"); });
+    each(/\bunless\s+(I|you|he|she|it|we|they)\s+(don't|doesn't|didn't)\s+/gi,mm=>{ const di=mm.index+mm[0].indexOf(mm[2],7); add(di,mm.index+mm[0].length,"err","unless 已經是「除非不…」，後面不能再有否定："+mm[0].trim()+" → unless "+mm[1],"","雙重否定"); });
+    /* Neither … or → nor；both … or → and；Despite of → Despite；In addition of → In addition to */
+    each(/\bneither\b[^.?!]*?\b(or)\b/gi,mm=>{ const oi=mm.index+mm[0].length-2; add(oi,oi+2,"err","neither 要搭配 nor：neither A nor B","nor","連接詞"); });
+    each(/\bboth\b([^.?!,]{1,30}?)\b(or)\b/gi,mm=>{ const oi=mm.index+mm[0].length-2; add(oi,oi+2,"err","both 要搭配 and：both A and B","and","連接詞"); });
+    each(/\b(despite)\s+of\b/gi,mm=>{ add(mm.index,mm.index+mm[0].length,"err","despite 後面直接接名詞，不加 of（in spite of 才有 of）",mm[1],"多餘的介係詞"); });
+    each(/\bin\s+addition\s+of\b/gi,mm=>{ add(mm.index,mm.index+mm[0].length,"err","「除了…之外還有」是 in addition to",cap(mm[0],"in")+" addition to","介係詞"); });
+    /* The man which → who；My mother, that is … → who */
+    const PERSON="man|woman|men|women|boy|girl|boys|girls|person|people|teacher|teachers|student|students|friend|friends|doctor|mother|father|sister|brother|kid|kids|child|children|player|players|singer";
+    each(new RegExp("\\b("+PERSON+")\\s+which\\b","gi"),mm=>{ const wi=mm.index+mm[0].length-5; add(wi,wi+5,"err","代替「人」的關係代名詞用 who（which 是給東西、動物用的）："+mm[0]+" → "+mm[1]+" who","who","關係代名詞"); });
+    /* good at to cook → at cooking；gave up to smoke → gave up smoking；wants going → wants to go */
+    each(/\b(at|of|without|by)\s+to\s+([a-z]+)\b/gi,mm=>{ const w=mm[2].toLowerCase(); if(!isV(w)) return; const ti=mm.index+mm[1].length+1;
+      add(ti,mm.index+mm[0].length,"err","介係詞 "+mm[1]+" 後面的動詞要用 V-ing："+mm[0]+" → "+mm[1]+" "+vingForm(w),vingForm(w),"動詞＋V-ing"); });
+    each(/\b(give|gives|gave|given|giving)\s+up\s+(to\s+)?([a-z]+)\b|\b(quit|quits)\s+(to\s+)?([a-z]+)\b/gi,mm=>{ const w=(mm[3]||mm[6]).toLowerCase(), hasTo=!!(mm[2]||mm[5]); if(!isV(w)||!hasTo&&!V_INF.has(w)) return; const vi=mm.index+mm[0].length-w.length, si=hasTo?mm.index+mm[0].search(/\bto\s/i):vi;
+      add(si,mm.index+mm[0].length,"err",(mm[1]?"give up":"quit")+"（放棄、戒掉）後面接 V-ing："+text.slice(mm.index,mm.index+mm[0].length)+" → "+text.slice(mm.index,si).trim()+" "+vingForm(w),vingForm(w),"動詞＋V-ing"); });
+    each(/\b(want|wants|wanted|decide|decides|decided|hope|hopes|hoped|plan|plans|planned|would like|'d like)\s+([a-z]+ing)\b/gi,mm=>{ const b=ingBase(mm[2].toLowerCase()); if(!b) return; if(/^(plans|hopes)$/i.test(mm[1])&&!/\b(he|she|it)\s+$/i.test(text.slice(0,mm.index))) return; const vi=mm.index+mm[0].length-mm[2].length;
+      add(vi,vi+mm[2].length,"err",mm[1]+" 後面接 to＋原形，不接 V-ing："+mm[0]+" → "+mm[1]+" to "+b,"to "+b,"動詞＋to V"); });
+    each(/\b(came|come|comes|went|go|goes)\s+(?:here\s+|there\s+)?for\s+(study|learn|buy|see|visit|play|eat|meet)\b/gi,mm=>{ const fi=mm.index+mm[0].search(/\bfor\s/i);
+      add(fi,fi+3,"err","表示「為了去做…」要用 to＋原形動詞："+mm[0]+" → "+text.slice(mm.index,fi)+"to "+mm[2],"to","to V"); });
+    each(/\b(know|knows|knew|learn|learned|show|shows|showed|tell|told|teach|taught|ask|asked)\s+(?:(?:me|him|her|us|them|you)\s+)?(how|what|where|which)\s+(do|make|get|go|use|say|cook|play|find|fix|write|read|spell|draw|swim|ride|start|answer)\b(?!\s+(?:you|I|he|she|we|they|it)\b)/gi,mm=>{ const vi=mm.index+mm[0].length-mm[3].length;
+      add(vi,vi,"err","疑問詞後面接動詞要加 to：how to＋原形（怎麼做）："+mm[2]+" "+mm[3]+" → "+mm[2]+" to "+mm[3],"to ","to V"); });
+    /* Is important to rest → It is；I find hard to → find it hard to */
+    each(new RegExp("(?:^|[.!?]\\s+)(Is|Was)\\s+("+ADJ_BE+"|important|easy|difficult|necessary|fun|dangerous|possible|impossible|nice)\\s+(?=to\\b|for\\b|today\\b|outside\\b|now\\b)","g"),mm=>{ const bi=mm.index+mm[0].indexOf(mm[1]);
+      add(bi,bi+mm[1].length,"err","英文句子一定要有主詞，「天氣／這件事」用 it 當主詞："+mm[1]+" "+mm[2]+" → It "+mm[1].toLowerCase()+" "+mm[2],"It "+mm[1].toLowerCase(),"少了主詞"); });
+    each(/\b(find|finds|found|make|makes|made|think|thought|consider|considered)\s+(hard|difficult|easy|important|necessary|impossible|possible|interesting|fun)\s+to\b/gi,mm=>{ const ai=mm.index+mm[1].length+1;
+      add(ai,ai,"err",mm[1]+" ＋it＋形容詞＋to V（虛主詞 it 不能省）："+mm[0]+" → "+mm[1]+" it "+mm[2]+" to","it ","少了主詞"); });
+    /* turn off it → turn it off */
+    each(/\b(turn|turns|turned|put|puts|pick|picks|picked|take|takes|took|give|gives|gave|throw|throws|threw|try|tries|tried|wake|woke|look|looks|looked|fill|filled|write|wrote|clean|cleaned)\s+(off|on|up|down|away|back|out)\s+(it|them|him|her|me|us)\b(?=\s*[.,!?;]|\s*$|\s+(?:to|for|in|at|on|now|again|please|and|because|when|before|after|first|right)\b)/gi,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err","片語動詞的受詞是代名詞（it、them…）時，要放在中間："+mm[0]+" → "+mm[1]+" "+mm[3]+" "+mm[2],mm[1]+" "+mm[3]+" "+mm[2],"片語動詞"); });
+    /* Have you went / have been study / will have graduate */
+    each(/\b(have|has|had|Have|Has|Had)\s+(I|you|he|she|it|we|they)\s+(went|ate|took|wrote|came|ran|did|gave|saw|spoke|drank|swam|sang|knew|grew|drove|wore|chose|forgot|began|flew|drew|threw|rode|broke|stole)\b/g,mm=>{ const b=I.v2[mm[3]]; if(!b||!I.base[b]) return; const vi=mm.index+mm[0].length-mm[3].length, pp=I.base[b].pp;
+      add(vi,vi+mm[3].length,"err","完成式 have＋過去分詞 V3："+mm[3]+" → "+pp+"（"+b+" → "+mm[3]+" → "+pp+"）",pp,"完成式 V3"); });
+    each(/\b(have|has|had|'ve|'d|'s)\s+been\s+([a-z]+)\b/gi,mm=>{ const w=mm[2].toLowerCase(); if(!isVerbBase(w)||STATIVE.has(w)||BE_ADJ.has(w)||(I.base[w]&&I.base[w].pp===w)||/ing$|ed$/.test(w)) return; const vi=mm.index+mm[0].length-mm[2].length;
+      add(vi,vi+w.length,"err","完成進行式是 have been＋V-ing："+mm[0]+" → "+mm[0].slice(0,mm[0].length-w.length)+vingForm(w),vingForm(w),"完成式 V3"); });
+    each(/\b(will|would|should|could|must|might)\s+have\s+([a-z]+)\b/gi,mm=>{ const w=mm[2].toLowerCase(); if(w==="been"||!(BASE_SET.has(w)||I.base[w])||(I.base[w]&&I.base[w].pp===w)) return; const pp=I.base[w]?I.base[w].pp:pastOf(w), vi=mm.index+mm[0].length-mm[2].length;
+      add(vi,vi+w.length,"err",mm[1]+" have 後面接過去分詞 V3："+mm[2]+" → "+pp,pp,"完成式 V3"); });
+    /* said me → told me；explained me the rule → explained the rule to me；becomes to → becomes；saw him to cross → saw him cross */
+    each(/\b(said|say|says)\s+(me|him|her|us|them)\b/gi,mm=>{ const fx=vf(mm[1].toLowerCase().replace(/^said$/,"told"),["tell","tells","told","telling","told"]);
+      add(mm.index,mm.index+mm[1].length,"err","say 後面不能直接接人；「告訴某人」用 tell＋人（或 say to＋人）："+mm[0]+" → "+fx+" "+mm[2],cap(mm[1],fx),"動詞用法"); });
+    each(/\b(explain|explains|explained|describe|describes|described|introduce|introduces|introduced)\s+(me|him|her|us|them)\s+((?:the|a|an|this|that|my|his|her|our|their|your)\s+[a-z]+)\b/gi,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err",mm[1]+" 不能直接接人：explain＋事情＋to＋人："+mm[0]+" → "+mm[1]+" "+mm[3]+" to "+mm[2],mm[1]+" "+mm[3]+" to "+mm[2],"動詞用法"); });
+    each(/\b(become|becomes|became)\s+to\s+/gi,mm=>{ add(mm.index,mm.index+mm[0].trimEnd().length,"err","become 後面直接接名詞或形容詞，不加 to",mm[1],"多餘的介係詞"); });
+    each(/\b(saw|see|sees|watch|watched|heard|hear|hears|felt|feel|notice|noticed)\s+(me|you|him|her|us|them|it)\s+to\s+([a-z]+)\b/gi,mm=>{ if(!isV(mm[3].toLowerCase())) return; const ti=mm.index+mm[0].search(/\bto\s/i);
+      add(ti,mm.index+mm[0].length,"err","感官動詞（see、hear、watch…）＋人＋原形動詞（或 V-ing），不加 to："+mm[0]+" → "+mm[1]+" "+mm[2]+" "+mm[3],mm[3],"使役動詞"); });
+    /* I like very much pizza → I like pizza very much */
+    each(/\b(like|likes|liked|love|loves|loved|enjoy|enjoys|enjoyed)\s+very\s+much\s+([a-z]+)\b/gi,mm=>{ if(/^(the|a|an|my|your|to|and|but|because|so|in|at|on|for|with|when|too)$/i.test(mm[2])) return; const vi=mm.index+mm[1].length+1;
+      add(vi,mm.index+mm[0].length,"err","very much 放在受詞後面："+mm[0]+" → "+mm[1]+" "+mm[2]+" very much",mm[2]+" very much","字序"); });
+    /* I am student → I am a student；Taiwan is beautiful country → a beautiful country */
+    each(/\b(am|is|was|'m|'s)\s+(?:([a-z]+)\s+)?([a-z]+)\b(?=\s*[.,!?]|\s*$|\s+(?:at|in|from|and)\b)/gi,mm=>{ const n=mm[3].toLowerCase(), a=mm[2]&&mm[2].toLowerCase(); if(!COUNT_NOUNS[n]||a&&!ADJ_LIST.has(a)||/^(school|class|home|bed|church|work|time)$/.test(n)) return;
+      if(/'s$/i.test(mm[1])&&!/\b(he|she|it|that|what|there)'s$/i.test(text.slice(Math.max(0,mm.index-6),mm.index+2))) return;
+      const ni=mm.index+mm[0].length-(a?mm[2].length+1+mm[3].length:mm[3].length), art=shouldBeAn(a||n)?"an":"a";
+      add(ni,ni,"err","一個人／一樣東西（可數名詞單數）前面要有 a／an（中文說「我是學生」，英文要說 I am a student）："+text.slice(ni,mm.index+mm[0].length)+" → "+art+" "+text.slice(ni,mm.index+mm[0].length),art+" ","冠詞"); });
+    /* english、monday、taiwan：語言、星期、月份、國家要大寫 */
+    each(/\b(english|chinese|japanese|korean|french|german|spanish|taiwanese|american|british|monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|april|june|july|september|october|november|december|taiwan|japan|china|korea|america|england|france|germany|canada|australia|taipei|kaohsiung|tainan|taichung|christmas)\b/g,mm=>{
+      add(mm.index,mm.index+mm[0].length,"err","語言、國家、城市、星期、月份、節日的第一個字母要大寫："+mm[0]+" → "+cap("A",mm[0]),mm[0].charAt(0).toUpperCase()+mm[0].slice(1),"專有名詞大寫"); });
+    /* go to the bed → go to bed；in home → at home */
+    each(/\b(go|goes|went|going)\s+to\s+the\s+bed\b/gi,mm=>{ const ti=mm.index+mm[0].search(/\bthe\s/i); add(ti,ti+4,"err","「去睡覺」是 go to bed，不加 the","","冠詞"); });
+    each(/\b(am|is|are|was|were|stay|stayed|stays)\s+in\s+home\b/gi,mm=>{ const ii=mm.index+mm[1].length+1; add(ii,ii+2,"err","「在家」是 at home："+mm[0]+" → "+mm[1]+" at home","at","介係詞"); });
     const rePerf=/\b(have|has|had|haven't|hasn't|hadn't)\s+((?:not|never|ever|already|just)\s+)?([a-z]+)\b/gi;
     while((m=rePerf.exec(text))){ const w=m[3].toLowerCase(); let b=null;
       if(I.v2[w]&&!I.base[w]&&I.base[I.v2[w]].pp!==w) b=I.v2[w];
@@ -9298,17 +9656,32 @@ const LegacyGC = (function(){
       else if(m[4]&&BASE_SET.has(w)&&!I.base[w]) b=w;
       if(!b) continue; const pp=I.base[b]?I.base[b].pp:pastOf(b), vi=m.index+m[1].length+(m[0].slice(m[1].length).indexOf(m[3]));
       add(vi,vi+w.length,"err","被動語態 be 動詞＋過去分詞 V3："+m[1]+" "+m[3]+" → "+m[1]+" "+pp,pp,"被動 V3"); }
-    const reAux=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|might)\s+(not\s+)?((?:I|you|he|she|it|we|they)\s+)?([a-z]+)\b/gi;
+    const reAux=/\b(do|does|did|don't|doesn't|didn't|can|can't|cannot|could|couldn't|will|won't|would|wouldn't|should|shouldn't|must|might)\s+(not\s+)?((?:I|you|he|she|it|we|they|anybody|anyone|somebody|someone|everybody|everyone|nobody|people|(?:your|my|his|her|our|their|the)\s+[a-z]+)\s+)?([a-z]+)\b/gi;
     while((m=reAux.exec(text))){ const w=m[4].toLowerCase(); if(w==="be"||w==="not") continue;
       let b=baseOfPast(w), how="過去式"; if(!b){ b=baseOf3rd(w); how="加了 s"; } if(!b) continue;
       const vi=m.index+m[0].length-m[4].length;
+      const pp=I.base[b]?I.base[b].pp:pastOf(b)||w, modal=/^(can|could|will|would|should|must|might|may)$/i.test(m[1]);
+      if(how==="過去式"&&modal&&!m[2]&&!m[3]){
+        const person=/\b(I|you|he|she|we|they|(?:my|his|her|our|their|your)\s+(?:mom|dad|mother|father|brother|sister|teacher|friend|friends|parents))\s+(?:really\s+|just\s+)?$/i.test(text.slice(0,m.index));
+        if(!person){ add(vi,vi+w.length,"err","主詞是「東西」，意思是「被…」：助動詞＋be＋過去分詞："+m[1]+" "+m[4]+" → "+m[1]+" be "+pp,"be "+pp,"被動 V3"); continue; }
+        if(/^(should|could|would|might|must|may)$/i.test(m[1])){ add(vi,vi+w.length,"err","說「過去本來應該／可能…」要用 "+m[1]+" have＋過去分詞："+m[1]+" "+m[4]+" → "+m[1]+" have "+pp+"（如果說的是現在或未來，就用原形 "+m[1]+" "+b+"）","have "+pp,"助動詞＋原形"); continue; } }
       add(vi,vi+w.length,"err","助動詞 "+m[1]+" 後面的動詞要用原形（不能用"+how+"）："+m[4]+" → "+b,b,"助動詞＋原形"); }
     const reTo=/\bto\s+([a-z]+)\b/gi;
     while((m=reTo.exec(text))){ const w=m[1].toLowerCase(); if(!TO_V2.has(w)) continue; const b=I.v2[w]; if(!b) continue; const vi=m.index+m[0].length-m[1].length;
       add(vi,vi+w.length,"err","不定詞 to 後面要接原形動詞："+m[0]+" → to "+b,b,"to＋原形"); }
-    const rePl=/\b(two|three|four|five|six|seven|eight|nine|ten|twenty|hundred|\d+|many|several|these|those|both|a few)\s+([a-z]+)\b/gi;
-    while((m=rePl.exec(text))){ const w=m[2].toLowerCase(); if(!COUNT_NOUNS[w]) continue; if(/^1$/.test(m[1])) continue; const vi=m.index+m[0].length-m[2].length;
-      add(vi,vi+w.length,"err",m[1]+" 後面的名詞要用複數："+m[2]+" → "+COUNT_NOUNS[w],cap(m[2],COUNT_NOUNS[w]),"名詞複數"); }
+    const rePl=/\b(two|three|four|five|six|seven|eight|nine|ten|twenty|hundred|\d+|many|several|these|those|both|a few)\s+([a-z]+)\b(?:\s+([a-z]+)\b)?/gi;
+    while((m=rePl.exec(text))){
+      rePl.lastIndex=m.index+m[1].length+1;   /* 下一輪從數量詞後面繼續找 */
+      if(/^1$/.test(m[1])||/^(1[0-9]{3}|20[0-9]{2})$/.test(m[1])||/[$\/.]$/.test(text.slice(0,m.index))) continue;
+      let w=m[2].toLowerCase(), nx=(m[3]||"").toLowerCase();
+      /* many interesting place：中間隔一個形容詞 */
+      const ADJ_GAP=/^(big|small|little|good|bad|nice|new|old|young|beautiful|different|important|famous|delicious|cute|great|funny|happy|sad|long|short|tall|red|blue|green|yellow|black|white|brown|pink|cool|best|favorite|favourite|lovely|wonderful|popular|special|kind|smart|friendly|expensive|cheap|large|huge|tiny|easy|difficult|hard|fun|healthy|strong|dangerous|clean|dirty|busy|quiet|noisy|rich|poor|real|true|free|close|fresh|local|traditional|modern|wild|small)$|.(ful|ous|ive|ing|able|ible)$/;
+      if(!COUNT_NOUNS[w]&&COUNT_NOUNS[nx]&&ADJ_GAP.test(w)&&/^[a-z]/.test(m[2])&&/^[a-z]/.test(m[3])){ w=nx; }
+      else if(!COUNT_NOUNS[w]||/^[A-Z]/.test(m[2])&&!/^(many|several|these|those|both)$/i.test(m[1])) continue;
+      const wi=text.toLowerCase().indexOf(w,m.index+m[1].length), after=text.slice(wi+w.length);
+      nx=(after.match(/^[-\s]+([a-z]+)/i)||[])[1]||"";
+      if(/^-/.test(after)||/[^s]s$/i.test(nx)&&!/^(is|was|has|does|this|us|his|its|yes)$/i.test(nx)||w==="dress"&&/^(many|several|both)$/i.test(m[1])) continue;
+      add(wi,wi+w.length,"err",m[1]+" 後面的名詞要用複數："+text.slice(m.index,wi+w.length)+" → "+text.slice(m.index,wi)+COUNT_NOUNS[w],cap(text.slice(wi,wi+w.length),COUNT_NOUNS[w]),"名詞複數"); }
     const reVery=/\bvery\s+(like|likes|liked|love|loves|loved|want|wants|wanted|enjoy|enjoys|enjoyed|hate|hates|need|needs|hope|hopes|miss|misses|thank)\b/gi;
     while((m=reVery.exec(text))){ add(m.index,m.index+4,"err","very 不能直接修飾動詞「"+m[1]+"」，要用 really（或句尾加 very much）",cap(m[0],"really"),"very＋動詞"); }
     const reListen=/\b(listen|listens|listened|listening)\s+(?=(?:music|the|my|your|his|her|their|our|me|him|them|us|it|songs?|a|this|that)\b)/gi;
@@ -9318,20 +9691,21 @@ const LegacyGC = (function(){
     const reMore=/\b(more|most)\s+(better|worse|bigger|smaller|taller|shorter|longer|faster|slower|easier|harder|happier|cheaper|older|younger|higher|lower|nicer|larger|colder|hotter|warmer|heavier|busier|earlier|prettier|stronger|best|worst|biggest|tallest|fastest|easiest|happiest|oldest|youngest|highest|smallest|longest|cheapest|nicest|largest|coldest|hottest|strongest)\b/gi;
     while((m=reMore.exec(text))){ add(m.index,m.index+m[0].length,"err","「"+m[2]+"」已經是比較級／最高級，前面不用再加 "+m[1],cap(m[1],m[2]),"比較級重複"); }
     const reIng=/\b(interesting|exciting|boring|surprising|tiring)\s+(?=(?:in|about|with|at)\b)/gi;
-    while((m=reIng.exec(text))){ const fx={interesting:"interested",exciting:"excited",boring:"bored",surprising:"surprised",tiring:"tired"}[m[1].toLowerCase()];
+    while((m=reIng.exec(text))){ if(!/(?:\b(?:I|we|you|they|he|she)(?:\s+(?:am|are|is|was|were|feel|feels|felt|get|gets|got)|'m|'re|'s)|\bmy\s+\w+\s+(?:is|was|feels|felt))\s+(?:very\s+|so\s+|really\s+|too\s+)?$/i.test(text.slice(0,m.index))) continue; const fx={interesting:"interested",exciting:"excited",boring:"bored",surprising:"surprised",tiring:"tired"}[m[1].toLowerCase()];
       add(m.index,m.index+m[1].length,"err","說「人覺得…」要用 -ed：「"+m[1]+" "+text.slice(m.index+m[0].length).split(/\s/)[0]+"」→ "+fx,cap(m[1],fx),"-ed／-ing 形容詞"); }
     const reWord=/[A-Za-z']+/g;
     while((m=reWord.exec(text))){ const w=m[0], lw=w.toLowerCase(); if(MISSPELL[lw]){ let fix=MISSPELL[lw]; if(/^[A-Z]/.test(w)) fix=fix.charAt(0).toUpperCase()+fix.slice(1); add(m.index,m.index+w.length,"err","拼字／縮寫可能有誤：「"+w+"」",fix,"拼字／縮寫"); } }
     const reI=/\bi\b/g; while((m=reI.exec(text))){ add(m.index,m.index+1,"err","英文的「我」要用大寫 I","I","大寫 I"); }
-    const reArt=/\b(a|an)\s+([A-Za-z]{2,})/gi; while((m=reArt.exec(text))){ const art=m[1], word=m[2], an=shouldBeAn(word); if(art.toLowerCase()==="a" && an){ add(m.index,m.index+1,"err","母音開頭的字前面用 an：「"+art+" "+word+"」","an","a / an"); } else if(art.toLowerCase()==="an" && !an){ add(m.index,m.index+2,"err","子音開頭的字前面用 a：「"+art+" "+word+"」","a","a / an"); } }
-    const reBe=/\b(am|is|are|was|were)\s+([a-z]+)\b/gi; while((m=reBe.exec(text))){ const v=m[2].toLowerCase(); if(BASE_SET.has(v)){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","be 動詞後面動詞要用進行式 (-ing)，或拿掉 be 動詞：「"+m[1]+" "+m[2]+"」",vingForm(v),"be＋動詞"); } }
-    const re3=/\b(he|she|it|everyone|everybody|someone|somebody|nobody|my (?:mom|dad|mother|father|brother|sister|teacher|friend))\s+([a-z]+)\b/gi; while((m=re3.exec(text))){ const v=m[2].toLowerCase(); if(AUX_BEFORE.test(text.slice(Math.max(0,m.index-14),m.index))) continue; if((BASE_SET.has(v)||(I.base[v]&&v!=="be"))&&pastOf(v)!==v){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","主詞是 "+m[1]+"（第三人稱單數），動詞要加 s：「"+m[1]+" "+m[2]+"」",thirdPerson(v),"第三人稱單數加 s"); } }
+    const reArt=/\b(a|an)\s+([A-Za-z]{2,})/gi; while((m=reArt.exec(text))){ const art=m[1], word=m[2], an=shouldBeAn(word); if(an===null) continue; if(art.toLowerCase()==="a" && an){ add(m.index,m.index+1,"err","母音開頭的字前面用 an：「"+art+" "+word+"」","an","a / an"); } else if(art.toLowerCase()==="an" && !an){ add(m.index,m.index+2,"err","子音開頭的字前面用 a：「"+art+" "+word+"」","a","a / an"); } }
+    const re3=/\b(he|she|it|everyone|everybody|someone|somebody|nobody|my (?:mom|dad|mother|father|brother|sister|teacher|friend))\s+(?:(always|often|usually|sometimes|never|also|really|still|just|only|even|seldom|rarely)\s+)?([a-z]+)\b(?![-'])/gi; while((m=re3.exec(text))){ const v=m[3].toLowerCase(); m[2]=m[3]; if(AUX_BEFORE.test(text.slice(Math.max(0,m.index-14),m.index))||COMPOUND.test(text.slice(0,m.index))||/\b(is|was|are|were|am|isn't|wasn't)\s+$/i.test(text.slice(Math.max(0,m.index-8),m.index))) continue;
+      if(/^it$/i.test(m[1])&&(!/(?:^|[.!?;,:]\s*|\b(?:and|but|so|because|when|if|that|then|or|although|while|until|since|before|after|as)\s+)$/i.test(text.slice(0,m.index))||BE_ADJ.has(v))) continue;
+      if(/\b(with|to|for|of|at|in|on|about|from|by|without|than|like|into|over|under|through)\s+$/i.test(text.slice(Math.max(0,m.index-10),m.index))) continue; if((BASE_SET.has(v)||(I.base[v]&&v!=="be"))&&pastOf(v)!==v){ const vi=m.index+m[0].length-m[2].length; add(vi,vi+m[2].length,"err","主詞是 "+m[1]+"（第三人稱單數），動詞要加 s：「"+m[1]+" "+m[2]+"」",thirdPerson(v),"第三人稱單數加 s"); } }
     const reDont=/\b(he|she|it)\s+do\s*n['’]?t\b/gi; while((m=reDont.exec(text))){ add(m.index,m.index+m[0].length,"err","第三人稱單數否定要用 doesn't：「"+m[0]+"」",m[1]+" doesn't","第三人稱單數加 s"); }
-    const reThere=/\bthere\s+is\s+(many|some|several|two|three|four|five|six|seven|eight|nine|ten|a lot of|lots of|\d+)\b/gi; while((m=reThere.exec(text))){ const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+8,"err","後面是複數，要用 there are：「"+m[0]+"」",(cap?"There":"there")+" are","there is／are"); }
-    const reThere2=/\bthere\s+are\s+(a|an|one)\b/gi; while((m=reThere2.exec(text))){ const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+9,"err","後面是單數，要用 there is：「"+m[0]+"」",(cap?"There":"there")+" is","there is／are"); }
-    const reMuch=/\bmuch\s+([a-z]+)\b/gi; while((m=reMuch.exec(text))){ if(PLURAL_SET.has(m[1].toLowerCase())){ add(m.index,m.index+4,"err","可數複數用 many：「"+m[0]+"」","many","much／many"); } }
-    const reMany=/\bmany\s+([a-z]+)\b/gi; while((m=reMany.exec(text))){ if(UNCOUNT_SET.has(m[1].toLowerCase())){ add(m.index,m.index+4,"err","不可數名詞用 much：「"+m[0]+"」","much","much／many"); } }
-    const reDup=/\b(\w+)(\s+)(\1)\b/gi; while((m=reDup.exec(text))){ const i=m.index+m[1].length+m[2].length; add(i,i+m[3].length,"warn","重複的字：「"+m[1]+" "+m[3]+"」","","重複字"); }
+    const reThere=/\bthere\s+is\s+(many|some|several|two|three|four|five|six|seven|eight|nine|ten|a lot of|lots of|\d+)\b(?:\s+([a-z]+))?/gi; while((m=reThere.exec(text))){ if(/^(some|a lot of|lots of)$/i.test(m[1])){ const n=(m[2]||"").toLowerCase(); if(!n||UNCOUNT_SET.has(n)||!(PLURAL_SET.has(n)||PL2SG[n]||/[^s]s$/.test(n))) continue; } const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+8,"err","後面是複數，要用 there are：「"+m[0]+"」",(cap?"There":"there")+" are","there is／are"); }
+    const reThere2=/\bthere\s+are\s+(a|an|one)\b(?!\s+(?:lot|few|number|couple|great|bunch|variety|series|pair|group|hundred|thousand|million|dozen|lot)\b)(?!\s+of\b)/gi; while((m=reThere2.exec(text))){ const cap=/[A-Z]/.test(text[m.index]); add(m.index,m.index+9,"err","後面是單數，要用 there is：「"+m[0]+"」",(cap?"There":"there")+" is","there is／are"); }
+    const reMuch=/\bmuch\s+([a-z]+)\b(?![-'])/gi; while((m=reMuch.exec(text))){ if(PLURAL_SET.has(m[1].toLowerCase())){ add(m.index,m.index+4,"err","可數複數用 many：「"+m[0]+"」","many","much／many"); } }
+    const reMany=/\bmany\s+([a-z]+)\b(?![-'])/gi; while((m=reMany.exec(text))){ const n=m[1].toLowerCase(); if(UNCOUNT_SET.has(n)){ add(m.index,m.index+4,"err","不可數名詞用 much：「"+m[0]+"」"+(/^(time|paper|work)$/.test(n)?"（如果意思是「很多次／很多份報紙／很多作品」，就要寫成 many "+n+"s）":""),"much","much／many"); } }
+    const reDup=/\b(\w+)(\s+)(\1)\b/gi; while((m=reDup.exec(text))){ if(/^(had|that)$/i.test(m[1])) continue; const i=m.index+m[1].length+m[2].length; add(i,i+m[3].length,"warn","重複的字：「"+m[1]+" "+m[3]+"」","","重複字"); }
     const reSp=/ {2,}/g; while((m=reSp.exec(text))){ add(m.index,m.index+m[0].length,"warn","多餘的空格"," ","空格"); }
     const rePsp=/\s+([,.!?;:])/g; while((m=rePsp.exec(text))){ add(m.index,m.index+m[0].length,"warn","標點符號前不要空格",m[1],"標點"); }
     const reCm=/,([A-Za-z])/g; while((m=reCm.exec(text))){ add(m.index,m.index+m[0].length,"warn","逗號後要空一格",", "+m[1],"標點"); }
@@ -9362,7 +9736,7 @@ function gcRenderPanel(p, text, taId){
   const canFix=issues.some(x=>x.fix!==undefined && x.fix!=="");
   const items=issues.map(it=>{
     const dot=it.sev==="err"?"🔴":"🟡";
-    const fix=(it.fix && it.fix.trim())?' → <span class="gc-fix">'+esc(it.fix.trim())+'</span>':"";
+    const fx=(it.fix||"").trim(), fix=fx&&!String(it.msg).includes(fx)?' → <span class="gc-fix">'+esc(fx)+'</span>':"";   /* 說明裡已經寫了「… → 改法」就不重複 */
     return '<div class="gc-item '+it.sev+'"><span class="gc-dot">'+dot+'</span><span class="gc-msg">'+esc(it.msg)+fix+'</span></div>';
   }).join("");
   p.innerHTML='<div class="gc-head">發現 '+(errs?'<span class="gc-count">'+errs+' 個可能錯誤</span>':"")+(warns?'<span class="gc-count warn">'+warns+' 個提醒</span>':"")+'</div><div class="gc-list">'+items+'</div>'+(canFix&&taId?'<button class="btn btn-ghost gc-fixbtn" onclick="gcAutofix(\''+taId+'\',\''+p.id+'\')">✨ 一鍵自動修正可修正的項目</button>':"")+'<p class="gc-note">這是離線規則式檢查，會抓常見錯誤，但不保證抓到全部，也可能偶爾誤判；最後請自己或老師再確認一次。</p>';
@@ -9400,7 +9774,11 @@ function renderGrammar(){
         <li>there is / are、much / many 搭配</li>
         <li>時態與動詞形式：yesterday 要用過去式（I go → I went）、have + V3（have ate → have eaten）、被動 be + V3、did / can / will / to 後面接原形</li>
         <li>名詞複數（two cat → two cats）、very like → really like、listen to、go home、more better、interested / interesting</li>
-        <li>常見拼字與縮寫漏撇號（dont → don't）</li>
+        <li><b>中文母語最常見的錯</b>：I very happy → I am very happy、There have many… → There are many…、I am agree → I agree、Although…, but… ／ Because…, so…（只能留一個）、They was → They were</li>
+        <li>動詞後面接什麼：want go → want to go、like play → like to play、enjoy to swim → enjoy swimming、made me to clean → made me clean、can to swim → can swim</li>
+        <li>搭配與介係詞：do a mistake → make a mistake、open the light → turn on the light、borrow me → lend me、at Monday → on Monday、since three years → for three years、before two days → two days ago</li>
+        <li>問句與代名詞：What you want? → What do you want?、Tell me where is it → where it is、Her is → She is、Me and him → He and I</li>
+        <li>常見拼字與縮寫漏撇號（dont → don't）、不規則變化（goed → went、childs → children、gooder → better）</li>
         <li>標點、空格、重複字</li>
       </ul>
       <p class="vf-sub">⚠️ 這是離線的規則式檢查，不是完整 AI，會抓常見錯誤但不保證全部；最後請自己或老師再確認一次。</p>

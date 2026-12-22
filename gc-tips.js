@@ -133,6 +133,29 @@
         edits:ch.map(w=>[{i,j,r:fix(w)}]), labels:ch.map(w=>`換成 ${fix(w).replace(/^(an?|An?) /,'$1 ')}`)}, i, j);
     }
 
+    /* 5b. very fun → so much fun；very ＋本身就很強的字（very excellent／very delicious）→ 拿掉 very */
+    const STRONG=/^(excellent|perfect|amazing|wonderful|fantastic|delicious|terrible|awful|huge|enormous|tiny|freezing|boiling|starving|exhausted|furious|terrified|unique|favorite|favourite|brilliant|gorgeous|hilarious|essential)$/;
+    const vre2=/\b([Vv]ery|[Ss]o\s+very)\s+([a-z]+)\b/g; let v2;
+    while((v2=vre2.exec(text))){
+      const w=v2[2].toLowerCase(), i=v2.index, j=i+v2[0].length; if(overlaps(i,j)) continue;
+      const [a,b]=sentOf(S,i), startOfSent=/(^|[.!?]\s+)$/.test(text.slice(0,i));
+      if(w==='fun'){
+        const opts=['so much fun','really fun','a lot of fun'], fx=x=>startOfSent?cap(x):x;
+        push({key:'very-fun:'+i, pri:5, tag:'換更自然的說法', title:'very fun → so much fun',
+          quote:mark(text.slice(a,b),i-a,j-a),
+          tip:'<b>fun</b> 原本是名詞（樂趣），母語人士很少說 <i>very fun</i>。想說「很好玩」，更自然的說法是 <b>so much fun</b>、<b>really fun</b> 或 <b>a lot of fun</b>。',
+          before:text.slice(a,b), after:text.slice(a,i)+fx(opts[0])+text.slice(j,b), words:opts,
+          edits:opts.map(x=>[{i,j,r:fx(x)}]), labels:opts.map(x=>'換成 '+x)}, i, j);
+      } else if(STRONG.test(w)){
+        const fx=startOfSent?cap(v2[2]):v2[2];
+        push({key:'very-strong:'+i, pri:5, tag:'換更精準的字', title:`very ${w} → ${w}`,
+          quote:mark(text.slice(a,b),i-a,j-a),
+          tip:`<b>${esc(w)}</b> 本身就已經是「非常…」的意思了（例如 delicious＝非常好吃、excellent＝非常好），前面不用再加 very。想再加強可以用 <b>really</b> 或 <b>absolutely</b>：<i>absolutely ${esc(w)}</i>。`,
+          before:text.slice(a,b), after:text.slice(a,i)+fx+text.slice(j,b), words:[w],
+          edits:[[{i,j,r:fx}]], labels:['拿掉 very']}, i, j);
+      }
+    }
+
     /* 6. 一句話太長、and 太多 → 拆成兩句 */
     S.forEach(c=>{
       const ands=(c.body.match(/\band\b/gi)||[]).length;

@@ -33,8 +33,9 @@ test('island adapter retains existing rules, de-duplicates overlap, and protects
   assert.equal(gc.autofix('`teh` is code.'),'`teh` is code.');
 });
 test('island adapter never auto-selects a progressive interpretation or style rewrite',()=>{
-  const gc=B.createBridge(legacy());assert.equal(gc.autofix('I am open.'),'I am open.');
-  assert.ok(gc.check('I am open.').find(it=>it.cat==='be＋動詞').requiresConfirmation);
+  const gc=B.createBridge(legacy());assert.equal(gc.autofix('I am go.'),'I am go.');
+  assert.ok(gc.check('I am go.').find(it=>it.cat==='be＋動詞').requiresConfirmation);
+  assert.equal(gc.check('I am open.').length,0);   /* open 是形容詞（I am open to ideas），不是 be＋動詞的錯 */
   assert.equal(gc.autofix('It is very good.'),'It is very good.');
   assert.equal(gc.autofix('as soon as possible',{intent:'gentleFollowUp'}),'As soon as possible');
 });

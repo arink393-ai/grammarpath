@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v368-lungteng-busstop";
+const CACHE = "eci-v369-grammar-feedback";
 const SHELL = [
   "./",
   "./index.html",
@@ -104,8 +104,8 @@ const SHELL = [
   "./english-cat-ui.js?v=ec-c0573933d8c8",
   "./academic-challenge-ui.js?v=1",
   "./gc-dict.js?v=2",
-  "./gc-tips.js?v=1",
-  "./gc-coach.js?v=2",
+  "./gc-tips.js?v=2",
+  "./gc-coach.js?v=3",
   "./manifest.webmanifest",
   "./vocab/",
   "./icons/icon-192.png",
