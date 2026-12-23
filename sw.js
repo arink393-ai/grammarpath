@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v371-word-art";
+const CACHE = "eci-v372-adv-world13";
 const SHELL = [
   "./",
   "./index.html",
@@ -78,7 +78,7 @@ const SHELL = [
   "./art/breeds/turkish-angora.webp",
   "./art/breeds/turkish-van.webp",
   "./daily.css?v=18",
-  "./adventure.css?v=10",
+  "./adventure.css?v=11",
   "./lesson-notes.css?v=3",
   "./homework.css?v=14",
   "./nouns-art.css?v=4",
@@ -95,7 +95,7 @@ const SHELL = [
   "./ving-game.js?v=1",
   "./offline-content.js?v=22",
   "./daily.js?v=19",
-  "./adventure.js?v=10",
+  "./adventure.js?v=11",
   "./vocab/books.js?v=6",
   "./english-cat.css?v=ec-c0573933d8c8",
   "./english-cat-rules.js?v=ec-c0573933d8c8",
