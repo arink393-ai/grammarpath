@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: carry (v.); meaning: 攜帶；搬運; example: Can you carry this box for me?; 你能幫我搬這個箱子嗎？
+Cell 2: beside (prep.); meaning: 在…旁邊; example: Come and sit beside me.; 過來坐在我旁邊。
+Cell 3: bench (n.); meaning: 長椅; example: Let's sit on the bench.; 我們坐在長椅上吧。
+Cell 4: museum (n.); meaning: 博物館; example: We visited the museum yesterday.; 我們昨天參觀了博物館。
+Cell 5: coffee (n.); meaning: 咖啡; example: My dad drinks coffee every morning.; 我爸爸每天早上喝咖啡。
+Cell 6: giant (n./adj.); meaning: 巨人；巨大的; example: The giant is very tall.; 那個巨人非常高。
+Cell 7: machine (n.); meaning: 機器; example: This machine can make coffee.; 這台機器可以煮咖啡。
+Cell 8: business (n.); meaning: 生意；商業; example: My father has his own business.; 我爸爸自己做生意。
+Cell 9: many (adj./pron.); meaning: 許多（可數）; example: How many books do you have?; 你有多少本書？
+Cell 10: level (n.); meaning: 程度；層級; example: What level are you in?; 你在哪個級別？
+Cell 11: package (n.); meaning: 包裹; example: I got a package from my aunt.; 我收到阿姨寄來的包裹。
+Cell 12: trouble (n.); meaning: 麻煩; example: I'm in trouble.; 我有麻煩了。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: set (v./n.); meaning: 設定；一套; example: Set the alarm for six.; 把鬧鐘設在六點。
+Cell 2: foreigner (n.); meaning: 外國人; example: Many foreigners visit Taipei 101.; 很多外國人參觀台北 101。
+Cell 3: or (conj.); meaning: 或者；否則; example: Do you want tea or coffee?; 你要茶還是咖啡？
+Cell 4: finally (adv.); meaning: 最後；終於; example: We finally arrived home.; 我們終於到家了。
+Cell 5: bad (adj.); meaning: 壞的；不好的; example: Smoking is bad for your health.; 抽菸對你的健康不好。
+Cell 6: shape (n.); meaning: 形狀; example: What shape is it?; 它是什麼形狀？
+Cell 7: writer (n.); meaning: 作家; example: She wants to be a writer.; 她想當作家。
+Cell 8: boy (n.); meaning: 男孩; example: The boy is my brother.; 那個男孩是我弟弟。
+Cell 9: choose (v.); meaning: 選擇; example: Choose one color you like.; 選一個你喜歡的顏色。
+Cell 10: wrong (adj.); meaning: 錯誤的; example: Your answer is wrong.; 你的答案錯了。
+Cell 11: back (adv./n.); meaning: 回來；背部; example: I will be back soon.; 我很快就回來。
+Cell 12: newspaper (n.); meaning: 報紙; example: My grandpa reads the newspaper every morning.; 我爺爺每天早上看報紙。

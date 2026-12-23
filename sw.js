@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v370-busstop-learn-more";
+const CACHE = "eci-v371-word-art";
 const SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,7 @@ const SHELL = [
   "./ted-data.js?v=1",
   "./busstop/",
   "./busstop/style.css?v=8",
-  "./busstop/pictures.js?v=15",
+  "./busstop/pictures.js?v=16",
   "./busstop/app.js?v=23",
   "./art/cat-dex/meme-cats-atlas.webp",
   "./art/cat-dex/meme-cats-atlas-2.webp",
