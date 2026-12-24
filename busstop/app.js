@@ -865,8 +865,12 @@ async function routesView() {
   const ltSection = lungteng.length ? `<h3 class="grp">📕 龍騰課本單字（B1–B5 各課）</h3>
     <p class="small muted">照龍騰普高英文課本進度上車，一課就是一條路線。背過的字會和學測主線共用，換課本不會重背。</p>
     ${ltVols.map(v => `<div class="small muted mono" style="margin:12px 0 2px">${esc(v)} 第${['一','二','三','四','五'][v.slice(1) - 1] || v.slice(1)}冊</div>` +
-      lungteng.filter(b => b.vol === v).map(b => row(b.id, b.title.replace(/^B\d\s*/, ''), b.desc, b.count) +
-        `<button class="btn ghost block" data-act="rt-exam" data-id="${esc(b.id)}" data-title="${esc(b.title)}" style="margin:-6px 0 12px;font-size:14px;min-height:40px">📝 整課克漏字測驗（全 ${b.count} 字）</button>`).join('')).join('')}` : '';
+      lungteng.filter(b => b.vol === v).map(b => {
+        const ref = b.title.split(/\s+/).slice(0, 2).join('-');   // "B1 L1 Firsts…" → B1-L1；"B1 R1 …" → B1-R1（與考卷生成器的 lessonRef 一致）
+        return row(b.id, b.title.replace(/^B\d\s*/, ''), b.desc, b.count) +
+          `<button class="btn ghost block" data-act="rt-exam" data-id="${esc(b.id)}" data-title="${esc(b.title)}" style="margin:-6px 0 6px;font-size:14px;min-height:40px">📝 整課克漏字測驗（App 內・全 ${b.count} 字）</button>` +
+          `<a class="btn ghost block" href="https://arink393-ai.github.io/vocab-quiz-generator/#lt=${encodeURIComponent(ref)}" target="_blank" rel="noopener" style="margin:0 0 12px;font-size:14px;min-height:40px">🖨️ 出紙本考卷（學測題型卷・考卷生成器）</a>`;
+      }).join('')).join('')}` : '';
   const small = (SMALL || []), custom = S.custom || [];
   app.innerHTML = `<div class="fade stack"><div class="row"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><h1>換路線</h1></div>
     <p class="small muted">每條路線就是一本單字書。背過的字會跨路線記住，換路線不會重背。</p>
