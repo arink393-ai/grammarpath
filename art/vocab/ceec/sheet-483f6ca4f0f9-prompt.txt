@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: hall (n.); meaning: 大廳；會堂; example: The concert is in the city hall.; 音樂會在市政廳舉行。
+Cell 2: pillow (n.); meaning: 枕頭; example: This pillow is soft.; 這個枕頭很軟。
+Cell 3: consider (v.); meaning: 考慮；認為; example: I'm considering studying abroad.; 我在考慮出國讀書。
+Cell 4: similar (adj.); meaning: 相似的; example: Our ideas are similar.; 我們的想法很相似。
+Cell 5: better (adj./adv.); meaning: 比較好的；更好地; example: I feel much better today.; 我今天感覺好多了。
+Cell 6: protect (v.); meaning: 保護; example: We should protect the environment.; 我們應該保護環境。
+Cell 7: storm (n.); meaning: 暴風雨; example: A storm is coming.; 暴風雨要來了。
+Cell 8: membership (n.); meaning: 會員資格; example: I have a gym membership.; 我有健身房的會員。
+Cell 9: ill (adj.); meaning: 生病的; example: He is ill in bed.; 他臥病在床。
+Cell 10: per (prep.); meaning: 每; example: The tickets cost $20 per person.; 票價每人 20 元。
+Cell 11: chart (n.); meaning: 圖表; example: Look at the chart on page 10.; 看第十頁的圖表。
+Cell 12: classic (adj./n.); meaning: 經典的；經典作品; example: This movie is a classic.; 這部電影是經典之作。

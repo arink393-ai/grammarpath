@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: period (n.); meaning: 期間；節（課）; example: We have seven periods a day.; 我們一天有七節課。
+Cell 2: wolf (n.); meaning: 狼; example: The wolf howled at the moon.; 狼對著月亮嚎叫。
+Cell 3: spelling (n.); meaning: 拼字; example: Check your spelling before you hand in the essay.; 交作文前先檢查拼字。
+Cell 4: prince (n.); meaning: 王子; example: The prince married Cinderella.; 王子和灰姑娘結婚了。
+Cell 5: stranger (n.); meaning: 陌生人; example: Don't talk to strangers.; 不要跟陌生人說話。
+Cell 6: mile (n.); meaning: 英里; example: The beach is two miles away.; 海灘在兩英里外。
+Cell 7: dancer (n.); meaning: 舞者; example: She is a talented dancer.; 她是很有天分的舞者。
+Cell 8: distant (adj.); meaning: 遙遠的; example: She lives in a distant village.; 她住在一個偏遠的村莊。
+Cell 9: drug (n.); meaning: 藥；毒品; example: Drugs can be very dangerous.; 毒品可能非常危險。
+Cell 10: plain (adj.); meaning: 樸素的；簡單的; example: She wears plain clothes.; 她穿著樸素。
+Cell 11: shine (v.); meaning: 照耀；發光; example: The sun is shining.; 太陽正照耀著。
+Cell 12: camel (n.); meaning: 駱駝; example: Camels can live in the desert.; 駱駝能在沙漠中生活。

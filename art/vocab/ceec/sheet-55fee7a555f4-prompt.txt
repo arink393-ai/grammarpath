@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: printer (n.); meaning: 印表機; example: The printer is out of paper.; 印表機沒紙了。
+Cell 2: till (prep.); meaning: 直到; example: Wait till I come back.; 等到我回來。
+Cell 3: greet (v.); meaning: 問候；迎接; example: She greeted me with a smile.; 她微笑著和我打招呼。
+Cell 4: model (n.); meaning: 模型；模特兒; example: He likes to build model planes.; 他喜歡做模型飛機。
+Cell 5: railroad (n.); meaning: 鐵路; example: The railroad goes along the coast.; 鐵路沿著海岸延伸。
+Cell 6: style (n.); meaning: 風格; example: I like your style.; 我喜歡你的風格。
+Cell 7: result (n.); meaning: 結果; example: The result of the test was good.; 考試結果很好。
+Cell 8: hole (n.); meaning: 洞; example: There is a hole in my sock.; 我的襪子破了一個洞。
+Cell 9: length (n.); meaning: 長度; example: What is the length of the bridge?; 這座橋有多長？
+Cell 10: bake (v.); meaning: 烘烤; example: My mom bakes bread every weekend.; 我媽媽每個週末烤麵包。
+Cell 11: environmental (adj.); meaning: 環境的; example: Plastic causes environmental problems.; 塑膠造成環境問題。
+Cell 12: following (adj./n.); meaning: 接下來的; example: Answer the following questions.; 回答以下的問題。
