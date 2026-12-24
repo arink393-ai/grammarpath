@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: of (prep.); meaning: …的; example: She is a friend of mine.; 她是我的一個朋友。
+Cell 2: yet (adv.); meaning: 還（沒）；已經; example: I haven't finished my homework yet.; 我還沒寫完功課。
+Cell 3: medicine (n.); meaning: 藥; example: Take this medicine after meals.; 飯後吃這個藥。
+Cell 4: shirt (n.); meaning: 襯衫; example: He is wearing a white shirt.; 他穿著白襯衫。
+Cell 5: service (n.); meaning: 服務; example: The service here is very good.; 這裡的服務很好。
+Cell 6: so (adv./conj.); meaning: 所以；如此; example: It was late, so I went home.; 時間晚了，所以我回家了。
+Cell 7: keep (v.); meaning: 保持；保存; example: Keep the door open.; 讓門開著。
+Cell 8: book (n.); meaning: 書; example: I read a book every week.; 我每週讀一本書。
+Cell 9: light (n./adj.); meaning: 燈；光；輕的; example: Turn off the light.; 關燈。
+Cell 10: yellow (adj./n.); meaning: 黃色（的）; example: Bananas are yellow.; 香蕉是黃色的。
+Cell 11: copy (v./n.); meaning: 抄寫；影本; example: Don't copy your classmate's homework.; 不要抄同學的作業。
+Cell 12: ticket (n.); meaning: 票; example: I bought two tickets for the concert.; 我買了兩張演唱會的票。

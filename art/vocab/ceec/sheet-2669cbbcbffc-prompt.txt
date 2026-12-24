@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: almost (adv.); meaning: 幾乎; example: It's almost ten o'clock.; 快十點了。
+Cell 2: hear (v.); meaning: 聽見; example: Can you hear me?; 你聽得到我說話嗎？
+Cell 3: treat (v./n.); meaning: 對待；請客; example: It's my treat.; 我請客。
+Cell 4: arrive (v.); meaning: 到達; example: We arrived in Tokyo at night.; 我們晚上抵達東京。
+Cell 5: for (prep./conj.); meaning: 為了；給；（時間）長達; example: This gift is for you.; 這個禮物是給你的。
+Cell 6: start (v.); meaning: 開始; example: The movie starts at seven.; 電影七點開始。
+Cell 7: picture (n.); meaning: 圖畫；照片; example: Look at this picture.; 看這張照片。
+Cell 8: slow (adj.); meaning: 慢的; example: The bus is very slow.; 公車很慢。
+Cell 9: evening (n.); meaning: 傍晚；晚上; example: I watch TV in the evening.; 我晚上看電視。
+Cell 10: funny (adj.); meaning: 好笑的；有趣的; example: The movie is very funny.; 這部電影很好笑。
+Cell 11: hundred (n./adj.); meaning: 一百; example: There are a hundred people in the hall.; 大廳裡有一百個人。
+Cell 12: national (adj.); meaning: 國家的; example: The national flag is red, blue and white.; 國旗是紅、藍、白色的。

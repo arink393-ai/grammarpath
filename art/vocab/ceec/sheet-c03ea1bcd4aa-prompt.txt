@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ear (n.); meaning: 耳朵; example: Rabbits have long ears.; 兔子有長耳朵。
+Cell 2: win (v.); meaning: 贏; example: I hope our team will win.; 我希望我們隊會贏。
+Cell 3: you (pron.); meaning: 你；你們; example: Thank you for your help.; 謝謝你的幫忙。
+Cell 4: clean (adj./v.); meaning: 乾淨的；打掃; example: We clean the classroom every day.; 我們每天打掃教室。
+Cell 5: change (v./n.); meaning: 改變；零錢; example: Here is your change.; 這是找您的零錢。
+Cell 6: famous (adj.); meaning: 有名的; example: Taiwan is famous for its night markets.; 台灣以夜市聞名。
+Cell 7: begin (v.); meaning: 開始; example: The class begins at eight.; 八點開始上課。
+Cell 8: celebrate (v.); meaning: 慶祝; example: We celebrate Chinese New Year with our family.; 我們和家人一起慶祝農曆新年。
+Cell 9: pair (n.); meaning: 一雙；一對; example: I need a new pair of shoes.; 我需要一雙新鞋。
+Cell 10: several (adj.); meaning: 幾個; example: I have several friends in Japan.; 我在日本有幾個朋友。
+Cell 11: test (n.); meaning: 考試; example: We have a math test today.; 我們今天有數學考試。
+Cell 12: paint (v./n.); meaning: 油漆；繪畫; example: We paint the wall white.; 我們把牆漆成白色。

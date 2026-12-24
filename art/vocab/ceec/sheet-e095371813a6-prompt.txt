@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: driver (n.); meaning: 司機; example: The bus driver is very kind.; 那位公車司機很親切。
+Cell 2: idea (n.); meaning: 主意；想法; example: That's a good idea.; 那是個好主意。
+Cell 3: sell (v.); meaning: 賣; example: They sell fruit at the market.; 他們在市場賣水果。
+Cell 4: say (v.); meaning: 說; example: What did you say?; 你說什麼？
+Cell 5: butter (n.); meaning: 奶油; example: I like bread with butter.; 我喜歡麵包塗奶油。
+Cell 6: club (n.); meaning: 社團；俱樂部; example: I am in the music club.; 我參加音樂社。
+Cell 7: race (n.); meaning: 比賽（競速）; example: He won the race.; 他贏得了賽跑。
+Cell 8: people (n.); meaning: 人們; example: Many people like this song.; 很多人喜歡這首歌。
+Cell 9: uniform (n.); meaning: 制服; example: We wear uniforms at school.; 我們在學校穿制服。
+Cell 10: media (n.); meaning: 媒體; example: The news spread quickly on social media.; 這則新聞在社群媒體上迅速傳開。
+Cell 11: home (n./adv.); meaning: 家；在家; example: I go home at five.; 我五點回家。
+Cell 12: hide (v.); meaning: 躲藏；隱藏; example: The cat hides under the bed.; 貓躲在床底下。
