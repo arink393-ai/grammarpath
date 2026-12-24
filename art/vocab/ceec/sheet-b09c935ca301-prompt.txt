@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ugly (adj.); meaning: 醜的; example: The duckling was ugly.; 那隻小鴨很醜。
+Cell 2: alone (adj./adv.); meaning: 單獨的；獨自; example: She lives alone.; 她一個人住。
+Cell 3: attempt (n./v.); meaning: 嘗試；企圖; example: She passed the test on her first attempt.; 她第一次就通過了考試。
+Cell 4: shoot (v.); meaning: 射擊；投（籃）；拍攝; example: He shoots the ball well.; 他投籃很準。
+Cell 5: relation (n.); meaning: 關係；親戚; example: The two countries have good relations.; 兩國關係良好。
+Cell 6: soccer (n.); meaning: 足球; example: Let's play soccer after school.; 我們放學後去踢足球吧。
+Cell 7: decision (n.); meaning: 決定; example: It's a difficult decision.; 這是一個困難的決定。
+Cell 8: skin (n.); meaning: 皮膚; example: She has soft skin.; 她的皮膚很柔嫩。
+Cell 9: tour (n./v.); meaning: 旅遊；參觀; example: We took a tour of the old city.; 我們參觀了古城。
+Cell 10: haircut (n.); meaning: 理髮；髮型; example: I need a haircut.; 我需要剪頭髮。
+Cell 11: lady (n.); meaning: 女士; example: The lady in red is my teacher.; 穿紅衣的那位女士是我的老師。
+Cell 12: edge (n.); meaning: 邊緣; example: Don't stand at the edge of the cliff.; 不要站在懸崖邊。

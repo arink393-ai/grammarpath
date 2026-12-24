@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pull (v.); meaning: 拉; example: Pull the door.; 拉門。
+Cell 2: down (adv.); meaning: 向下; example: Please sit down.; 請坐下。
+Cell 3: seat (n.); meaning: 座位; example: Is this seat taken?; 這個位子有人坐嗎？
+Cell 4: successful (adj.); meaning: 成功的; example: She is a successful businesswoman.; 她是一位成功的女企業家。
+Cell 5: mood (n.); meaning: 心情; example: I'm in a good mood today.; 我今天心情很好。
+Cell 6: complex (adj./n.); meaning: 複雜的；綜合大樓; example: The problem is more complex than it looks.; 這個問題比看起來複雜。
+Cell 7: suit (n./v.); meaning: 西裝；適合; example: He wore a black suit.; 他穿了一套黑西裝。
+Cell 8: quantity (n.); meaning: 數量; example: We bought food in large quantities.; 我們大量購買食物。
+Cell 9: offer (v./n.); meaning: 提供; example: He offered me a job.; 他提供我一份工作。
+Cell 10: amount (n.); meaning: 數量; example: He spent a large amount of money.; 他花了一大筆錢。
+Cell 11: journal (n.); meaning: 日誌；期刊; example: I write in my journal every night.; 我每晚寫日記。
+Cell 12: listener (n.); meaning: 聽眾；傾聽者; example: She is a good listener.; 她很會傾聽。

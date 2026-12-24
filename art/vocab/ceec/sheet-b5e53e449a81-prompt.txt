@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dream (n./v.); meaning: 夢；夢想; example: My dream is to be a teacher.; 我的夢想是當老師。
+Cell 2: everyone (pron.); meaning: 每個人; example: Everyone was happy at the party.; 派對上每個人都很開心。
+Cell 3: oil (n.); meaning: 油; example: Don't use too much oil.; 不要用太多油。
+Cell 4: age (n.); meaning: 年齡; example: What is your age?; 你幾歲？
+Cell 5: feed (v.); meaning: 餵; example: I feed my dog every morning.; 我每天早上餵狗。
+Cell 6: give (v.); meaning: 給; example: Give me the book, please.; 請把書給我。
+Cell 7: store (n.); meaning: 商店; example: Let's go to the store.; 我們去商店吧。
+Cell 8: stair (n.); meaning: 樓梯（常用複數 stairs）; example: He walked up the stairs slowly.; 他慢慢走上樓梯。
+Cell 9: planet (n.); meaning: 行星; example: Earth is the planet we live on.; 地球是我們居住的行星。
+Cell 10: sofa (n.); meaning: 沙發; example: The cat is sleeping on the sofa.; 貓在沙發上睡覺。
+Cell 11: traffic (n.); meaning: 交通; example: The traffic is heavy today.; 今天交通很擁擠。
+Cell 12: why (adv.); meaning: 為什麼; example: Why are you late?; 你為什麼遲到？

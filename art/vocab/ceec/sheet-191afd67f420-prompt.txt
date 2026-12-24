@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: queen (n.); meaning: 皇后；女王; example: The queen lives in a palace.; 女王住在宮殿裡。
+Cell 2: end (n./v.); meaning: 結束；末端; example: The movie ends at nine.; 電影九點結束。
+Cell 3: stand (v.); meaning: 站立; example: Please stand up.; 請站起來。
+Cell 4: worry (v.); meaning: 擔心; example: Don't worry about me.; 不用擔心我。
+Cell 5: hang (v.); meaning: 懸掛; example: Hang your coat on the wall.; 把你的外套掛在牆上。
+Cell 6: part (n.); meaning: 部分; example: This is the best part of the movie.; 這是電影最精彩的部分。
+Cell 7: friend (n.); meaning: 朋友; example: She is my best friend.; 她是我最好的朋友。
+Cell 8: most (adj./adv.); meaning: 最多的；大部分的; example: Most students like P.E. class.; 大部分學生喜歡體育課。
+Cell 9: pants (n.); meaning: 褲子; example: These pants are too long.; 這條褲子太長了。
+Cell 10: group (n.); meaning: 群；組; example: We work in groups of four.; 我們四人一組合作。
+Cell 11: cost (v./n.); meaning: 花費（金錢）；費用; example: The bag costs 500 dollars.; 這個包包要五百元。
+Cell 12: pink (adj./n.); meaning: 粉紅色（的）; example: She likes pink.; 她喜歡粉紅色。
