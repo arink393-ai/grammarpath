@@ -618,6 +618,11 @@ function cloze() {
   const M = MOD;
   if (!M.items.length) { d.cloze = 1; save(); return clozeDone(); }
   if (M.i >= M.items.length) return clozeDone();
+  renderQ('實戰驗收');
+}
+/* 共用題目畫面：日常實戰驗收與龍騰整課測驗共用同一套題型與作答介面 */
+function renderQ(title, head) {
+  const M = MOD;
   snap({ res: M.res });
   const it = M.items[M.i], w = BY[it.k];
   let body;
@@ -634,12 +639,45 @@ function cloze() {
   } else {
     body = `<span class="lvl-chip">詞彙選擇</span><p class="meaning" style="margin-top:12px"><span class="pos">${esc(w.pos)}</span>${esc(w.zh)}</p><p class="small muted" style="margin-top:4px">哪一個英文字是這個意思？</p>`;
   }
-  app.innerHTML = `<div class="fade">${qtop('實戰驗收', M.i, M.items.length)}
+  app.innerHTML = `<div class="fade">${qtop(title, M.i, M.items.length)}
+    ${head || ''}
     ${M.resumed ? `<div class="welcome">${I('spark')}<span>歡迎回來，我們繼續第 ${M.i + 1} 題！</span></div>` : ''}
     <div class="card">${body}
       <div class="opts">${it.opts.map((k, j) => `<button class="opt" data-act="c-pick" data-k="${j}"><span class="k">${'ABCD'[j]}</span><span>${it.ans ? esc(k) : `${esc(BY[k].w)}<span class="cz" hidden>（${esc(zh1(BY[k]))}）</span>`}</span></button>`).join('')}</div>
       <div id="fb"></div></div></div>`;
   M.resumed = false; M.busy = false; M.t0 = performance.now();
+}
+/* ================= 龍騰整課克漏字測驗（把整課單字一次出成完整克漏字卷） ================= */
+let LTEXAM = null;
+async function ltExam() {
+  const info = LTEXAM;
+  if (!info) { location.replace('#routes'); return routesView(); }
+  focusMode(true); tabbar('');
+  if (!MOD || MOD.mod !== 'exam' || MOD.examId !== info.id) {
+    app.innerHTML = '<p class="loading">📝 出卷中…</p>';
+    try { await loadBook(info.id); } catch (e) {}
+    const b = bookObj(info.id) || { words: [] };
+    const keys = [...new Set(b.words.map(w => w.k || String(w.w).toLowerCase()))].filter(k => BY[k]);
+    const mk = (k, type) => { const w = BY[k]; return { k, type, opts: shuffle([k, ...distract(w, 3, 'w').map(x => x.k)]) }; };
+    const items = shuffle(keys).map(k => mk(k, blankOf(BY[k]) >= 0 ? 'cloze' : 'choice'));
+    MOD = { mod: 'exam', examId: info.id, items, i: 0, res: [], resumed: false };
+  }
+  const M = MOD;
+  if (!M.items.length) { toast('這一課還沒有可以出題的單字'); location.hash = '#routes'; return; }
+  if (M.i >= M.items.length) return ltExamDone();
+  renderQ('龍騰整課測驗', `<p class="small muted center" style="margin:-4px 0 10px">${esc(info.title)}・全課 ${M.items.length} 題克漏字卷</p>`);
+}
+function ltExamDone() {
+  const M = MOD, info = LTEXAM;
+  const n = M ? M.items.length : 0, right = M ? M.res.filter(r => r.ok).length : 0, wrong = n - right, pct = n ? Math.round(right / n * 100) : 0;
+  MOD = null; S.snap = null; save();
+  app.innerHTML = `<div class="fade stack"><div class="card done-hero"><div class="big-emoji">${pct === 100 ? '🏆' : pct >= 60 ? '📝' : '💪'}</div>
+    <h1>整課驗收：${right} / ${n}</h1>
+    <p class="muted" style="margin-top:6px">${esc(info ? info.title : '')}・答對率 ${pct}%${wrong ? `，${wrong} 個答錯的字已放進錯題籃，之後優先複習。` : '，整課全對，太厲害了！'}</p></div>
+    <button class="btn primary block" data-act="ex-retry">${I('loop', 'sm')} 再考一次（重新出卷）</button>
+    ${basket().length ? `<a class="btn sage block" href="#basket">${I('mark')} 去錯題籃聽音拼寫加練</a>` : ''}
+    <a class="btn ghost block" href="#routes">回換路線・選別課</a>
+    <a class="btn ghost block" href="#home">回路線首頁</a></div>`;
 }
 function clozePick(j) {
   const M = MOD; if (!M || M.busy) return; M.busy = true;
@@ -827,7 +865,8 @@ async function routesView() {
   const ltSection = lungteng.length ? `<h3 class="grp">📕 龍騰課本單字（B1–B5 各課）</h3>
     <p class="small muted">照龍騰普高英文課本進度上車，一課就是一條路線。背過的字會和學測主線共用，換課本不會重背。</p>
     ${ltVols.map(v => `<div class="small muted mono" style="margin:12px 0 2px">${esc(v)} 第${['一','二','三','四','五'][v.slice(1) - 1] || v.slice(1)}冊</div>` +
-      lungteng.filter(b => b.vol === v).map(b => row(b.id, b.title.replace(/^B\d\s*/, ''), b.desc, b.count)).join('')).join('')}` : '';
+      lungteng.filter(b => b.vol === v).map(b => row(b.id, b.title.replace(/^B\d\s*/, ''), b.desc, b.count) +
+        `<button class="btn ghost block" data-act="rt-exam" data-id="${esc(b.id)}" data-title="${esc(b.title)}" style="margin:-6px 0 12px;font-size:14px;min-height:40px">📝 整課克漏字測驗（全 ${b.count} 字）</button>`).join('')).join('')}` : '';
   const small = (SMALL || []), custom = S.custom || [];
   app.innerHTML = `<div class="fade stack"><div class="row"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><h1>換路線</h1></div>
     <p class="small muted">每條路線就是一本單字書。背過的字會跨路線記住，換路線不會重背。</p>
@@ -1005,7 +1044,7 @@ function settings() {
 }
 
 /* ================= 路由與互動 ================= */
-const ROUTES = { home, placement, warm, news, cloze, basket: basketView, settings, routes: routesView, list: listView };
+const ROUTES = { home, placement, warm, news, cloze, exam: ltExam, basket: basketView, settings, routes: routesView, list: listView };
 function route() {
   if (location.hash.startsWith('#b=')) return importBook(location.hash.slice(3));
   const h = (location.hash.slice(1) || 'home').split('?')[0];
@@ -1013,7 +1052,7 @@ function route() {
   if (MOD && MOD.mod === 'news' && h !== 'news') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} MOD = null; }
   if (MOD && MOD.mod !== h && !(MOD.mod === 'basket' && h === 'basket')) MOD = null;
   if (h === 'placement' && ROUTE.id !== 'gsat') { useRoute('gsat').then(route); return; }
-  if (ROUTE.id === 'gsat' && !S.start && !['placement', 'settings', 'routes', 'list'].includes(h)) { location.replace('#placement'); return placement(); }
+  if (ROUTE.id === 'gsat' && !S.start && !['placement', 'settings', 'routes', 'list', 'exam'].includes(h)) { location.replace('#placement'); return placement(); }
   (ROUTES[h] || home)();
   window.scrollTo(0, 0);
 }
@@ -1072,7 +1111,9 @@ document.addEventListener('click', e => {
   if (a === 'n-skip') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} return newsDone(); }
   if (a === 'c-pick') return clozePick(+el.dataset.k);
   if (a === 'c-read') { const it = MOD.items[MOD.i], w = BY[it.k]; return say(it.ans ? vfFill(it.type === 'vpast' ? w.vf.past : w.vf.perf, it.ans) : w.ex, S.set.rate); }
-  if (a === 'c-next') { MOD.i++; return cloze(); }
+  if (a === 'c-next') { MOD.i++; return (MOD.mod === 'exam' ? ltExam : cloze)(); }
+  if (a === 'rt-exam') { LTEXAM = { id: el.dataset.id, title: el.dataset.title }; MOD = null; S.snap = null; location.hash = '#exam'; return; }
+  if (a === 'ex-retry') { MOD = null; S.snap = null; return ltExam(); }
   if (a.startsWith('b-')) return basketAct(a);
   if (a === 's-reset') { if (confirm(CLOUD.user ? '確定要清除這個帳號的暖陽單字進度嗎？雲端紀錄也會一起清空，無法復原。' : '確定要清除這台裝置上的所有暖陽單字進度嗎？這個動作無法復原。')) { localStorage.removeItem(KEY); S = freshState(); save(); PL = null; location.hash = '#placement'; } return; }
 });
@@ -1081,7 +1122,7 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) { if (MOD) snap(MOD.res ? { res: MOD.res } : {}); if (CLOUD.user) { clearTimeout(CLOUD.timer); cloudPush(); } return; }
   if (!MOD || !MOD.items || !MOD.items.length || MOD.i >= MOD.items.length) return;
   if (MOD.mod === 'news' && MOD.playing && A.paused) { toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 個單字！`); newsPlay(); }
-  else if (MOD.mod === 'warm' || MOD.mod === 'cloze') toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 題！`);
+  else if (MOD.mod === 'warm' || MOD.mod === 'cloze' || MOD.mod === 'exam') toast(`歡迎回來，我們繼續第 ${MOD.i + 1} 題！`);
 });
 
 (async function boot() {

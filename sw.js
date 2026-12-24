@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v373-reading-marks-toggle";
+const CACHE = "eci-v374-lungteng-exam";
 const SHELL = [
   "./",
   "./index.html",
@@ -9,7 +9,7 @@ const SHELL = [
   "./busstop/",
   "./busstop/style.css?v=8",
   "./busstop/pictures.js?v=16",
-  "./busstop/app.js?v=23",
+  "./busstop/app.js?v=24",
   "./art/cat-dex/meme-cats-atlas.webp",
   "./art/cat-dex/meme-cats-atlas-2.webp",
   "./art/cat-dex/meme-cats-atlas-3.webp",
