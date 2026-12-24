@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: there (adv.); meaning: 那裡；（there is）有; example: There is a cat under the table.; 桌子底下有一隻貓。
+Cell 2: wall (n.); meaning: 牆; example: There is a map on the wall.; 牆上有一張地圖。
+Cell 3: beef (n.); meaning: 牛肉; example: I want beef noodles.; 我要牛肉麵。
+Cell 4: last (adj.); meaning: 最後的；上一個; example: I saw him last week.; 我上週看到他。
+Cell 5: cousin (n.); meaning: 堂（表）兄弟姊妹; example: My cousin lives in Tainan.; 我的表哥住在台南。
+Cell 6: item (n.); meaning: 項目；物品; example: How many items are on the list?; 清單上有幾項東西？
+Cell 7: time (n.); meaning: 時間; example: What time is it?; 現在幾點？
+Cell 8: homework (n.); meaning: 功課; example: I do my homework after dinner.; 我晚餐後寫功課。
+Cell 9: boring (adj.); meaning: 無聊的; example: The movie was boring.; 那部電影很無聊。
+Cell 10: few (adj.); meaning: 很少的; example: Few students like tests.; 很少學生喜歡考試。
+Cell 11: interest (n.); meaning: 興趣; example: I have an interest in art.; 我對藝術有興趣。
+Cell 12: warm (adj.); meaning: 溫暖的; example: It's warm today.; 今天很暖和。

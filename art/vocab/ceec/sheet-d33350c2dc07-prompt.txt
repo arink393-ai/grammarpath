@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cook (v./n.); meaning: 煮；廚師; example: My mom cooks dinner every day.; 我媽媽每天煮晚餐。
+Cell 2: attack (v./n.); meaning: 攻擊; example: The dog attacked the cat.; 那隻狗攻擊了那隻貓。
+Cell 3: something (pron.); meaning: 某事；某物; example: I want something to drink.; 我想喝點東西。
+Cell 4: find (v.); meaning: 找到；發現; example: I can't find my key.; 我找不到我的鑰匙。
+Cell 5: glasses (n.); meaning: 眼鏡; example: My grandpa wears glasses.; 我爺爺戴眼鏡。
+Cell 6: off (adv./prep.); meaning: 離開；關掉; example: Turn off the TV.; 關掉電視。
+Cell 7: fail (v.); meaning: 失敗；不及格; example: Don't be sad if you fail.; 失敗了也別難過。
+Cell 8: skirt (n.); meaning: 裙子; example: She is wearing a long skirt.; 她穿著一件長裙。
+Cell 9: name (n.); meaning: 名字; example: What's your name?; 你叫什麼名字？
+Cell 10: break (v./n.); meaning: 打破；休息; example: Don't break the glass.; 別打破玻璃杯。
+Cell 11: inch (n.); meaning: 英寸; example: The pizza is twelve inches wide.; 這披薩寬十二英寸。
+Cell 12: own (adj./v.); meaning: 自己的；擁有; example: I have my own room.; 我有自己的房間。

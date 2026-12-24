@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dish (n.); meaning: 盤子；菜餚; example: I wash the dishes after dinner.; 我晚餐後洗碗。
+Cell 2: tell (v.); meaning: 告訴；講述; example: Tell me a story.; 講個故事給我聽。
+Cell 3: full (adj.); meaning: 飽的；滿的; example: I'm full. I can't eat any more.; 我飽了，吃不下了。
+Cell 4: cover (v./n.); meaning: 覆蓋；封面; example: Snow covered the mountain.; 雪覆蓋了山。
+Cell 5: wake (v.); meaning: 醒來；叫醒; example: Wake up! It's seven o'clock.; 起床！七點了。
+Cell 6: afternoon (n.); meaning: 下午; example: I have English class in the afternoon.; 我下午有英文課。
+Cell 7: net (n.); meaning: 網; example: The fisherman caught fish with a net.; 漁夫用網捕魚。
+Cell 8: ghost (n.); meaning: 鬼; example: Do you believe in ghosts?; 你相信有鬼嗎？
+Cell 9: important (adj.); meaning: 重要的; example: Health is important.; 健康很重要。
+Cell 10: let (v.); meaning: 讓; example: Let me help you.; 讓我幫你。
+Cell 11: abroad (adv.); meaning: 在國外; example: My cousin is studying abroad.; 我表哥在國外讀書。
+Cell 12: always (adv.); meaning: 總是; example: She always gets up early.; 她總是很早起床。
