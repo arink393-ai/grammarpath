@@ -808,7 +808,10 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:7px 16px;background:var(--teal-bg);border:1.5px solid var(--teal-line);border-radius:12px;padding:12px 14px;margin-top:12px}
 .rd-phm{border-bottom:2px dotted var(--teal);cursor:help}
 /* 🧭 文章結構：主旨句／主題句／支持論述／結論句（資料：levels.x.st） */
-.rd-st-bar{display:flex;justify-content:flex-end;margin:-4px 0 10px}
+.rd-st-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin:-4px 0 10px}
+.rd-plain .rd-gw{font-weight:inherit;color:inherit;border-bottom:0;cursor:text;background:none}
+.rd-plain .rd-gw::after,.rd-plain .rd-gw::before{display:none}
+.rd-plain .rd-phm{border-bottom:0;cursor:text}
 .rd-st-btn{font:700 13px var(--sans);color:var(--navy);background:var(--paper);border:1.5px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
 .rd-st-btn:hover,.rd-st-btn.on{border-color:#E8B46A;background:#FFF4E2}
 .rd-st{border:1.5px solid #F0DDBF;background:#FFFAF1;border-radius:12px;padding:11px 14px;margin:0 0 14px;font-size:14px;line-height:1.7}
@@ -15197,6 +15200,9 @@ function rdToggleGloss(){ RD_GLOSS = !RD_GLOSS; renderReading(rdCurId, true); }
    第一段與最後一段以外（或標了主題句的段落）沒被標到的句子＝支持論述。st 的句子都是 text 的原文片段（build_readings.py 會檢查）。 */
 let RD_ST = false;
 function rdToggleSt(){ RD_ST = !RD_ST; renderReading(rdCurId, true); }
+/* 文章裡的單字（粗體＋點我看中文）和片語底線：可以關掉，讓學生讀乾淨的原文 */
+let RD_MARKS = (()=>{ try{ return localStorage.getItem("eci-rd-marks")!=="off"; }catch(e){ return true; } })();
+function rdToggleMarks(){ RD_MARKS = !RD_MARKS; try{ localStorage.setItem("eci-rd-marks", RD_MARKS?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
 /* 📚 先背單字片語再閱讀：每篇每個難度第一次打開，先出現 Step 1（單字＋片語＋玩單字），文章與題目等按「開始閱讀」才出現。
    按過就記在這台裝置（localStorage eci-rd-pre），之後回來直接看文章，Step 1 收成一條、可展開複習。 */
 const RD_PRE = new Set((()=>{ try{ return JSON.parse(localStorage.getItem("eci-rd-pre") || "[]"); }catch(e){ return []; } })());
@@ -16400,10 +16406,10 @@ function renderReading(id, keepScroll){
     <div class="rd-lv-tabs">${tabs}</div>
     ${preSec}
     ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
-    <div class="rd-article">
+    <div class="rd-article${RD_MARKS?"":" rd-plain"}">
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
-      ${lv.st ? `<div class="rd-st-bar"><button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button></div>` : ""}
+      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
       ${stOn ? rdStPanel(lv) : ""}
       <div class="rd-tools rd-follow-bar">${speakBtn}
         ${rgFollowToggleHTML()}
