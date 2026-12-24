@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: price (n.); meaning: 價格; example: What's the price of this bag?; 這個包包多少錢？
+Cell 2: festival (n.); meaning: 節日; example: The Moon Festival is my favorite festival.; 中秋節是我最喜歡的節日。
+Cell 3: mean (v.); meaning: 意思是; example: What does this word mean?; 這個字是什麼意思？
+Cell 4: right (adj./n.); meaning: 右邊的；對的; example: Turn right at the corner.; 在轉角右轉。
+Cell 5: lemon (n.); meaning: 檸檬; example: I like lemon tea.; 我喜歡檸檬茶。
+Cell 6: bottle (n.); meaning: 瓶子; example: I drink a bottle of water every day.; 我每天喝一瓶水。
+Cell 7: truck (n.); meaning: 卡車; example: The truck is carrying a lot of boxes.; 這輛卡車載著很多箱子。
+Cell 8: stop (v.); meaning: 停止; example: Stop talking, please.; 請停止講話。
+Cell 9: joke (n.); meaning: 笑話; example: He tells funny jokes.; 他講好笑的笑話。
+Cell 10: neck (n.); meaning: 脖子; example: A giraffe has a long neck.; 長頸鹿有長脖子。
+Cell 11: OK (adj./adv./n./v.); meaning: 好；沒問題（也寫作 O.K.／okay）; example: Is it OK if I sit here?; 我坐這裡可以嗎？
+Cell 12: teenager (n.); meaning: 青少年; example: Many teenagers like pop music.; 很多青少年喜歡流行音樂。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: teacher (n.); meaning: 老師; example: My teacher is very kind.; 我的老師很親切。
+Cell 2: cold (adj./n.); meaning: 冷的；感冒; example: It's cold today.; 今天很冷。
+Cell 3: rope (n.); meaning: 繩子; example: Hold the rope tightly.; 緊緊抓住繩子。
+Cell 4: early (adj./adv.); meaning: 早的；早地; example: I get up early every day.; 我每天早起。
+Cell 5: cool (adj.); meaning: 涼爽的；酷的; example: It's cool in the evening.; 傍晚很涼爽。
+Cell 6: remember (v.); meaning: 記得; example: Remember to bring your umbrella.; 記得帶你的雨傘。
+Cell 7: best (adj./adv./n.); meaning: 最好的；最好地; example: She is my best friend.; 她是我最好的朋友。
+Cell 8: arm (n.); meaning: 手臂; example: He hurt his arm.; 他的手臂受傷了。
+Cell 9: center (n.); meaning: 中心; example: The park is in the center of the city.; 公園在市中心。
+Cell 10: wise (adj.); meaning: 有智慧的; example: My grandpa is a wise man.; 我爺爺是一位有智慧的人。
+Cell 11: special (adj.); meaning: 特別的; example: Today is a special day.; 今天是特別的日子。
+Cell 12: cellphone (n.); meaning: 手機; example: Please turn off your cellphone.; 請把手機關機。

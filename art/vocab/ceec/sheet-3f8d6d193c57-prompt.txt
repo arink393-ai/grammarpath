@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: jeans (n.); meaning: 牛仔褲; example: I like to wear jeans.; 我喜歡穿牛仔褲。
+Cell 2: sometimes (adv.); meaning: 有時候; example: Sometimes I walk to school.; 我有時候走路上學。
+Cell 3: reach (v.); meaning: 到達；伸手拿到; example: We reached the top of the mountain.; 我們到達了山頂。
+Cell 4: road (n.); meaning: 道路; example: Be careful when you cross the road.; 過馬路時要小心。
+Cell 5: answer (n./v.); meaning: 答案；回答; example: Do you know the answer?; 你知道答案嗎？
+Cell 6: those (pron./adj.); meaning: 那些; example: Those shoes are too small for me.; 那雙鞋對我來說太小了。
+Cell 7: uncle (n.); meaning: 叔叔；舅舅; example: My uncle is a doctor.; 我叔叔是醫生。
+Cell 8: couch (n.); meaning: 長沙發; example: Dad is sleeping on the couch.; 爸爸在沙發上睡覺。
+Cell 9: movie (n.); meaning: 電影; example: Let's go to a movie.; 我們去看電影吧。
+Cell 10: poor (adj.); meaning: 貧窮的；可憐的; example: The poor dog is hungry.; 那隻可憐的狗很餓。
+Cell 11: health (n.); meaning: 健康; example: Smoking is bad for your health.; 抽菸對你的健康有害。
+Cell 12: potato (n.); meaning: 馬鈴薯; example: I like mashed potatoes.; 我喜歡馬鈴薯泥。

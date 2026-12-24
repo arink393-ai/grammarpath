@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fork (n.); meaning: 叉子; example: We eat steak with a knife and fork.; 我們用刀叉吃牛排。
+Cell 2: act (v./n.); meaning: 行動；表演; example: We need to act now.; 我們現在就需要行動。
+Cell 3: mud (n.); meaning: 泥巴; example: The kids are playing in the mud.; 孩子們在玩泥巴。
+Cell 4: collect (v.); meaning: 收集; example: He collects stamps.; 他收集郵票。
+Cell 5: supermarket (n.); meaning: 超市; example: My mom goes to the supermarket every week.; 我媽媽每週去超市。
+Cell 6: clerk (n.); meaning: 店員; example: The clerk helped me find a shirt.; 店員幫我找到一件襯衫。
+Cell 7: bath (n.); meaning: 洗澡; example: I take a bath every night.; 我每天晚上洗澡。
+Cell 8: fire (n.); meaning: 火; example: Don't play with fire.; 別玩火。
+Cell 9: husband (n.); meaning: 丈夫; example: Her husband is a doctor.; 她的丈夫是醫生。
+Cell 10: young (adj.); meaning: 年輕的; example: My mom looks young.; 我媽媽看起來很年輕。
+Cell 11: ham (n.); meaning: 火腿; example: I want a ham sandwich.; 我要一個火腿三明治。
+Cell 12: hello (interj./n.); meaning: 哈囉；你好; example: Say hello to your mom for me.; 幫我向你媽媽問好。
