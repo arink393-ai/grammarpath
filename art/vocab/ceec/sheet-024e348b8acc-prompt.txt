@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: system (n.); meaning: 系統; example: The school has a new computer system.; 學校有新的電腦系統。
+Cell 2: wing (n.); meaning: 翅膀; example: The bird spread its wings.; 那隻鳥張開了翅膀。
+Cell 3: gentleman (n.); meaning: 紳士; example: He is a real gentleman.; 他是個真正的紳士。
+Cell 4: childish (adj.); meaning: 幼稚的; example: Don't be so childish.; 別這麼幼稚。
+Cell 5: traditional (adj.); meaning: 傳統的; example: We wore traditional clothes.; 我們穿了傳統服裝。
+Cell 6: average (n./adj.); meaning: 平均（的）; example: The average age of the class is fifteen.; 這個班的平均年齡是十五歲。
+Cell 7: instead (adv.); meaning: 代替；反而; example: I didn't go out. I stayed home instead.; 我沒出門，而是待在家。
+Cell 8: necessary (adj.); meaning: 必要的; example: Water is necessary for life.; 水是生命所必需的。
+Cell 9: instruction (n.); meaning: 指示；說明; example: Read the instructions before you start.; 開始前先讀說明。
+Cell 10: principal (n.); meaning: 校長; example: The principal gave a speech.; 校長發表了演說。
+Cell 11: wallet (n.); meaning: 皮夾; example: I lost my wallet.; 我弄丟了我的皮夾。
+Cell 12: balcony (n.); meaning: 陽台; example: My mom grows flowers on the balcony.; 我媽媽在陽台種花。

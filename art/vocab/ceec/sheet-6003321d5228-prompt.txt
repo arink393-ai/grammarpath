@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: human (n./adj.); meaning: 人類; example: Humans need water to live.; 人類需要水才能生存。
+Cell 2: material (n.); meaning: 材料；資料; example: The bag is made of soft material.; 這個包包是柔軟的材質做的。
+Cell 3: whom (pron.); meaning: 誰（受格）; example: To whom should I send this?; 這要寄給誰？
+Cell 4: fair (adj.); meaning: 公平的; example: That's not fair!; 那不公平！
+Cell 5: divide (v.); meaning: 分開；劃分; example: Divide the cake into four pieces.; 把蛋糕分成四塊。
+Cell 6: company (n.); meaning: 公司; example: My father works for a big company.; 我爸爸在一家大公司工作。
+Cell 7: wire (n.); meaning: 電線；金屬線; example: The phone needs a charging wire.; 手機需要一條充電線。
+Cell 8: pizza (n.); meaning: 披薩; example: Let's order a pizza.; 我們點一個披薩吧。
+Cell 9: pumpkin (n.); meaning: 南瓜; example: We make pumpkin pie at Halloween.; 我們在萬聖節做南瓜派。
+Cell 10: beginner (n.); meaning: 初學者; example: This book is for beginners.; 這本書是給初學者看的。
+Cell 11: servant (n.); meaning: 僕人; example: The king had many servants.; 國王有很多僕人。
+Cell 12: super (adj.); meaning: 超級的; example: The movie was super exciting.; 那部電影超刺激的。

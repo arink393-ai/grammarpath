@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pressure (n.); meaning: 壓力; example: Students are under a lot of pressure.; 學生承受很大的壓力。
+Cell 2: none (pron.); meaning: 沒有一個; example: None of the students were late.; 沒有一個學生遲到。
+Cell 3: recent (adj.); meaning: 最近的; example: In recent years, prices have gone up.; 近年來物價上漲。
+Cell 4: mature (adj./v.); meaning: 成熟的; example: She is very mature for her age.; 以她的年紀來說她很成熟。
+Cell 5: disappear (v.); meaning: 消失; example: The cat disappeared into the dark.; 貓消失在黑暗中。
+Cell 6: cream (n.); meaning: 奶油；乳霜; example: Would you like cream in your coffee?; 你的咖啡要加奶油嗎？
+Cell 7: owner (n.); meaning: 擁有者; example: Who is the owner of this car?; 這輛車的車主是誰？
+Cell 8: delay (n./v.); meaning: 延誤；延遲; example: The flight was delayed by two hours.; 班機延誤了兩小時。
+Cell 9: seem (v.); meaning: 似乎; example: You seem tired.; 你似乎很累。
+Cell 10: sand (n.); meaning: 沙; example: The kids are playing in the sand.; 孩子們在沙子裡玩。
+Cell 11: negative (adj.); meaning: 負面的；否定的; example: Don't be so negative.; 別那麼負面。
+Cell 12: college (n.); meaning: 大學；學院; example: My sister is in college.; 我姊姊在讀大學。

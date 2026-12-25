@@ -12913,6 +12913,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "pressure": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "壓力",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "none": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "沒有一個",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recent": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "最近的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mature": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "成熟的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disappear": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "消失",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cream": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "奶油；乳霜",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "owner": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "擁有者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "delay": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "延誤；延遲",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "seem": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "似乎",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sand": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "沙",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "negative": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "負面的；否定的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "college": {
+      "file": "art/vocab/ceec/sheet-46ab98552dc5.webp",
+      "status": "reviewed",
+      "alt": "大學；學院",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "human": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "人類",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "material": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "材料；資料",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whom": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "誰（受格）",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fair": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "公平的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "divide": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "分開；劃分",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "company": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "公司",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wire": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "電線；金屬線",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pizza": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "披薩",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pumpkin": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "南瓜",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beginner": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "初學者",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "servant": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "僕人",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "super": {
+      "file": "art/vocab/ceec/sheet-6003321d5228.webp",
+      "status": "reviewed",
+      "alt": "超級的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "system": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "系統",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wing": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "翅膀",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gentleman": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "紳士",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "childish": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "幼稚的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "traditional": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "傳統的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "average": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "平均（的）",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "instead": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "代替；反而",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "necessary": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "必要的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "instruction": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "指示；說明",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "principal": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "校長",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wallet": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "皮夾",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "balcony": {
+      "file": "art/vocab/ceec/sheet-024e348b8acc.webp",
+      "status": "reviewed",
+      "alt": "陽台",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "image": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "影像；形象",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "social": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "社會的；社交的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dull": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "無聊的；鈍的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "businessman": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "商人",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "width": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "寬度",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rent": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "租",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cheer": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "歡呼；加油",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "historical": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "歷史的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tale": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "故事",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "artist": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "藝術家",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discover": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "發現",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swallow": {
+      "file": "art/vocab/ceec/sheet-08c2e159e5b1.webp",
+      "status": "reviewed",
+      "alt": "吞下；燕子",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

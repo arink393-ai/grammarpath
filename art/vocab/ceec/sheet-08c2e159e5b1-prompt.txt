@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: image (n.); meaning: 影像；形象; example: The company wants to improve its image.; 這家公司想改善形象。
+Cell 2: social (adj.); meaning: 社會的；社交的; example: I use social media every day.; 我每天用社群媒體。
+Cell 3: dull (adj.); meaning: 無聊的；鈍的; example: The movie was long and dull.; 這部電影又長又無聊。
+Cell 4: businessman (n.); meaning: 商人; example: He is a successful businessman.; 他是一位成功的商人。
+Cell 5: width (n.); meaning: 寬度; example: What is the width of the road?; 這條路有多寬？
+Cell 6: rent (v./n.); meaning: 租; example: We rent an apartment.; 我們租了一間公寓。
+Cell 7: cheer (v.); meaning: 歡呼；加油; example: The fans cheered for their team.; 球迷為他們的隊伍加油。
+Cell 8: historical (adj.); meaning: 歷史的; example: We visited a historical site.; 我們參觀了一處歷史遺跡。
+Cell 9: tale (n.); meaning: 故事; example: Grandma told us a fairy tale.; 奶奶給我們講了一個童話。
+Cell 10: artist (n.); meaning: 藝術家; example: Van Gogh is a famous artist.; 梵谷是一位有名的藝術家。
+Cell 11: discover (v.); meaning: 發現; example: Columbus discovered America.; 哥倫布發現了美洲。
+Cell 12: swallow (v./n.); meaning: 吞下；燕子; example: Swallow the medicine with water.; 用水把藥吞下去。
