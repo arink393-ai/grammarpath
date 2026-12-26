@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: issue (n./v.); meaning: 議題；發行; example: Climate change is an important issue.; 氣候變遷是一個重要議題。
+Cell 2: idol (n.); meaning: 偶像; example: He is my idol.; 他是我的偶像。
+Cell 3: cope (v.); meaning: 應付; example: How do you cope with stress?; 你如何應付壓力？
+Cell 4: blossom (n./v.); meaning: 花；開花; example: Cherry blossoms come out in spring.; 櫻花在春天綻放。
+Cell 5: bald (adj.); meaning: 禿頭的; example: My uncle is going bald.; 我叔叔快禿頭了。
+Cell 6: statistic (n.); meaning: 統計數字; example: The statistics show a rise in prices.; 統計數字顯示物價上漲。
+Cell 7: cabinet (n.); meaning: 櫥櫃；內閣; example: The cups are in the kitchen cabinet.; 杯子在廚房的櫥櫃裡。
+Cell 8: incident (n.); meaning: 事件; example: The police are investigating the incident.; 警方正在調查這起事件。
+Cell 9: persuasive (adj.); meaning: 有說服力的; example: She gave a persuasive speech.; 她發表了一場很有說服力的演講。
+Cell 10: guardian (n.); meaning: 監護人；守護者; example: Her aunt is her legal guardian.; 她阿姨是她的法定監護人。
+Cell 11: recovery (n.); meaning: 康復；恢復; example: He made a quick recovery.; 他很快就康復了。
+Cell 12: dominant (adj.); meaning: 主要的；佔優勢的; example: English is the dominant language online.; 英文是網路上的主要語言。
