@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: branch (n.); meaning: 樹枝；分店; example: A bird is sitting on the branch.; 一隻鳥停在樹枝上。
+Cell 2: snail (n.); meaning: 蝸牛; example: The snail moves slowly.; 蝸牛移動得很慢。
+Cell 3: judge (n./v.); meaning: 法官；評審；判斷; example: Don't judge a book by its cover.; 不要以貌取人。
+Cell 4: puzzle (n.); meaning: 謎題；拼圖; example: I like doing puzzles.; 我喜歡玩拼圖。
+Cell 5: sample (n.); meaning: 樣品；試吃品; example: Can I try a free sample?; 我可以試吃看看嗎？
+Cell 6: press (n./v.); meaning: 按；新聞界; example: Press the button to open the door.; 按按鈕開門。
+Cell 7: command (n./v.); meaning: 命令; example: The soldiers followed the command.; 士兵們服從命令。
+Cell 8: fee (n.); meaning: 費用; example: The entrance fee is 100 dollars.; 入場費一百元。
+Cell 9: silver (n.); meaning: 銀; example: She won a silver medal.; 她得了銀牌。
+Cell 10: lay (v.); meaning: 放置；下蛋; example: The hen lays an egg every day.; 那隻母雞每天下一顆蛋。
+Cell 11: cowboy (n.); meaning: 牛仔; example: The cowboy rode a horse.; 牛仔騎著一匹馬。
+Cell 12: growth (n.); meaning: 成長; example: Children need good food for growth.; 孩子成長需要好的食物。

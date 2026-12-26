@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: entire (adj.); meaning: 整個的; example: I read the entire book in one day.; 我一天就讀完整本書。
+Cell 2: favor (n.); meaning: 恩惠；幫忙; example: Can you do me a favor?; 可以幫我一個忙嗎？
+Cell 3: respond (v.); meaning: 回應; example: She didn't respond to my message.; 她沒有回應我的訊息。
+Cell 4: garbage (n.); meaning: 垃圾; example: Take out the garbage, please.; 請把垃圾拿出去倒。
+Cell 5: mug (n.); meaning: 馬克杯; example: I drink coffee from a big mug.; 我用大馬克杯喝咖啡。
+Cell 6: possibility (n.); meaning: 可能性; example: There is a possibility of rain today.; 今天有下雨的可能。
+Cell 7: cultural (adj.); meaning: 文化的; example: Taiwan has a rich cultural history.; 台灣有豐富的文化歷史。
+Cell 8: surface (n.); meaning: 表面; example: The surface of the table is smooth.; 桌面很光滑。
+Cell 9: magazine (n.); meaning: 雜誌; example: I read a fashion magazine.; 我看一本時尚雜誌。
+Cell 10: neighbor (n.); meaning: 鄰居; example: Our neighbor has a friendly dog.; 我們的鄰居有一隻友善的狗。
+Cell 11: wooden (adj.); meaning: 木製的; example: We sat on a wooden bench.; 我們坐在木製長椅上。
+Cell 12: pardon (n./v.); meaning: 原諒；再說一次; example: Pardon me?; 你說什麼？（請再說一次）

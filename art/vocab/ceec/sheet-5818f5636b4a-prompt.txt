@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: crayon (n.); meaning: 蠟筆; example: The kids are drawing with crayons.; 孩子們在用蠟筆畫畫。
+Cell 2: panda (n.); meaning: 貓熊; example: Pandas eat bamboo.; 貓熊吃竹子。
+Cell 3: unless (conj.); meaning: 除非; example: You will fail unless you study.; 除非你讀書，否則會不及格。
+Cell 4: liquid (n.); meaning: 液體; example: Water is a liquid.; 水是液體。
+Cell 5: fisherman (n.); meaning: 漁夫; example: The fisherman caught a big fish.; 那位漁夫捕到一條大魚。
+Cell 6: cell (n.); meaning: 細胞；小房間; example: The human body is made of cells.; 人體是由細胞組成的。
+Cell 7: customer (n.); meaning: 顧客; example: The customer is always right.; 顧客永遠是對的。
+Cell 8: justice (n.); meaning: 正義；公平; example: Everyone wants justice.; 每個人都想要公平正義。
+Cell 9: occur (v.); meaning: 發生；想到; example: The accident occurred at midnight.; 事故發生在半夜。
+Cell 10: wound (n./v.); meaning: 傷口；使受傷; example: He was wounded in the war.; 他在戰爭中受傷了。
+Cell 11: fever (n.); meaning: 發燒; example: She has a high fever.; 她發高燒。
+Cell 12: employ (v.); meaning: 雇用; example: The company employs 500 workers.; 這家公司雇用五百名員工。

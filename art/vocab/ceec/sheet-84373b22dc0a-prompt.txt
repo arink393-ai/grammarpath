@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fashion (n.); meaning: 時尚；方式; example: She works in the fashion industry.; 她在時尚業工作。
+Cell 2: silent (adj.); meaning: 安靜的; example: Please be silent in the library.; 在圖書館請保持安靜。
+Cell 3: tone (n.); meaning: 語氣；音調; example: Don't speak to me in that tone.; 別用那種語氣跟我說話。
+Cell 4: garlic (n.); meaning: 大蒜; example: Add some garlic to the soup.; 在湯裡加一點大蒜。
+Cell 5: click (n./v.); meaning: 點擊；喀嚓聲; example: Click the button to start.; 點按鈕開始。
+Cell 6: café (n.); meaning: 咖啡館; example: Let's meet at the café near school.; 我們在學校附近的咖啡館見。
+Cell 7: ordinary (adj.); meaning: 普通的; example: It was just an ordinary day.; 那只是普通的一天。
+Cell 8: chalk (n.); meaning: 粉筆; example: The teacher writes with chalk.; 老師用粉筆寫字。
+Cell 9: cocoa (n.); meaning: 可可; example: I drink hot cocoa in winter.; 我冬天喝熱可可。
+Cell 10: sweater (n.); meaning: 毛衣; example: Wear a sweater. It's cold.; 穿件毛衣，天氣很冷。
+Cell 11: project (n.); meaning: 專題；計畫; example: We are working on a science project.; 我們正在做一個科學專題。
+Cell 12: conclude (v.); meaning: 結束；下結論; example: The meeting concluded at five.; 會議在五點結束。
