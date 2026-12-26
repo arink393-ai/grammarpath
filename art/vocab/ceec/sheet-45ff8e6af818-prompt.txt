@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: toxic (adj.); meaning: 有毒的; example: These chemicals are toxic.; 這些化學物質有毒。
+Cell 2: vendor (n.); meaning: 小販; example: I bought a drink from a street vendor.; 我向街頭小販買了一杯飲料。
+Cell 3: accelerate (v.); meaning: 加速; example: The car accelerated quickly.; 車子迅速加速。
+Cell 4: vague (adj.); meaning: 模糊的; example: He gave a vague answer.; 他給了一個含糊的回答。
+Cell 5: sniff (v./n.); meaning: 嗅; example: The dog sniffed the bag.; 狗嗅了嗅那個袋子。
+Cell 6: scenario (n.); meaning: 情節；情況; example: In the worst scenario, we will cancel the trip.; 最糟的情況下我們會取消旅行。
+Cell 7: characterize (v.); meaning: 以…為特徵; example: The city is characterized by its old buildings.; 這座城市以古老建築為特色。
+Cell 8: stereotype (n.); meaning: 刻板印象; example: It's a stereotype that girls are bad at math.; 女生數學不好是一種刻板印象。
+Cell 9: scandal (n.); meaning: 醜聞; example: The scandal shocked the public.; 那件醜聞震驚了大眾。
+Cell 10: destructive (adj.); meaning: 破壞性的; example: The typhoon was very destructive.; 這次颱風很有破壞力。
+Cell 11: comprehend (v.); meaning: 理解; example: I can't comprehend why he did that.; 我無法理解他為什麼那麼做。
+Cell 12: arrogant (adj.); meaning: 傲慢的; example: He is too arrogant to listen to others.; 他太傲慢，聽不進別人的話。

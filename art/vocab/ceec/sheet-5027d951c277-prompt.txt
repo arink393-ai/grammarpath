@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: supervision (n.); meaning: 監督; example: Children need adult supervision.; 孩子需要大人看管。
+Cell 2: criterion (n.); meaning: 標準（複數 criteria）; example: Price is one criterion for choosing a phone.; 價格是選手機的一個標準。
+Cell 3: acquisition (n.); meaning: 獲得；習得; example: Language acquisition is easier for children.; 兒童習得語言比較容易。
+Cell 4: communist (n./adj.); meaning: 共產主義者；共產主義的; example: China is ruled by the Communist Party.; 中國由共產黨統治。
+Cell 5: chubby (adj.); meaning: 圓胖的; example: The baby has chubby cheeks.; 寶寶有胖嘟嘟的臉頰。
+Cell 6: chore (n.); meaning: 家務雜事; example: I help with the chores at home.; 我在家幫忙做家事。
+Cell 7: acute (adj.); meaning: 急性的；敏銳的; example: He has acute pain in his stomach.; 他的胃劇烈疼痛。
+Cell 8: collective (adj.); meaning: 集體的; example: It was a collective decision.; 那是一個集體決定。
+Cell 9: coincidence (n.); meaning: 巧合; example: What a coincidence!; 好巧啊！
+Cell 10: administrative (adj.); meaning: 行政的; example: She has an administrative job.; 她做的是行政工作。
+Cell 11: counsel (v./n.); meaning: 諮商；勸告; example: Teachers counsel students about their future.; 老師為學生的未來提供建議。
+Cell 12: boom (n./v.); meaning: 繁榮；隆隆聲; example: There was a boom in online shopping.; 網路購物大幅成長。
