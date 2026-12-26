@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: convince (v.); meaning: 說服；使相信; example: I convinced him to come.; 我說服他來了。
+Cell 2: inspire (v.); meaning: 啟發；激勵; example: Her story inspired me.; 她的故事啟發了我。
+Cell 3: hatred (n.); meaning: 憎恨; example: Hatred leads to violence.; 仇恨導致暴力。
+Cell 4: fragile (adj.); meaning: 易碎的; example: Be careful. The glass is fragile.; 小心，玻璃很易碎。
+Cell 5: transfer (v./n.); meaning: 轉移；轉乘; example: You need to transfer at Taipei Main Station.; 你需要在台北車站轉車。
+Cell 6: grave (n./adj.); meaning: 墳墓；嚴重的; example: We visited Grandpa's grave.; 我們去掃爺爺的墓。
+Cell 7: cease (v.); meaning: 停止; example: The rain finally ceased.; 雨終於停了。
+Cell 8: exhaust (v./n.); meaning: 使筋疲力盡；廢氣; example: The long hike exhausted us.; 長途健行讓我們筋疲力盡。
+Cell 9: await (v.); meaning: 等待; example: A big surprise awaits you.; 一個大驚喜在等著你。
+Cell 10: lobster (n.); meaning: 龍蝦; example: We had lobster for dinner.; 我們晚餐吃龍蝦。
+Cell 11: stereo (n.); meaning: 音響; example: He turned on the stereo.; 他打開了音響。
+Cell 12: collapse (v./n.); meaning: 倒塌; example: The old bridge collapsed.; 那座老橋倒塌了。

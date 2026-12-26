@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: glimpse (n./v.); meaning: 瞥見; example: I caught a glimpse of the singer.; 我瞥見了那位歌手。
+Cell 2: murmur (v./n.); meaning: 低語; example: She murmured something to me.; 她對我低聲說了些什麼。
+Cell 3: biology (n.); meaning: 生物學; example: Biology is my favorite subject.; 生物是我最喜歡的科目。
+Cell 4: quotation (n.); meaning: 引文；報價; example: This is a quotation from Shakespeare.; 這是莎士比亞的一句名言。
+Cell 5: device (n.); meaning: 裝置; example: A phone is a useful device.; 手機是很有用的裝置。
+Cell 6: amateur (adj./n.); meaning: 業餘的; example: He is an amateur photographer.; 他是業餘攝影師。
+Cell 7: scold (v.); meaning: 責罵; example: Mom scolded me for being late.; 媽媽因為我遲到罵了我。
+Cell 8: access (n./v.); meaning: 使用權；接近; example: Students have access to the library.; 學生可以使用圖書館。
+Cell 9: frequency (n.); meaning: 頻率; example: The frequency of earthquakes in Taiwan is high.; 台灣地震的頻率很高。
+Cell 10: spear (n.); meaning: 矛; example: He caught the fish with a spear.; 他用矛捕魚。
+Cell 11: imply (v.); meaning: 暗示; example: What are you implying?; 你在暗示什麼？
+Cell 12: retreat (n./v.); meaning: 撤退; example: The army was forced to retreat.; 軍隊被迫撤退。

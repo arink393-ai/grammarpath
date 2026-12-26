@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: monitor (n./v.); meaning: 監控；螢幕; example: Parents should monitor their kids' screen time.; 父母應該監控孩子使用螢幕的時間。
+Cell 2: accidental (adj.); meaning: 意外的; example: The fire was accidental.; 那場火災是意外。
+Cell 3: permanent (adj.); meaning: 永久的; example: This is not a permanent job.; 這不是一份長期的工作。
+Cell 4: comedy (n.); meaning: 喜劇; example: I like watching comedies.; 我喜歡看喜劇。
+Cell 5: defensible (adj.); meaning: 可防禦的；站得住腳的; example: His argument is defensible.; 他的論點站得住腳。
+Cell 6: manual (n./adj.); meaning: 手冊；手動的; example: Read the manual before using the machine.; 使用機器前先讀說明書。
+Cell 7: abandon (v.); meaning: 拋棄；放棄; example: They had to abandon the car in the snow.; 他們不得不把車丟在雪地裡。
+Cell 8: scratch (v./n.); meaning: 抓；刮; example: The cat scratched my hand.; 貓抓傷了我的手。
+Cell 9: accompany (v.); meaning: 陪同；伴隨; example: Children must be accompanied by an adult.; 兒童必須由成人陪同。
+Cell 10: visual (adj.); meaning: 視覺的; example: Pictures are visual aids.; 圖片是視覺輔助工具。
+Cell 11: dense (adj.); meaning: 密集的；濃密的; example: The forest is very dense.; 森林非常茂密。
+Cell 12: intuition (n.); meaning: 直覺; example: Trust your intuition.; 相信你的直覺。
