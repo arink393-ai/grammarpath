@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: bulletin (n.); meaning: 公告；快報; example: Check the bulletin board for news.; 看公告欄上的消息。
+Cell 2: electronics (n.); meaning: 電子產品；電子學; example: He works in the electronics industry.; 他在電子業工作。
+Cell 3: depart (v.); meaning: 出發; example: The train departs at 9:00.; 火車九點出發。
+Cell 4: virus (n.); meaning: 病毒; example: The virus spread quickly.; 病毒迅速傳播。
+Cell 5: luxurious (adj.); meaning: 奢華的; example: They stayed in a luxurious hotel.; 他們住在一間豪華飯店。
+Cell 6: drift (v.); meaning: 漂流; example: The boat drifted out to sea.; 那艘船漂向大海。
+Cell 7: flush (v.); meaning: 沖水；臉紅; example: Please flush the toilet.; 請沖馬桶。
+Cell 8: expand (v.); meaning: 擴大; example: The company plans to expand.; 公司打算擴張。
+Cell 9: disability (n.); meaning: 殘疾; example: People with disabilities need our help.; 身心障礙者需要我們的幫助。
+Cell 10: stroke (n.); meaning: 中風；一筆; example: My grandpa had a stroke last year.; 我爺爺去年中風了。
+Cell 11: publisher (n.); meaning: 出版商; example: The publisher accepted her book.; 出版社接受了她的書。
+Cell 12: paragraph (n.); meaning: 段落; example: Read the first paragraph.; 讀第一段。

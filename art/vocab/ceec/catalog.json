@@ -37105,6 +37105,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "suggestion": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "建議",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "translator": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "譯者",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "penalty": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "處罰；罰金",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spade": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "鏟子",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orchestra": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "管弦樂團",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "satisfaction": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "滿足",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "graceful": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "優雅的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "resignation": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "辭職",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "furthermore": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "此外",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "addict": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "成癮者；使上癮",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "generation": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "世代",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overcome": {
+      "file": "art/vocab/ceec/sheet-9eef415ee773.webp",
+      "status": "reviewed",
+      "alt": "克服",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bulletin": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "公告；快報",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "electronics": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "電子產品；電子學",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "depart": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "出發",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "virus": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "病毒",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "luxurious": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "奢華的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drift": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "漂流",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flush": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "沖水；臉紅",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expand": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "擴大",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disability": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "殘疾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stroke": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "中風；一筆",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "publisher": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "出版商",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "paragraph": {
+      "file": "art/vocab/ceec/sheet-b16a6bbed826.webp",
+      "status": "reviewed",
+      "alt": "段落",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pace": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "步調；速度",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "remarkable": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "非凡的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mule": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "騾子",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "idiom": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "成語；慣用語",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fatal": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "致命的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rural": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "鄉村的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "explosive": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "爆炸性的；炸藥",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "extent": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "程度；範圍",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diagram": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "圖表",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ingredient": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "材料；成分",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "authentic": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "真正的；道地的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cane": {
+      "file": "art/vocab/ceec/sheet-70340cabe317.webp",
+      "status": "reviewed",
+      "alt": "手杖；甘蔗",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bounce": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "彈跳",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "admirable": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "令人欽佩的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overlook": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "忽略；俯瞰",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "frost": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "霜",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "luxury": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "奢侈；奢侈品",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elegant": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "優雅的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crunchy": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "酥脆的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vessel": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "船；容器",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "technician": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "技術員",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dispute": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "爭論；糾紛",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commander": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "指揮官",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "constructive": {
+      "file": "art/vocab/ceec/sheet-811eedbb7645.webp",
+      "status": "reviewed",
+      "alt": "建設性的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

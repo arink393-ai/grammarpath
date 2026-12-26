@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: suggestion (n.); meaning: 建議; example: Do you have any suggestions?; 你有任何建議嗎？
+Cell 2: translator (n.); meaning: 譯者; example: She works as a translator.; 她擔任翻譯。
+Cell 3: penalty (n.); meaning: 處罰；罰金; example: The penalty for littering is 1,200 dollars.; 亂丟垃圾的罰款是一千二百元。
+Cell 4: spade (n.); meaning: 鏟子; example: He dug a hole with a spade.; 他用鏟子挖了一個洞。
+Cell 5: orchestra (n.); meaning: 管弦樂團; example: She plays violin in the orchestra.; 她在管弦樂團拉小提琴。
+Cell 6: satisfaction (n.); meaning: 滿足; example: Helping others gives me satisfaction.; 幫助別人讓我很滿足。
+Cell 7: graceful (adj.); meaning: 優雅的; example: She is a graceful dancer.; 她是一位優雅的舞者。
+Cell 8: resignation (n.); meaning: 辭職; example: He handed in his resignation.; 他遞了辭呈。
+Cell 9: furthermore (adv.); meaning: 此外; example: The hotel is cheap. Furthermore, it's near the station.; 這間旅館很便宜，此外還離車站很近。
+Cell 10: addict (n./v.); meaning: 成癮者；使上癮; example: He is a video game addict.; 他沉迷於電玩。
+Cell 11: generation (n.); meaning: 世代; example: The young generation uses phones a lot.; 年輕世代大量使用手機。
+Cell 12: overcome (v.); meaning: 克服; example: You can overcome your fear.; 你可以克服你的恐懼。
