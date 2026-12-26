@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dignity (n.); meaning: 尊嚴; example: Everyone deserves to be treated with dignity.; 每個人都應受到有尊嚴的對待。
+Cell 2: shade (n.); meaning: 陰涼處; example: Let's sit in the shade.; 我們坐在陰涼處吧。
+Cell 3: insult (v./n.); meaning: 侮辱; example: Don't insult people.; 不要侮辱別人。
+Cell 4: presentation (n.); meaning: 報告；簡報; example: I have to give a presentation tomorrow.; 我明天要上台報告。
+Cell 5: remark (n./v.); meaning: 評論; example: He made a rude remark.; 他說了一句無禮的話。
+Cell 6: revolutionary (adj./n.); meaning: 革命性的; example: The smartphone was a revolutionary invention.; 智慧型手機是一項革命性的發明。
+Cell 7: namely (adv.); meaning: 即; example: Two students, namely Tom and Amy, won prizes.; 兩位學生，即湯姆和艾咪，得了獎。
+Cell 8: mislead (v.); meaning: 誤導; example: The ad may mislead customers.; 這則廣告可能誤導消費者。
+Cell 9: kneel (v.); meaning: 跪下; example: He kneels to pray every night.; 他每晚跪下禱告。
+Cell 10: sew (v.); meaning: 縫; example: My grandma taught me to sew.; 奶奶教我縫紉。
+Cell 11: construct (v.); meaning: 建造; example: They are constructing a new bridge.; 他們正在建造一座新橋。
+Cell 12: usage (n.); meaning: 用法；使用; example: The usage of this word is tricky.; 這個字的用法很難。

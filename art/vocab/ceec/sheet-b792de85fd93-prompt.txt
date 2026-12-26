@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cooperative (adj.); meaning: 合作的; example: The students were very cooperative.; 學生們非常配合。
+Cell 2: cruelty (n.); meaning: 殘忍; example: Cruelty to animals is a crime.; 虐待動物是犯罪。
+Cell 3: definite (adj.); meaning: 明確的; example: I need a definite answer.; 我需要一個明確的答覆。
+Cell 4: measurable (adj.); meaning: 可測量的; example: The results are measurable.; 結果是可以衡量的。
+Cell 5: relieve (v.); meaning: 緩解; example: This medicine will relieve the pain.; 這個藥會緩解疼痛。
+Cell 6: earnest (adj.); meaning: 認真的; example: He is an earnest student.; 他是個認真的學生。
+Cell 7: cherish (v.); meaning: 珍惜; example: Cherish every moment.; 珍惜每一刻。
+Cell 8: delicate (adj.); meaning: 精緻的；脆弱的; example: This vase is very delicate.; 這個花瓶很脆弱。
+Cell 9: disadvantage (n.); meaning: 缺點；不利條件; example: Every plan has advantages and disadvantages.; 每個計畫都有優缺點。
+Cell 10: homeland (n.); meaning: 祖國；家鄉; example: He returned to his homeland.; 他回到了祖國。
+Cell 11: alert (adj./v.); meaning: 警覺的；警告; example: Stay alert while driving.; 開車時要保持警覺。
+Cell 12: germ (n.); meaning: 細菌; example: Wash your hands to kill germs.; 洗手殺菌。

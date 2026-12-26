@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: hardship (n.); meaning: 艱難; example: They went through many hardships.; 他們經歷了許多困苦。
+Cell 2: favorable (adj.); meaning: 有利的；贊同的; example: The weather is favorable for a picnic.; 天氣很適合野餐。
+Cell 3: dismiss (v.); meaning: 解散；開除; example: The teacher dismissed the class.; 老師宣布下課。
+Cell 4: mechanic (n.); meaning: 技工; example: The mechanic fixed my car.; 技工修好了我的車。
+Cell 5: enthusiasm (n.); meaning: 熱忱; example: She has great enthusiasm for music.; 她對音樂充滿熱忱。
+Cell 6: creation (n.); meaning: 創造；作品; example: This dish is the chef's own creation.; 這道菜是主廚自己的創作。
+Cell 7: accuracy (n.); meaning: 準確性; example: Accuracy is important in math.; 數學講求準確。
+Cell 8: relevant (adj.); meaning: 相關的; example: The information is not relevant.; 這些資訊不相關。
+Cell 9: civilization (n.); meaning: 文明; example: Ancient Egypt had a great civilization.; 古埃及有偉大的文明。
+Cell 10: procedure (n.); meaning: 程序; example: Follow the procedure carefully.; 仔細遵循程序。
+Cell 11: portable (adj.); meaning: 可攜帶的; example: I have a portable charger.; 我有一個行動電源。
+Cell 12: choke (v.); meaning: 噎住; example: He choked on a fish bone.; 他被魚刺哽住了。
