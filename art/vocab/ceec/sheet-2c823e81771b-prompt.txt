@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: juicy (adj.); meaning: 多汁的; example: The peach is sweet and juicy.; 這顆桃子又甜又多汁。
+Cell 2: mission (n.); meaning: 任務; example: Their mission is to help poor children.; 他們的任務是幫助貧童。
+Cell 3: hanger (n.); meaning: 衣架; example: Put your shirt on a hanger.; 把襯衫掛在衣架上。
+Cell 4: fist (n.); meaning: 拳頭; example: He made a fist.; 他握緊拳頭。
+Cell 5: avenue (n.); meaning: 大道; example: The museum is on Fifth Avenue.; 博物館在第五大道上。
+Cell 6: accurate (adj.); meaning: 準確的; example: The weather report was accurate this time.; 這次的氣象預報很準確。
+Cell 7: homesick (adj.); meaning: 想家的; example: She felt homesick when she studied abroad.; 她出國念書時很想家。
+Cell 8: representative (n./adj.); meaning: 代表; example: He is a representative of the class.; 他是班級代表。
+Cell 9: routine (n.); meaning: 例行公事; example: Exercise is part of my daily routine.; 運動是我每天的例行公事。
+Cell 10: tap (v./n.); meaning: 輕敲；水龍頭; example: She tapped me on the shoulder.; 她輕拍我的肩膀。
+Cell 11: scientific (adj.); meaning: 科學的; example: Scientific research takes time.; 科學研究需要時間。
+Cell 12: plug (n./v.); meaning: 插頭；插上; example: Plug in the computer.; 把電腦插上電。

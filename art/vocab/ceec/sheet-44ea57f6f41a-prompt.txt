@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: previous (adj.); meaning: 先前的; example: I met him on a previous trip.; 我在之前的一次旅行中認識他。
+Cell 2: perform (v.); meaning: 表演；執行; example: The band performed on stage.; 樂團在舞台上表演。
+Cell 3: urban (adj.); meaning: 都市的; example: More people live in urban areas now.; 現在更多人住在都市地區。
+Cell 4: victim (n.); meaning: 受害者; example: The victims of the earthquake need help.; 地震的受災者需要幫助。
+Cell 5: clay (n.); meaning: 黏土; example: The kids made animals out of clay.; 孩子們用黏土捏動物。
+Cell 6: tighten (v.); meaning: 使變緊; example: Tighten your seat belt.; 繫緊你的安全帶。
+Cell 7: microwave (n./v.); meaning: 微波爐; example: Heat the soup in the microwave.; 用微波爐熱湯。
+Cell 8: ivory (n.); meaning: 象牙; example: Ivory trade is illegal.; 象牙交易是違法的。
+Cell 9: bore (v.); meaning: 使厭煩; example: The long speech bored everyone.; 冗長的演講讓大家都很無聊。
+Cell 10: onto (prep.); meaning: 到…之上; example: The cat jumped onto the table.; 貓跳到了桌子上。
+Cell 11: kilometer (n.); meaning: 公里; example: The station is two kilometers away.; 車站在兩公里外。
+Cell 12: boot (n.); meaning: 靴子; example: She is wearing a pair of boots.; 她穿著一雙靴子。

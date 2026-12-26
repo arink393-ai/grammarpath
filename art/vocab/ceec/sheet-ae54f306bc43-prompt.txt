@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: violent (adj.); meaning: 暴力的；猛烈的; example: The movie is too violent for kids.; 這部電影對小孩來說太暴力了。
+Cell 2: tease (v.); meaning: 取笑; example: Don't tease your little sister.; 不要取笑你妹妹。
+Cell 3: desire (n./v.); meaning: 渴望; example: She has a strong desire to travel.; 她非常渴望旅行。
+Cell 4: faint (adj./v.); meaning: 微弱的；昏倒; example: She fainted because of the heat.; 她因為太熱而昏倒了。
+Cell 5: downtown (adv./n.); meaning: 在市中心; example: Let's go downtown for dinner.; 我們去市中心吃晚餐吧。
+Cell 6: bury (v.); meaning: 埋葬；埋; example: Dogs like to bury bones in the yard.; 狗喜歡把骨頭埋在院子裡。
+Cell 7: melt (v.); meaning: 融化; example: The ice is melting.; 冰正在融化。
+Cell 8: sausage (n.); meaning: 香腸; example: I'd like a sausage.; 我要一根香腸。
+Cell 9: straw (n.); meaning: 吸管；稻草; example: Can I have a straw?; 可以給我一根吸管嗎？
+Cell 10: broadcast (n./v.); meaning: 廣播；播出; example: The game will be broadcast live.; 比賽將會現場直播。
+Cell 11: technical (adj.); meaning: 技術的; example: There was a technical problem.; 出現了技術上的問題。
+Cell 12: tough (adj.); meaning: 困難的；堅韌的; example: It was a tough decision.; 那是個艱難的決定。
