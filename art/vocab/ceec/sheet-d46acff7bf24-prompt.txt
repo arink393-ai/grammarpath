@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: follower (n.); meaning: 追隨者；粉絲; example: The singer has millions of followers.; 那位歌手有數百萬名追蹤者。
+Cell 2: pollution (n.); meaning: 污染; example: Air pollution is getting worse.; 空氣污染越來越嚴重。
+Cell 3: honesty (n.); meaning: 誠實; example: Honesty is the best policy.; 誠實為上策。
+Cell 4: tub (n.); meaning: 浴缸；桶; example: She is relaxing in the hot tub.; 她在熱水浴缸裡放鬆。
+Cell 5: moral (adj./n.); meaning: 道德的；寓意; example: What is the moral of the story?; 這個故事的寓意是什麼？
+Cell 6: investigate (v.); meaning: 調查; example: The police are investigating the case.; 警方正在調查這個案子。
+Cell 7: coconut (n.); meaning: 椰子; example: I drank coconut water on the beach.; 我在海灘上喝椰子水。
+Cell 8: passport (n.); meaning: 護照; example: Don't forget your passport.; 別忘了你的護照。
+Cell 9: poverty (n.); meaning: 貧窮; example: Many people live in poverty.; 許多人生活在貧窮中。
+Cell 10: tent (n.); meaning: 帳篷; example: We slept in a tent.; 我們睡在帳篷裡。
+Cell 11: starve (v.); meaning: 挨餓; example: Many people starved during the war.; 戰爭期間很多人挨餓。
+Cell 12: bay (n.); meaning: 海灣; example: The boats are in the bay.; 船停在海灣裡。

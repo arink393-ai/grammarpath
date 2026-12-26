@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: glow (v./n.); meaning: 發光; example: The stars glow in the night sky.; 星星在夜空中閃耀。
+Cell 2: additional (adj.); meaning: 額外的; example: There is an additional charge for delivery.; 送貨要額外收費。
+Cell 3: teenage (adj.); meaning: 青少年的; example: She has two teenage children.; 她有兩個十幾歲的孩子。
+Cell 4: ox (n.); meaning: 公牛; example: The ox pulled the cart.; 公牛拉著車。
+Cell 5: cruel (adj.); meaning: 殘忍的; example: It's cruel to keep animals in small cages.; 把動物關在小籠子裡很殘忍。
+Cell 6: automatic (adj.); meaning: 自動的; example: The door is automatic.; 這扇門是自動的。
+Cell 7: preparation (n.); meaning: 準備; example: The preparation took two weeks.; 準備工作花了兩週。
+Cell 8: swift (adj.); meaning: 迅速的; example: The swift runner won the race.; 那位跑得飛快的選手贏得比賽。
+Cell 9: tower (n.); meaning: 塔; example: The Eiffel Tower is in Paris.; 艾菲爾鐵塔在巴黎。
+Cell 10: receiver (n.); meaning: 接收者；話筒; example: She picked up the receiver.; 她拿起話筒。
+Cell 11: pretend (v.); meaning: 假裝; example: He pretended to be asleep.; 他假裝睡著了。
+Cell 12: jealous (adj.); meaning: 嫉妒的; example: He is jealous of his brother.; 他嫉妒他的哥哥。

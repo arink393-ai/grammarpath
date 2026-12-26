@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: enjoyable (adj.); meaning: 令人愉快的; example: We had an enjoyable evening.; 我們度過了一個愉快的夜晚。
+Cell 2: practical (adj.); meaning: 實用的; example: This is a practical gift.; 這是一份實用的禮物。
+Cell 3: rug (n.); meaning: 小地毯; example: There is a rug on the floor.; 地上鋪著一塊地毯。
+Cell 4: flute (n.); meaning: 長笛; example: She plays the flute.; 她吹長笛。
+Cell 5: muscle (n.); meaning: 肌肉; example: Exercise builds muscle.; 運動能鍛鍊肌肉。
+Cell 6: hell (n.); meaning: 地獄; example: The traffic was hell this morning.; 今天早上交通糟透了。
+Cell 7: farther (adv./adj.); meaning: 更遠地; example: I can't walk any farther.; 我走不動了。
+Cell 8: electronic (adj.); meaning: 電子的; example: I bought some electronic products.; 我買了一些電子產品。
+Cell 9: persuade (v.); meaning: 說服; example: She persuaded me to join the club.; 她說服我加入社團。
+Cell 10: drugstore (n.); meaning: 藥局; example: I bought some cold medicine at the drugstore.; 我在藥局買了感冒藥。
+Cell 11: sleeve (n.); meaning: 袖子; example: The shirt has long sleeves.; 這件襯衫是長袖的。
+Cell 12: rotten (adj.); meaning: 腐爛的; example: The eggs are rotten.; 這些蛋壞掉了。

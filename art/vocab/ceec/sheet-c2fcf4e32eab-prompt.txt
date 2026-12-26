@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sink (n./v.); meaning: 水槽；下沉; example: Put the dishes in the sink.; 把碗盤放進水槽。
+Cell 2: assist (v.); meaning: 協助; example: He assisted me with my homework.; 他協助我做功課。
+Cell 3: marvelous (adj.); meaning: 很棒的; example: We had a marvelous time.; 我們度過了非常美好的時光。
+Cell 4: stove (n.); meaning: 爐子; example: Mom is cooking on the stove.; 媽媽在爐子上煮菜。
+Cell 5: hasty (adj.); meaning: 匆忙的；草率的; example: Don't make a hasty decision.; 別做草率的決定。
+Cell 6: bulb (n.); meaning: 燈泡; example: The bulb in the kitchen is broken.; 廚房的燈泡壞了。
+Cell 7: flame (n.); meaning: 火焰; example: The house was in flames.; 那棟房子陷入火海。
+Cell 8: sticky (adj.); meaning: 黏的; example: My hands are sticky.; 我的手黏黏的。
+Cell 9: recorder (n.); meaning: 錄音機；直笛; example: She plays the recorder.; 她吹直笛。
+Cell 10: ash (n.); meaning: 灰；灰燼; example: The house was burned to ashes.; 那間房子被燒成灰燼。
+Cell 11: wed (v.); meaning: 結婚; example: They wed in the spring.; 他們在春天結婚。
+Cell 12: buffalo (n.); meaning: 水牛; example: The farmer uses a buffalo to plow the field.; 農夫用水牛犁田。
