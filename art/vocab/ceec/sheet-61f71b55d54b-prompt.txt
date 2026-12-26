@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: difference (n.); meaning: 差異; example: What's the difference between them?; 它們有什麼不同？
+Cell 2: combine (v.); meaning: 結合; example: Combine the eggs and sugar.; 把蛋和糖混合在一起。
+Cell 3: hunter (n.); meaning: 獵人; example: The hunter went into the forest.; 獵人走進了森林。
+Cell 4: electric (adj.); meaning: 電的; example: I want an electric scooter.; 我想要一台電動機車。
+Cell 5: beauty (n.); meaning: 美; example: The beauty of nature is amazing.; 大自然的美令人驚嘆。
+Cell 6: include (v.); meaning: 包括; example: The price includes breakfast.; 價格包含早餐。
+Cell 7: typhoon (n.); meaning: 颱風; example: A typhoon is coming.; 颱風要來了。
+Cell 8: glue (n./v.); meaning: 膠水；黏; example: Use glue to stick the paper.; 用膠水把紙黏起來。
+Cell 9: doubt (n./v.); meaning: 懷疑; example: There is no doubt that he is right.; 毫無疑問他是對的。
+Cell 10: forth (adv.); meaning: 向前; example: He walked back and forth.; 他來回踱步。
+Cell 11: upon (prep.); meaning: 在…之上; example: Once upon a time, there was a king.; 從前從前，有一位國王。
+Cell 12: fellow (n./adj.); meaning: 傢伙；同伴的; example: He is a nice fellow.; 他是個好人。

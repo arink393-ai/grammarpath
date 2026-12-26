@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: wedding (n.); meaning: 婚禮; example: We went to my cousin's wedding.; 我們去參加表姊的婚禮。
+Cell 2: event (n.); meaning: 事件；活動; example: The school sports day is a big event.; 學校運動會是一件大事。
+Cell 3: consideration (n.); meaning: 考慮；體貼; example: Thank you for your consideration.; 謝謝你的考慮。
+Cell 4: friendship (n.); meaning: 友誼; example: Our friendship is very important to me.; 我們的友誼對我很重要。
+Cell 5: battle (n./v.); meaning: 戰役；奮鬥; example: He won the battle against cancer.; 他戰勝了癌症。
+Cell 6: means (n.); meaning: 方法；手段; example: The bus is our main means of transport.; 公車是我們主要的交通工具。
+Cell 7: chemical (adj./n.); meaning: 化學的；化學物質; example: Don't touch these chemicals.; 不要碰這些化學物質。
+Cell 8: platform (n.); meaning: 月台; example: The train leaves from Platform 3.; 火車從三號月台出發。
+Cell 9: grape (n.); meaning: 葡萄; example: I like grape juice.; 我喜歡葡萄汁。
+Cell 10: pound (n.); meaning: 磅；英鎊; example: This fish weighs two pounds.; 這條魚重兩磅。
+Cell 11: cloth (n.); meaning: 布；布料; example: Wipe the table with a wet cloth.; 用濕布擦桌子。
+Cell 12: punish (v.); meaning: 處罰; example: He was punished for being late.; 他因為遲到被處罰。

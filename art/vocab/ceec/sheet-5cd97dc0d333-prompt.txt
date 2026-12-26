@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: soda (n.); meaning: 汽水; example: I'd like a can of soda.; 我要一罐汽水。
+Cell 2: shy (adj.); meaning: 害羞的; example: She is shy with strangers.; 她對陌生人很害羞。
+Cell 3: path (n.); meaning: 小路; example: Follow the path to the lake.; 沿著小路走到湖邊。
+Cell 4: proper (adj.); meaning: 適當的; example: Wear proper shoes for hiking.; 健行要穿合適的鞋子。
+Cell 5: judgment (n.); meaning: 判斷; example: Use your own judgment.; 用你自己的判斷。
+Cell 6: stamp (n.); meaning: 郵票; example: I need a stamp for this letter.; 這封信需要一張郵票。
+Cell 7: puppy (n.); meaning: 小狗; example: The puppy is so cute.; 那隻小狗好可愛。
+Cell 8: fear (n.); meaning: 恐懼; example: She has a fear of heights.; 她有懼高症。
+Cell 9: slide (n./v.); meaning: 溜滑梯；滑動; example: The kids are playing on the slide.; 孩子們在玩溜滑梯。
+Cell 10: imagine (v.); meaning: 想像; example: Can you imagine living on the moon?; 你能想像住在月球上嗎？
+Cell 11: skilled (adj.); meaning: 熟練的; example: He is a skilled cook.; 他是個手藝很好的廚師。
+Cell 12: latest (adj.); meaning: 最新的; example: This is the latest phone.; 這是最新款的手機。

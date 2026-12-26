@@ -16945,6 +16945,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "soda": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "汽水",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shy": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "害羞的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "path": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "小路",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proper": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "適當的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "judgment": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "判斷",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stamp": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "郵票",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "puppy": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "小狗",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fear": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "恐懼",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slide": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "溜滑梯；滑動",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "imagine": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "想像",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skilled": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "熟練的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "latest": {
+      "file": "art/vocab/ceec/sheet-5cd97dc0d333.webp",
+      "status": "reviewed",
+      "alt": "最新的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wedding": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "婚禮",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "event": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "事件；活動",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consideration": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "考慮；體貼",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "friendship": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "友誼",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "battle": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "戰役；奮鬥",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "means": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "方法；手段",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chemical": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "化學的；化學物質",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "platform": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "月台",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grape": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "葡萄",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pound": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "磅；英鎊",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cloth": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "布；布料",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "punish": {
+      "file": "art/vocab/ceec/sheet-03f376460176.webp",
+      "status": "reviewed",
+      "alt": "處罰",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "difference": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "差異",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "combine": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "結合",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hunter": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "獵人",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "electric": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "電的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beauty": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "美",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "include": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "包括",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "typhoon": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "颱風",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glue": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "膠水；黏",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "doubt": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "懷疑",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forth": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "向前",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "upon": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "在…之上",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fellow": {
+      "file": "art/vocab/ceec/sheet-61f71b55d54b.webp",
+      "status": "reviewed",
+      "alt": "傢伙；同伴的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sudden": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "突然的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "golden": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "金色的；珍貴的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hip": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "臀部",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "step": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "步伐；階梯",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "further": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "更進一步的；更遠",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "track": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "跑道；軌道；追蹤",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cola": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "可樂",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "section": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "部分；區",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "promise": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "承諾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "couple": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "一對；夫妻",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "curious": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "好奇的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "limit": {
+      "file": "art/vocab/ceec/sheet-5858689ce0a8.webp",
+      "status": "reviewed",
+      "alt": "限制",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
