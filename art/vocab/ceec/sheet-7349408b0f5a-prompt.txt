@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: trail (n.); meaning: 小徑; example: We hiked along the mountain trail.; 我們沿著山間小徑健行。
+Cell 2: subtract (v.); meaning: 減去; example: Subtract 5 from 10.; 十減五。
+Cell 3: yearly (adj./adv.); meaning: 每年的; example: We have a yearly health check.; 我們每年做一次健康檢查。
+Cell 4: crispy (adj.); meaning: 酥脆的; example: I like crispy fried chicken.; 我喜歡酥脆的炸雞。
+Cell 5: clue (n.); meaning: 線索; example: The police found an important clue.; 警方找到了一條重要的線索。
+Cell 6: clinic (n.); meaning: 診所; example: I went to the clinic because I had a cold.; 我因為感冒去了診所。
+Cell 7: substance (n.); meaning: 物質; example: Water is a liquid substance.; 水是一種液態物質。
+Cell 8: passage (n.); meaning: 一段文字；通道; example: Read the passage and answer the questions.; 閱讀文章並回答問題。
+Cell 9: jungle (n.); meaning: 叢林; example: Tigers live in the jungle.; 老虎住在叢林裡。
+Cell 10: rush (v./n.); meaning: 衝；匆忙; example: Don't rush. Take your time.; 別急，慢慢來。
+Cell 11: spite (n.); meaning: 惡意；儘管; example: In spite of the rain, we went out.; 儘管下雨，我們還是出去了。
+Cell 12: rough (adj.); meaning: 粗糙的；艱難的; example: His hands are rough.; 他的手很粗糙。

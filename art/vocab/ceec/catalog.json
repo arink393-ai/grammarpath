@@ -34801,6 +34801,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "trail": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "小徑",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "subtract": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "減去",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yearly": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "每年的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crispy": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "酥脆的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clue": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "線索",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clinic": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "診所",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "substance": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "物質",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "passage": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "一段文字；通道",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jungle": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "叢林",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rush": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "衝；匆忙",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spite": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "惡意；儘管",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rough": {
+      "file": "art/vocab/ceec/sheet-7349408b0f5a.webp",
+      "status": "reviewed",
+      "alt": "粗糙的；艱難的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "purse": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "錢包",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "constant": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "持續的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beast": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "野獸",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fashionable": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "時髦的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fur": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "毛皮",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "specific": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "具體的；特定的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "magnet": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "磁鐵",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deed": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "行為；事蹟",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cattle": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "牛（總稱）",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "industrial": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "工業的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "normal": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "正常的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "observe": {
+      "file": "art/vocab/ceec/sheet-5252afaf8afd.webp",
+      "status": "reviewed",
+      "alt": "觀察；遵守",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carpenter": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "木匠",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oak": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "橡樹",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "handkerchief": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "手帕",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flavor": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "口味",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strip": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "條；剝去",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hay": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "乾草",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vocabulary": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "字彙",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "editor": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "編輯",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assistant": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "助理",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intelligent": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "聰明的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "robbery": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "搶劫案",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outdoor": {
+      "file": "art/vocab/ceec/sheet-9bc18414011f.webp",
+      "status": "reviewed",
+      "alt": "戶外的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plenty": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "大量",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pour": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "倒；傾盆而下",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cleaner": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "清潔工；清潔劑",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "remote": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "遙遠的；偏遠的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "journey": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "旅程",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mobile": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "可移動的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rank": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "等級；排名",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exchange": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "交換",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chip": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "碎片；洋芋片；晶片",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "weed": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "雜草；除草",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cast": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "投；演員陣容",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dessert": {
+      "file": "art/vocab/ceec/sheet-f2f7c60b546f.webp",
+      "status": "reviewed",
+      "alt": "甜點",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

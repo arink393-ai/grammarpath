@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: purse (n.); meaning: 錢包; example: She lost her purse.; 她弄丟了錢包。
+Cell 2: constant (adj.); meaning: 持續的; example: The baby needs constant care.; 嬰兒需要持續的照顧。
+Cell 3: beast (n.); meaning: 野獸; example: Beauty and the Beast is my favorite movie.; 《美女與野獸》是我最喜歡的電影。
+Cell 4: fashionable (adj.); meaning: 時髦的; example: She always wears fashionable clothes.; 她總是穿時髦的衣服。
+Cell 5: fur (n.); meaning: 毛皮; example: The cat has soft fur.; 那隻貓的毛很柔軟。
+Cell 6: specific (adj.); meaning: 具體的；特定的; example: Can you be more specific?; 你可以說得更具體一點嗎？
+Cell 7: magnet (n.); meaning: 磁鐵; example: The magnet attracts metal.; 磁鐵吸引金屬。
+Cell 8: deed (n.); meaning: 行為；事蹟; example: He did a good deed today.; 他今天做了一件好事。
+Cell 9: cattle (n.); meaning: 牛（總稱）; example: The farmer raises cattle.; 那位農夫養牛。
+Cell 10: industrial (adj.); meaning: 工業的; example: Kaohsiung is an industrial city.; 高雄是一座工業城市。
+Cell 11: normal (adj.); meaning: 正常的; example: It's normal to feel nervous.; 感到緊張是正常的。
+Cell 12: observe (v.); meaning: 觀察；遵守; example: Scientists observe the stars.; 科學家觀察星星。
