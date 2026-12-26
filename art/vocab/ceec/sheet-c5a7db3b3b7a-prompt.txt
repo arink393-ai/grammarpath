@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: alphabet (n.); meaning: 字母表; example: There are 26 letters in the English alphabet.; 英文字母有 26 個。
+Cell 2: heater (n.); meaning: 暖氣機; example: Turn on the heater. It's cold.; 開暖氣，好冷。
+Cell 3: outdoors (adv.); meaning: 在戶外; example: The kids like playing outdoors.; 孩子們喜歡在戶外玩。
+Cell 4: snap (v./n.); meaning: 啪地折斷；快照; example: The branch snapped.; 樹枝啪地一聲斷了。
+Cell 5: beam (n./v.); meaning: 光束；橫樑; example: A beam of light came through the window.; 一道光從窗戶照了進來。
+Cell 6: cheerful (adj.); meaning: 愉快的; example: She is always cheerful.; 她總是很開朗。
+Cell 7: vary (v.); meaning: 不同；變化; example: Prices vary from store to store.; 價格因店而異。
+Cell 8: flour (n.); meaning: 麵粉; example: Mix the flour with milk.; 把麵粉和牛奶混合。
+Cell 9: greedy (adj.); meaning: 貪心的; example: Don't be greedy.; 別貪心。
+Cell 10: wipe (v.); meaning: 擦; example: Wipe the table, please.; 請擦桌子。
+Cell 11: threat (n.); meaning: 威脅; example: Climate change is a threat to the world.; 氣候變遷是對世界的威脅。
+Cell 12: wage (n.); meaning: 工資; example: The minimum wage has gone up.; 基本工資調漲了。

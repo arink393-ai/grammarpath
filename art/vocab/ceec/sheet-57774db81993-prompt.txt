@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: lobby (n.); meaning: 大廳; example: Let's meet in the hotel lobby.; 我們在飯店大廳碰面吧。
+Cell 2: harm (n./v.); meaning: 傷害; example: Smoking does harm to your health.; 抽菸對健康有害。
+Cell 3: athlete (n.); meaning: 運動員; example: She is a professional athlete.; 她是職業運動員。
+Cell 4: shrink (v.); meaning: 縮水; example: Wool sweaters may shrink in hot water.; 羊毛衣在熱水中可能會縮水。
+Cell 5: chin (n.); meaning: 下巴; example: He rested his chin on his hand.; 他用手托著下巴。
+Cell 6: release (v./n.); meaning: 釋放；發行; example: The singer released a new album.; 那位歌手發行了新專輯。
+Cell 7: bare (adj.); meaning: 赤裸的；光禿的; example: Don't walk in bare feet.; 不要光著腳走路。
+Cell 8: pronounce (v.); meaning: 發音; example: How do you pronounce this word?; 這個字怎麼唸？
+Cell 9: bush (n.); meaning: 灌木; example: The cat is hiding in the bush.; 貓躲在灌木叢裡。
+Cell 10: holder (n.); meaning: 持有者；架子; example: Every ticket holder can enter.; 每位持票者都能進場。
+Cell 11: lace (n.); meaning: 蕾絲；鞋帶; example: Her dress is made of lace.; 她的洋裝是蕾絲做的。
+Cell 12: eager (adj.); meaning: 渴望的; example: She is eager to learn.; 她渴望學習。

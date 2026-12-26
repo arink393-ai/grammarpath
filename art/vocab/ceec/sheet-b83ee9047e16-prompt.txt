@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tender (adj.); meaning: 嫩的；溫柔的; example: The steak is tender.; 牛排很嫩。
+Cell 2: indoor (adj.); meaning: 室內的; example: The school has an indoor pool.; 這所學校有室內游泳池。
+Cell 3: barn (n.); meaning: 穀倉; example: The farmer keeps hay in the barn.; 農夫把乾草放在穀倉裡。
+Cell 4: pal (n.); meaning: 朋友; example: She is my pen pal.; 她是我的筆友。
+Cell 5: rust (n./v.); meaning: 鏽; example: The old car is covered in rust.; 那輛舊車佈滿了鏽。
+Cell 6: pitch (n./v.); meaning: 投（球）；音調; example: He pitched the ball fast.; 他快速地投出球。
+Cell 7: vivid (adj.); meaning: 生動的；鮮明的; example: She has a vivid imagination.; 她的想像力很豐富。
+Cell 8: ditch (n.); meaning: 水溝; example: The car ended up in a ditch.; 那輛車最後掉進水溝裡。
+Cell 9: peel (v./n.); meaning: 剝皮; example: Peel the orange before eating it.; 吃柳丁前先剝皮。
+Cell 10: sweat (n./v.); meaning: 汗; example: He was covered in sweat.; 他渾身是汗。
+Cell 11: screw (n./v.); meaning: 螺絲; example: Use a screwdriver to tighten the screw.; 用螺絲起子把螺絲鎖緊。
+Cell 12: rumor (n.); meaning: 謠言; example: Don't believe rumors.; 不要相信謠言。

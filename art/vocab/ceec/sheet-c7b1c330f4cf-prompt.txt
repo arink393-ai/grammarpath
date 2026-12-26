@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: mayor (n.); meaning: 市長; example: The mayor gave a speech.; 市長發表了演說。
+Cell 2: leisure (n.); meaning: 空閒；休閒; example: What do you do in your leisure time?; 你空閒時做什麼？
+Cell 3: sensible (adj.); meaning: 明智的; example: That's a sensible decision.; 那是個明智的決定。
+Cell 4: moisture (n.); meaning: 濕氣; example: Plants need moisture.; 植物需要水分。
+Cell 5: vehicle (n.); meaning: 車輛; example: No vehicles are allowed in this area.; 這區禁止車輛進入。
+Cell 6: tug (v./n.); meaning: 用力拉; example: The child tugged at his mother's sleeve.; 孩子拉了拉媽媽的袖子。
+Cell 7: loaf (n.); meaning: 一條（麵包）; example: I bought a loaf of bread.; 我買了一條麵包。
+Cell 8: stiff (adj.); meaning: 僵硬的; example: My neck is stiff.; 我的脖子很僵硬。
+Cell 9: stare (v.); meaning: 凝視; example: Don't stare at people.; 不要盯著別人看。
+Cell 10: jewel (n.); meaning: 寶石; example: The crown is covered with jewels.; 王冠上鑲滿了寶石。
+Cell 11: shampoo (n./v.); meaning: 洗髮精; example: I need to buy some shampoo.; 我需要買洗髮精。
+Cell 12: graduate (v./n.); meaning: 畢業；畢業生; example: She graduated from college last year.; 她去年大學畢業。
