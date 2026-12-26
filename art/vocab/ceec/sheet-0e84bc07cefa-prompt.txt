@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: agent (n.); meaning: 代理人；經紀人; example: The singer's agent arranged the concert.; 那位歌手的經紀人安排了演唱會。
+Cell 2: phenomenon (n.); meaning: 現象; example: The northern lights are a natural phenomenon.; 北極光是一種自然現象。
+Cell 3: literature (n.); meaning: 文學; example: I'm interested in English literature.; 我對英國文學有興趣。
+Cell 4: occupation (n.); meaning: 職業; example: What is your occupation?; 你的職業是什麼？
+Cell 5: dye (n./v.); meaning: 染料；染色; example: She dyed her hair red.; 她把頭髮染成紅色。
+Cell 6: economy (n.); meaning: 經濟; example: The economy is growing.; 經濟正在成長。
+Cell 7: hush (v./n.); meaning: 使安靜; example: Hush! The baby is sleeping.; 噓！寶寶在睡覺。
+Cell 8: reunion (n.); meaning: 團聚; example: We had a family reunion at New Year.; 過年時我們家人團聚。
+Cell 9: composition (n.); meaning: 作文；作品；組成; example: I wrote a composition about my family.; 我寫了一篇關於家人的作文。
+Cell 10: pursuit (n.); meaning: 追求; example: The pursuit of happiness is important.; 追求幸福很重要。
+Cell 11: peep (v./n.); meaning: 偷看; example: The kid peeped through the window.; 那個小孩從窗戶偷看。
+Cell 12: era (n.); meaning: 時代; example: We live in the digital era.; 我們生活在數位時代。

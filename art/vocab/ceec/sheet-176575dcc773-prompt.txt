@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: patience (n.); meaning: 耐心; example: Teaching requires patience.; 教學需要耐心。
+Cell 2: clown (n.); meaning: 小丑; example: The clown made the kids laugh.; 小丑逗得孩子們哈哈大笑。
+Cell 3: scale (n.); meaning: 規模；秤; example: The project is on a large scale.; 這個計畫規模很大。
+Cell 4: waterfall (n.); meaning: 瀑布; example: The waterfall is very beautiful.; 那座瀑布很美。
+Cell 5: invitation (n.); meaning: 邀請; example: Thank you for the invitation.; 謝謝你的邀請。
+Cell 6: violence (n.); meaning: 暴力; example: Violence is never the answer.; 暴力永遠不是解決之道。
+Cell 7: fond (adj.); meaning: 喜愛的; example: She is fond of music.; 她喜愛音樂。
+Cell 8: freezer (n.); meaning: 冷凍庫; example: Put the meat in the freezer.; 把肉放進冷凍庫。
+Cell 9: tame (adj./v.); meaning: 溫馴的；馴服; example: The horse is tame.; 那匹馬很溫馴。
+Cell 10: tourism (n.); meaning: 觀光業; example: Tourism is important to Taiwan.; 觀光業對台灣很重要。
+Cell 11: sake (n.); meaning: 緣故; example: Do it for your own sake.; 為了你自己去做吧。
+Cell 12: shortly (adv.); meaning: 不久; example: The train will arrive shortly.; 火車即將到站。

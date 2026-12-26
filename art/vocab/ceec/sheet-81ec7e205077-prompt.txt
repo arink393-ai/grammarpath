@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dynasty (n.); meaning: 朝代; example: The Tang Dynasty was a golden age.; 唐朝是一個黃金時代。
+Cell 2: prime (adj./n.); meaning: 首要的; example: The prime minister gave a speech.; 首相發表了演說。
+Cell 3: signature (n.); meaning: 簽名; example: Please put your signature here.; 請在這裡簽名。
+Cell 4: rebel (n./v.); meaning: 叛亂者；反抗; example: Teenagers often rebel against their parents.; 青少年常反抗父母。
+Cell 5: monument (n.); meaning: 紀念碑; example: The monument was built to honor the soldiers.; 這座紀念碑是為了紀念士兵而建。
+Cell 6: bracelet (n.); meaning: 手鐲; example: She wears a silver bracelet.; 她戴著一個銀手鐲。
+Cell 7: surgery (n.); meaning: 手術; example: He had surgery on his knee.; 他的膝蓋動了手術。
+Cell 8: skyscraper (n.); meaning: 摩天大樓; example: Taipei 101 is a famous skyscraper.; 台北 101 是一棟著名的摩天大樓。
+Cell 9: representation (n.); meaning: 代表；表現; example: The painting is a representation of peace.; 這幅畫象徵和平。
+Cell 10: knob (n.); meaning: 把手；旋鈕; example: Turn the knob to open the door.; 轉動門把開門。
+Cell 11: wreck (n./v.); meaning: 殘骸；毀壞; example: The storm wrecked the boat.; 暴風雨摧毀了那艘船。
+Cell 12: pickle (n.); meaning: 醃菜; example: I like pickles in my hamburger.; 我喜歡漢堡裡有醃黃瓜。
