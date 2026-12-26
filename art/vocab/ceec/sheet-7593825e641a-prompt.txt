@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: envy (n./v.); meaning: 羨慕; example: I envy your talent.; 我羨慕你的才華。
+Cell 2: echo (n./v.); meaning: 回音; example: We heard the echo of our voices in the cave.; 我們在洞穴裡聽到自己聲音的回音。
+Cell 3: bull (n.); meaning: 公牛; example: The bull is very strong.; 那頭公牛非常強壯。
+Cell 4: tray (n.); meaning: 托盤; example: The waiter carried a tray of drinks.; 服務生端著一盤飲料。
+Cell 5: spill (v./n.); meaning: 灑出; example: I spilled coffee on my shirt.; 我把咖啡灑在襯衫上。
+Cell 6: dealer (n.); meaning: 商人；經銷商; example: He is a car dealer.; 他是汽車經銷商。
+Cell 7: gesture (n./v.); meaning: 手勢；姿態; example: He made a friendly gesture.; 他做了一個友善的手勢。
+Cell 8: lemonade (n.); meaning: 檸檬汁; example: I'd like a glass of lemonade.; 我要一杯檸檬汁。
+Cell 9: historic (adj.); meaning: 歷史性的；有歷史意義的; example: This is a historic building.; 這是一棟具有歷史意義的建築。
+Cell 10: acceptable (adj.); meaning: 可接受的; example: Your excuse is not acceptable.; 你的藉口是不能接受的。
+Cell 11: marker (n.); meaning: 麥克筆；標記; example: Write your name with a marker.; 用麥克筆寫你的名字。
+Cell 12: pub (n.); meaning: 酒吧; example: They went to a pub after work.; 他們下班後去酒吧。

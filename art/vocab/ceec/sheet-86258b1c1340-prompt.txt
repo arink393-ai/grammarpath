@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: volleyball (n.); meaning: 排球; example: We play volleyball in PE class.; 我們在體育課打排球。
+Cell 2: bitter (adj.); meaning: 苦的；痛苦的; example: The medicine tastes bitter.; 這藥嚐起來很苦。
+Cell 3: tune (n./v.); meaning: 曲調；調音; example: She hummed a tune.; 她哼了一段曲子。
+Cell 4: shorten (v.); meaning: 縮短; example: Can you shorten these pants?; 你可以把這條褲子改短嗎？
+Cell 5: microphone (n.); meaning: 麥克風; example: Please speak into the microphone.; 請對著麥克風說話。
+Cell 6: automobile (n.); meaning: 汽車; example: The automobile changed the way people travel.; 汽車改變了人們旅行的方式。
+Cell 7: scarf (n.); meaning: 圍巾; example: She wore a red scarf.; 她圍著一條紅圍巾。
+Cell 8: interrupt (v.); meaning: 打斷; example: Don't interrupt me while I'm talking.; 我說話時不要打斷我。
+Cell 9: kit (n.); meaning: 一套用具; example: Do you have a first-aid kit?; 你有急救箱嗎？
+Cell 10: dramatic (adj.); meaning: 戲劇性的；劇烈的; example: There was a dramatic change in the weather.; 天氣發生了劇烈的變化。
+Cell 11: sufficient (adj.); meaning: 足夠的; example: We have sufficient food.; 我們有足夠的食物。
+Cell 12: occasion (n.); meaning: 場合；時刻; example: A wedding is a special occasion.; 婚禮是一個特別的場合。

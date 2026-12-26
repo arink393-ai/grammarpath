@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: roughly (adv.); meaning: 大約; example: There were roughly 100 people.; 大約有一百個人。
+Cell 2: brake (n./v.); meaning: 煞車; example: The driver hit the brakes.; 司機踩了煞車。
+Cell 3: garage (n.); meaning: 車庫; example: He parked the car in the garage.; 他把車停在車庫裡。
+Cell 4: advantage (n.); meaning: 優勢；好處; example: Speaking two languages is an advantage.; 會說兩種語言是一種優勢。
+Cell 5: passion (n.); meaning: 熱情; example: She has a passion for music.; 她對音樂充滿熱情。
+Cell 6: mend (v.); meaning: 修補; example: Can you mend my shirt?; 你可以幫我補襯衫嗎？
+Cell 7: penny (n.); meaning: 一分錢; example: I don't have a penny.; 我身無分文。
+Cell 8: wax (n.); meaning: 蠟; example: Candles are made of wax.; 蠟燭是用蠟做的。
+Cell 9: lily (n.); meaning: 百合; example: The lily is a symbol of purity.; 百合是純潔的象徵。
+Cell 10: robe (n.); meaning: 長袍; example: He wore a bath robe.; 他穿著浴袍。
+Cell 11: grin (v./n.); meaning: 露齒而笑; example: He grinned at me.; 他對我咧嘴一笑。
+Cell 12: inferior (adj.); meaning: 較差的; example: This product is inferior to that one.; 這個產品比那個差。

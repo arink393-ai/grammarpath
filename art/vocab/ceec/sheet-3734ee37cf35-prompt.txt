@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fake (adj./n.); meaning: 假的; example: This bag is fake.; 這個包包是假貨。
+Cell 2: shepherd (n.); meaning: 牧羊人; example: The shepherd looks after the sheep.; 牧羊人照顧羊群。
+Cell 3: litter (n./v.); meaning: 垃圾；亂丟; example: Don't litter in the park.; 不要在公園亂丟垃圾。
+Cell 4: clip (n./v.); meaning: 夾子；剪輯; example: I watched a short video clip.; 我看了一段短片。
+Cell 5: squirrel (n.); meaning: 松鼠; example: A squirrel ran up the tree.; 一隻松鼠跑上了樹。
+Cell 6: capable (adj.); meaning: 有能力的; example: She is capable of doing the job.; 她有能力做這份工作。
+Cell 7: heel (n.); meaning: 腳跟；鞋跟; example: She is wearing high heels.; 她穿著高跟鞋。
+Cell 8: captain (n.); meaning: 隊長；船長; example: He was chosen as captain of the team.; 他被選為隊長。
+Cell 9: somehow (adv.); meaning: 不知怎麼地; example: Somehow I lost my keys.; 不知怎麼地，我弄丟了鑰匙。
+Cell 10: breath (n.); meaning: 呼吸；氣息; example: Take a deep breath.; 深呼吸。
+Cell 11: bride (n.); meaning: 新娘; example: The bride looked beautiful.; 新娘看起來很美。
+Cell 12: banker (n.); meaning: 銀行家; example: Her father is a banker.; 她父親是銀行家。
