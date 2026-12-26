@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: produce (v.); meaning: 生產; example: This factory produces cars.; 這間工廠生產汽車。
+Cell 2: ketchup (n.); meaning: 番茄醬; example: I like ketchup with my fries.; 我喜歡薯條沾番茄醬。
+Cell 3: foolish (adj.); meaning: 愚蠢的; example: It was foolish of me to believe him.; 我相信他真是太傻了。
+Cell 4: president (n.); meaning: 總統；總裁; example: The president gave a speech.; 總統發表了演講。
+Cell 5: available (adj.); meaning: 可用的；有空的; example: Is this seat available?; 這個座位可以坐嗎？
+Cell 6: wood (n.); meaning: 木頭; example: The table is made of wood.; 這張桌子是木頭做的。
+Cell 7: production (n.); meaning: 生產；製作; example: The production of cars has increased.; 汽車產量增加了。
+Cell 8: return (v./n.); meaning: 歸還；返回; example: Please return the book tomorrow.; 請明天還書。
+Cell 9: poet (n.); meaning: 詩人; example: Li Bai is a famous Chinese poet.; 李白是著名的中國詩人。
+Cell 10: law (n.); meaning: 法律; example: You must obey the law.; 你必須遵守法律。
+Cell 11: blanket (n.); meaning: 毯子; example: It's cold. Give me a blanket.; 好冷，給我一條毯子。
+Cell 12: express (v.); meaning: 表達; example: It's hard to express my feelings.; 很難表達我的感受。

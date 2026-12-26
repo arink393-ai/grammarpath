@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: bark (v.); meaning: （狗）吠叫; example: The dog barks at strangers.; 那隻狗對陌生人吠叫。
+Cell 2: difficulty (n.); meaning: 困難; example: I have difficulty sleeping.; 我難以入睡。
+Cell 3: opinion (n.); meaning: 意見; example: In my opinion, he is right.; 依我看，他是對的。
+Cell 4: escape (v./n.); meaning: 逃脫; example: The bird escaped from its cage.; 鳥從籠子裡逃走了。
+Cell 5: lamb (n.); meaning: 小羊；羊肉; example: The lamb is following its mother.; 小羊跟著牠的媽媽。
+Cell 6: wash (v.); meaning: 洗; example: Wash your hands before dinner.; 晚餐前洗手。
+Cell 7: master (n./v.); meaning: 大師；精通; example: He is a master of kung fu.; 他是一位功夫大師。
+Cell 8: slip (v./n.); meaning: 滑倒；小紙條; example: Be careful not to slip on the ice.; 小心別在冰上滑倒。
+Cell 9: lack (n./v.); meaning: 缺乏; example: Lack of sleep is bad for you.; 睡眠不足對你不好。
+Cell 10: wonder (v./n.); meaning: 想知道；奇蹟; example: I wonder why she left early.; 我想知道她為什麼提早離開。
+Cell 11: single (adj.); meaning: 單一的；單身的; example: She is still single.; 她還是單身。
+Cell 12: backpack (n.); meaning: 背包; example: I carry my books in my backpack.; 我把書放在背包裡。

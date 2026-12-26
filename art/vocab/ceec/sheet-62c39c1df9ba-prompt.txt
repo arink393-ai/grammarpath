@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: base (n.); meaning: 基礎；底部; example: The base of the lamp is heavy.; 燈座很重。
+Cell 2: division (n.); meaning: 部門；分割; example: She works in the sales division.; 她在業務部工作。
+Cell 3: refrigerator (n.); meaning: 冰箱; example: Put the milk in the refrigerator.; 把牛奶放進冰箱。
+Cell 4: hurry (v./n.); meaning: 趕快；匆忙; example: Hurry up! We're late.; 快點！我們遲到了。
+Cell 5: hike (v./n.); meaning: 健行; example: We like to hike in the mountains.; 我們喜歡去山裡健行。
+Cell 6: distance (n.); meaning: 距離; example: What's the distance between Taipei and Tainan?; 台北到台南的距離是多少？
+Cell 7: calendar (n.); meaning: 日曆; example: Mark the date on your calendar.; 在你的日曆上標出日期。
+Cell 8: symbol (n.); meaning: 象徵；符號; example: The dove is a symbol of peace.; 鴿子是和平的象徵。
+Cell 9: mask (n.); meaning: 口罩；面具; example: Wear a mask when you are sick.; 生病時要戴口罩。
+Cell 10: indeed (adv.); meaning: 確實；真正地; example: A friend in need is a friend indeed.; 患難見真情。
+Cell 11: noodle (n.); meaning: 麵; example: I want a bowl of beef noodles.; 我要一碗牛肉麵。
+Cell 12: thunder (n.); meaning: 雷; example: I heard thunder last night.; 我昨晚聽到打雷。

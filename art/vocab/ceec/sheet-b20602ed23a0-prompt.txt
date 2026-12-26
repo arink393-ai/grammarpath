@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: usual (adj.); meaning: 平常的; example: He came late as usual.; 他照例又遲到了。
+Cell 2: reply (v./n.); meaning: 回覆; example: Please reply to my email soon.; 請盡快回覆我的郵件。
+Cell 3: seek (v.); meaning: 尋求; example: You should seek help.; 你應該尋求協助。
+Cell 4: jam (n.); meaning: 果醬；堵塞; example: I like strawberry jam on my toast.; 我喜歡在吐司上塗草莓果醬。
+Cell 5: dove (n.); meaning: 鴿子; example: The dove is a sign of peace.; 鴿子是和平的象徵。
+Cell 6: view (n./v.); meaning: 景色；看法; example: The room has a beautiful view of the sea.; 這個房間有美麗的海景。
+Cell 7: speaker (n.); meaning: 演講者；喇叭; example: The speaker talked about the environment.; 演講者談到環境議題。
+Cell 8: focus (v./n.); meaning: 專注；焦點; example: Focus on your work.; 專心工作。
+Cell 9: prisoner (n.); meaning: 囚犯; example: The prisoner escaped last night.; 囚犯昨晚逃走了。
+Cell 10: soil (n.); meaning: 土壤; example: Plants grow well in rich soil.; 植物在肥沃的土壤中長得很好。
+Cell 11: excite (v.); meaning: 使興奮; example: The news excited everyone.; 這個消息讓大家很興奮。
+Cell 12: rubber (n.); meaning: 橡膠；橡皮擦; example: Tires are made of rubber.; 輪胎是用橡膠做的。
