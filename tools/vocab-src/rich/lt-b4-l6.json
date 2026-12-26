@@ -1,0 +1,224 @@
+{
+  "agent": {
+    "near": [["agency","n. 機構","agent＝代理人/特務（人）；agency＝代理機構"]],
+    "gram": "可數：a secret agent（特務）；a travel agent。",
+    "ext": "a free agent＝自由球員/可自由行動者。",
+    "phr": [["a secret agent","特務"]]
+  },
+  "agency": {
+    "near": [["agent","n. 代理人","agency＝機構；agent＝人"]],
+    "gram": "可數：a travel/advertising agency；a government agency。",
+    "ext": "an estate agency＝房仲公司。",
+    "phr": [["a travel agency","旅行社"]]
+  },
+  "burst": {
+    "near": [["burst","vi. 爆裂","三態同形 burst-burst-burst；burst into（突然……起來）"]],
+    "gram": "不及物：burst into tears/laughter（突然大哭/大笑）；burst out crying。",
+    "ext": "burst into tears＝突然淚崩。",
+    "phr": [["burst into tears","突然大哭"]]
+  },
+  "arrest": {
+    "near": [["arrest","vt./n. 逮捕","be under arrest＝被捕；make an arrest＝逮捕行動"]],
+    "gram": "及物/名詞：arrest sb for sth；be under arrest。",
+    "ext": "a cardiac arrest＝心臟驟停。",
+    "phr": [["be under arrest","被逮捕"]]
+  },
+  "sigh": {
+    "near": [["sign","n. 標誌","★ 拼法近：sigh /saɪ/ 嘆氣；sign /saɪn/ 標誌"]],
+    "gram": "名詞/不及物動詞：sigh with relief；a sigh of relief（鬆一口氣）。gh 不發音。",
+    "ext": "heave a sigh＝嘆了口氣。",
+    "phr": [["a sigh of relief","鬆一口氣"]]
+  },
+  "compassionate": {
+    "near": [["compassion","n. 同情","compassionate 形容詞；compassion 名詞"]],
+    "gram": "形容詞：a compassionate person（有同情心的）。",
+    "ext": "= caring／sympathetic。",
+    "phr": [["a compassionate person","有同情心的人"]]
+  },
+  "compassion": {
+    "near": [["compassionate","adj. 有同情心的","compassion 名詞；compassionate 形容詞"],["passion","n. 熱情","字尾像，意思不同"]],
+    "gram": "不可數：compassion for sb（憐憫）；show compassion。",
+    "ext": "= sympathy／mercy。",
+    "phr": [["compassion for sb","對某人的憐憫"]]
+  },
+  "seize": {
+    "near": [["cease","vi. 停止","★ 拼法/發音近：seize /siːz/ 抓住；cease /siːs/ 停止"]],
+    "gram": "及物：seize an opportunity（抓住機會）；seize power（奪權）。拼字 ei。",
+    "ext": "seize the day＝把握當下（carpe diem）。",
+    "phr": [["seize an opportunity","抓住機會"]]
+  },
+  "starvation": {
+    "near": [["starve","vi. 挨餓","starvation 名詞；starve 動詞"]],
+    "gram": "不可數：die of starvation（餓死）。",
+    "ext": "on the brink of starvation＝瀕臨餓死。",
+    "phr": [["die of starvation","餓死"]]
+  },
+  "seal": {
+    "near": [["seal","vt./n. 密封；海豹","多義：動詞『封/密封』；名詞『印章』或『海豹』"]],
+    "gram": "及物：seal an envelope／a deal（封口/敲定）。",
+    "ext": "seal the deal＝敲定交易。",
+    "phr": [["seal an envelope","封好信封"]]
+  },
+  "recruit": {
+    "near": [["recruitment","n. 招募","recruit 動詞/名詞；recruitment 名詞"]],
+    "gram": "及物/名詞：recruit volunteers；a new recruit（新成員）。",
+    "ext": "recruit sb to do sth＝招募某人做某事。",
+    "phr": [["recruit volunteers","招募志工"]]
+  },
+  "colleague": {
+    "near": [["college","n. 大學","★ 拼法近：colleague 同事；college 大學"]],
+    "gram": "可數：a close colleague（親近的同事）。拼字 col-league。",
+    "ext": "= co-worker。",
+    "phr": [["a close colleague","親近的同事"]]
+  },
+  "sneak": {
+    "near": [["sneaky","adj. 鬼鬼祟祟的","sneak 動詞；sneaky 形容詞"],["snack","n. 點心","拼法近，意思不同"]],
+    "gram": "不及物/及物：sneak into/out（偷偷進出）；sneak sth（偷帶）。三態 sneak-sneaked/snuck。",
+    "ext": "sneak a look/peek＝偷看一眼。",
+    "phr": [["sneak into","偷偷溜進"]]
+  },
+  "isolated": {
+    "near": [["isolate","vt. 隔離","isolated 形容詞；isolate 動詞；isolation 名詞"]],
+    "gram": "形容詞：an isolated village（偏遠的）；feel isolated（孤立無援）。",
+    "ext": "an isolated incident＝個別/孤立事件。",
+    "phr": [["feel isolated","感到孤立"]]
+  },
+  "isolate": {
+    "near": [["isolated","adj. 孤立的","isolate 動詞；isolated 形容詞"]],
+    "gram": "及物：isolate A from B（隔離）。",
+    "ext": "self-isolate＝自我隔離。",
+    "phr": [["isolate A from B","把 A 與 B 隔離"]]
+  },
+  "isolation": {
+    "near": [["isolate","vt. 隔離","isolation 名詞；isolate 動詞"]],
+    "gram": "不可數：in isolation（孤立地/單獨地）。",
+    "ext": "social isolation＝社交孤立。",
+    "phr": [["in isolation","孤立地"]]
+  },
+  "obtain": {
+    "near": [["maintain","vt. 維持","字尾 -tain 相同，意思不同"],["attain","vt. 達到","字尾像，意思相近"]],
+    "gram": "及物：obtain permission／a visa（取得）。較正式（＝get）。",
+    "ext": "obtainable＝可取得的。",
+    "phr": [["obtain permission","取得許可"]]
+  },
+  "convince": {
+    "near": [["persuade","vt. 說服","convince 偏『使相信』；persuade 偏『說服去做』"],["convinced","adj. 確信的","convince 動詞；convinced 形容詞"]],
+    "gram": "convince sb (of sth)／convince sb that…。",
+    "ext": "convincing＝有說服力的。",
+    "phr": [["convince sb that…","使某人相信……"]]
+  },
+  "suitcase": {
+    "near": [["briefcase","n. 公事包","suitcase＝行李箱；briefcase＝公事包"]],
+    "gram": "可數：pack a suitcase（打包行李箱）。",
+    "ext": "由 suit（衣物）+ case（箱）組成。",
+    "phr": [["pack a suitcase","打包行李箱"]]
+  },
+  "sack": {
+    "near": [["sack","n./vt. 麻袋；解僱","名詞『大袋』；口語動詞/名詞『解僱』：get the sack"]],
+    "gram": "可數：a sack of rice；get the sack（被炒魷魚，英式）。",
+    "ext": "hit the sack＝上床睡覺（口語）。",
+    "phr": [["a sack of rice","一袋米"]]
+  },
+  "smuggle": {
+    "near": [["smuggler","n. 走私者","smuggle 動詞；smuggler 名詞"],["struggle","vi. 掙扎","拼法有點像，意思不同"]],
+    "gram": "及物：smuggle sth into/out of（偷運）。",
+    "ext": "smuggle drugs／goods＝走私毒品/貨物。",
+    "phr": [["smuggle sth into","把……偷運進"]]
+  },
+  "smuggler": {
+    "near": [["smuggle","vt. 走私","smuggler＝人；smuggle 動詞"]],
+    "gram": "可數：a drug smuggler（毒品走私者）。",
+    "ext": "字尾 -er＝做……的人。",
+    "phr": [["a drug smuggler","毒品走私者"]]
+  },
+  "ambulance": {
+    "near": [["ambulance","n. 救護車","call an ambulance＝叫救護車"]],
+    "gram": "可數：call an ambulance。",
+    "ext": "an ambulance crew＝救護人員。",
+    "phr": [["call an ambulance","叫救護車"]]
+  },
+  "courageous": {
+    "near": [["courage","n. 勇氣","courageous 形容詞；courage 名詞"]],
+    "gram": "形容詞：a courageous act／decision（勇敢的）。",
+    "ext": "= brave／bold。",
+    "phr": [["a courageous act","勇敢的行為"]]
+  },
+  "execution": {
+    "near": [["execute","vt. 處決；執行","execution 名詞；execute 動詞"]],
+    "gram": "可不可數：the execution of a plan（執行）；a public execution（處決）。",
+    "ext": "多義：處決／執行。",
+    "phr": [["the execution of a plan","計畫的執行"]]
+  },
+  "execute": {
+    "near": [["execution","n. 執行","execute 動詞；execution 名詞"]],
+    "gram": "及物：execute a plan（執行）；execute a prisoner（處決）。",
+    "ext": "an executive＝主管（相關字）。",
+    "phr": [["execute a plan","執行計畫"]]
+  },
+  "fake": {
+    "near": [["face","n. 臉","拼法近，意思不同"],["genuine","adj. 真的","相反詞"]],
+    "gram": "形容詞/名詞/動詞：a fake ID；fake it（假裝）。",
+    "ext": "fake news＝假新聞。",
+    "phr": [["a fake ID","假證件"],["fake news","假新聞"]]
+  },
+  "document": {
+    "near": [["documentary","n. 紀錄片","document＝文件；documentary＝紀錄片"]],
+    "gram": "名詞 /ˈdɒkjumənt/（文件）；動詞 /ˈdɒkjument/（記錄）。official documents。",
+    "ext": "a legal document＝法律文件。",
+    "phr": [["official documents","官方文件"]]
+  },
+  "selfless": {
+    "near": [["selfish","adj. 自私的","★ 意思相反：selfless＝無私的；selfish＝自私的"]],
+    "gram": "形容詞：a selfless act（無私的）。",
+    "ext": "selfless 由 self + -less（沒有自我）。",
+    "phr": [["a selfless act","無私的行為"]]
+  },
+  "admit": {
+    "near": [["admission","n. 承認；入場","admit 動詞；admission 名詞"],["emit","vt. 排放","字尾像，意思不同"]],
+    "gram": "admit (to) sth／admit doing sth／admit that…（承認）。also『准許進入』。動詞變化 admitted。",
+    "ext": "I must admit…＝我得承認……。",
+    "phr": [["admit doing sth","承認做過某事"]]
+  },
+  "bravery": {
+    "near": [["brave","adj. 勇敢的","bravery 名詞；brave 形容詞"]],
+    "gram": "不可數：an act of bravery（勇敢的行為）；show bravery。",
+    "ext": "= courage。",
+    "phr": [["an act of bravery","英勇的行為"]]
+  },
+  "from top to bottom": {
+    "near": [["thoroughly","adv. 徹底地","from top to bottom＝徹底地（從頭到尾）"]],
+    "gram": "副詞片語：clean the house from top to bottom。",
+    "ext": "強調『全面、徹底』。",
+    "phr": [["from top to bottom","徹底地"]]
+  },
+  "breathe a sigh of relief": {
+    "near": [["a sigh of relief","片語 鬆一口氣","breathe a sigh of relief＝（動詞片語）鬆了一口氣"]],
+    "gram": "固定片語：Everyone breathed a sigh of relief.",
+    "ext": "表『如釋重負』。",
+    "phr": [["breathe a sigh of relief","鬆了一口氣"]]
+  },
+  "drown out...": {
+    "near": [["drown","vt. 淹沒","drown out＝（聲音）蓋過、壓過"]],
+    "gram": "可分片語動詞：The music drowned out their voices.",
+    "ext": "指『（較大聲音）淹沒較小聲音』。",
+    "phr": [["drown out a sound","蓋過某聲音"]]
+  },
+  "take in...": {
+    "near": [["take on","片語 承擔","take in＝收留/吸收/理解/欺騙（多義）"]],
+    "gram": "可分片語動詞：take in a stray（收留）；take in information（吸收）；be taken in（被騙）。",
+    "ext": "難以一時 take it all in＝一時難以消化。",
+    "phr": [["take in sb","收留某人"]]
+  },
+  "keep a record": {
+    "near": [["keep track of","片語 掌握","keep a record (of sth)＝記錄（保存紀錄）"]],
+    "gram": "keep a record of sth：keep a record of expenses。",
+    "ext": "= document／log。",
+    "phr": [["keep a record of","記錄……"]]
+  },
+  "to this day": {
+    "near": [["until now","片語 至今","to this day＝直到今天（強調持續至今）"]],
+    "gram": "時間片語放句首/句尾，搭配完成式/現在式：To this day, nobody knows.",
+    "ext": "帶『至今仍然』的語氣。",
+    "phr": [["to this day","直到今天"]]
+  }
+}

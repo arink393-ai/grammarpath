@@ -1,0 +1,230 @@
+{
+  "gender": {
+    "near": [["sex","n. 性別","gender 偏『社會/心理性別』；sex 偏『生理性別』"]],
+    "gram": "可不可數：gender equality／roles（性別的）。",
+    "ext": "the gender gap＝性別差距。",
+    "phr": [["gender equality","性別平等"]]
+  },
+  "gap": {
+    "near": [["cap","n. 帽子","拼法近，意思不同"]],
+    "gram": "可數：a gap between A and B；bridge the gap（彌合差距）。",
+    "ext": "a generation gap＝代溝；a gap year＝空檔年。",
+    "phr": [["bridge the gap","彌合差距"]]
+  },
+  "population": {
+    "near": [["popular","adj. 受歡迎的","字首像；population 人口；popular 受歡迎的"]],
+    "gram": "可不可數：the population of a city；a growing population。視為單/複數皆可。",
+    "ext": "the aging population＝高齡化人口。",
+    "phr": [["a growing population","日益增加的人口"]]
+  },
+  "protest": {
+    "near": [["protest","n./v. 抗議","名詞 /ˈprəʊtest/；動詞 /prəˈtest/（protest against），重音不同"]],
+    "gram": "protest against sth（抗議）；名詞 a protest against sth。",
+    "ext": "in protest＝以示抗議。",
+    "phr": [["protest against sth","抗議某事"]]
+  },
+  "injustice": {
+    "near": [["justice","n. 正義","相反：injustice（不公）↔ justice（正義）"]],
+    "gram": "可不可數：fight injustice；a social injustice。",
+    "ext": "do sb an injustice＝冤枉某人。",
+    "phr": [["fight injustice","對抗不公"]]
+  },
+  "justice": {
+    "near": [["injustice","n. 不公","相反詞"],["just","adj. 公正的","justice 名詞；just 形容詞"]],
+    "gram": "不可數：social justice；bring sb to justice（繩之以法）。",
+    "ext": "do justice to sth＝充分展現/不辜負。",
+    "phr": [["social justice","社會正義"]]
+  },
+  "domestic": {
+    "near": [["domesticate","vt. 馴養","domestic 形容詞；domesticate 動詞"]],
+    "gram": "形容詞：domestic chores（家務）；domestic flights（國內航班）。",
+    "ext": "domestic violence＝家暴。",
+    "phr": [["domestic chores","家務"]]
+  },
+  "chore": {
+    "near": [["chord","n. 和弦","同音 /kɔːr/，意思不同"]],
+    "gram": "可數，常複數：do the chores（做家事）；household chores。",
+    "ext": "口語 a chore＝苦差事。",
+    "phr": [["household chores","家務雜事"]]
+  },
+  "majority": {
+    "near": [["minority","n. 少數","相反詞"],["major","adj. 主要的","字根相同"]],
+    "gram": "the majority of + 複數名詞（大多數，視為複數）；a majority（多數）。",
+    "ext": "the vast majority＝絕大多數。",
+    "phr": [["the majority of","大多數的……"]]
+  },
+  "chaos": {
+    "near": [["chaotic","adj. 混亂的","chaos 名詞；chaotic 形容詞"]],
+    "gram": "不可數：in chaos（一片混亂）；cause chaos。發音 /ˈkeɪɒs/。",
+    "ext": "total chaos＝一團亂。",
+    "phr": [["in chaos","陷入混亂"]]
+  },
+  "additionally": {
+    "near": [["addition","n. 增加","additionally 副詞；addition 名詞；additional 形容詞"]],
+    "gram": "連接副詞放句首：Additionally, …（此外）。",
+    "ext": "= in addition／furthermore。",
+    "phr": [["Additionally, …","此外，……"]]
+  },
+  "addition": {
+    "near": [["edition","n. 版本","拼法近，意思不同"]],
+    "gram": "可不可數：in addition (to)（此外/除……之外）；a new addition（新成員/新增）。",
+    "ext": "數學『加法』也是 addition。",
+    "phr": [["in addition to","除了……之外"]]
+  },
+  "additional": {
+    "near": [["additionally","adv. 此外","additional 形容詞；additionally 副詞"]],
+    "gram": "形容詞 only before noun：additional costs／information（額外的）。",
+    "ext": "= extra。",
+    "phr": [["additional costs","額外費用"]]
+  },
+  "nursery": {
+    "near": [["nurse","n. 護士","nursery＝育兒室/幼兒園/苗圃；nurse 護士"]],
+    "gram": "可數：a day nursery（托兒所）；a nursery rhyme（童謠）。",
+    "ext": "a plant nursery＝苗圃。",
+    "phr": [["a nursery rhyme","童謠"]]
+  },
+  "paralyze": {
+    "near": [["paralysis","n. 癱瘓","paralyze 動詞；paralysis 名詞。英式拼 paralyse"]],
+    "gram": "及物，常被動 be paralyzed（癱瘓/使停擺）。",
+    "ext": "paralyzed with fear＝嚇得動彈不得。",
+    "phr": [["be paralyzed","癱瘓；陷入停擺"]]
+  },
+  "council": {
+    "near": [["counsel","n./vt. 商議；忠告","★ 同音 /ˈkaʊnsəl/：council 議會/委員會；counsel 建議/律師"]],
+    "gram": "可數（集合名詞）：the city council（市議會）。",
+    "ext": "a council member＝議員。",
+    "phr": [["the city council","市議會"]]
+  },
+  "ban": {
+    "near": [["forbid","vt. 禁止","近義；ban 偏『明令禁止（官方）』"],["band","n. 樂團","拼法近，意思不同"]],
+    "gram": "及物/名詞：ban sth；ban sb from doing sth；a ban on sth。動詞變化 banned。",
+    "ext": "lift a ban＝解除禁令。",
+    "phr": [["a ban on sth","對……的禁令"],["ban sb from doing sth","禁止某人做某事"]]
+  },
+  "discrimination": {
+    "near": [["discriminate","vi. 歧視","discrimination 名詞；discriminate 動詞"]],
+    "gram": "不可數：discrimination against sb（歧視）；racial discrimination。",
+    "ext": "gender discrimination＝性別歧視。",
+    "phr": [["discrimination against sb","對某人的歧視"]]
+  },
+  "discriminate": {
+    "near": [["discrimination","n. 歧視","discriminate 動詞；discrimination 名詞"]],
+    "gram": "不及物：discriminate against sb（歧視）；discriminate between A and B（分辨）。",
+    "ext": "兩義：歧視／辨別。",
+    "phr": [["discriminate against sb","歧視某人"]]
+  },
+  "democratic": {
+    "near": [["democracy","n. 民主","democratic 形容詞；democracy 名詞"]],
+    "gram": "形容詞：a democratic country／process（民主的）。",
+    "ext": "the Democratic Party＝（美國）民主黨。",
+    "phr": [["a democratic country","民主國家"]]
+  },
+  "democracy": {
+    "near": [["democratic","adj. 民主的","democracy 名詞；democratic 形容詞"]],
+    "gram": "可不可數：live in a democracy；the spread of democracy。",
+    "ext": "字根 demo（人民）+ cracy（統治）。",
+    "phr": [["live in a democracy","生活在民主國家"]]
+  },
+  "anniversary": {
+    "near": [["annual","adj. 每年的","字根 ann（年）相同；anniversary＝週年紀念"]],
+    "gram": "可數：a wedding anniversary；the 10th anniversary of sth。",
+    "ext": "常搭序數：the 50th anniversary。",
+    "phr": [["a wedding anniversary","結婚週年"]]
+  },
+  "salary": {
+    "near": [["wage","n. 工資","salary 偏『（月/年）薪水』；wage 偏『（時/週計）工資』"]],
+    "gram": "可數：earn a good salary；a monthly salary。",
+    "ext": "a salary raise＝加薪。",
+    "phr": [["earn a salary","賺取薪水"]]
+  },
+  "tough": {
+    "near": [["though","conj. 雖然","★ 拼法近、發音不同：tough /tʌf/ 艱難的；though /ðəʊ/ 雖然"]],
+    "gram": "形容詞：a tough decision／situation（艱難的）；a tough person（堅強的）。",
+    "ext": "tough it out＝硬撐過去。",
+    "phr": [["a tough decision","艱難的決定"]]
+  },
+  "revolutionary": {
+    "near": [["revolution","n. 革命","revolutionary 形容詞/名詞；revolution 名詞"]],
+    "gram": "形容詞：a revolutionary idea（革命性的）；名詞 a revolutionary（革命者）。",
+    "ext": "= groundbreaking。",
+    "phr": [["a revolutionary idea","革命性的構想"]]
+  },
+  "revolution": {
+    "near": [["revolutionary","adj. 革命的","revolution 名詞；revolutionary 形容詞"],["evolution","n. 演化","拼法近，意思不同"]],
+    "gram": "可不可數：the Industrial Revolution；a revolution in sth（巨變）。",
+    "ext": "the digital revolution＝數位革命。",
+    "phr": [["the Industrial Revolution","工業革命"]]
+  },
+  "certificate": {
+    "near": [["certify","vt. 證明","certificate 名詞；certify 動詞"]],
+    "gram": "可數：a birth certificate（出生證明）；a certificate of sth。",
+    "ext": "a gift certificate＝禮券（美式）。",
+    "phr": [["a birth certificate","出生證明"]]
+  },
+  "strict": {
+    "near": [["strictly","adv. 嚴格地","strict 形容詞；strictly 副詞"]],
+    "gram": "形容詞：strict rules；be strict with sb（對某人嚴格）。",
+    "ext": "strictly speaking＝嚴格來說。",
+    "phr": [["be strict with sb","對某人嚴格"]]
+  },
+  "bold": {
+    "near": [["bald","adj. 禿頭的","★ 拼法近：bold 大膽的；bald 禿的"]],
+    "gram": "形容詞：a bold move／decision（大膽的）；bold text（粗體）。",
+    "ext": "be bold＝勇敢一點。",
+    "phr": [["a bold move","大膽之舉"]]
+  },
+  "eliminate": {
+    "near": [["illuminate","vt. 照亮","拼法有點像，意思不同"]],
+    "gram": "及物：eliminate waste／a possibility（消除/淘汰）。",
+    "ext": "be eliminated（比賽）＝遭淘汰。",
+    "phr": [["eliminate waste","消除浪費"]]
+  },
+  "marvelous": {
+    "near": [["marvel","vi./n. 驚奇","marvelous 形容詞；marvel 動詞/名詞。英式拼 marvellous"]],
+    "gram": "形容詞：a marvelous idea／view（極好的）。",
+    "ext": "= wonderful／fantastic。",
+    "phr": [["a marvelous idea","極好的主意"]]
+  },
+  "marvel": {
+    "near": [["marvelous","adj. 極好的","marvel 動詞/名詞；marvelous 形容詞"]],
+    "gram": "不及物：marvel at sth（驚嘆）；名詞 a marvel（奇蹟）。",
+    "ext": "a marvel of engineering＝工程奇蹟。",
+    "phr": [["marvel at sth","驚嘆於某物"]]
+  },
+  "(take...) day off": {
+    "near": [["day off","n. 休假日","take a day off＝請一天假；a day off＝休假日"]],
+    "gram": "take a day off (from work)；have a day off。",
+    "ext": "a day off＝不用上班的一天。",
+    "phr": [["take a day off","請一天假"]]
+  },
+  "look after": {
+    "near": [["look for","片語 尋找","★ look after＝照顧；look for＝尋找"]],
+    "gram": "片語動詞＋受詞：look after a child／oneself。",
+    "ext": "= take care of。",
+    "phr": [["look after sb","照顧某人"]]
+  },
+  "take to the streets": {
+    "near": [["protest","vi. 抗議","take to the streets＝走上街頭（示威遊行）"]],
+    "gram": "固定片語：Thousands took to the streets.",
+    "ext": "指『上街示威抗議』。",
+    "phr": [["take to the streets","走上街頭"]]
+  },
+  "come to a standstill": {
+    "near": [["grind to a halt","片語 停擺","come to a standstill＝完全停頓/停擺"]],
+    "gram": "固定片語：Traffic came to a standstill.",
+    "ext": "= stop completely。",
+    "phr": [["come to a standstill","陷入停頓"]]
+  },
+  "take (...) steps": {
+    "near": [["take action","片語 採取行動","take steps (to do sth)＝採取措施"]],
+    "gram": "take steps to do sth：take steps to reduce costs。",
+    "ext": "= take measures。",
+    "phr": [["take steps to do sth","採取措施做某事"]]
+  },
+  "in this regard": {
+    "near": [["in this respect","片語 在這方面","同義；in this regard＝在這方面（較正式）"]],
+    "gram": "插入語，放句首/句尾：In this regard, progress has been slow.",
+    "ext": "= in this respect／on this point。",
+    "phr": [["in this regard","在這方面"]]
+  }
+}

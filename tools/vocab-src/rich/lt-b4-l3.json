@@ -1,0 +1,254 @@
+{
+  "progress": {
+    "near": [["progress","n./v. 進步","名詞 /ˈprəʊɡres/；動詞 /prəˈɡres/（progress＝進展），重音不同"]],
+    "gram": "不可數名詞：make progress（取得進展，不說 a progress）；in progress（進行中）。",
+    "ext": "work in progress＝進行中的工作。",
+    "phr": [["make progress","取得進展"],["in progress","進行中"]]
+  },
+  "preservation": {
+    "near": [["preserve","vt. 保存","preservation 名詞；preserve 動詞"],["reservation","n. 預約","拼法近，意思不同"]],
+    "gram": "不可數：the preservation of sth（保存）。",
+    "ext": "self-preservation＝自我保護。",
+    "phr": [["the preservation of sth","……的保存"]]
+  },
+  "preserve": {
+    "near": [["preservation","n. 保存","preserve 動詞；preservation 名詞"],["reserve","vt. 保留","拼法近，意思不同"]],
+    "gram": "及物：preserve tradition／food／nature。",
+    "ext": "preservatives＝（食品）防腐劑。",
+    "phr": [["preserve tradition","保存傳統"]]
+  },
+  "glimpse": {
+    "near": [["glance","n. 一瞥","glimpse＝（偶然）瞥見到；glance＝（主動）匆匆一看"]],
+    "gram": "可數：catch a glimpse of sth（瞥見）；a glimpse into（短暫一窺）。",
+    "ext": "常搭 catch／get a glimpse of。",
+    "phr": [["catch a glimpse of","瞥見"]]
+  },
+  "identity": {
+    "near": [["identify","vt. 辨識","identity 名詞；identify 動詞"],["identical","adj. 完全相同的","字首像，意思不同"]],
+    "gram": "可不可數：national identity；identity theft（身分盜用）。",
+    "ext": "a sense of identity＝認同感。",
+    "phr": [["national identity","國族認同"]]
+  },
+  "development": {
+    "near": [["develop","vt. 發展","development 名詞；develop 動詞"]],
+    "gram": "可不可數：economic development；a new development（新進展）。",
+    "ext": "sustainable development＝永續發展。",
+    "phr": [["economic development","經濟發展"]]
+  },
+  "treasure": {
+    "near": [["treasury","n. 金庫；財政部","treasure＝寶藏/珍視；treasury＝國庫"]],
+    "gram": "可不可數名詞/及物動詞：hidden treasure；treasure a memory（珍藏）。",
+    "ext": "national treasures＝國寶。",
+    "phr": [["treasure a memory","珍藏回憶"]]
+  },
+  "replace": {
+    "near": [["replacement","n. 替代","replace 動詞；replacement 名詞"]],
+    "gram": "replace A with B（用 B 取代 A）。",
+    "ext": "irreplaceable＝無可取代的。",
+    "phr": [["replace A with B","用 B 取代 A"]]
+  },
+  "replacement": {
+    "near": [["replace","vt. 取代","replacement 名詞；replace 動詞"]],
+    "gram": "可不可數：a replacement for sth；find a replacement。",
+    "ext": "a replacement part＝替換零件。",
+    "phr": [["a replacement for sth","……的替代品"]]
+  },
+  "endanger": {
+    "near": [["danger","n. 危險","endanger 動詞（en-+danger）；danger 名詞"],["endangered","adj. 瀕危的","形容詞形式"]],
+    "gram": "及物：endanger lives／health（危及）。",
+    "ext": "an endangered species＝瀕危物種。",
+    "phr": [["endanger lives","危及生命"]]
+  },
+  "abundance": {
+    "near": [["abundant","adj. 豐富的","abundance 名詞；abundant 形容詞"]],
+    "gram": "單數/不可數：an abundance of sth（大量）；in abundance（豐富地）。",
+    "ext": "= plenty。",
+    "phr": [["an abundance of","大量的……"]]
+  },
+  "abundant": {
+    "near": [["abundance","n. 豐富","abundant 形容詞；abundance 名詞"]],
+    "gram": "形容詞：abundant resources；be abundant in sth（富含）。",
+    "ext": "= plentiful。",
+    "phr": [["abundant resources","豐富的資源"]]
+  },
+  "campaign": {
+    "near": [["champagne","n. 香檳","★ 拼法/發音近：campaign 活動；champagne 香檳"]],
+    "gram": "可數：launch a campaign；an advertising campaign。字尾 -gn 的 g 不發音。",
+    "ext": "campaign for/against sth＝為……發起運動。",
+    "phr": [["launch a campaign","發起運動"]]
+  },
+  "conclude": {
+    "near": [["conclusion","n. 結論","conclude 動詞；conclusion 名詞"],["include","vt. 包括","字尾 -clude 相同，意思不同"]],
+    "gram": "及物：conclude that…（斷定）；conclude a speech（結束）。",
+    "ext": "To conclude, …＝總結來說。",
+    "phr": [["conclude that…","斷定……"]]
+  },
+  "conclusion": {
+    "near": [["conclude","vt. 斷定","conclusion 名詞；conclude 動詞"]],
+    "gram": "可數：reach/draw a conclusion；in conclusion（總之）。",
+    "ext": "jump to conclusions＝妄下結論。",
+    "phr": [["in conclusion","總之"],["draw a conclusion","得出結論"]]
+  },
+  "transport": {
+    "near": [["transportation","n. 交通工具","transport 動詞/（英式名詞）；transportation 名詞（美式）"]],
+    "gram": "動詞 /trænˈspɔːrt/（運輸）；名詞 /ˈtrænspɔːrt/（英式：交通），重音不同。",
+    "ext": "public transport＝大眾運輸（英式）。",
+    "phr": [["public transport","大眾運輸"]]
+  },
+  "transportation": {
+    "near": [["transport","vt. 運輸","transportation 名詞（美式交通）；transport 動詞"]],
+    "gram": "不可數：public transportation（大眾運輸，美式）。",
+    "ext": "modes of transportation＝交通方式。",
+    "phr": [["public transportation","大眾運輸"]]
+  },
+  "situated": {
+    "near": [["situate","vt. 使位於","situated 形容詞；situate 動詞"],["situation","n. 情況","字首像，意思不同"]],
+    "gram": "be situated in/on/near（位於）。較正式（＝located）。",
+    "ext": "conveniently situated＝位置便利。",
+    "phr": [["be situated in","位於……"]]
+  },
+  "situate": {
+    "near": [["situated","adj. 位於的","situate 動詞；situated 形容詞"]],
+    "gram": "及物，常被動 be situated；situate sth in a context（置於脈絡中）。",
+    "ext": "= locate／place。",
+    "phr": [["situate sth in a context","把……置於脈絡中"]]
+  },
+  "drown": {
+    "near": [["drawn","(draw 過去分詞)","拼法近，意思不同"],["down","adv. 向下","拼法近，意思不同"]],
+    "gram": "不及物/及物：drown（溺斃）；drown out a sound（蓋過聲音）。",
+    "ext": "drown one's sorrows＝借酒澆愁。",
+    "phr": [["drown out a sound","蓋過某聲音"]]
+  },
+  "spare": {
+    "near": [["spark","n. 火花","拼法近，意思不同"],["share","vt. 分享","拼法近，意思不同"]],
+    "gram": "及物（spare sb sth＝使某人免於；spare time＝抽空）或形容詞（spare parts＝備用零件）。",
+    "ext": "spare no effort＝不遺餘力。",
+    "phr": [["spare time","抽出時間"],["spare parts","備用零件"]]
+  },
+  "priceless": {
+    "near": [["worthless","adj. 無價值的","★ 意思相反：priceless＝無價的（極珍貴）；worthless＝毫無價值"]],
+    "gram": "形容詞：priceless treasures（無價的）。",
+    "ext": "priceless＝貴到無法標價（褒義）。",
+    "phr": [["priceless treasures","無價之寶"]]
+  },
+  "relieve": {
+    "near": [["relief","n. 寬慰","relieve 動詞；relief 名詞"],["believe","vt. 相信","韻腳像，意思不同"]],
+    "gram": "及物：relieve pain／stress（減輕）；relieve sb of sth（解除負擔）。",
+    "ext": "relieved（人）＝如釋重負的。",
+    "phr": [["relieve stress","紓解壓力"]]
+  },
+  "relief": {
+    "near": [["relieve","vt. 緩解","relief 名詞；relieve 動詞"],["belief","n. 信念","韻腳像，意思不同"]],
+    "gram": "不可數/單數：to one's relief（令某人寬慰的是）；a sense of relief；disaster relief（救災）。",
+    "ext": "What a relief!＝真是鬆了口氣！",
+    "phr": [["to one's relief","令某人寬慰的是"]]
+  },
+  "urban": {
+    "near": [["rural","adj. 鄉村的","相反詞"],["suburban","adj. 郊區的","urban 市區；suburban 郊區"]],
+    "gram": "形容詞 only before noun：urban areas／life（都市的）。",
+    "ext": "urban development＝都市發展。",
+    "phr": [["urban areas","都市地區"]]
+  },
+  "resident": {
+    "near": [["residence","n. 住所","resident＝居民（人）；residence＝住所（地方）"],["president","n. 總統","韻腳像，意思不同"]],
+    "gram": "可數：local residents（當地居民）。also 形容詞『常駐的』。",
+    "ext": "permanent resident＝永久居民。",
+    "phr": [["local residents","當地居民"]]
+  },
+  "residence": {
+    "near": [["resident","n. 居民","residence＝住所；resident＝居民"]],
+    "gram": "可不可數：a private residence；place of residence（居住地）。",
+    "ext": "hall of residence＝（英式）宿舍。",
+    "phr": [["place of residence","居住地"]]
+  },
+  "crucial": {
+    "near": [["crude","adj. 粗糙的","字首像，意思不同"]],
+    "gram": "be crucial to/for sth（至關重要）；a crucial role。",
+    "ext": "= vital／essential。",
+    "phr": [["be crucial to sth","對……至關重要"]]
+  },
+  "urgent": {
+    "near": [["urgency","n. 緊迫","urgent 形容詞；urgency 名詞"],["agent","n. 代理人","韻腳像，意思不同"]],
+    "gram": "形容詞：an urgent matter／message（緊急的）。",
+    "ext": "副詞 urgently＝急迫地。",
+    "phr": [["an urgent matter","緊急事項"]]
+  },
+  "urgency": {
+    "near": [["urgent","adj. 緊急的","urgency 名詞；urgent 形容詞"]],
+    "gram": "不可數：a sense of urgency（急迫感）；a matter of urgency。",
+    "ext": "with great urgency＝十萬火急地。",
+    "phr": [["a sense of urgency","急迫感"]]
+  },
+  "enormous": {
+    "near": [["enormously","adv. 非常地","enormous 形容詞；enormously 副詞"]],
+    "gram": "形容詞：an enormous amount／building（巨大的）。",
+    "ext": "= huge／massive。",
+    "phr": [["an enormous amount","巨大的數量"]]
+  },
+  "mission": {
+    "near": [["emission","n. 排放","拼法尾段像，意思不同"],["commission","n. 佣金；委員會","字尾像，意思不同"]],
+    "gram": "可數：a rescue mission；a mission to do sth。",
+    "ext": "mission statement＝使命宣言。",
+    "phr": [["a rescue mission","救援任務"]]
+  },
+  "fond": {
+    "near": [["found","(find 過去式)","拼法近，意思不同"]],
+    "gram": "be fond of sth/sb（喜愛）；fond memories（美好的回憶）。",
+    "ext": "grow fond of＝漸漸喜歡上。",
+    "phr": [["be fond of sth","喜愛某物"],["fond memories","美好的回憶"]]
+  },
+  "strike a balance": {
+    "near": [["keep a balance","片語 保持平衡","strike a balance (between)＝（在對立中）取得平衡"]],
+    "gram": "strike a balance between A and B。",
+    "ext": "= find a balance。",
+    "phr": [["strike a balance between","在……之間取得平衡"]]
+  },
+  "in the end": {
+    "near": [["at the end of","片語 在……的尾端","★ in the end＝最終（＝finally，時間）；at the end of＝在……的末端（位置）"]],
+    "gram": "in the end（單獨用，表最終結果）。",
+    "ext": "相對 in the beginning。",
+    "phr": [["In the end, …","最終，……"]]
+  },
+  "in need of": {
+    "near": [["in need","片語 有需要/貧困","in need of sth＝需要某物；in need＝（人）有困難的"]],
+    "gram": "be in need of sth：The house is in need of repair.",
+    "ext": "= need／require。",
+    "phr": [["in need of sth","需要某物"]]
+  },
+  "as a whole": {
+    "near": [["on the whole","片語 大體上","★ as a whole＝作為整體（來看）；on the whole＝整體而言（總的說）"]],
+    "gram": "放句尾/插入：society as a whole（整個社會）。",
+    "ext": "強調『當作一個整體』。",
+    "phr": [["as a whole","作為整體"]]
+  },
+  "all in all": {
+    "near": [["overall","adv. 總體上","同義；all in all＝總而言之（綜合考量）"]],
+    "gram": "插入語放句首：All in all, it was a success.",
+    "ext": "= in general／overall。",
+    "phr": [["All in all, …","總的來說，……"]]
+  },
+  "on track": {
+    "near": [["off track","片語 偏離正軌","相反：on track（步上正軌）↔ off track（偏離）"]],
+    "gram": "be/stay on track（進展順利/按計畫）；on track to do sth。",
+    "ext": "get back on track＝重回正軌。",
+    "phr": [["stay on track","保持進度"]]
+  },
+  "clear out": {
+    "near": [["clear up","片語 整理；轉晴","clear out＝清空/清走；clear up＝清理乾淨/（天氣）放晴"]],
+    "gram": "可分片語動詞：clear out a drawer（清空抽屜）。",
+    "ext": "口語 clear out＝（叫人）走開。",
+    "phr": [["clear out a drawer","清空抽屜"]]
+  },
+  "make way (for)": {
+    "near": [["give way to","片語 讓位給","make way for＝讓路/騰出空間給；近義 give way to"]],
+    "gram": "make way for sth/sb：The old buildings made way for a park.",
+    "ext": "= clear a path for。",
+    "phr": [["make way for","為……讓路／騰出空間"]]
+  },
+  "depend on": {
+    "near": [["rely on","片語 依賴","近義；depend on＝依賴/取決於"]],
+    "gram": "depend on sb/sth (for sth／to do)；It (all) depends.（看情況）。",
+    "ext": "depending on＝視……而定。",
+    "phr": [["depend on sb/sth","依賴／取決於……"]]
+  }
+}

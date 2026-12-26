@@ -1,0 +1,230 @@
+{
+  "debate": {
+    "near": [["argue","vi. 爭論","debate 偏『（正式）辯論』；argue 偏『（情緒）爭吵』"]],
+    "gram": "動詞/名詞：debate (about/over) sth；a heated debate（激辯）。",
+    "ext": "under debate＝討論中。",
+    "phr": [["a heated debate","激烈的辯論"]]
+  },
+  "penalty": {
+    "near": [["penalize","vt. 處罰","penalty 名詞；penalize 動詞"]],
+    "gram": "可數：a penalty for sth；the death penalty（死刑）。運動『罰球/罰踢』也是 penalty。",
+    "ext": "pay the penalty＝付出代價。",
+    "phr": [["the death penalty","死刑"]]
+  },
+  "imprisonment": {
+    "near": [["imprison","vt. 監禁","imprisonment 名詞；imprison 動詞；prison 名詞"]],
+    "gram": "不可數：life imprisonment（無期徒刑）。",
+    "ext": "由 im-（進入）+ prison + -ment。",
+    "phr": [["life imprisonment","無期徒刑"]]
+  },
+  "imprison": {
+    "near": [["prison","n. 監獄","imprison 動詞；prison 名詞"]],
+    "gram": "及物，常被動 be imprisoned for sth。",
+    "ext": "= put in prison／jail。",
+    "phr": [["be imprisoned","被監禁"]]
+  },
+  "prison": {
+    "near": [["prisoner","n. 囚犯","prison＝監獄（地方）；prisoner＝囚犯（人）"]],
+    "gram": "可不可數：go to prison（入獄，不加冠詞表坐牢）；in prison。",
+    "ext": "a prison sentence＝刑期。",
+    "phr": [["go to prison","入獄"],["in prison","服刑中"]]
+  },
+  "prisoner": {
+    "near": [["prison","n. 監獄","prisoner＝人；prison＝地方"]],
+    "gram": "可數：take sb prisoner（俘虜某人）；a prisoner of war (POW)。",
+    "ext": "hold sb prisoner＝囚禁某人。",
+    "phr": [["take sb prisoner","俘虜某人"]]
+  },
+  "claim": {
+    "near": [["claim","vt./n. 宣稱；索取","多義：聲稱、索賠、認領、（對……的）主張權利"]],
+    "gram": "claim (that)…／claim to do；claim sth（認領/索取）。名詞 make a claim。",
+    "ext": "claim responsibility＝宣稱負責。",
+    "phr": [["claim that…","聲稱……"],["make a claim","提出主張／索賠"]]
+  },
+  "insist": {
+    "near": [["assist","vt. 協助","拼法尾段像，意思不同"],["persist","vi. 堅持","insist 偏『堅持主張/要求』；persist 偏『（行為）持續不懈』"]],
+    "gram": "insist on (doing) sth；insist that sb (should) do。",
+    "ext": "insist on 後接名詞/Ving。",
+    "phr": [["insist on doing sth","堅持做某事"]]
+  },
+  "property": {
+    "near": [["poverty","n. 貧窮","拼法近，意思不同"]],
+    "gram": "可不可數：private property（私有財產）；可數指『房地產』或『特性』。",
+    "ext": "intellectual property＝智慧財產。",
+    "phr": [["private property","私人財產"]]
+  },
+  "companion": {
+    "near": [["company","n. 陪伴；公司","companion＝同伴（人/動物）；company＝陪伴（抽象）"]],
+    "gram": "可數：a travel companion（旅伴）；a companion to sth（配套書/物）。",
+    "ext": "a faithful companion＝忠實的夥伴。",
+    "phr": [["a travel companion","旅伴"]]
+  },
+  "mental": {
+    "near": [["mentally","adv. 心理上","mental 形容詞；mentally 副詞"],["metal","n. 金屬","拼法近，意思不同"]],
+    "gram": "形容詞 only before noun：mental health／illness（心理的）。",
+    "ext": "相對 physical（身體的）。",
+    "phr": [["mental health","心理健康"]]
+  },
+  "devour": {
+    "near": [["devote","vt. 投入","字首像，意思不同"]],
+    "gram": "及物：devour food（狼吞虎嚥）；devour a book（如飢似渴地讀）。",
+    "ext": "比喻『著迷地讀/看』。",
+    "phr": [["devour a book","如飢似渴地讀一本書"]]
+  },
+  "volume": {
+    "near": [["volume","n. 冊；音量；容量","多義：（書）一冊、音量、體積/總量"]],
+    "gram": "可數（a volume＝一冊）或不可數（turn up the volume＝音量；sales volume＝銷量）。",
+    "ext": "speak volumes＝很說明問題。",
+    "phr": [["turn up the volume","調大音量"]]
+  },
+  "acquire": {
+    "near": [["acquisition","n. 獲得","acquire 動詞；acquisition 名詞"],["require","vt. 需要","拼法近，意思不同"]],
+    "gram": "及物：acquire knowledge／a skill／a habit（習得）。",
+    "ext": "an acquired taste＝（需時間培養的）後天愛好。",
+    "phr": [["acquire a skill","習得一項技能"]]
+  },
+  "acquisition": {
+    "near": [["acquire","vt. 獲得","acquisition 名詞；acquire 動詞"]],
+    "gram": "可不可數：language acquisition（語言習得）；a recent acquisition。",
+    "ext": "mergers and acquisitions (M&A)＝併購。",
+    "phr": [["language acquisition","語言習得"]]
+  },
+  "profound": {
+    "near": [["profane","adj. 褻瀆的","字首像，意思不同"]],
+    "gram": "形容詞：a profound impact／thought（深遠的/深刻的）。",
+    "ext": "= deep／far-reaching。",
+    "phr": [["a profound impact","深遠的影響"]]
+  },
+  "wealthy": {
+    "near": [["wealth","n. 財富","wealthy 形容詞；wealth 名詞"],["healthy","adj. 健康的","韻腳像，意思不同"]],
+    "gram": "形容詞：a wealthy family；the wealthy（有錢人，the+形容詞）。",
+    "ext": "= rich／well-off。",
+    "phr": [["a wealthy family","富裕的家庭"]]
+  },
+  "wealth": {
+    "near": [["wealthy","adj. 富有的","wealth 名詞；wealthy 形容詞"],["health","n. 健康","韻腳像，意思不同"]],
+    "gram": "不可數：accumulate wealth；a wealth of（大量的）。",
+    "ext": "a wealth of experience＝豐富的經驗。",
+    "phr": [["a wealth of","大量的……"]]
+  },
+  "murder": {
+    "near": [["murderer","n. 兇手","murder＝謀殺（行為）；murderer＝兇手（人）"]],
+    "gram": "可不可數名詞/及物動詞：commit murder；murder sb。",
+    "ext": "get away with murder＝（壞事）逍遙法外。",
+    "phr": [["commit murder","犯下謀殺"]]
+  },
+  "murderer": {
+    "near": [["murder","n. 謀殺","murderer＝人；murder＝行為"]],
+    "gram": "可數：a convicted murderer（被定罪的兇手）。",
+    "ext": "a serial murderer＝連環殺手（＝serial killer）。",
+    "phr": [["a convicted murderer","已定罪的兇手"]]
+  },
+  "disgust": {
+    "near": [["disgusting","adj. 噁心的","disgust 名詞/動詞；disgusting（事物）/disgusted（人）"]],
+    "gram": "不可數名詞/及物動詞：in disgust（厭惡地）；be disgusted by/at。",
+    "ext": "to one's disgust＝令某人反感的是。",
+    "phr": [["in disgust","厭惡地"]]
+  },
+  "vain": {
+    "near": [["vein","n. 血管；靜脈","★ 同音 /veɪn/：vain 徒勞的/虛榮的；vein 血管"]],
+    "gram": "形容詞：in vain（徒勞）；also『愛慕虛榮的』。",
+    "ext": "in vain＝白費力氣。",
+    "phr": [["in vain","徒勞無功"]]
+  },
+  "worship": {
+    "near": [["warship","n. 軍艦","★ 拼法近：worship 崇拜；warship 軍艦"]],
+    "gram": "及物/不及物/名詞：worship God／a hero；a place of worship（禮拜場所）。動詞變化 worship(p)ed。",
+    "ext": "hero worship＝英雄崇拜。",
+    "phr": [["a place of worship","禮拜場所"]]
+  },
+  "intention": {
+    "near": [["intend","vt. 打算","intention 名詞；intend 動詞"],["attention","n. 注意","拼法近，意思不同"]],
+    "gram": "可數：have no intention of doing sth（無意做）；with the intention of。",
+    "ext": "good intentions＝一番好意。",
+    "phr": [["have no intention of doing sth","無意做某事"]]
+  },
+  "intend": {
+    "near": [["intention","n. 意圖","intend 動詞；intention 名詞"],["intense","adj. 強烈的","拼法近，意思不同"]],
+    "gram": "intend to do sth／intend sb to do。be intended for／to do（供……用）。",
+    "ext": "被動 be intended for＝為……而設計。",
+    "phr": [["intend to do sth","打算做某事"]]
+  },
+  "intentional": {
+    "near": [["unintentional","adj. 無意的","相反詞"],["intention","n. 意圖","intentional 形容詞；intention 名詞"]],
+    "gram": "形容詞：an intentional act（故意的）。副詞 intentionally。",
+    "ext": "= deliberate。相反 accidental。",
+    "phr": [["an intentional act","故意的行為"]]
+  },
+  "abandon": {
+    "near": [["abandoned","adj. 被遺棄的","abandon 動詞；abandoned 形容詞"]],
+    "gram": "及物：abandon a plan／a baby；abandon hope（放棄希望）。",
+    "ext": "abandon ship＝棄船（逃離）。",
+    "phr": [["abandon hope","放棄希望"]]
+  },
+  "surrender": {
+    "near": [["surround","vt. 包圍","拼法近，意思不同"]],
+    "gram": "不及物（surrender to sb＝投降）或及物（surrender sth＝交出）。",
+    "ext": "surrender to temptation＝屈服於誘惑。",
+    "phr": [["surrender to sb","向某人投降"]]
+  },
+  "guilt": {
+    "near": [["guilty","adj. 有罪的","guilt 名詞；guilty 形容詞"],["gilt","adj. 鍍金的","同音，意思不同"]],
+    "gram": "不可數：feel guilt（內疚）；a sense of guilt。",
+    "ext": "guilt trip＝（使人產生的）罪惡感。",
+    "phr": [["a sense of guilt","罪惡感"]]
+  },
+  "guilty": {
+    "near": [["guilt","n. 罪惡感","guilty 形容詞；guilt 名詞"],["innocent","adj. 無辜的","相反詞"]],
+    "gram": "feel guilty about sth；be found guilty（被判有罪）。",
+    "ext": "a guilty conscience＝良心不安。",
+    "phr": [["feel guilty about sth","對某事感到愧疚"]]
+  },
+  "rumor": {
+    "near": [["humor","n. 幽默","韻腳像，意思不同"]],
+    "gram": "可不可數：spread rumors（散播謠言）；Rumor has it that…（謠傳……）。英式拼 rumour。",
+    "ext": "Rumor has it that…＝據說……。",
+    "phr": [["spread rumors","散播謠言"],["Rumor has it that…","謠傳……"]]
+  },
+  "back and forth": {
+    "near": [["to and fro","片語 來回","同義；back and forth＝來回地"]],
+    "gram": "副詞片語：pace back and forth（來回踱步）。",
+    "ext": "也指（對話）你來我往。",
+    "phr": [["back and forth","來回地"]]
+  },
+  "wear on": {
+    "near": [["wear out","片語 磨損；累垮","wear on＝（時間）緩緩流逝；wear out＝穿破/使筋疲力盡"]],
+    "gram": "不及物：As the night wore on…（隨著夜漸深）。",
+    "ext": "時間作主詞。",
+    "phr": [["as time wears on","隨著時間緩緩過去"]]
+  },
+  "around the clock": {
+    "near": [["24/7","片語 全天候","同義；around the clock＝日夜不停"]],
+    "gram": "副詞片語：work around the clock（日夜趕工）。",
+    "ext": "round-the-clock（形容詞）：round-the-clock care。",
+    "phr": [["work around the clock","日夜不停地工作"]]
+  },
+  "the fruit(s) of...": {
+    "near": [["the result of","片語 ……的結果","the fruits of＝（辛勞的）成果"]],
+    "gram": "the fruits of one's labor（勞動的成果）。",
+    "ext": "enjoy the fruits of one's labor＝享受努力的成果。",
+    "phr": [["the fruits of one's labor","辛勞的成果"]]
+  },
+  "by no means": {
+    "near": [["not at all","片語 一點也不","by no means＝絕非（放句首要倒裝）"]],
+    "gram": "否定片語；放句首引發倒裝：By no means is this easy.",
+    "ext": "= not at all／in no way。",
+    "phr": [["by no means","絕非；一點也不"]]
+  },
+  "cross one’s mind": {
+    "near": [["occur to sb","片語 想到","cross one's mind＝（念頭）掠過心頭；近義 occur to sb"]],
+    "gram": "固定片語：It never crossed my mind that…（我從沒想過……）。",
+    "ext": "主詞多為 it／念頭。",
+    "phr": [["cross one's mind","閃過某人的腦海"]]
+  },
+  "make clear": {
+    "near": [["make sure","片語 確保","make clear＝闡明/講清楚；make sure＝確保"]],
+    "gram": "make it clear (that)…（闡明……）；make sth clear。",
+    "ext": "常用 make it clear that…。",
+    "phr": [["make it clear that…","清楚表明……"]]
+  }
+}

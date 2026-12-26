@@ -1,0 +1,152 @@
+{
+  "perfume": {
+    "near": [["scent","n. 香味","perfume 偏『香水（產品）』；scent 偏『香味/氣味』"]],
+    "gram": "可不可數：wear perfume；a bottle of perfume。",
+    "ext": "動詞 perfume＝使充滿香味。",
+    "phr": [["wear perfume","擦香水"]]
+  },
+  "scent": {
+    "near": [["cent","n. 分（錢）","★ 同音 /sent/：scent 香味；cent 分；sent（send 過去式）"]],
+    "gram": "可數：the scent of flowers；a sweet scent。",
+    "ext": "動詞 scent＝嗅出/察覺。",
+    "phr": [["the scent of flowers","花香"]]
+  },
+  "tan": {
+    "near": [["tan","vt./n. 鞣革；曬黑","動詞『鞣（皮革）』；也指『曬成古銅色』/『曬黑的膚色』"]],
+    "gram": "動詞 tan leather（鞣革）；get a tan（曬黑）。",
+    "ext": "日常 tan 多指『曬成古銅色』。",
+    "phr": [["get a tan","曬成古銅色"]]
+  },
+  "primary": {
+    "near": [["primarily","adv. 主要地","primary 形容詞；primarily 副詞"]],
+    "gram": "形容詞：the primary reason／goal（主要的）；primary school（小學）。",
+    "ext": "primary colors＝三原色。",
+    "phr": [["the primary reason","主要原因"]]
+  },
+  "cradle": {
+    "near": [["candle","n. 蠟燭","拼法近，意思不同"]],
+    "gram": "名詞（搖籃/發源地）：the cradle of civilization（文明的搖籃）。",
+    "ext": "from the cradle to the grave＝從生到死。",
+    "phr": [["the cradle of civilization","文明的搖籃"]]
+  },
+  "ideal": {
+    "near": [["idea","n. 想法","ideal＝理想的（多一個 l）；idea＝想法"],["idle","adj. 閒置的","拼法近，意思不同"]],
+    "gram": "形容詞（the ideal candidate＝理想人選）或名詞（high ideals＝崇高理想）。",
+    "ext": "in an ideal world＝在理想世界裡。",
+    "phr": [["the ideal candidate","理想人選"]]
+  },
+  "vegetation": {
+    "near": [["vegetable","n. 蔬菜","vegetation＝（統稱）植被；vegetable＝蔬菜"]],
+    "gram": "不可數：dense vegetation（茂密的植被）。",
+    "ext": "= plant life。",
+    "phr": [["dense vegetation","茂密的植被"]]
+  },
+  "fertile": {
+    "near": [["futile","adj. 徒勞的","拼法有點像，意思不同"],["fertilizer","n. 肥料","同字根"]],
+    "gram": "形容詞：fertile soil／land（肥沃的）；also『多產的』。",
+    "ext": "相反 barren（貧瘠的）。",
+    "phr": [["fertile soil","肥沃的土壤"]]
+  },
+  "household name": {
+    "near": [["household","n. 家庭","a household name＝家喻戶曉的名字（household＝一家人）"]],
+    "gram": "可數：become a household name（人盡皆知）。",
+    "ext": "常形容名人/品牌。",
+    "phr": [["a household name","家喻戶曉的名字"]]
+  },
+  "reputation": {
+    "near": [["reputable","adj. 信譽好的","reputation 名詞；reputable 形容詞"]],
+    "gram": "可數：a good/bad reputation；a reputation for sth。",
+    "ext": "live up to one's reputation＝名副其實。",
+    "phr": [["a good reputation","好名聲"]]
+  },
+  "status": {
+    "near": [["statue","n. 雕像","★ 拼法近：status 地位；statue 雕像；statute 法規"]],
+    "gram": "不可數：social status；marital status（婚姻狀況）。",
+    "ext": "a status symbol＝身分象徵。",
+    "phr": [["social status","社會地位"]]
+  },
+  "professional": {
+    "near": [["profession","n. 職業","professional 形容詞/名詞；profession 名詞"]],
+    "gram": "形容詞（professional help＝專業的）或名詞（a professional＝專業人士）。",
+    "ext": "口語縮寫 pro。",
+    "phr": [["professional help","專業協助"]]
+  },
+  "remarkable": {
+    "near": [["remark","n. 評論","remarkable 形容詞（非凡的）；remark 名詞/動詞（評論）"]],
+    "gram": "形容詞：a remarkable achievement（非凡的）。",
+    "ext": "副詞 remarkably＝驚人地。",
+    "phr": [["a remarkable achievement","非凡的成就"]]
+  },
+  "identify": {
+    "near": [["identity","n. 身分","identify 動詞；identity 名詞"]],
+    "gram": "及物：identify sb/sth（辨識）；identify with sb（有共鳴）。",
+    "ext": "identify a problem＝找出問題。",
+    "phr": [["identify a problem","找出問題"]]
+  },
+  "specialized": {
+    "near": [["special","adj. 特別的","specialized＝專門的（specialize 動詞）；special 一般『特別的』"]],
+    "gram": "形容詞：specialized knowledge／equipment（專門的）。英式拼 specialised。",
+    "ext": "動詞 specialize in＝專精於。",
+    "phr": [["specialized knowledge","專門知識"]]
+  },
+  "precise": {
+    "near": [["precious","adj. 珍貴的","拼法近，意思不同"],["concise","adj. 簡潔的","韻腳像，意思不同"]],
+    "gram": "形容詞：precise measurements（精確的）；to be precise（確切地說）。",
+    "ext": "副詞 precisely＝正是、精確地。",
+    "phr": [["to be precise","確切地說"]]
+  },
+  "talented": {
+    "near": [["talent","n. 才能","talented 形容詞；talent 名詞"]],
+    "gram": "形容詞：a talented musician（有天賦的）。",
+    "ext": "talented at/in sth＝在……有天分。",
+    "phr": [["a talented musician","有天賦的音樂家"]]
+  },
+  "soak": {
+    "near": [["soap","n. 肥皂","拼法近，意思不同"]],
+    "gram": "及物/不及物：soak sth in water（浸泡）；soak up（吸收）。",
+    "ext": "soak up the sun＝做日光浴。",
+    "phr": [["soak up","吸收"]]
+  },
+  "guardian": {
+    "near": [["guard","vt. 守衛","guardian＝守護者/監護人；guard 動詞/名詞"]],
+    "gram": "可數：a legal guardian（法定監護人）；a guardian of sth（守護者）。",
+    "ext": "guardian angel＝守護天使。",
+    "phr": [["a legal guardian","法定監護人"]]
+  },
+  "glorious": {
+    "near": [["glory","n. 榮耀","glorious 形容詞；glory 名詞"]],
+    "gram": "形容詞：a glorious victory／day（輝煌的/極美好的）。",
+    "ext": "glorious weather＝好得不得了的天氣。",
+    "phr": [["a glorious victory","輝煌的勝利"]]
+  },
+  "more or less": {
+    "near": [["roughly","adv. 大約","同義；more or less＝大約/差不多"]],
+    "gram": "副詞片語：It's more or less finished.（差不多完成了）。",
+    "ext": "= approximately／almost。",
+    "phr": [["more or less","大約；差不多"]]
+  },
+  "come to mind": {
+    "near": [["cross one's mind","片語 想到","come to mind＝（念頭）浮現腦中；主詞是想法"]],
+    "gram": "固定片語：The first word that comes to mind is…。",
+    "ext": "spring to mind＝突然想到。",
+    "phr": [["come to mind","浮現腦中"]]
+  },
+  "spring up": {
+    "near": [["pop up","片語 突然出現","spring up＝（如雨後春筍般）迅速冒出/興起"]],
+    "gram": "不及物：New shops sprang up.（過去式 sprang）。",
+    "ext": "常形容大量快速出現。",
+    "phr": [["spring up","迅速興起"]]
+  },
+  "by chance": {
+    "near": [["by accident","片語 意外地","by chance＝碰巧（偶然）；by accident 偏『意外（非故意）』"]],
+    "gram": "副詞片語：I met her by chance.（偶然遇到）。",
+    "ext": "相反 on purpose。",
+    "phr": [["by chance","碰巧"]]
+  },
+  "be blessed with": {
+    "near": [["be gifted with","片語 天生具有","be blessed with sth＝有幸擁有（天賦/好運）"]],
+    "gram": "固定句型 be blessed with sth：be blessed with talent。",
+    "ext": "帶『上天賜予』的語氣。",
+    "phr": [["be blessed with sth","有幸擁有……"]]
+  }
+}

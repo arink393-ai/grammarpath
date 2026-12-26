@@ -1,0 +1,134 @@
+{
+  "virtual": {
+    "near": [["virtually","adv. 幾乎","virtual 形容詞（虛擬的/實際上的）；virtually 副詞（幾乎）"]],
+    "gram": "形容詞：virtual reality (VR)；a virtual meeting（線上會議）。",
+    "ext": "also『實質上的』：a virtual monopoly。",
+    "phr": [["virtual reality","虛擬實境"]]
+  },
+  "amuse": {
+    "near": [["amusing","adj. 有趣的","amuse 動詞；amusing（事物）/amused（人）形容詞"],["amusement","n. 娛樂","名詞形式"]],
+    "gram": "及物：amuse sb；keep sb amused（讓某人有事做/開心）。",
+    "ext": "an amusement park＝遊樂園。",
+    "phr": [["keep sb amused","逗某人開心"]]
+  },
+  "leak": {
+    "near": [["leap","vi. 跳躍","拼法近，意思不同"]],
+    "gram": "名詞/動詞：a gas leak（漏氣）；leak information（洩密）。",
+    "ext": "a data leak＝資料外洩。",
+    "phr": [["leak information","洩漏訊息"]]
+  },
+  "manipulation": {
+    "near": [["manipulate","vt. 操縱","manipulation 名詞；manipulate 動詞"]],
+    "gram": "不可數：media manipulation（媒體操縱）。",
+    "ext": "emotional manipulation＝情緒操縱。",
+    "phr": [["media manipulation","媒體操縱"]]
+  },
+  "personality": {
+    "near": [["personal","adj. 個人的","personality＝個性/名人；personal＝個人的"]],
+    "gram": "可不可數：a strong personality；a TV personality（電視名人）。",
+    "ext": "a split personality＝人格分裂。",
+    "phr": [["a strong personality","強烈的個性"]]
+  },
+  "account": {
+    "near": [["account","n. 帳號；描述","多義：帳戶、（銀行）帳號、描述、account for（解釋/佔）"]],
+    "gram": "可數：a bank account；an email account；open an account。",
+    "ext": "take sth into account＝把……納入考量。",
+    "phr": [["a bank account","銀行帳戶"],["take into account","納入考量"]]
+  },
+  "participant": {
+    "near": [["participate","vi. 參加","participant＝參與者（人）；participate 動詞"]],
+    "gram": "可數：study participants（研究受試者）。",
+    "ext": "a participant in sth＝……的參與者。",
+    "phr": [["a participant in sth","……的參與者"]]
+  },
+  "survey": {
+    "near": [["survey","n./v. 調查","名詞 /ˈsɜːrveɪ/；動詞 /sərˈveɪ/（調查/環視），重音不同"]],
+    "gram": "可數：conduct/carry out a survey；a survey of/on sth。",
+    "ext": "an online survey＝線上問卷。",
+    "phr": [["conduct a survey","進行調查"]]
+  },
+  "analysis": {
+    "near": [["analyze","vt. 分析","analysis 名詞；analyze 動詞"],["analyses","n. 分析（複數）","★ 單數 analysis；複數 analyses"]],
+    "gram": "可不可數：data analysis；a detailed analysis。複數 analyses /əˈnæləsiːz/。",
+    "ext": "in the final analysis＝歸根結底。",
+    "phr": [["data analysis","數據分析"]]
+  },
+  "presidential": {
+    "near": [["president","n. 總統","presidential 形容詞；president 名詞"]],
+    "gram": "形容詞：a presidential election／candidate（總統的）。",
+    "ext": "the presidential palace＝總統府。",
+    "phr": [["a presidential election","總統大選"]]
+  },
+  "election": {
+    "near": [["elect","vt. 選舉","election 名詞；elect 動詞"],["selection","n. 選擇","拼法近，意思不同"]],
+    "gram": "可不可數：win an election；a general election（大選）。",
+    "ext": "run in an election＝參選。",
+    "phr": [["win an election","贏得選舉"]]
+  },
+  "monitor": {
+    "near": [["monitor","vt./n. 監控；螢幕","動詞『監控』；名詞『螢幕/班長/監視器』"]],
+    "gram": "及物：monitor progress／sb's health（監控）。",
+    "ext": "a baby monitor＝嬰兒監視器。",
+    "phr": [["monitor progress","監控進度"]]
+  },
+  "advertiser": {
+    "near": [["advertisement","n. 廣告","advertiser＝廣告商（人/公司）；advertisement＝廣告"]],
+    "gram": "可數：online advertisers。",
+    "ext": "advertise 動詞；advertising 廣告業。",
+    "phr": [["online advertisers","網路廣告商"]]
+  },
+  "violate": {
+    "near": [["violent","adj. 暴力的","字首像；violate＝違反/侵犯；violent 暴力的"],["violation","n. 違反","名詞形式"]],
+    "gram": "及物：violate a rule／sb's privacy（違反/侵犯）。",
+    "ext": "violate the law＝違法。",
+    "phr": [["violate sb's privacy","侵犯某人隱私"]]
+  },
+  "browse": {
+    "near": [["browser","n. 瀏覽器","browse 動詞；browser 名詞"]],
+    "gram": "及物/不及物：browse the internet／a shop（瀏覽/隨意看）。",
+    "ext": "just browsing＝（逛店）只是看看。",
+    "phr": [["browse the internet","上網瀏覽"]]
+  },
+  "tracker blocker": {
+    "near": [["ad blocker","n. 廣告攔截器","tracker blocker＝追蹤器攔截器（擋追蹤）"]],
+    "gram": "可數：install a tracker blocker。",
+    "ext": "由 tracker（追蹤器）+ blocker（攔截器）組成。",
+    "phr": [["a tracker blocker","追蹤器攔截器"]]
+  },
+  "ultimately": {
+    "near": [["ultimate","adj. 最終的","ultimately 副詞；ultimate 形容詞"],["eventually","adv. 最終","近義；ultimately 偏『歸根究柢/最終』"]],
+    "gram": "句子副詞：Ultimately, it's your choice.（最終/歸根究柢）。",
+    "ext": "= in the end／finally。",
+    "phr": [["Ultimately, …","最終／歸根究柢，……"]]
+  },
+  "watch out": {
+    "near": [["look out","片語 當心","同義；watch out (for sth)＝小心/留意"]],
+    "gram": "不及物：Watch out!（小心！）；watch out for sth。",
+    "ext": "= be careful。",
+    "phr": [["watch out for sth","當心某物"]]
+  },
+  "to one’s heart’s content": {
+    "near": [["as much as one likes","片語 盡情地","to one's heart's content＝盡情地（想做多久/多少都行）"]],
+    "gram": "固定片語放句尾：Eat to your heart's content.",
+    "ext": "強調『心滿意足、盡興』。",
+    "phr": [["to one's heart's content","盡情地"]]
+  },
+  "fall into the wrong hands": {
+    "near": [["get into the wrong hands","片語 落入壞人手中","同義；fall into the wrong hands＝落入不當之人手中"]],
+    "gram": "固定片語：Personal data could fall into the wrong hands.",
+    "ext": "常用於資安/機密情境。",
+    "phr": [["fall into the wrong hands","落入不當的人手中"]]
+  },
+  "log in": {
+    "near": [["log out","片語 登出","相反：log in（登入）↔ log out（登出）"]],
+    "gram": "不及物：log in to an account（登入）。名詞 login。",
+    "ext": "= sign in。",
+    "phr": [["log in to an account","登入帳號"]]
+  },
+  "sign in": {
+    "near": [["sign up","片語 報名/註冊","★ sign in＝登入（已有帳號）；sign up＝註冊/報名（新帳號）"]],
+    "gram": "不及物：sign in with your email。",
+    "ext": "= log in。別和 sign up 混。",
+    "phr": [["sign in","登入"]]
+  }
+}

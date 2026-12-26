@@ -1,0 +1,230 @@
+{
+  "flood": {
+    "near": [["flooding","n. 水災","flood 名詞/動詞；flooding 名詞（氾濫狀態）"]],
+    "gram": "名詞/動詞：a flood of sth（大量湧入）；be flooded with（被……淹沒）。",
+    "ext": "a flood of emails＝如潮水般的郵件。",
+    "phr": [["a flood of","大量湧入的……"],["be flooded with","被……淹沒"]]
+  },
+  "flooding": {
+    "near": [["flood","n. 洪水","flooding 偏『氾濫（過程/狀態）』；flood 偏『一場洪水』"]],
+    "gram": "不可數：cause flooding（造成水患）。",
+    "ext": "flash flooding＝暴洪。",
+    "phr": [["cause flooding","造成水患"]]
+  },
+  "appropriate": {
+    "near": [["inappropriate","adj. 不恰當的","相反詞"],["approximate","adj. 大約的","拼法有點像，意思不同"]],
+    "gram": "形容詞：appropriate for/to sth（適合的）。",
+    "ext": "副詞 appropriately＝得體地。",
+    "phr": [["appropriate for sth","適合……的"]]
+  },
+  "promising": {
+    "near": [["promise","vt. 承諾","promising 形容詞（有前途的）；promise 動詞/名詞"]],
+    "gram": "形容詞：a promising student／future（有前途的）。",
+    "ext": "show promise＝展現潛力。",
+    "phr": [["a promising student","有前途的學生"]]
+  },
+  "arched": {
+    "near": [["arch","n. 拱","arched 形容詞；arch 名詞/動詞"]],
+    "gram": "形容詞：an arched doorway／bridge（拱形的）。",
+    "ext": "arched eyebrows＝彎彎的眉毛。",
+    "phr": [["an arched bridge","拱橋"]]
+  },
+  "arch": {
+    "near": [["arched","adj. 拱形的","arch 名詞；arched 形容詞"]],
+    "gram": "可數名詞/動詞：a stone arch；arch one's back（拱起背）。",
+    "ext": "the arch of a foot＝足弓。",
+    "phr": [["a stone arch","石拱"]]
+  },
+  "solar": {
+    "near": [["lunar","adj. 月的","相對：solar 太陽的 ↔ lunar 月亮的"]],
+    "gram": "形容詞 only before noun：solar energy／panels／system。",
+    "ext": "the solar system＝太陽系。",
+    "phr": [["solar energy","太陽能"]]
+  },
+  "panel": {
+    "near": [["panic","n. 恐慌","拼法近，意思不同"]],
+    "gram": "可數：a solar panel；a panel of experts（專家小組）。",
+    "ext": "a control panel＝控制面板。",
+    "phr": [["a solar panel","太陽能板"],["a panel of experts","專家小組"]]
+  },
+  "install": {
+    "near": [["installation","n. 安裝","install 動詞；installation 名詞"]],
+    "gram": "及物：install software／a device。注意雙 l。",
+    "ext": "相反 uninstall（解除安裝）。",
+    "phr": [["install software","安裝軟體"]]
+  },
+  "muddy": {
+    "near": [["mud","n. 泥","muddy 形容詞；mud 名詞"]],
+    "gram": "形容詞：muddy shoes／water（泥濘的/混濁的）。",
+    "ext": "muddy the waters＝把事情弄複雜。",
+    "phr": [["muddy water","混濁的水"]]
+  },
+  "mud": {
+    "near": [["muddy","adj. 泥濘的","mud 名詞；muddy 形容詞"]],
+    "gram": "不可數：covered in mud（滿是泥巴）。",
+    "ext": "sb's name is mud＝某人聲名狼藉。",
+    "phr": [["covered in mud","沾滿泥巴"]]
+  },
+  "session": {
+    "near": [["session","n. 一段時間；會期","a training/study session；also『（議會）會期』"]],
+    "gram": "可數：a training session（一次訓練）；in session（開會/開庭中）。",
+    "ext": "a photo session＝拍攝時段。",
+    "phr": [["a training session","一次訓練課程"]]
+  },
+  "project": {
+    "near": [["projector","n. 投影機","project 動詞/名詞；projector 名詞"]],
+    "gram": "名詞 /ˈprɒdʒekt/（a project＝專案）；動詞 /prəˈdʒekt/（project＝投射/預估），重音不同。",
+    "ext": "project confidence＝展現自信。",
+    "phr": [["a group project","小組專題"]]
+  },
+  "practical": {
+    "near": [["practice","n. 練習","practical 形容詞（實用的）；practice 名詞"],["practically","adv. 幾乎","副詞義：practically＝幾乎"]],
+    "gram": "形容詞：practical skills／advice（實用的）。",
+    "ext": "相對 theoretical。",
+    "phr": [["practical skills","實用技能"]]
+  },
+  "issue": {
+    "near": [["tissue","n. 面紙","拼法尾段像，意思不同"]],
+    "gram": "名詞 an important issue（議題/一期刊物）；動詞 issue a statement（發布）。",
+    "ext": "take issue with＝對……持異議。",
+    "phr": [["an important issue","重要的議題"]]
+  },
+  "nutrition": {
+    "near": [["nutritious","adj. 營養的","nutrition 名詞；nutritious 形容詞"]],
+    "gram": "不可數：good nutrition（良好營養）。",
+    "ext": "nutrition facts＝營養標示。",
+    "phr": [["good nutrition","良好的營養"]]
+  },
+  "nutritious": {
+    "near": [["nutrition","n. 營養","nutritious 形容詞；nutrition 名詞"],["delicious","adj. 美味的","字尾 -ious 相同，意思不同"]],
+    "gram": "形容詞：a nutritious meal（營養的）。",
+    "ext": "= nourishing。",
+    "phr": [["a nutritious meal","營養的一餐"]]
+  },
+  "hygiene": {
+    "near": [["hygienic","adj. 衛生的","hygiene 名詞；hygienic 形容詞"]],
+    "gram": "不可數：personal hygiene（個人衛生）。發音 /ˈhaɪdʒiːn/。",
+    "ext": "oral hygiene＝口腔衛生。",
+    "phr": [["personal hygiene","個人衛生"]]
+  },
+  "resistant": {
+    "near": [["resist","vt. 抵抗","resistant 形容詞；resist 動詞；resistance 名詞"]],
+    "gram": "be resistant to sth（對……有抵抗力/抗拒）。",
+    "ext": "water-resistant＝防水的。",
+    "phr": [["be resistant to sth","對……有抵抗力"]]
+  },
+  "resist": {
+    "near": [["resistance","n. 抵抗","resist 動詞；resistance 名詞"]],
+    "gram": "及物：resist temptation／change；can't resist (doing) sth（忍不住）。",
+    "ext": "後接名詞/Ving，不接不定詞。",
+    "phr": [["resist temptation","抵抗誘惑"]]
+  },
+  "resistance": {
+    "near": [["resist","vt. 抵抗","resistance 名詞；resist 動詞"]],
+    "gram": "不可數：resistance to sth；meet with resistance（遭遇抵抗）。",
+    "ext": "the path of least resistance＝阻力最小的路。",
+    "phr": [["resistance to sth","對……的抵抗"]]
+  },
+  "productivity": {
+    "near": [["productive","adj. 有生產力的","productivity 名詞；productive 形容詞"]],
+    "gram": "不可數：increase productivity（提高生產力）。",
+    "ext": "workplace productivity＝職場生產力。",
+    "phr": [["increase productivity","提高生產力"]]
+  },
+  "productive": {
+    "near": [["productivity","n. 生產力","productive 形容詞；productivity 名詞"]],
+    "gram": "形容詞：a productive day／meeting（有成效的）。",
+    "ext": "相反 unproductive。",
+    "phr": [["a productive day","充實有成效的一天"]]
+  },
+  "sufficient": {
+    "near": [["efficient","adj. 有效率的","★ 拼法近：sufficient 足夠的；efficient 有效率的"],["insufficient","adj. 不足的","相反詞"]],
+    "gram": "be sufficient for sth；sufficient to do。較正式（＝enough）。",
+    "ext": "self-sufficient＝自給自足的。",
+    "phr": [["sufficient for sth","足夠……用"]]
+  },
+  "income": {
+    "near": [["outcome","n. 結果","★ 拼法近：income 收入；outcome 結果"]],
+    "gram": "可不可數：a high income；income tax（所得稅）。",
+    "ext": "disposable income＝可支配所得。",
+    "phr": [["a high income","高收入"]]
+  },
+  "financial": {
+    "near": [["finance","n. 財務","financial 形容詞；finance 名詞"]],
+    "gram": "形容詞：financial support／problems（財務的）。",
+    "ext": "financial aid＝助學金/財務援助。",
+    "phr": [["financial support","財務支持"]]
+  },
+  "finance": {
+    "near": [["financial","adj. 財務的","finance 名詞/動詞；financial 形容詞"]],
+    "gram": "不可數名詞（財務）/及物動詞（finance a project＝提供資金）。",
+    "ext": "personal finance＝個人理財。",
+    "phr": [["finance a project","為專案提供資金"]]
+  },
+  "risk": {
+    "near": [["risky","adj. 冒險的","risk 名詞/動詞；risky 形容詞"]],
+    "gram": "可不可數名詞/及物動詞：take a risk；at risk（有風險）；risk doing sth（冒險做）。",
+    "ext": "risk one's life＝冒生命危險。",
+    "phr": [["take a risk","冒險"],["at risk","有危險"]]
+  },
+  "geographical": {
+    "near": [["geography","n. 地理","geographical 形容詞；geography 名詞"]],
+    "gram": "形容詞：geographical features／location（地理的）。",
+    "ext": "亦拼 geographic。",
+    "phr": [["geographical features","地理特徵"]]
+  },
+  "geography": {
+    "near": [["geographical","adj. 地理的","geography 名詞；geographical 形容詞"]],
+    "gram": "不可數：study geography。字根 geo（地）+ graphy（學）。",
+    "ext": "physical geography＝自然地理。",
+    "phr": [["study geography","研讀地理"]]
+  },
+  "barrier": {
+    "near": [["barrel","n. 桶","拼法近，意思不同"],["obstacle","n. 障礙","近義；barrier 偏『屏障/隔閡』"]],
+    "gram": "可數：a language barrier；a barrier to sth（……的障礙）。",
+    "ext": "break down barriers＝打破隔閡。",
+    "phr": [["a language barrier","語言障礙"]]
+  },
+  "indeed": {
+    "near": [["in deed","片語 以行動","indeed（的確，一字）；注意別拆寫"]],
+    "gram": "副詞加強：Thank you very much indeed；used to confirm：Indeed.",
+    "ext": "A friend in need is a friend indeed.（患難見真情）。",
+    "phr": [["very … indeed","的確非常……"]]
+  },
+  "opportunity": {
+    "near": [["chance","n. 機會","opportunity 偏『（有利的）良機』，較正式；chance 一般機會/機率"]],
+    "gram": "可不可數：an opportunity to do sth；take the opportunity。",
+    "ext": "a golden opportunity＝絕佳良機。",
+    "phr": [["an opportunity to do sth","做……的機會"]]
+  },
+  "severe": {
+    "near": [["sever","vt. 切斷","★ 拼法近：severe 嚴重的；sever 切斷"],["sincere","adj. 真誠的","拼法有點像，意思不同"]],
+    "gram": "形容詞：severe weather／pain（嚴重的）；a severe teacher（嚴厲的）。",
+    "ext": "副詞 severely＝嚴重地。",
+    "phr": [["severe weather","惡劣天氣"]]
+  },
+  "at a time": {
+    "near": [["at a time","片語 一次","one/two at a time＝一次一個/兩個；at times＝有時"]],
+    "gram": "固定片語：take the stairs two at a time。",
+    "ext": "別和 at times（有時）混。",
+    "phr": [["one at a time","一次一個"]]
+  },
+  "base...on...": {
+    "near": [["be based on","片語 以……為基礎","base A on B＝把 A 建立在 B 上；被動 be based on"]],
+    "gram": "base sth on sth；常被動 be based on（根據）。",
+    "ext": "based on a true story＝根據真實故事。",
+    "phr": [["be based on","以……為依據"]]
+  },
+  "at risk (of)": {
+    "near": [["in danger of","片語 有……危險","at risk of＝面臨……的風險"]],
+    "gram": "at risk (of sth/doing)：at risk of extinction（瀕臨絕種）。",
+    "ext": "put sb at risk＝使某人陷入危險。",
+    "phr": [["at risk of sth","有……的風險"]]
+  },
+  "rise above": {
+    "near": [["overcome","vt. 克服","rise above＝超越/不受……影響（困難、批評）"]],
+    "gram": "片語動詞＋受詞：rise above one's circumstances。",
+    "ext": "rise above criticism＝不受批評影響。",
+    "phr": [["rise above","克服；超越"]]
+  }
+}

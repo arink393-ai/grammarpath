@@ -1,0 +1,212 @@
+{
+  "enterprise": {
+    "near": [["entrepreneur","n. 創業家","enterprise＝企業/進取心；entrepreneur＝創業者"]],
+    "gram": "可數（a small enterprise＝小企業）或不可數（show enterprise＝進取心）。",
+    "ext": "free enterprise＝自由企業制度。",
+    "phr": [["a small enterprise","小型企業"]]
+  },
+  "transaction": {
+    "near": [["transition","n. 轉變","拼法近，意思不同"]],
+    "gram": "可數：a business/financial transaction（交易）。",
+    "ext": "a cash transaction＝現金交易。",
+    "phr": [["a business transaction","商業交易"]]
+  },
+  "rate": {
+    "near": [["ratio","n. 比例","rate＝比率/速率/費率；ratio＝（兩數的）比"]],
+    "gram": "可數：the success rate；at a rate of（以……的速率）。動詞 rate＝評價。",
+    "ext": "at any rate＝無論如何。",
+    "phr": [["the success rate","成功率"]]
+  },
+  "merely": {
+    "near": [["mere","adj. 僅僅的","merely 副詞；mere 形容詞"],["nearly","adv. 幾乎","拼法近，意思不同"]],
+    "gram": "副詞：merely a child（只不過是）。",
+    "ext": "= only／simply。",
+    "phr": [["merely a child","只不過是個孩子"]]
+  },
+  "mere": {
+    "near": [["merely","adv. 僅僅","mere 形容詞；merely 副詞"]],
+    "gram": "形容詞 only before noun：the mere thought of it（光是想到）。",
+    "ext": "強調『微不足道/僅僅』。",
+    "phr": [["the mere thought of","光是想到……"]]
+  },
+  "accuracy": {
+    "near": [["accurate","adj. 準確的","accuracy 名詞；accurate 形容詞"]],
+    "gram": "不可數：with accuracy（準確地）；pinpoint accuracy（精準）。",
+    "ext": "相反 inaccuracy。",
+    "phr": [["with accuracy","準確地"]]
+  },
+  "suburb": {
+    "near": [["suburban","adj. 郊區的","suburb 名詞；suburban 形容詞"],["superb","adj. 極好的","拼法近，意思不同"]],
+    "gram": "可數，常複數：live in the suburbs（住郊區）。",
+    "ext": "相對 downtown／city center。",
+    "phr": [["in the suburbs","在郊區"]]
+  },
+  "commute": {
+    "near": [["commuter","n. 通勤者","commute 動詞/名詞；commuter 名詞"],["commit","vt. 犯下","拼法近，意思不同"]],
+    "gram": "不及物/名詞：commute to work；a long commute。",
+    "ext": "commute by train＝搭火車通勤。",
+    "phr": [["commute to work","通勤上班"]]
+  },
+  "commuter": {
+    "near": [["commute","vi. 通勤","commuter＝人；commute 動詞"]],
+    "gram": "可數：daily commuters（每日通勤族）。",
+    "ext": "the commuter rush＝通勤尖峰。",
+    "phr": [["daily commuters","每日通勤族"]]
+  },
+  "network": {
+    "near": [["net","n. 網","network＝網絡（net + work）"]],
+    "gram": "可數名詞/動詞：a social network；network with people（建立人脈）。",
+    "ext": "networking＝建立人脈。",
+    "phr": [["a social network","社交網絡"]]
+  },
+  "efficiency": {
+    "near": [["efficient","adj. 有效率的","efficiency 名詞；efficient 形容詞"],["sufficiency","n. 充足","拼法近，意思不同"]],
+    "gram": "不可數：improve efficiency（提升效率）；energy efficiency。",
+    "ext": "相反 inefficiency。",
+    "phr": [["improve efficiency","提升效率"]]
+  },
+  "efficient": {
+    "near": [["sufficient","adj. 足夠的","★ efficient 有效率的；sufficient 足夠的"],["efficiency","n. 效率","efficient 形容詞；efficiency 名詞"]],
+    "gram": "形容詞：an efficient system／worker。",
+    "ext": "fuel-efficient＝省油的。",
+    "phr": [["an efficient system","高效率的系統"]]
+  },
+  "roughly": {
+    "near": [["rough","adj. 粗略的","roughly 副詞；rough 形容詞"]],
+    "gram": "副詞：roughly 100 people（大約）；roughly speaking（大致來說）。",
+    "ext": "= approximately／about。",
+    "phr": [["roughly speaking","大致來說"]]
+  },
+  "rough": {
+    "near": [["roughly","adv. 大約","rough 形容詞；roughly 副詞"],["tough","adj. 強硬的","韻腳像，意思不同"]],
+    "gram": "形容詞：a rough estimate（粗略的）；a rough surface（粗糙的）。",
+    "ext": "a rough draft＝草稿。",
+    "phr": [["a rough estimate","粗略的估計"]]
+  },
+  "swiftly": {
+    "near": [["swift","adj. 迅速的","swiftly 副詞；swift 形容詞"]],
+    "gram": "副詞：move swiftly（迅速地）。",
+    "ext": "= quickly／rapidly。",
+    "phr": [["move swiftly","迅速移動"]]
+  },
+  "swift": {
+    "near": [["swiftly","adv. 迅速地","swift 形容詞；swiftly 副詞"]],
+    "gram": "形容詞：a swift response（迅速的）。",
+    "ext": "swift 也是『雨燕』（鳥）。",
+    "phr": [["a swift response","迅速的回應"]]
+  },
+  "sort": {
+    "near": [["sort","vt./n. 分類；種類","動詞『整理/分類』；名詞『種類』：a sort of"]],
+    "gram": "及物：sort the files（分類）；sort out（解決/整理）。名詞 all sorts of（各種）。",
+    "ext": "sort of＝有點（口語）。",
+    "phr": [["sort out","整理；解決"],["all sorts of","各式各樣的"]]
+  },
+  "load": {
+    "near": [["road","n. 道路","拼法近，意思不同"],["loan","n. 貸款","拼法近，意思不同"]],
+    "gram": "動詞/名詞：load a truck（裝載）；download／upload；a heavy load（重擔）。",
+    "ext": "loads of＝很多（口語）。",
+    "phr": [["a heavy load","沉重的負擔"]]
+  },
+  "retrace": {
+    "near": [["trace","vt. 追溯","retrace＝沿原路返回（re-+trace）"]],
+    "gram": "及物：retrace one's steps（循原路折回）。",
+    "ext": "常用 retrace one's steps。",
+    "phr": [["retrace one's steps","沿原路返回"]]
+  },
+  "massive": {
+    "near": [["massively","adv. 大規模地","massive 形容詞；massively 副詞"],["passive","adj. 被動的","拼法近，意思不同"]],
+    "gram": "形容詞：a massive building／increase（龐大的）。",
+    "ext": "= huge／enormous。",
+    "phr": [["a massive increase","大幅增加"]]
+  },
+  "handle": {
+    "near": [["handle","vt./n. 處理；把手","動詞『處理/觸碰』；名詞『把手』"]],
+    "gram": "及物：handle a situation（處理）；Handle with care（小心輕放）。",
+    "ext": "= deal with／cope with。",
+    "phr": [["handle a situation","處理狀況"]]
+  },
+  "code": {
+    "near": [["coat","n. 外套","拼法近，意思不同"]],
+    "gram": "名詞/動詞：a dress code（服裝規定）；a secret code；code a program（編碼）。",
+    "ext": "a QR code＝QR 碼。a code of conduct＝行為準則。",
+    "phr": [["a dress code","服裝規定"]]
+  },
+  "particular": {
+    "near": [["particularly","adv. 特別地","particular 形容詞；particularly 副詞"]],
+    "gram": "形容詞（this particular case＝這個特定的）；名詞 in particular（尤其）。",
+    "ext": "be particular about sth＝對……講究/挑剔。",
+    "phr": [["in particular","尤其"]]
+  },
+  "scheme": {
+    "near": [["theme","n. 主題","拼法尾段像，意思不同"]],
+    "gram": "可數：a color scheme（配色）；a pension scheme（方案，英式）。發音 /skiːm/。",
+    "ext": "a get-rich-quick scheme＝一夜致富的計謀。",
+    "phr": [["a color scheme","配色方案"]]
+  },
+  "tactic": {
+    "near": [["strategy","n. 策略","tactic 偏『（具體）戰術/手法』；strategy 偏『（整體）策略』"]],
+    "gram": "可數，常複數：use scare tactics（恐嚇手段）。",
+    "ext": "形容詞 tactical＝戰術上的。",
+    "phr": [["scare tactics","恐嚇手段"]]
+  },
+  "flawless": {
+    "near": [["flaw","n. 瑕疵","flawless＝無瑕的（flaw + -less）"]],
+    "gram": "形容詞：a flawless performance（完美無瑕的）。",
+    "ext": "= perfect／impeccable。",
+    "phr": [["a flawless performance","完美無瑕的表現"]]
+  },
+  "flaw": {
+    "near": [["flawless","adj. 無瑕的","flaw 名詞；flawless 形容詞"],["flow","vi. 流動","拼法近，意思不同"]],
+    "gram": "可數：a fatal flaw（致命缺陷）；a flaw in sth。",
+    "ext": "a character flaw＝性格缺陷。",
+    "phr": [["a fatal flaw","致命的缺陷"]]
+  },
+  "classic": {
+    "near": [["classical","adj. 古典的","★ classic＝經典/典型的；classical＝古典（音樂、文學）的"]],
+    "gram": "形容詞/名詞：a classic example（典型的）；a classic（經典之作）。",
+    "ext": "a classic case of…＝典型的……案例。",
+    "phr": [["a classic example","典型的例子"]]
+  },
+  "classical": {
+    "near": [["classic","adj. 經典的","★ classical＝古典的（music/art）；classic＝經典/典型的"]],
+    "gram": "形容詞：classical music／literature。",
+    "ext": "classical 多指古希臘羅馬或古典時期。",
+    "phr": [["classical music","古典音樂"]]
+  },
+  "excellence": {
+    "near": [["excellent","adj. 優秀的","excellence 名詞；excellent 形容詞"]],
+    "gram": "不可數：academic excellence（卓越的學業表現）。",
+    "ext": "strive for excellence＝追求卓越。",
+    "phr": [["academic excellence","學業卓越"]]
+  },
+  "excellent": {
+    "near": [["excellence","n. 卓越","excellent 形容詞；excellence 名詞"]],
+    "gram": "形容詞：an excellent idea（極好的）。",
+    "ext": "= outstanding／superb。",
+    "phr": [["an excellent idea","極好的主意"]]
+  },
+  "in large part": {
+    "near": [["largely","adv. 大部分","in large part＝在很大程度上（＝largely）"]],
+    "gram": "副詞片語：It's due in large part to luck.",
+    "ext": "= mostly／to a large extent。",
+    "phr": [["in large part","在很大程度上"]]
+  },
+  "bring back": {
+    "near": [["take back","片語 拿回；收回","bring back＝帶回/歸還/使想起；take back（朝說話者反方向）拿回"]],
+    "gram": "可分片語動詞：bring back memories（勾起回憶）；bring sth back。",
+    "ext": "bring back memories＝喚起回憶。",
+    "phr": [["bring back memories","勾起回憶"]]
+  },
+  "on time": {
+    "near": [["in time","片語 及時","★ on time＝準時（照表定）；in time＝及時（趕得上）"]],
+    "gram": "副詞片語：arrive on time（準時到）。",
+    "ext": "right on time＝分秒不差。",
+    "phr": [["arrive on time","準時抵達"]]
+  },
+  "without a doubt": {
+    "near": [["no doubt","片語 無疑","without a doubt＝毫無疑問（更強調確定）"]],
+    "gram": "插入語放句首：Without a doubt, she's the best.",
+    "ext": "= undoubtedly／definitely。",
+    "phr": [["without a doubt","毫無疑問"]]
+  }
+}

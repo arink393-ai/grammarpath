@@ -1,0 +1,206 @@
+{
+  "overflow": {
+    "near": [["overflow","vi./n. 溢出","over- + flow；比喻 overflow with（充滿）"]],
+    "gram": "不及物：The river overflowed.；overflow with sth（滿溢）。",
+    "ext": "filled to overflowing＝滿到溢出來。",
+    "phr": [["overflow with sth","充滿／滿溢著……"]]
+  },
+  "narrow": {
+    "near": [["wide","adj. 寬的","相反詞"],["marrow","n. 骨髓","拼法近，意思不同"]],
+    "gram": "形容詞（a narrow street）或動詞（narrow down＝縮小範圍）。",
+    "ext": "a narrow escape＝死裡逃生。",
+    "phr": [["narrow down","縮小範圍"]]
+  },
+  "extent": {
+    "near": [["extend","vt. 延伸","extent 名詞（程度）；extend 動詞"],["extend","（相關字）","to some extent＝在某種程度上"]],
+    "gram": "單數/不可數：to some/a large extent（在某種/很大程度上）；the extent of sth。",
+    "ext": "to such an extent that…＝到……的程度。",
+    "phr": [["to some extent","在某種程度上"]]
+  },
+  "decline": {
+    "near": [["decrease","vi. 減少","decline 偏『（緩慢）衰退』，也指『婉拒』；decrease 偏『數量減少』"]],
+    "gram": "不及物/名詞：decline sharply；a decline in sth；also 及物 decline an invitation（婉拒）。",
+    "ext": "on the decline＝走下坡。",
+    "phr": [["a decline in sth","……的下降"],["decline an invitation","婉拒邀請"]]
+  },
+  "dramatically": {
+    "near": [["dramatic","adj. 顯著的","dramatically 副詞；dramatic 形容詞"]],
+    "gram": "副詞：increase dramatically（大幅/急遽地）。",
+    "ext": "= sharply／drastically。",
+    "phr": [["increase dramatically","急遽增加"]]
+  },
+  "dramatic": {
+    "near": [["drama","n. 戲劇","dramatic 形容詞；drama 名詞"]],
+    "gram": "形容詞：a dramatic change／increase（顯著的/戲劇性的）。",
+    "ext": "也指『誇張戲劇化的』。",
+    "phr": [["a dramatic change","劇烈的變化"]]
+  },
+  "flock": {
+    "near": [["flcok（拼錯）","正確 flock","注意 flock；也別和 block 混"]],
+    "gram": "不及物/名詞：tourists flock to（蜂擁而至）；a flock of birds/sheep（一群）。",
+    "ext": "Birds of a feather flock together.（物以類聚）。",
+    "phr": [["flock to a place","蜂擁前往某地"]]
+  },
+  "expansion": {
+    "near": [["expand","vt. 擴大","expansion 名詞；expand 動詞"]],
+    "gram": "可不可數：business expansion；an expansion of sth。",
+    "ext": "相反 contraction（收縮）。",
+    "phr": [["business expansion","業務擴張"]]
+  },
+  "expand": {
+    "near": [["expend","vt. 花費","★ 拼法近：expand 擴大；expend 耗費"],["expansion","n. 擴張","expand 動詞；expansion 名詞"]],
+    "gram": "及物/不及物：expand a business；The gas expands.",
+    "ext": "expand on sth＝詳述。",
+    "phr": [["expand a business","拓展事業"]]
+  },
+  "invasion": {
+    "near": [["invade","vt. 入侵","invasion 名詞；invade 動詞"]],
+    "gram": "可數：an invasion of sth；an invasion of privacy（侵犯隱私）。",
+    "ext": "a military invasion＝軍事入侵。",
+    "phr": [["an invasion of privacy","侵犯隱私"]]
+  },
+  "invade": {
+    "near": [["invasion","n. 入侵","invade 動詞；invasion 名詞"],["evade","vt. 逃避","拼法近，意思不同"]],
+    "gram": "及物：invade a country；invade sb's privacy。",
+    "ext": "be invaded by tourists＝被遊客淹沒。",
+    "phr": [["invade a country","入侵一國"]]
+  },
+  "complaint": {
+    "near": [["complain","vi. 抱怨","complaint 名詞；complain 動詞"],["compliment","n. 稱讚","★ 意思相反：complaint 抱怨；compliment 稱讚"]],
+    "gram": "可數：make/file a complaint (about sth)。",
+    "ext": "a customer complaint＝客訴。",
+    "phr": [["make a complaint","投訴"]]
+  },
+  "complain": {
+    "near": [["complaint","n. 抱怨","complain 動詞；complaint 名詞"]],
+    "gram": "不及物：complain about/of sth；complain to sb。",
+    "ext": "I can't complain.＝（還不錯）沒什麼好抱怨的。",
+    "phr": [["complain about sth","抱怨某事"]]
+  },
+  "thoughtless": {
+    "near": [["thoughtful","adj. 體貼的","★ 意思相反：thoughtless＝欠考慮/不體貼；thoughtful＝體貼的"]],
+    "gram": "形容詞：a thoughtless remark（欠考慮的話）。",
+    "ext": "thoughtless 由 thought + -less。",
+    "phr": [["a thoughtless remark","欠考慮的話"]]
+  },
+  "thoughtful": {
+    "near": [["thoughtless","adj. 欠考慮的","相反詞"]],
+    "gram": "形容詞：a thoughtful gift／person（體貼的/深思的）。",
+    "ext": "How thoughtful of you!＝你真體貼！",
+    "phr": [["a thoughtful gift","貼心的禮物"]]
+  },
+  "tenant": {
+    "near": [["landlord","n. 房東","相對：tenant 房客 ↔ landlord 房東"],["tenet","n. 信條","拼法近，意思不同"]],
+    "gram": "可數：a tenant pays rent（房客付租）。",
+    "ext": "= renter。",
+    "phr": [["a tenant pays rent","房客付租金"]]
+  },
+  "landlord": {
+    "near": [["tenant","n. 房客","相反詞"],["landlady","n. 女房東","對應的女性用語"]],
+    "gram": "可數：rent from a landlord（向房東租）。",
+    "ext": "landlord 由 land + lord。",
+    "phr": [["rent from a landlord","向房東租屋"]]
+  },
+  "partial": {
+    "near": [["partially","adv. 部分地","partial 形容詞；partially 副詞"],["impartial","adj. 公正的","相反：partial 偏袒的 ↔ impartial 公正的"]],
+    "gram": "形容詞：a partial refund（部分的）；be partial to sth（偏愛）。",
+    "ext": "be partial to＝特別喜歡。",
+    "phr": [["a partial refund","部分退款"],["be partial to sth","偏愛某物"]]
+  },
+  "rent": {
+    "near": [["rental","n. 出租","rent 動詞/名詞（租金）；rental 名詞（出租/租賃）"]],
+    "gram": "及物/名詞：rent an apartment；pay the rent（付房租）。",
+    "ext": "for rent＝出租中（美式）。",
+    "phr": [["pay the rent","付房租"]]
+  },
+  "rental": {
+    "near": [["rent","vt. 租","rental 名詞/形容詞（租賃的）；rent 動詞/名詞"]],
+    "gram": "可不可數/形容詞：a car rental；rental costs（租金成本）。",
+    "ext": "a rental property＝出租房產。",
+    "phr": [["a car rental","租車"]]
+  },
+  "option": {
+    "near": [["optional","adj. 可選的","option 名詞；optional 形容詞"]],
+    "gram": "可數：have no option but to do（別無選擇）；keep one's options open。",
+    "ext": "= choice／alternative。",
+    "phr": [["have no option but to","別無選擇只能……"]]
+  },
+  "optional": {
+    "near": [["option","n. 選擇","optional 形容詞；option 名詞"],["compulsory","adj. 必修的","相反詞"]],
+    "gram": "形容詞：an optional course（選修的）。",
+    "ext": "相反 compulsory／mandatory。",
+    "phr": [["an optional course","選修課"]]
+  },
+  "measure": {
+    "near": [["measurement","n. 測量","measure 動詞/名詞；measurement 名詞"]],
+    "gram": "名詞（take measures＝採取措施）或動詞（measure sth＝測量）。",
+    "ext": "safety measures＝安全措施。",
+    "phr": [["take measures","採取措施"]]
+  },
+  "measurable": {
+    "near": [["measure","vt. 測量","measurable 形容詞；measure 動詞"]],
+    "gram": "形容詞：a measurable difference（可測量的/明顯的）。",
+    "ext": "相反 immeasurable。",
+    "phr": [["a measurable difference","可衡量的差異"]]
+  },
+  "measurement": {
+    "near": [["measure","vt. 測量","measurement 名詞；measure 動詞"]],
+    "gram": "可不可數：take measurements（量尺寸）；a unit of measurement。",
+    "ext": "body measurements＝身體尺寸。",
+    "phr": [["take measurements","量尺寸"]]
+  },
+  "license": {
+    "near": [["licence","n. 執照（英式名詞）","★ 美式 license 動/名詞皆可；英式名詞用 licence、動詞用 license"]],
+    "gram": "名詞/動詞：a driver's license；be licensed to do（獲准）。",
+    "ext": "a license plate＝車牌。",
+    "phr": [["a driver's license","駕照"]]
+  },
+  "thorough": {
+    "near": [["through","prep. 穿過","★ 拼法超像：thorough /ˈθɜːrə/ 徹底的；through /θruː/ 穿過"],["though","conj. 雖然","也易混"]],
+    "gram": "形容詞：a thorough investigation（徹底的）。副詞 thoroughly。",
+    "ext": "三兄弟 thorough/through/though 超常考。",
+    "phr": [["a thorough investigation","徹底的調查"]]
+  },
+  "strive": {
+    "near": [["strife","n. 衝突","strive 動詞（努力）；strife 名詞（紛爭）"]],
+    "gram": "不及物，三態 strive-strove-striven：strive for sth／strive to do。",
+    "ext": "strive for excellence＝追求卓越。",
+    "phr": [["strive for sth","力求某事"]]
+  },
+  "negative": {
+    "near": [["positive","adj. 正面的","相反詞"]],
+    "gram": "形容詞：a negative effect／attitude；檢測 test negative（陰性）。",
+    "ext": "a double negative＝雙重否定。",
+    "phr": [["a negative effect","負面影響"]]
+  },
+  "in question": {
+    "near": [["in doubt","片語 不確定","in question＝（正在談論的）討論中的；also『有疑問的』"]],
+    "gram": "放名詞後：the person in question（所談到的那個人）。",
+    "ext": "call sth into question＝對……提出質疑。",
+    "phr": [["the … in question","討論中的那個……"]]
+  },
+  "to such an extent that...": {
+    "near": [["so … that …","片語 如此……以致","to such an extent that＝到如此程度，以致於"]],
+    "gram": "to such an extent that + 子句：It grew to such an extent that…。",
+    "ext": "= so much that…。",
+    "phr": [["to such an extent that…","到……的程度，以致於……"]]
+  },
+  "be fed up (with)": {
+    "near": [["be sick of","片語 厭倦","同義；be fed up with sth＝受夠了、厭煩"]],
+    "gram": "be fed up with sth/sb (fed＝feed 的過去分詞)。",
+    "ext": "口語表達『受夠了』。",
+    "phr": [["be fed up with","受夠了……"]]
+  },
+  "throw up": {
+    "near": [["throw away","片語 丟棄","throw up＝嘔吐；throw away＝丟掉"]],
+    "gram": "不及物：feel like throwing up（想吐）。",
+    "ext": "= vomit（較委婉口語）。",
+    "phr": [["feel like throwing up","覺得想吐"]]
+  },
+  "take down": {
+    "near": [["take up","片語 開始從事","take down＝拆下/記下/扳倒；take up＝開始/佔用"]],
+    "gram": "可分片語動詞：take down a poster（拆下）；take down notes（記下）。",
+    "ext": "多義：拆除/記錄/擊倒。",
+    "phr": [["take down a poster","拆下海報"]]
+  }
+}

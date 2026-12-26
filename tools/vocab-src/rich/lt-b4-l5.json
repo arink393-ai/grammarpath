@@ -1,0 +1,230 @@
+{
+  "adventurous": {
+    "near": [["adventure","n. 冒險","adventurous 形容詞；adventure 名詞"]],
+    "gram": "形容詞：an adventurous spirit（愛冒險的）；be adventurous（勇於嘗試）。",
+    "ext": "口語指『敢嘗鮮的』：adventurous eater。",
+    "phr": [["an adventurous spirit","冒險精神"]]
+  },
+  "adventure": {
+    "near": [["adventurous","adj. 愛冒險的","adventure 名詞；adventurous 形容詞"]],
+    "gram": "可不可數：go on an adventure；a sense of adventure。",
+    "ext": "an adventure story＝冒險故事。",
+    "phr": [["go on an adventure","去冒險"]]
+  },
+  "indigenous": {
+    "near": [["native","adj. 本地的","近義；indigenous 較正式，常指『原住民/原生種』"]],
+    "gram": "be indigenous to a place（原產於）。發音 /ɪnˈdɪdʒənəs/。",
+    "ext": "indigenous peoples＝原住民族。",
+    "phr": [["be indigenous to","原產於……"]]
+  },
+  "tribe": {
+    "near": [["tribal","adj. 部落的","tribe 名詞；tribal 形容詞"]],
+    "gram": "可數：a nomadic tribe（遊牧部落）。",
+    "ext": "tribe 也口語指『一群同好』。",
+    "phr": [["a nomadic tribe","遊牧部落"]]
+  },
+  "tribal": {
+    "near": [["tribe","n. 部落","tribal 形容詞；tribe 名詞"]],
+    "gram": "形容詞：tribal customs／art（部落的）。",
+    "ext": "tribal leader＝部落首領。",
+    "phr": [["tribal customs","部落習俗"]]
+  },
+  "span": {
+    "near": [["spin","vi. 旋轉","拼法近，意思不同"]],
+    "gram": "及物/名詞：span centuries（橫跨數世紀）；a lifespan（壽命）；attention span（專注時間）。",
+    "ext": "a wingspan＝翼展。",
+    "phr": [["span centuries","橫跨數個世紀"]]
+  },
+  "multiple": {
+    "near": [["multiply","vt. 增加","multiple 形容詞/名詞；multiply 動詞"]],
+    "gram": "形容詞 only before noun：multiple choices／reasons（多個的）。",
+    "ext": "multiple-choice questions＝選擇題。",
+    "phr": [["multiple reasons","多個原因"]]
+  },
+  "multiply": {
+    "near": [["multiple","adj. 多個的","multiply 動詞；multiple 形容詞"]],
+    "gram": "及物/不及物：multiply A by B（乘）；Bacteria multiply.（繁殖/倍增）。",
+    "ext": "相反 divide（除）。",
+    "phr": [["multiply rapidly","迅速倍增"]]
+  },
+  "prosperous": {
+    "near": [["prosperity","n. 繁榮","prosperous 形容詞；prosperity 名詞；prosper 動詞"]],
+    "gram": "形容詞：a prosperous nation（繁榮的）。",
+    "ext": "= thriving／affluent。",
+    "phr": [["a prosperous nation","繁榮的國家"]]
+  },
+  "prosperity": {
+    "near": [["prosper","vi. 繁榮","prosperity 名詞；prosper 動詞"]],
+    "gram": "不可數：economic prosperity（經濟繁榮）。",
+    "ext": "peace and prosperity＝太平盛世。",
+    "phr": [["economic prosperity","經濟繁榮"]]
+  },
+  "prosper": {
+    "near": [["prosperous","adj. 繁榮的","prosper 動詞；prosperous 形容詞"],["proper","adj. 適當的","拼法近，意思不同"]],
+    "gram": "不及物：businesses prosper（興旺）。",
+    "ext": "= thrive／flourish。",
+    "phr": [["businesses prosper","生意興隆"]]
+  },
+  "plentiful": {
+    "near": [["plenty","n./pron. 大量","plentiful 形容詞；plenty 名詞/代名詞"]],
+    "gram": "形容詞：a plentiful supply（充足的）。",
+    "ext": "= abundant。",
+    "phr": [["a plentiful supply","充足的供應"]]
+  },
+  "plenty": {
+    "near": [["plentiful","adj. 充足的","plenty 名詞/代名詞；plentiful 形容詞"]],
+    "gram": "plenty of + 可數/不可數：plenty of time／books。",
+    "ext": "= a lot of。",
+    "phr": [["plenty of","大量的"]]
+  },
+  "elaborate": {
+    "near": [["elaborate","adj./v. 精細的；詳述","形容詞 /ɪˈlæbərət/（精細的）；動詞 /ɪˈlæbəreɪt/（詳述），尾音不同"]],
+    "gram": "形容詞 an elaborate design；動詞 elaborate on sth（詳細說明）。",
+    "ext": "Could you elaborate?＝可以再說詳細一點嗎？",
+    "phr": [["elaborate on sth","詳細說明某事"]]
+  },
+  "appeal": {
+    "near": [["appealing","adj. 吸引人的","appeal 動詞/名詞；appealing 形容詞"],["apple","（拼法近，避免）","注意 appeal 雙 e 單 l… 其實 ap-peal"]],
+    "gram": "appeal to sb（吸引/懇求）；appeal for sth（呼籲）；名詞 have appeal（有吸引力）。",
+    "ext": "appeal to sb＝對某人有吸引力。",
+    "phr": [["appeal to sb","吸引某人；向某人呼籲"]]
+  },
+  "shallow": {
+    "near": [["swallow","vt. 吞","拼法近，意思不同"],["deep","adj. 深的","相反詞"]],
+    "gram": "形容詞：shallow water（淺水）；也比喻『膚淺的』：a shallow person。",
+    "ext": "the shallow end＝（泳池）淺水區。",
+    "phr": [["shallow water","淺水"]]
+  },
+  "species": {
+    "near": [["specie（少用）","正確 species","★ 單複數同形：one species／many species（不說 a specie）"]],
+    "gram": "單複數同形：an endangered species；several species。",
+    "ext": "the human species＝人類這個物種。",
+    "phr": [["an endangered species","瀕危物種"]]
+  },
+  "harmony": {
+    "near": [["harmonious","adj. 和諧的","harmony 名詞；harmonious 形容詞"]],
+    "gram": "不可數：live in harmony (with)（和睦共處）。",
+    "ext": "in harmony with nature＝與自然和諧。",
+    "phr": [["live in harmony","和睦共處"]]
+  },
+  "harvest": {
+    "near": [["harness","vt. 利用","拼法有點像，意思不同"]],
+    "gram": "可不可數名詞/動詞：a good harvest（豐收）；harvest crops（收割）。",
+    "ext": "the harvest season＝收穫季節。",
+    "phr": [["a good harvest","豐收"]]
+  },
+  "guarantee": {
+    "near": [["guard","vt. 守衛","字首 guar- 相同，意思不同"]],
+    "gram": "及物/名詞：guarantee (that)…；guarantee to do；a money-back guarantee（退款保證）。注意拼字 guar-an-tee。",
+    "ext": "There's no guarantee that…＝不保證……。",
+    "phr": [["guarantee that…","保證……"]]
+  },
+  "guideline": {
+    "near": [["guide","n. 指南","guideline＝（具體）準則/方針；guide＝嚮導/指南"]],
+    "gram": "常複數：follow the guidelines（遵循準則）。",
+    "ext": "safety guidelines＝安全守則。",
+    "phr": [["follow the guidelines","遵循準則"]]
+  },
+  "private": {
+    "near": [["privacy","n. 隱私","private 形容詞；privacy 名詞"],["public","adj. 公共的","相反詞"]],
+    "gram": "形容詞：private property／life（私人的）；in private（私下）。",
+    "ext": "a private matter＝私事。",
+    "phr": [["in private","私下地"]]
+  },
+  "privacy": {
+    "near": [["private","adj. 私人的","privacy 名詞；private 形容詞"]],
+    "gram": "不可數：invade sb's privacy（侵犯隱私）；a privacy policy。發音 /ˈpraɪvəsi/。",
+    "ext": "protect one's privacy＝保護隱私。",
+    "phr": [["invade sb's privacy","侵犯某人的隱私"]]
+  },
+  "sample": {
+    "near": [["example","n. 例子","字尾像；sample＝樣本/試吃；example＝例子"]],
+    "gram": "名詞/動詞：a free sample；sample the food（試吃）。",
+    "ext": "a sample size＝樣本數。",
+    "phr": [["a free sample","免費樣品"]]
+  },
+  "spoil": {
+    "near": [["spill","vt. 灑出","拼法近，意思不同"],["soil","n. 土壤","拼法近，意思不同"]],
+    "gram": "及物：spoil the fun／a child（破壞/寵壞）。三態 spoil-spoilt/spoiled。",
+    "ext": "a spoiler＝（劇情）爆雷。",
+    "phr": [["spoil the fun","掃興"]]
+  },
+  "consequence": {
+    "near": [["consequent","adj. 隨之而來的","consequence 名詞；consequent 形容詞"]],
+    "gram": "可數：face the consequences（承擔後果）；as a consequence（因此）。",
+    "ext": "serious consequences＝嚴重後果。",
+    "phr": [["face the consequences","承擔後果"]]
+  },
+  "consequent": {
+    "near": [["consequence","n. 後果","consequent 形容詞；consequence 名詞"],["subsequent","adj. 隨後的","拼法尾段像，意思相近"]],
+    "gram": "形容詞 only before noun：the consequent damage（隨之而來的）。",
+    "ext": "副詞 consequently＝因此。",
+    "phr": [["the consequent damage","隨之而來的損害"]]
+  },
+  "dive": {
+    "near": [["dove","(dive 過去式之一)","dive 三態 dive-dived/dove-dived"]],
+    "gram": "不及物：dive into water；dive into a project（投入）。名詞 take a dive。",
+    "ext": "scuba diving＝水肺潛水。",
+    "phr": [["dive into","跳入；投入"]]
+  },
+  "disturb": {
+    "near": [["disturbance","n. 干擾","disturb 動詞；disturbance 名詞"]],
+    "gram": "及物：disturb sb（打擾）；Do Not Disturb（請勿打擾）。",
+    "ext": "disturbing（事物）＝令人不安的。",
+    "phr": [["Do Not Disturb","請勿打擾"]]
+  },
+  "disturbance": {
+    "near": [["disturb","vt. 打擾","disturbance 名詞；disturb 動詞"]],
+    "gram": "可不可數：cause a disturbance（引起騷動）。",
+    "ext": "a public disturbance＝妨害公共安寧。",
+    "phr": [["cause a disturbance","引起騷動"]]
+  },
+  "wisdom": {
+    "near": [["wise","adj. 聰明的","wisdom 名詞；wise 形容詞"]],
+    "gram": "不可數：words of wisdom（至理名言）；conventional wisdom（普遍看法）。",
+    "ext": "a wisdom tooth＝智齒。",
+    "phr": [["words of wisdom","至理名言"]]
+  },
+  "inhabitant": {
+    "near": [["inhabit","vt. 居住於","inhabitant＝居民（人/動物）；inhabit 動詞"],["habitat","n. 棲地","字根相同"]],
+    "gram": "可數：the inhabitants of a region（居民）。",
+    "ext": "= resident／dweller。",
+    "phr": [["the inhabitants of","……的居民"]]
+  },
+  "inhabit": {
+    "near": [["inhabitant","n. 居民","inhabit 動詞；inhabitant 名詞"],["inhibit","vt. 抑制","★ 拼法近：inhabit 居住；inhibit 抑制"]],
+    "gram": "及物（無介系詞）：animals inhabit the forest（棲息於）。",
+    "ext": "常被動 be inhabited by。",
+    "phr": [["inhabit the forest","棲息於森林"]]
+  },
+  "under one’s wing": {
+    "near": [["take sb under one's wing","片語 照顧提攜","under one's wing＝在某人的羽翼/庇護下"]],
+    "gram": "固定意象片語：take sb under one's wing（提攜照顧某人）。",
+    "ext": "源自母鳥護雛的意象。",
+    "phr": [["take sb under one's wing","庇護／提攜某人"]]
+  },
+  "come with": {
+    "near": [["come along with","片語 伴隨","come with＝（附帶）隨附；也指『跟……一起來』"]],
+    "gram": "片語動詞：Freedom comes with responsibility.（自由伴隨著責任）。",
+    "ext": "常表『附帶、隨之而來』。",
+    "phr": [["come with","伴隨；隨附"]]
+  },
+  "to come": {
+    "near": [["coming","adj. 即將到來的","to come＝（放名詞後）未來的；在將來"]],
+    "gram": "放名詞後：for years to come（未來好幾年）；the best is yet to come。",
+    "ext": "the years to come＝未來的歲月。",
+    "phr": [["for years to come","未來許多年"]]
+  },
+  "a fish out of water": {
+    "near": [["out of place","片語 格格不入","a fish out of water＝（在陌生環境）渾身不自在的人"]],
+    "gram": "固定比喻片語：feel like a fish out of water。",
+    "ext": "強調『不得其所、格格不入』。",
+    "phr": [["a fish out of water","格格不入的人"]]
+  },
+  "in the same boat": {
+    "near": [["in the same situation","片語 處境相同","in the same boat＝同舟共濟（面臨相同困境）"]],
+    "gram": "固定比喻片語：We're all in the same boat.",
+    "ext": "強調『大家處境一樣（都不好）』。",
+    "phr": [["in the same boat","面臨相同的困境"]]
+  }
+}

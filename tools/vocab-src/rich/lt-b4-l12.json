@@ -1,0 +1,152 @@
+{
+  "witness": {
+    "near": [["eyewitness","n. 目擊者","witness＝目擊/見證（動詞）或證人（名詞）；eyewitness 目擊證人"]],
+    "gram": "及物：witness an event（目睹）；名詞 a witness to sth。",
+    "ext": "bear witness to＝見證。",
+    "phr": [["witness an event","目睹事件"]]
+  },
+  "solidarity": {
+    "near": [["solid","adj. 堅固的","字根相關；solidarity＝（團體）團結一致"]],
+    "gram": "不可數：in solidarity with（聲援）；show solidarity。",
+    "ext": "強調『同舟共濟的團結』。",
+    "phr": [["in solidarity with","聲援；與……團結一致"]]
+  },
+  "atmosphere": {
+    "near": [["atmospheric","adj. 大氣的","atmosphere 名詞；atmospheric 形容詞"]],
+    "gram": "可不可數：a relaxed atmosphere（氣氛）；the atmosphere（大氣層）。",
+    "ext": "a lively atmosphere＝熱鬧的氣氛。",
+    "phr": [["a relaxed atmosphere","輕鬆的氣氛"]]
+  },
+  "legend": {
+    "near": [["legendary","adj. 傳奇的","legend 名詞；legendary 形容詞"]],
+    "gram": "可不可數：an urban legend（都市傳說）；a living legend（傳奇人物）。",
+    "ext": "legend has it that…＝傳說……。",
+    "phr": [["a living legend","傳奇人物"]]
+  },
+  "competitor": {
+    "near": [["compete","vi. 競爭","competitor＝競爭者（人）；compete 動詞；competition 名詞"]],
+    "gram": "可數：a strong competitor（強勁對手）。",
+    "ext": "= rival／contestant。",
+    "phr": [["a strong competitor","強勁的對手"]]
+  },
+  "nationality": {
+    "near": [["national","adj. 全國的","nationality＝國籍；national 形容詞"],["nation","n. 國家","字根相同"]],
+    "gram": "可數：What's your nationality?（你是哪國人）。",
+    "ext": "dual nationality＝雙重國籍。",
+    "phr": [["What's your nationality?","你的國籍是？"]]
+  },
+  "outlet": {
+    "near": [["outlet","n. 出口；暢貨中心","多義：（情緒）宣洩出口、插座、暢貨中心、通路"]],
+    "gram": "可數：an outlet for sth（宣洩管道）；a power outlet（插座，美式）。",
+    "ext": "an outlet for stress＝紓壓的管道。",
+    "phr": [["an outlet for sth","……的宣洩管道"]]
+  },
+  "excess": {
+    "near": [["access","n. 途徑","★ 拼法近：excess 過量的；access 途徑/存取"],["excessive","adj. 過度的","形容詞形式"]],
+    "gram": "形容詞（excess baggage＝超重行李）或名詞（in excess of＝超過）。",
+    "ext": "to excess＝過度地。",
+    "phr": [["excess baggage","超重行李"]]
+  },
+  "stress": {
+    "near": [["stressful","adj. 有壓力的","stress 名詞/動詞；stressful 形容詞"]],
+    "gram": "不可數名詞/及物動詞：under stress（壓力下）；stress that…（強調）。",
+    "ext": "stress out＝（使）焦慮。",
+    "phr": [["under stress","在壓力之下"]]
+  },
+  "addicted": {
+    "near": [["addiction","n. 上癮","addicted 形容詞；addiction 名詞"]],
+    "gram": "be addicted to sth（對……上癮）——to 是介系詞，後接名詞/Ving。",
+    "ext": "addicted to one's phone＝手機成癮。",
+    "phr": [["be addicted to sth","對……上癮"]]
+  },
+  "endurance": {
+    "near": [["endure","vt. 忍受","endurance 名詞；endure 動詞"]],
+    "gram": "不可數：physical endurance（耐力）；an endurance test。",
+    "ext": "beyond endurance＝難以忍受。",
+    "phr": [["physical endurance","體能耐力"]]
+  },
+  "confidence": {
+    "near": [["confident","adj. 有信心的","confidence 名詞；confident 形容詞"]],
+    "gram": "不可數：have confidence in sb；gain/lose confidence。",
+    "ext": "self-confidence＝自信。in confidence＝私下保密地。",
+    "phr": [["have confidence in sb","對某人有信心"]]
+  },
+  "carbohydrate": {
+    "near": [["carb","n. 碳水（口語）","carbohydrate 的口語縮寫為 carb"]],
+    "gram": "可數，常複數：eat carbohydrates（攝取碳水）。",
+    "ext": "口語 carbs。",
+    "phr": [["eat carbohydrates","攝取碳水化合物"]]
+  },
+  "hydrated": {
+    "near": [["dehydrated","adj. 脫水的","相反詞：de- 表去除"],["hydrate","vt. 補水","hydrated 形容詞；hydrate 動詞"]],
+    "gram": "形容詞：stay hydrated（保持水分充足）。",
+    "ext": "由 hydrate + -ed。",
+    "phr": [["stay hydrated","保持水分充足"]]
+  },
+  "digest": {
+    "near": [["digestion","n. 消化","digest 動詞；digestion 名詞"]],
+    "gram": "及物/不及物：digest food（消化）；also 比喻『消化（資訊）』。名詞重音 /ˈdaɪdʒest/。",
+    "ext": "hard to digest＝難以消化/難以接受。",
+    "phr": [["digest food","消化食物"]]
+  },
+  "greasy": {
+    "near": [["grease","n. 油脂","greasy 形容詞；grease 名詞"],["grassy","adj. 多草的","拼法近，意思不同"]],
+    "gram": "形容詞：greasy food（油膩的）。",
+    "ext": "a greasy spoon＝廉價小餐館（俚語）。",
+    "phr": [["greasy food","油膩的食物"]]
+  },
+  "protein": {
+    "near": [["protect","vt. 保護","字首像，意思不同"]],
+    "gram": "不可數：a good source of protein（蛋白質來源）。發音 /ˈprəʊtiːn/。",
+    "ext": "high-protein diet＝高蛋白飲食。",
+    "phr": [["a source of protein","蛋白質來源"]]
+  },
+  "go the extra mile": {
+    "near": [["go all out","片語 全力以赴","go the extra mile＝多付出一點、加倍努力"]],
+    "gram": "固定片語：She always goes the extra mile for students.",
+    "ext": "強調『超出本分地努力』。",
+    "phr": [["go the extra mile","加倍努力"]]
+  },
+  "heat up": {
+    "near": [["cool down","片語 冷卻","相反；heat up＝加熱/（情勢）升溫"]],
+    "gram": "及物/不及物：heat up the soup；The debate heated up.（白熱化）。",
+    "ext": "= intensify（比喻義）。",
+    "phr": [["heat up","加熱；（情勢）升溫"]]
+  },
+  "keep in shape": {
+    "near": [["stay fit","片語 保持健康","keep/stay in shape＝保持良好體態/健康"]],
+    "gram": "固定片語：exercise to keep in shape。",
+    "ext": "相反 out of shape（體態走樣）。",
+    "phr": [["keep in shape","保持健康體態"]]
+  },
+  "push... to the limit": {
+    "near": [["push oneself","片語 逼自己","push sb/sth to the limit＝把……逼到極限"]],
+    "gram": "固定片語：The race pushed her to the limit.",
+    "ext": "表『逼到極限』。",
+    "phr": [["push sb to the limit","把某人逼到極限"]]
+  },
+  "get cold feet": {
+    "near": [["have second thoughts","片語 重新考慮","get cold feet＝臨陣退縮/膽怯"]],
+    "gram": "固定片語：He got cold feet before the wedding.",
+    "ext": "常用於婚禮/重大決定前。",
+    "phr": [["get cold feet","臨陣退縮"]]
+  },
+  "sign up": {
+    "near": [["sign in","片語 登入","★ sign up＝報名/註冊；sign in＝登入"]],
+    "gram": "不及物：sign up for a course／race（報名）。",
+    "ext": "= enroll／register。",
+    "phr": [["sign up for sth","報名參加某事"]]
+  },
+  "work one’s way up": {
+    "near": [["climb the ladder","片語 往上爬","work one's way up＝（靠努力）逐步晉升/進步"]],
+    "gram": "固定片語：work one's way up to manager。",
+    "ext": "強調『從基層一步步往上』。",
+    "phr": [["work one's way up","逐步晉升"]]
+  },
+  "before long": {
+    "near": [["soon","adv. 很快","before long＝不久（＝soon），放句首/句尾"]],
+    "gram": "時間副詞片語：Before long, she became famous.",
+    "ext": "別和 long before（很久以前）混。",
+    "phr": [["before long","不久後"]]
+  }
+}

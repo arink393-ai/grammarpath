@@ -1,0 +1,230 @@
+{
+  "sin": {
+    "near": [["sin","n. 罪（道德/宗教）","sin 偏『（道德/宗教）罪過』；crime 偏『（法律）犯罪』"]],
+    "gram": "可數：commit a sin（犯罪）。also 動詞。",
+    "ext": "a deadly sin＝（宗教）重罪。",
+    "phr": [["commit a sin","犯罪過"]]
+  },
+  "widowed": {
+    "near": [["widow","n. 寡婦","widowed 形容詞；widow 名詞"]],
+    "gram": "形容詞：a widowed mother（守寡的）；be widowed。",
+    "ext": "由 widow + -ed。",
+    "phr": [["a widowed mother","守寡的母親"]]
+  },
+  "widow": {
+    "near": [["widower","n. 鰥夫","widow＝寡婦（女）；widower＝鰥夫（男）"],["window","n. 窗","拼法近，意思不同"]],
+    "gram": "可數：a war widow（戰爭寡婦）。",
+    "ext": "相對 widower。",
+    "phr": [["a war widow","戰爭寡婦"]]
+  },
+  "widower": {
+    "near": [["widow","n. 寡婦","widower＝鰥夫（男）；widow＝寡婦（女）"]],
+    "gram": "可數：He is a widower.",
+    "ext": "字尾 -er 這裡指男性。",
+    "phr": [["a widower","鰥夫"]]
+  },
+  "appoint": {
+    "near": [["appointment","n. 任命；預約","appoint 動詞；appointment 名詞"],["disappoint","vt. 使失望","字根相關，意思不同"]],
+    "gram": "appoint sb (as/to) sth（任命）。被動 be appointed。",
+    "ext": "appoint a time＝約定時間。",
+    "phr": [["appoint sb as","任命某人為……"]]
+  },
+  "appointment": {
+    "near": [["appoint","vt. 任命","appointment 名詞；appoint 動詞"]],
+    "gram": "可數：make an appointment（預約）；a doctor's appointment。",
+    "ext": "by appointment＝需預約。",
+    "phr": [["make an appointment","預約"]]
+  },
+  "accuse": {
+    "near": [["accusation","n. 指控","accuse 動詞；accusation 名詞"],["excuse","vt. 原諒","拼法近，意思不同"]],
+    "gram": "accuse sb of (doing) sth（指控）——用 of。",
+    "ext": "被動 be accused of。",
+    "phr": [["accuse sb of sth","指控某人某事"]]
+  },
+  "accusation": {
+    "near": [["accuse","vt. 指控","accusation 名詞；accuse 動詞"]],
+    "gram": "可不可數：make an accusation (against sb)。",
+    "ext": "a false accusation＝誣告。",
+    "phr": [["make an accusation","提出指控"]]
+  },
+  "assault": {
+    "near": [["assist","vt. 協助","字首像，意思不同"],["assail","vt. 抨擊","字根相關"]],
+    "gram": "及物/名詞：assault sb；an assault on sth（攻擊）。",
+    "ext": "sexual/physical assault＝性/身體侵害。",
+    "phr": [["an assault on sth","對……的攻擊"]]
+  },
+  "alcohol": {
+    "near": [["alcoholic","adj./n. 含酒精的；酗酒者","alcohol 名詞（酒）；alcoholic 形容詞/名詞"]],
+    "gram": "不可數：drink alcohol；alcohol abuse。",
+    "ext": "alcohol-free＝無酒精的。",
+    "phr": [["drink alcohol","喝酒"]]
+  },
+  "alcoholic": {
+    "near": [["alcohol","n. 酒","alcoholic＝酗酒者/含酒精的；alcohol＝酒"]],
+    "gram": "名詞（a recovering alcoholic）或形容詞（an alcoholic drink）。",
+    "ext": "non-alcoholic＝不含酒精的。",
+    "phr": [["an alcoholic drink","含酒精的飲料"]]
+  },
+  "despise": {
+    "near": [["despite","prep. 儘管","★ 拼法近：despise 鄙視（動詞）；despite 儘管（介系詞）"]],
+    "gram": "及物（無進行式）：despise sb/sth（瞧不起）。",
+    "ext": "= look down on／scorn。",
+    "phr": [["despise sb","鄙視某人"]]
+  },
+  "criticism": {
+    "near": [["criticize","vt. 批評","criticism 名詞；criticize 動詞；critic 評論家"]],
+    "gram": "可不可數：constructive criticism；criticism of sth。",
+    "ext": "take criticism＝接受批評。",
+    "phr": [["constructive criticism","有建設性的批評"]]
+  },
+  "criticize": {
+    "near": [["criticism","n. 批評","criticize 動詞；criticism 名詞"]],
+    "gram": "及物：criticize sb for sth。英式拼 criticise。",
+    "ext": "相反 praise。",
+    "phr": [["criticize sb for sth","因某事批評某人"]]
+  },
+  "critical": {
+    "near": [["critic","n. 評論家","critical 形容詞（批判的/關鍵的/危急的）；critic 名詞（人）"]],
+    "gram": "be critical of sth（批評）；a critical moment（關鍵的/危急的）。",
+    "ext": "critical thinking＝批判性思考。",
+    "phr": [["be critical of sth","對……持批評態度"]]
+  },
+  "critic": {
+    "near": [["critical","adj. 批判的","critic＝評論家（人）；critical 形容詞"],["critique","n. 評論","相關字（一篇評論）"]],
+    "gram": "可數：a film critic（影評人）。",
+    "ext": "one's harshest critic＝最嚴厲的批評者。",
+    "phr": [["a film critic","影評人"]]
+  },
+  "comfort": {
+    "near": [["comfortable","adj. 舒服的","comfort 名詞/動詞；comfortable 形容詞"]],
+    "gram": "不可數名詞/及物動詞：comfort sb（安慰）；in comfort（舒適地）。",
+    "ext": "comfort food＝療癒食物；comfort zone＝舒適圈。",
+    "phr": [["comfort sb","安慰某人"],["comfort zone","舒適圈"]]
+  },
+  "version": {
+    "near": [["vision","n. 視力","拼法近，意思不同"]],
+    "gram": "可數：a new version；a different version of events（不同的說法）。",
+    "ext": "the latest version＝最新版本。",
+    "phr": [["a new version","新版本"]]
+  },
+  "meanwhile": {
+    "near": [["in the meantime","片語 同時","同義；meanwhile＝與此同時（一字副詞）"]],
+    "gram": "連接副詞放句首：Meanwhile, …（與此同時）。",
+    "ext": "= in the meantime。",
+    "phr": [["Meanwhile, …","與此同時，……"]]
+  },
+  "instinctively": {
+    "near": [["instinctive","adj. 本能的","instinctively 副詞；instinctive 形容詞；instinct 名詞"]],
+    "gram": "副詞：react instinctively（本能地）。",
+    "ext": "= automatically／without thinking。",
+    "phr": [["react instinctively","本能地反應"]]
+  },
+  "instinctive": {
+    "near": [["instinct","n. 本能","instinctive 形容詞；instinct 名詞"]],
+    "gram": "形容詞：an instinctive reaction（直覺的）。",
+    "ext": "= intuitive。",
+    "phr": [["an instinctive reaction","本能的反應"]]
+  },
+  "instinct": {
+    "near": [["instinctive","adj. 本能的","instinct 名詞；instinctive 形容詞"]],
+    "gram": "可不可數：follow one's instinct(s)（憑直覺）；a survival instinct。",
+    "ext": "a gut instinct＝直覺。",
+    "phr": [["follow one's instinct","憑直覺行事"]]
+  },
+  "jury": {
+    "near": [["injury","n. 傷害","拼法近，意思不同"]],
+    "gram": "可數（集合名詞）：the jury（陪審團）；a member of the jury。",
+    "ext": "The jury is out.＝尚無定論。",
+    "phr": [["the jury","陪審團"]]
+  },
+  "despair": {
+    "near": [["desperate","adj. 絕望的","despair 名詞/動詞；desperate 形容詞"],["repair","vt. 修理","韻腳像，意思不同"]],
+    "gram": "不可數名詞/不及物動詞：in despair（絕望地）；despair of sth（對……絕望）。",
+    "ext": "相反 hope。",
+    "phr": [["in despair","絕望地"]]
+  },
+  "sensible": {
+    "near": [["sensitive","adj. 敏感的","★ 超常考：sensible＝明智/合理的；sensitive＝敏感的"]],
+    "gram": "形容詞：a sensible decision（明智的）；be sensible about sth。",
+    "ext": "sensible shoes＝好穿實用的鞋。",
+    "phr": [["a sensible decision","明智的決定"]]
+  },
+  "moral": {
+    "near": [["morale","n. 士氣","★ 拼法/重音近：moral /ˈmɔːrəl/ 道德的；morale /məˈræl/ 士氣"],["morality","n. 道德","moral 形容詞；morality 名詞"]],
+    "gram": "形容詞（a moral issue）或名詞（the moral of the story＝寓意）。",
+    "ext": "moral support＝精神支持。",
+    "phr": [["a moral issue","道德議題"]]
+  },
+  "morality": {
+    "near": [["moral","adj. 道德的","morality 名詞；moral 形容詞"]],
+    "gram": "不可數：questions of morality（道德問題）。",
+    "ext": "相反 immorality。",
+    "phr": [["questions of morality","道德問題"]]
+  },
+  "sway": {
+    "near": [["swap","vt. 交換","拼法近，意思不同"],["sweep","vt. 掃","拼法近，意思不同"]],
+    "gram": "及物（sway sb＝影響/說服）或不及物（sway in the wind＝搖擺）。",
+    "ext": "hold sway＝有影響力/支配。",
+    "phr": [["sway sb","影響／打動某人"]]
+  },
+  "verdict": {
+    "near": [["verify","vt. 查證","字首像，意思不同"]],
+    "gram": "可數：reach/deliver a verdict（作出判決）；a guilty verdict。",
+    "ext": "口語指『評價、定論』。",
+    "phr": [["reach a verdict","作出判決"]]
+  },
+  "victory": {
+    "near": [["victor","n. 勝利者","victory＝勝利（事）；victor＝勝利者（人）"]],
+    "gram": "可不可數：win a victory；a victory over sb。",
+    "ext": "a landslide victory＝壓倒性勝利。",
+    "phr": [["win a victory","贏得勝利"]]
+  },
+  "victor": {
+    "near": [["victory","n. 勝利","victor＝人；victory＝事"],["victim","n. 受害者","★ 意思相反：victor 勝利者；victim 受害者"]],
+    "gram": "可數：the victor（勝利者）。較文學/正式。",
+    "ext": "= winner。",
+    "phr": [["the victor","勝利者"]]
+  },
+  "definitely": {
+    "near": [["definite","adj. 確定的","definitely 副詞；definite 形容詞"],["defiantly","adv. 反抗地","★ 拼法易混，意思不同"]],
+    "gram": "副詞加強：definitely true；回應 Definitely!（當然！）。",
+    "ext": "注意拼字 defin-ite-ly（不是 definately）。",
+    "phr": [["Definitely!","當然！"]]
+  },
+  "definite": {
+    "near": [["definitely","adv. 肯定地","definite 形容詞；definitely 副詞"]],
+    "gram": "形容詞：a definite answer（明確的）。",
+    "ext": "the definite article＝定冠詞 the。",
+    "phr": [["a definite answer","明確的答覆"]]
+  },
+  "stand up for": {
+    "near": [["stand for","片語 代表","★ stand up for＝為……挺身維護；stand for＝代表"]],
+    "gram": "片語動詞＋受詞：stand up for one's rights／oneself。",
+    "ext": "= defend／support。",
+    "phr": [["stand up for one's rights","捍衛自己的權利"]]
+  },
+  "hold one’s head up": {
+    "near": [["hold one's head high","片語 抬頭挺胸","hold one's head up (high)＝抬頭挺胸（有尊嚴）"]],
+    "gram": "固定意象片語：Hold your head up high.",
+    "ext": "表『保持尊嚴、不氣餒』。",
+    "phr": [["hold one's head up high","抬頭挺胸"]]
+  },
+  "come over": {
+    "near": [["come across","片語 偶然發現","come over＝（到某人處）過來；also『（情緒）突然襲來』"]],
+    "gram": "不及物：come over (to my place)（過來）；What came over you?（你怎麼了？）。",
+    "ext": "come over for dinner＝過來吃晚餐。",
+    "phr": [["come over","過來"]]
+  },
+  "scare…off": {
+    "near": [["scare away","片語 嚇跑","同義；scare sb off＝把某人嚇跑"]],
+    "gram": "可分片語動詞：scare off customers（嚇跑顧客）。",
+    "ext": "= frighten away。",
+    "phr": [["scare sb off","把某人嚇跑"]]
+  },
+  "have high hopes": {
+    "near": [["have faith in","片語 對……有信心","have high hopes (for sb/sth)＝對……抱很大期望"]],
+    "gram": "have high hopes for sb/of doing sth。",
+    "ext": "表『寄予厚望』。",
+    "phr": [["have high hopes for sb","對某人寄予厚望"]]
+  }
+}
