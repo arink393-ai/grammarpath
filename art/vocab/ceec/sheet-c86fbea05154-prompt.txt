@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: loosen (v.); meaning: 鬆開; example: He loosened his tie.; 他鬆開了領帶。
+Cell 2: anniversary (n.); meaning: 週年紀念; example: Today is our wedding anniversary.; 今天是我們的結婚週年紀念日。
+Cell 3: cube (n.); meaning: 立方體；塊; example: Put some ice cubes in the glass.; 在杯子裡放一些冰塊。
+Cell 4: volunteer (n./v.); meaning: 志工；自願; example: She works as a volunteer at the hospital.; 她在醫院當志工。
+Cell 5: colleague (n.); meaning: 同事; example: She is my colleague.; 她是我的同事。
+Cell 6: regulate (v.); meaning: 調節；管理; example: The government regulates prices.; 政府管理物價。
+Cell 7: cord (n.); meaning: 繩；電線; example: The phone cord is too short.; 電話線太短了。
+Cell 8: recipe (n.); meaning: 食譜; example: Can you give me the recipe?; 你可以給我食譜嗎？
+Cell 9: yawn (v./n.); meaning: 打呵欠; example: He yawned because he was tired.; 他打呵欠，因為他累了。
+Cell 10: surrender (v./n.); meaning: 投降; example: The army surrendered.; 軍隊投降了。
+Cell 11: thoughtful (adj.); meaning: 體貼的; example: It was thoughtful of you to call.; 你打電話來真是體貼。
+Cell 12: instruct (v.); meaning: 指示；教導; example: The teacher instructed us to sit down.; 老師指示我們坐下。

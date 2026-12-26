@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: mutual (adj.); meaning: 相互的；共同的; example: We have mutual friends.; 我們有共同的朋友。
+Cell 2: calculation (n.); meaning: 計算; example: My calculation was wrong.; 我算錯了。
+Cell 3: gown (n.); meaning: 長禮服; example: She wore a beautiful gown to the party.; 她穿了一件漂亮的禮服去派對。
+Cell 4: philosopher (n.); meaning: 哲學家; example: Confucius was a great philosopher.; 孔子是一位偉大的哲學家。
+Cell 5: privilege (n.); meaning: 特權；榮幸; example: It's a privilege to meet you.; 能見到您是我的榮幸。
+Cell 6: universal (adj.); meaning: 普遍的; example: Music is a universal language.; 音樂是一種世界共通的語言。
+Cell 7: participation (n.); meaning: 參與; example: Thank you for your participation.; 謝謝你的參與。
+Cell 8: mill (n.); meaning: 磨坊；工廠; example: The old mill is by the river.; 那座老磨坊在河邊。
+Cell 9: plumber (n.); meaning: 水電工; example: Call a plumber to fix the pipe.; 打電話叫水電工來修水管。
+Cell 10: overcoat (n.); meaning: 大衣; example: Put on your overcoat. It's cold.; 穿上大衣，天氣很冷。
+Cell 11: reference (n.); meaning: 參考；提及; example: Keep this book for reference.; 留著這本書作參考。
+Cell 12: calculate (v.); meaning: 計算; example: Calculate the total cost.; 算出總費用。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cooperate (v.); meaning: 合作; example: We need to cooperate.; 我們需要合作。
+Cell 2: dew (n.); meaning: 露水; example: The grass is wet with dew.; 草地上沾滿了露水。
+Cell 3: pessimistic (adj.); meaning: 悲觀的; example: Don't be so pessimistic.; 別那麼悲觀。
+Cell 4: chew (v.); meaning: 咀嚼; example: Chew your food well.; 食物要好好咀嚼。
+Cell 5: prosperous (adj.); meaning: 繁榮的; example: Taipei is a prosperous city.; 台北是一座繁榮的城市。
+Cell 6: flee (v.); meaning: 逃跑; example: People had to flee the fire.; 人們不得不逃離火災。
+Cell 7: frustrate (v.); meaning: 使挫折; example: The problem frustrated him.; 這個問題讓他很挫折。
+Cell 8: splendid (adj.); meaning: 壯麗的；極好的; example: We had a splendid view of the city.; 我們能欣賞城市的絕佳景色。
+Cell 9: hive (n.); meaning: 蜂巢; example: The bees returned to the hive.; 蜜蜂回到蜂巢。
+Cell 10: messenger (n.); meaning: 信差; example: The messenger delivered the letter.; 信差送來了信。
+Cell 11: marathon (n.); meaning: 馬拉松; example: She ran a marathon last year.; 她去年跑了一場馬拉松。
+Cell 12: respectful (adj.); meaning: 恭敬的; example: Be respectful to your elders.; 要尊敬長輩。
