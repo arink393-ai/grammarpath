@@ -23281,6 +23281,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "indicate": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "指出；表示",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "runner": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "跑者",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "smooth": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "平滑的；順利的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "manner": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "方式；禮貌（複數）",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "education": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "教育",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relationship": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "關係",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discovery": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "發現",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "seesaw": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "蹺蹺板",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "positive": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "正面的；積極的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strawberry": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "草莓",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "score": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "分數；得分",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "military": {
+      "file": "art/vocab/ceec/sheet-e8d78c034c13.webp",
+      "status": "reviewed",
+      "alt": "軍事的；軍隊",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "introduce": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "介紹",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "title": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "標題；稱號",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plus": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "加",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "roof": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "屋頂",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "purple": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "紫色（的）",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "emotion": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "情緒",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mirror": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "鏡子",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "approach": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "方法；接近",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goose": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "鵝",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "generous": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "慷慨的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "force": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "力量；強迫",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "role": {
+      "file": "art/vocab/ceec/sheet-1f0bfa753732.webp",
+      "status": "reviewed",
+      "alt": "角色",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scare": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "驚嚇",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "marry": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "和…結婚",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "worth": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "值得的；值…錢",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "handle": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "處理；把手",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coast": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "海岸",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "principle": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "原則",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fireman": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "消防員",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "settle": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "定居；解決",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "director": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "導演；主管",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obvious": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "明顯的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "among": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "在…之中（三者以上）",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "text": {
+      "file": "art/vocab/ceec/sheet-5c11395f683a.webp",
+      "status": "reviewed",
+      "alt": "文本；傳簡訊",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forest": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "森林",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "backward": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "向後",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "actual": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "實際的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trial": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "審判；試驗",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pride": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "驕傲；自尊",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goal": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "目標；球門",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guide": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "導遊；引導",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aid": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "幫助；援助",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "essay": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "文章；短文",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grain": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "穀物；顆粒",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shelf": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "架子",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refuse": {
+      "file": "art/vocab/ceec/sheet-eb1cc7afc0a1.webp",
+      "status": "reviewed",
+      "alt": "拒絕",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

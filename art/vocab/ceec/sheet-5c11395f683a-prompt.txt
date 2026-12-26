@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: scare (v./n.); meaning: 驚嚇; example: The loud noise scared the baby.; 巨大的聲響嚇到了寶寶。
+Cell 2: marry (v.); meaning: 和…結婚; example: Will you marry me?; 你願意嫁給我嗎？
+Cell 3: worth (adj.); meaning: 值得的；值…錢; example: The movie is worth watching.; 這部電影值得一看。
+Cell 4: handle (v./n.); meaning: 處理；把手; example: I can handle it.; 我可以處理。
+Cell 5: coast (n.); meaning: 海岸; example: We drove along the east coast.; 我們沿著東海岸開車。
+Cell 6: principle (n.); meaning: 原則; example: He has strong principles.; 他很有原則。
+Cell 7: fireman (n.); meaning: 消防員; example: The fireman saved the cat from the tree.; 消防員從樹上救下那隻貓。
+Cell 8: settle (v.); meaning: 定居；解決; example: They settled in Tainan after they retired.; 他們退休後在台南定居。
+Cell 9: director (n.); meaning: 導演；主管; example: The director made a great movie.; 導演拍了一部很棒的電影。
+Cell 10: obvious (adj.); meaning: 明顯的; example: The answer seemed obvious to everyone.; 答案對每個人來說似乎都很明顯。
+Cell 11: among (prep.); meaning: 在…之中（三者以上）; example: She is the tallest among her friends.; 她是朋友之中最高的。
+Cell 12: text (n./v.); meaning: 文本；傳簡訊; example: Text me when you get home.; 到家時傳訊息給我。

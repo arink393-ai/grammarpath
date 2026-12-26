@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: indicate (v.); meaning: 指出；表示; example: The sign indicates the way to the exit.; 這個標誌指出往出口的路。
+Cell 2: runner (n.); meaning: 跑者; example: She is a fast runner.; 她跑得很快。
+Cell 3: smooth (adj./v.); meaning: 平滑的；順利的; example: The baby's skin is soft and smooth.; 寶寶的皮膚又軟又滑。
+Cell 4: manner (n.); meaning: 方式；禮貌（複數）; example: He has good manners.; 他很有禮貌。
+Cell 5: education (n.); meaning: 教育; example: Education is important.; 教育很重要。
+Cell 6: relationship (n.); meaning: 關係; example: They have a good relationship with their neighbors.; 他們和鄰居關係很好。
+Cell 7: discovery (n.); meaning: 發現; example: The discovery of fire changed human life.; 火的發現改變了人類的生活。
+Cell 8: seesaw (n.); meaning: 蹺蹺板; example: The kids are playing on the seesaw.; 孩子們在玩蹺蹺板。
+Cell 9: positive (adj.); meaning: 正面的；積極的; example: Stay positive!; 保持正面！
+Cell 10: strawberry (n.); meaning: 草莓; example: I love strawberry ice cream.; 我愛草莓冰淇淋。
+Cell 11: score (n./v.); meaning: 分數；得分; example: What's the score?; 比數是多少？
+Cell 12: military (adj./n.); meaning: 軍事的；軍隊; example: He served in the military for a year.; 他在軍中服役一年。

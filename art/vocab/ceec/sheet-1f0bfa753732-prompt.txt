@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: introduce (v.); meaning: 介紹; example: Let me introduce myself.; 讓我自我介紹。
+Cell 2: title (n.); meaning: 標題；稱號; example: What's the title of the book?; 這本書的書名是什麼？
+Cell 3: plus (prep.); meaning: 加; example: Two plus three is five.; 二加三等於五。
+Cell 4: roof (n.); meaning: 屋頂; example: There is a cat on the roof.; 屋頂上有一隻貓。
+Cell 5: purple (adj./n.); meaning: 紫色（的）; example: She likes purple.; 她喜歡紫色。
+Cell 6: emotion (n.); meaning: 情緒; example: She hid her emotions.; 她隱藏了自己的情緒。
+Cell 7: mirror (n.); meaning: 鏡子; example: She looked at herself in the mirror.; 她看著鏡子裡的自己。
+Cell 8: approach (n./v.); meaning: 方法；接近; example: We need a new approach to this problem.; 我們需要用新方法處理這個問題。
+Cell 9: goose (n.); meaning: 鵝; example: The goose is swimming in the pond.; 鵝在池塘裡游泳。
+Cell 10: generous (adj.); meaning: 慷慨的; example: It was generous of you to share your lunch.; 你願意分享午餐真是大方。
+Cell 11: force (n./v.); meaning: 力量；強迫; example: Nobody can force you to do it.; 沒有人能強迫你做這件事。
+Cell 12: role (n.); meaning: 角色; example: She played the role of the queen.; 她飾演女王的角色。

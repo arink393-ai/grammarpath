@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: forest (n.); meaning: 森林; example: Many animals live in the forest.; 很多動物住在森林裡。
+Cell 2: backward (adv.); meaning: 向後; example: Don't walk backward.; 不要倒著走。
+Cell 3: actual (adj.); meaning: 實際的; example: The actual cost was higher than we expected.; 實際花費比我們預期的高。
+Cell 4: trial (n.); meaning: 審判；試驗; example: The new drug is still on trial.; 這種新藥還在試驗中。
+Cell 5: pride (n.); meaning: 驕傲；自尊; example: She takes pride in her work.; 她以自己的工作為榮。
+Cell 6: goal (n.); meaning: 目標；球門; example: My goal is to pass the exam.; 我的目標是通過考試。
+Cell 7: guide (n./v.); meaning: 導遊；引導; example: The guide showed us around the museum.; 導遊帶我們參觀博物館。
+Cell 8: aid (n./v.); meaning: 幫助；援助; example: The village needs food aid.; 這個村莊需要糧食援助。
+Cell 9: essay (n.); meaning: 文章；短文; example: Write an essay about your summer.; 寫一篇關於你暑假的短文。
+Cell 10: grain (n.); meaning: 穀物；顆粒; example: Rice is a grain.; 米是一種穀物。
+Cell 11: shelf (n.); meaning: 架子; example: Put the books on the shelf.; 把書放在架子上。
+Cell 12: refuse (v.); meaning: 拒絕; example: She refused to help me.; 她拒絕幫我。
