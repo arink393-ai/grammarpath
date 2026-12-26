@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sensitivity (n.); meaning: 敏感; example: She has a sensitivity to light.; 她對光很敏感。
+Cell 2: confession (n.); meaning: 坦白；認罪; example: He made a full confession.; 他完全認罪了。
+Cell 3: workshop (n.); meaning: 工作坊；工作室; example: I joined a writing workshop.; 我參加了一個寫作工作坊。
+Cell 4: pipeline (n.); meaning: 管線; example: The oil pipeline was damaged.; 輸油管受損了。
+Cell 5: document (n./v.); meaning: 文件；記錄; example: Please sign this document.; 請在這份文件上簽名。
+Cell 6: resident (n.); meaning: 居民; example: Local residents complained about the noise.; 當地居民抱怨噪音。
+Cell 7: cluster (n./v.); meaning: 群；串; example: A cluster of grapes hung from the vine.; 一串葡萄掛在藤上。
+Cell 8: residential (adj.); meaning: 住宅的; example: This is a quiet residential area.; 這是一個安靜的住宅區。
+Cell 9: competence (n.); meaning: 能力；勝任; example: She showed great competence in her job.; 她在工作上表現出很強的能力。
+Cell 10: comprehension (n.); meaning: 理解力; example: The test checks reading comprehension.; 這個測驗考閱讀理解。
+Cell 11: ranch (n.); meaning: 大牧場; example: They own a cattle ranch.; 他們擁有一座養牛場。
+Cell 12: monopoly (n.); meaning: 壟斷; example: The company has a monopoly on the market.; 這家公司壟斷了市場。

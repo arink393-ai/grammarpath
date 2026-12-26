@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: barren (adj.); meaning: 貧瘠的; example: The land is barren.; 這塊土地很貧瘠。
+Cell 2: random (adj.); meaning: 隨機的; example: The winners were chosen at random.; 得獎者是隨機選出的。
+Cell 3: traitor (n.); meaning: 叛徒; example: He was called a traitor.; 他被稱為叛徒。
+Cell 4: excessive (adj.); meaning: 過度的; example: Excessive drinking is bad for you.; 過度飲酒對你有害。
+Cell 5: cruise (n./v.); meaning: 郵輪之旅; example: We went on a cruise to Japan.; 我們搭郵輪去日本。
+Cell 6: reverse (v./adj./n.); meaning: 反轉；相反的; example: Put the car in reverse.; 把車子打到倒車檔。
+Cell 7: consent (n./v.); meaning: 同意; example: You need your parents' consent.; 你需要父母的同意。
+Cell 8: spectator (n.); meaning: 觀眾; example: Thousands of spectators watched the game.; 數千名觀眾觀看比賽。
+Cell 9: migration (n.); meaning: 遷徙；移居; example: Bird migration happens every autumn.; 鳥類每年秋天遷徙。
+Cell 10: patron (n.); meaning: 贊助者；顧客; example: He is a patron of the arts.; 他是藝術贊助者。
+Cell 11: justify (v.); meaning: 為…辯護；證明正當; example: Nothing can justify violence.; 沒有什麼能為暴力辯護。
+Cell 12: soak (v.); meaning: 浸泡；濕透; example: Soak the beans overnight.; 把豆子泡一個晚上。

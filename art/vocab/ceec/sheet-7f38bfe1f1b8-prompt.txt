@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: toll (n.); meaning: 通行費；死傷人數; example: The death toll rose to 100.; 死亡人數增加到一百人。
+Cell 2: arouse (v.); meaning: 引起；激起; example: The news aroused public interest.; 這則新聞引起大眾的興趣。
+Cell 3: tuition (n.); meaning: 學費; example: College tuition is expensive.; 大學學費很貴。
+Cell 4: opposition (n.); meaning: 反對; example: There was strong opposition to the plan.; 這個計畫遭到強烈反對。
+Cell 5: initiative (n.); meaning: 主動；新計畫; example: She took the initiative to clean the classroom.; 她主動打掃教室。
+Cell 6: depress (v.); meaning: 使沮喪; example: The bad news depressed him.; 壞消息使他沮喪。
+Cell 7: blur (n./v.); meaning: 模糊; example: Everything became a blur.; 一切都變得模糊了。
+Cell 8: senator (n.); meaning: 參議員; example: The senator gave a speech.; 那位參議員發表了演說。
+Cell 9: ragged (adj.); meaning: 破爛的; example: The boy wore ragged clothes.; 那個男孩穿著破爛的衣服。
+Cell 10: entrepreneur (n.); meaning: 企業家; example: He is a young entrepreneur.; 他是年輕的企業家。
+Cell 11: fraud (n.); meaning: 詐欺; example: He was arrested for fraud.; 他因詐欺被捕。
+Cell 12: terrify (v.); meaning: 使驚嚇; example: Spiders terrify me.; 蜘蛛讓我很害怕。

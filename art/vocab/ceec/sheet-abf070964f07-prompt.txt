@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: observer (n.); meaning: 觀察者; example: She is a careful observer.; 她是個細心的觀察者。
+Cell 2: acquaint (v.); meaning: 使認識; example: Let me acquaint you with the rules.; 讓我向你介紹規則。
+Cell 3: aisle (n.); meaning: 走道; example: Would you like a window seat or an aisle seat?; 你要靠窗還是靠走道的座位？
+Cell 4: pastry (n.); meaning: 酥皮點心; example: This bakery sells delicious pastries.; 這家麵包店賣美味的酥皮點心。
+Cell 5: frontier (n.); meaning: 邊界；新領域; example: Space is the final frontier.; 太空是最後的疆域。
+Cell 6: whereas (conj.); meaning: 然而; example: I like tea, whereas my sister likes coffee.; 我喜歡茶，然而我姊姊喜歡咖啡。
+Cell 7: ally (n./v.); meaning: 盟友; example: The U.S. is an ally of Japan.; 美國是日本的盟友。
+Cell 8: striking (adj.); meaning: 顯著的；引人注目的; example: There is a striking difference.; 有顯著的差異。
+Cell 9: specialty (n.); meaning: 特產；專長; example: Pineapple cake is a Taiwanese specialty.; 鳳梨酥是台灣特產。
+Cell 10: recommendation (n.); meaning: 推薦；建議; example: I bought this book on your recommendation.; 我照你的推薦買了這本書。
+Cell 11: authorize (v.); meaning: 授權; example: Only managers can authorize payments.; 只有經理能核准付款。
+Cell 12: virtual (adj.); meaning: 虛擬的; example: We took a virtual tour of the museum.; 我們參觀了博物館的虛擬導覽。
