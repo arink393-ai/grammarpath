@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: globe (n.); meaning: 地球；地球儀; example: People around the globe watched the game.; 全世界的人都在看這場比賽。
+Cell 2: revise (v.); meaning: 修改；複習; example: Please revise your essay.; 請修改你的作文。
+Cell 3: formation (n.); meaning: 形成；隊形; example: The formation of the rock took millions of years.; 這塊岩石的形成花了數百萬年。
+Cell 4: nursery (n.); meaning: 托兒所；苗圃; example: My little brother goes to a nursery.; 我弟弟上托兒所。
+Cell 5: critic (n.); meaning: 評論家; example: The movie critic loved the film.; 那位影評人很喜歡這部電影。
+Cell 6: adapt (v.); meaning: 適應；改編; example: She adapted quickly to the new school.; 她很快就適應了新學校。
+Cell 7: breed (n./v.); meaning: 品種；繁殖; example: What breed is your dog?; 你的狗是什麼品種？
+Cell 8: possession (n.); meaning: 擁有物；財產; example: He lost all his possessions in the fire.; 他在火災中失去所有財產。
+Cell 9: grind (v.); meaning: 磨碎; example: Grind the coffee beans.; 把咖啡豆磨碎。
+Cell 10: radar (n.); meaning: 雷達; example: The plane was detected by radar.; 飛機被雷達偵測到。
+Cell 11: stab (v./n.); meaning: 刺; example: The man was stabbed with a knife.; 那名男子被刀刺傷。
+Cell 12: outstanding (adj.); meaning: 傑出的; example: She is an outstanding student.; 她是一位傑出的學生。

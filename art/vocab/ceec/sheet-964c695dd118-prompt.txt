@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: magnificent (adj.); meaning: 壯麗的; example: The view is magnificent.; 景色很壯麗。
+Cell 2: diversity (n.); meaning: 多樣性; example: We should respect cultural diversity.; 我們應該尊重文化多樣性。
+Cell 3: fax (n./v.); meaning: 傳真; example: Please fax me the document.; 請把文件傳真給我。
+Cell 4: exception (n.); meaning: 例外; example: There is an exception to every rule.; 每條規則都有例外。
+Cell 5: infection (n.); meaning: 感染; example: Wash the cut to prevent infection.; 清洗傷口以防感染。
+Cell 6: objection (n.); meaning: 反對; example: Do you have any objections?; 你有任何異議嗎？
+Cell 7: greeting (n.); meaning: 問候; example: She sent me a New Year greeting.; 她寄給我新年問候。
+Cell 8: interpret (v.); meaning: 口譯；詮釋; example: She interpreted for the president.; 她為總統擔任口譯。
+Cell 9: predict (v.); meaning: 預測; example: It is hard to predict the future.; 預測未來很難。
+Cell 10: portray (v.); meaning: 描繪；扮演; example: The movie portrays life in the 1950s.; 這部電影描繪了 1950 年代的生活。
+Cell 11: hook (n./v.); meaning: 鉤子; example: Hang your coat on the hook.; 把外套掛在鉤子上。
+Cell 12: ashamed (adj.); meaning: 感到羞愧的; example: He was ashamed of his behavior.; 他對自己的行為感到羞愧。
