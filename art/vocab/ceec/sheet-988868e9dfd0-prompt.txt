@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ecology (n.); meaning: 生態; example: She studies the ecology of rivers.; 她研究河川生態。
+Cell 2: shareholder (n.); meaning: 股東; example: The shareholders voted on the plan.; 股東們對計畫進行表決。
+Cell 3: legitimate (adj.); meaning: 合法的；正當的; example: That's a legitimate question.; 那是個合理的問題。
+Cell 4: distinction (n.); meaning: 區別；卓越; example: There is a clear distinction between the two.; 兩者之間有明顯區別。
+Cell 5: nominee (n.); meaning: 被提名人; example: The nominees for Best Actor were announced.; 最佳男主角的提名人選公布了。
+Cell 6: jury (n.); meaning: 陪審團; example: The jury found him guilty.; 陪審團判他有罪。
+Cell 7: alien (n./adj.); meaning: 外星人；陌生的; example: Do you believe in aliens?; 你相信外星人存在嗎？
+Cell 8: reinforce (v.); meaning: 加強; example: Practice reinforces learning.; 練習能加強學習。
+Cell 9: chronic (adj.); meaning: 慢性的; example: He suffers from chronic back pain.; 他有慢性背痛。
+Cell 10: residence (n.); meaning: 住所; example: This is the president's official residence.; 這是總統的官邸。
+Cell 11: infrastructure (n.); meaning: 基礎建設; example: The country needs better infrastructure.; 這個國家需要更好的基礎建設。
+Cell 12: consultation (n.); meaning: 諮詢; example: You should have a consultation with a doctor.; 你應該諮詢醫生。

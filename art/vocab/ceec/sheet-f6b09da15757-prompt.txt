@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: nominate (v.); meaning: 提名; example: She was nominated for an award.; 她被提名角逐一個獎項。
+Cell 2: verbal (adj.); meaning: 口頭的；言語的; example: We made a verbal agreement.; 我們做了口頭協議。
+Cell 3: stability (n.); meaning: 穩定; example: Economic stability is important.; 經濟穩定很重要。
+Cell 4: asset (n.); meaning: 資產; example: She is a great asset to the team.; 她是團隊的一大資產。
+Cell 5: smash (v./n.); meaning: 打碎; example: He smashed the window.; 他打破了窗戶。
+Cell 6: expertise (n.); meaning: 專業知識; example: We need your expertise.; 我們需要你的專業知識。
+Cell 7: unlock (v.); meaning: 解鎖; example: Use your fingerprint to unlock the phone.; 用指紋解鎖手機。
+Cell 8: compulsory (adj.); meaning: 義務的；強制的; example: English is a compulsory subject.; 英文是必修科目。
+Cell 9: rhetoric (n.); meaning: 修辭；花言巧語; example: His speech was full of rhetoric.; 他的演講充滿華麗的辭藻。
+Cell 10: indulge (v.); meaning: 沉溺；縱容; example: I indulged in some chocolate cake.; 我放縱自己吃了些巧克力蛋糕。
+Cell 11: accord (n.); meaning: 一致；協議; example: The two countries signed a peace accord.; 兩國簽署了和平協議。
+Cell 12: terminal (n./adj.); meaning: 航廈；末期的; example: Our flight leaves from Terminal 2.; 我們的班機從第二航廈出發。

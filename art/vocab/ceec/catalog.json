@@ -48049,6 +48049,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "tempt": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "引誘",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mumble": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "喃喃自語",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gloomy": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "陰暗的；憂鬱的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sentimental": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "感傷的；多愁善感的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peasant": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "農民",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mattress": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "床墊",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shrug": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "聳肩",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "episode": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "一集；事件",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "booth": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "攤位；亭",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "operational": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "運作的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sophisticated": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "精密的；世故的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boxer": {
+      "file": "art/vocab/ceec/sheet-bd776a3466df.webp",
+      "status": "reviewed",
+      "alt": "拳擊手",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nominate": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "提名",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "verbal": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "口頭的；言語的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stability": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "穩定",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "asset": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "資產",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "smash": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "打碎",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expertise": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "專業知識",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unlock": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "解鎖",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compulsory": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "義務的；強制的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rhetoric": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "修辭；花言巧語",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "indulge": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "沉溺；縱容",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accord": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "一致；協議",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terminal": {
+      "file": "art/vocab/ceec/sheet-f6b09da15757.webp",
+      "status": "reviewed",
+      "alt": "航廈；末期的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "worthwhile": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "值得的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rear": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "後面；養育",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dedicate": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "奉獻",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "myth": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "神話；迷思",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "steer": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "駕駛；引導",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rival": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "對手",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suspend": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "暫停；停學",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "equity": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "公平；股權",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "viewer": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "觀眾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assumption": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "假設",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drought": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "乾旱",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "installation": {
+      "file": "art/vocab/ceec/sheet-82377dada83f.webp",
+      "status": "reviewed",
+      "alt": "安裝；裝置",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ecology": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "生態",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shareholder": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "股東",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "legitimate": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "合法的；正當的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distinction": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "區別；卓越",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nominee": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "被提名人",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jury": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "陪審團",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alien": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "外星人；陌生的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reinforce": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "加強",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chronic": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "慢性的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "residence": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "住所",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "infrastructure": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "基礎建設",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consultation": {
+      "file": "art/vocab/ceec/sheet-988868e9dfd0.webp",
+      "status": "reviewed",
+      "alt": "諮詢",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

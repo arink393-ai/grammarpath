@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tempt (v.); meaning: 引誘; example: The cake tempted me.; 那塊蛋糕誘惑著我。
+Cell 2: mumble (v.); meaning: 喃喃自語; example: He mumbled something.; 他咕噥了一些話。
+Cell 3: gloomy (adj.); meaning: 陰暗的；憂鬱的; example: It was a gloomy day.; 那是陰沉的一天。
+Cell 4: sentimental (adj.); meaning: 感傷的；多愁善感的; example: This old photo has sentimental value.; 這張舊照片有情感上的價值。
+Cell 5: peasant (n.); meaning: 農民; example: The peasants worked in the fields.; 農民在田裡工作。
+Cell 6: mattress (n.); meaning: 床墊; example: This mattress is too soft.; 這張床墊太軟了。
+Cell 7: shrug (v./n.); meaning: 聳肩; example: He shrugged and said nothing.; 他聳聳肩，什麼也沒說。
+Cell 8: episode (n.); meaning: 一集；事件; example: I watched the last episode.; 我看了最後一集。
+Cell 9: booth (n.); meaning: 攤位；亭; example: There is a phone booth on the corner.; 轉角有一個電話亭。
+Cell 10: operational (adj.); meaning: 運作的; example: The new airport will be operational next year.; 新機場明年將開始運作。
+Cell 11: sophisticated (adj.); meaning: 精密的；世故的; example: This is a sophisticated machine.; 這是一台精密的機器。
+Cell 12: boxer (n.); meaning: 拳擊手; example: He is a professional boxer.; 他是職業拳擊手。

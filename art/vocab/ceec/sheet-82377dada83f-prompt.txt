@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: worthwhile (adj.); meaning: 值得的; example: The trip was worthwhile.; 這趟旅行很值得。
+Cell 2: rear (n./adj./v.); meaning: 後面；養育; example: The exit is at the rear of the bus.; 出口在公車後方。
+Cell 3: dedicate (v.); meaning: 奉獻; example: She dedicated her life to helping the poor.; 她一生奉獻於幫助窮人。
+Cell 4: myth (n.); meaning: 神話；迷思; example: It's a myth that goldfish have short memories.; 金魚記憶很短是個迷思。
+Cell 5: steer (v.); meaning: 駕駛；引導; example: He steered the boat to the shore.; 他把船駛向岸邊。
+Cell 6: rival (n./v.); meaning: 對手; example: The two schools are rivals.; 這兩所學校是對手。
+Cell 7: suspend (v.); meaning: 暫停；停學; example: He was suspended from school.; 他被停學了。
+Cell 8: equity (n.); meaning: 公平；股權; example: We believe in equity in education.; 我們相信教育公平。
+Cell 9: viewer (n.); meaning: 觀眾; example: The show has millions of viewers.; 這個節目有數百萬觀眾。
+Cell 10: assumption (n.); meaning: 假設; example: Your assumption is wrong.; 你的假設是錯的。
+Cell 11: drought (n.); meaning: 乾旱; example: The drought killed many crops.; 乾旱使許多農作物死亡。
+Cell 12: installation (n.); meaning: 安裝；裝置; example: The installation of the air conditioner took two hours.; 冷氣安裝花了兩個小時。
