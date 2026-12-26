@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: motivation (n.); meaning: 動機; example: She lacks motivation to study.; 她缺乏讀書的動機。
+Cell 2: dusty (adj.); meaning: 布滿灰塵的; example: The old books are dusty.; 那些舊書布滿灰塵。
+Cell 3: academic (adj.); meaning: 學術的；學業的; example: She has an excellent academic record.; 她的學業成績非常優異。
+Cell 4: diligent (adj.); meaning: 勤勉的; example: He is a diligent student.; 他是個勤奮的學生。
+Cell 5: code (n.); meaning: 密碼；規範; example: Enter the code to open the door.; 輸入密碼開門。
+Cell 6: strive (v.); meaning: 努力; example: We should strive for excellence.; 我們應該力求卓越。
+Cell 7: ferry (n.); meaning: 渡輪; example: We took a ferry to the island.; 我們搭渡輪到島上。
+Cell 8: site (n.); meaning: 地點；網站; example: This is the site of the new school.; 這裡是新學校的預定地。
+Cell 9: wink (v./n.); meaning: 眨眼示意; example: He winked at me.; 他對我眨了眨眼。
+Cell 10: declare (v.); meaning: 宣布；申報; example: The government declared a state of emergency.; 政府宣布進入緊急狀態。
+Cell 11: misunderstand (v.); meaning: 誤解; example: Don't misunderstand me.; 別誤會我。
+Cell 12: welfare (n.); meaning: 福利; example: The government cares about people's welfare.; 政府關心人民的福利。
