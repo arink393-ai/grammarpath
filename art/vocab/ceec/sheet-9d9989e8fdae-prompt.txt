@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: solid (adj.); meaning: 固體的；堅固的; example: Ice is solid water.; 冰是固態的水。
+Cell 2: expectation (n.); meaning: 期望; example: The movie didn't meet my expectations.; 這部電影沒有達到我的期望。
+Cell 3: temporary (adj.); meaning: 暫時的; example: This is only a temporary job.; 這只是一份臨時工作。
+Cell 4: attractive (adj.); meaning: 吸引人的; example: The offer is very attractive.; 這個提議很吸引人。
+Cell 5: senior (adj./n.); meaning: 年長的；高年級的; example: She is a senior in high school.; 她是高三生。
+Cell 6: tag (n.); meaning: 標籤; example: Check the price tag.; 看看價格標籤。
+Cell 7: trumpet (n.); meaning: 小喇叭; example: He plays the trumpet.; 他吹小喇叭。
+Cell 8: skinny (adj.); meaning: 很瘦的; example: The dog is very skinny.; 那隻狗非常瘦。
+Cell 9: quit (v.); meaning: 停止；辭職; example: He quit his job last month.; 他上個月辭職了。
+Cell 10: export (n./v.); meaning: 出口; example: Taiwan exports computer chips.; 台灣出口電腦晶片。
+Cell 11: shadow (n.); meaning: 影子; example: The tree cast a long shadow.; 樹投下長長的影子。
+Cell 12: deck (n.); meaning: 甲板; example: We stood on the deck of the ship.; 我們站在船的甲板上。

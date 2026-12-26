@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: scatter (v.); meaning: 散布; example: The wind scattered the leaves.; 風把樹葉吹散了。
+Cell 2: flashlight (n.); meaning: 手電筒; example: Take a flashlight with you.; 帶著手電筒。
+Cell 3: whistle (n./v.); meaning: 口哨；吹口哨; example: The referee blew the whistle.; 裁判吹了哨子。
+Cell 4: frank (adj.); meaning: 坦白的; example: To be frank, I don't agree.; 坦白說，我不同意。
+Cell 5: medal (n.); meaning: 獎牌; example: She won a gold medal.; 她贏得一面金牌。
+Cell 6: native (adj./n.); meaning: 本地的；本國的; example: English is her native language.; 英文是她的母語。
+Cell 7: hut (n.); meaning: 小屋; example: They lived in a small hut.; 他們住在一間小屋裡。
+Cell 8: emperor (n.); meaning: 皇帝; example: The emperor ruled for 60 years.; 那位皇帝統治了六十年。
+Cell 9: hire (v.); meaning: 雇用; example: The company hired five new workers.; 公司雇用了五名新員工。
+Cell 10: dine (v.); meaning: 用餐; example: We dined at a famous restaurant.; 我們在一家有名的餐廳用餐。
+Cell 11: process (n./v.); meaning: 過程; example: Learning a language is a long process.; 學習語言是一個漫長的過程。
+Cell 12: canyon (n.); meaning: 峽谷; example: The Grand Canyon is in the U.S.; 大峽谷在美國。

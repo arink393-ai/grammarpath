@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: comma (n.); meaning: 逗號; example: Put a comma after "however."; 在 however 後面加一個逗號。
+Cell 2: producer (n.); meaning: 製作人；生產者; example: He is a movie producer.; 他是電影製作人。
+Cell 3: hollow (adj.); meaning: 中空的; example: The tree is hollow inside.; 這棵樹裡面是空的。
+Cell 4: harvest (n./v.); meaning: 收成; example: The farmers harvest rice in autumn.; 農夫們在秋天收割稻米。
+Cell 5: politician (n.); meaning: 政治人物; example: The politician gave a speech.; 那位政治人物發表了演說。
+Cell 6: bravery (n.); meaning: 勇敢; example: He was praised for his bravery.; 他因勇敢而受到讚揚。
+Cell 7: dawn (n.); meaning: 黎明; example: We got up at dawn to see the sunrise.; 我們天一亮就起床看日出。
+Cell 8: bomb (n./v.); meaning: 炸彈; example: A bomb exploded in the city.; 一顆炸彈在城裡爆炸。
+Cell 9: photographer (n.); meaning: 攝影師; example: He is a professional photographer.; 他是職業攝影師。
+Cell 10: bucket (n.); meaning: 桶子; example: He carried a bucket of water.; 他提著一桶水。
+Cell 11: basement (n.); meaning: 地下室; example: We keep old things in the basement.; 我們把舊東西放在地下室。
+Cell 12: panic (n./v.); meaning: 驚慌; example: Don't panic!; 別驚慌！
