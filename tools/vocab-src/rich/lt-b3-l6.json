@@ -1,0 +1,224 @@
+{
+  "blossom": {
+    "near": [["bloom","vi. 開花","blossom 多指『（果樹）開花』，也比喻『綻放成長』；bloom 泛指開花"]],
+    "gram": "名詞（cherry blossoms）或不及物動詞（trees blossom）。in blossom＝盛開中。",
+    "ext": "比喻 blossom into＝發展成。",
+    "phr": [["cherry blossoms","櫻花"],["in blossom","盛開中"]]
+  },
+  "rustle": {
+    "near": [["wrestle","vi. 摔角","★ 拼法近（w 不發音）：rustle 沙沙作響；wrestle 摔角"]],
+    "gram": "不及物：leaves rustle in the wind（葉子沙沙響）。",
+    "ext": "擬聲詞，描寫樹葉/紙張聲。",
+    "phr": [["leaves rustle","葉子沙沙作響"]]
+  },
+  "landscape": {
+    "near": [["scenery","n. 風景","landscape 偏『（陸地）地形景觀/風景畫』；scenery 偏『（整體）景色』"]],
+    "gram": "可數：a beautiful landscape。also『橫向（版面）』：landscape mode。",
+    "ext": "the political landscape＝政治格局。",
+    "phr": [["a beautiful landscape","美麗的風景"]]
+  },
+  "splendor": {
+    "near": [["splendid","adj. 壯麗的","splendor 名詞；splendid 形容詞。英式拼 splendour"]],
+    "gram": "不可數：the splendor of sth（壯麗）。",
+    "ext": "in all its splendor＝盡顯其壯麗。",
+    "phr": [["the splendor of sth","……的壯麗"]]
+  },
+  "splendid": {
+    "near": [["splendor","n. 壯麗","splendid 形容詞；splendor 名詞"]],
+    "gram": "形容詞：a splendid view；（英式口語）Splendid!＝太好了！",
+    "ext": "= magnificent／wonderful。",
+    "phr": [["a splendid view","壯麗的景色"]]
+  },
+  "previously": {
+    "near": [["previous","adj. 先前的","previously 副詞；previous 形容詞"]],
+    "gram": "副詞：as previously mentioned（如前所述）。",
+    "ext": "= before／earlier。",
+    "phr": [["as previously mentioned","如前所述"]]
+  },
+  "previous": {
+    "near": [["previously","adv. 先前地","previous 形容詞；previously 副詞"],["precious","adj. 珍貴的","拼法近，意思不同"]],
+    "gram": "形容詞 only before noun：the previous day（前一天）；previous experience。",
+    "ext": "相反 next／following。",
+    "phr": [["the previous day","前一天"]]
+  },
+  "capital": {
+    "near": [["capitol","n.（美）州議會大廈","★ 拼法近：capital 首都/資本/大寫；capitol 國會大廈"]],
+    "gram": "可不可數：the capital of a country；capital letters（大寫）；raise capital（資金）。",
+    "ext": "多義：首都、資本、大寫字母。",
+    "phr": [["the capital of a country","一國的首都"],["capital letters","大寫字母"]]
+  },
+  "boast": {
+    "near": [["boost","vt. 提振","★ 拼法近：boast 誇耀/擁有；boost 提升"],["coast","n. 海岸","拼法近，意思不同"]],
+    "gram": "不及物 boast about sth（吹噓）；及物 boast sth（以擁有……為傲）。",
+    "ext": "The city boasts many temples.＝這城市擁有許多寺廟（褒義『擁有』）。",
+    "phr": [["boast about sth","吹噓某事"]]
+  },
+  "historic": {
+    "near": [["historical","adj. 歷史的","★ historic＝（有歷史意義的）重大的；historical＝（與過去歷史有關的）"]],
+    "gram": "形容詞：a historic moment／event（具歷史意義的）。",
+    "ext": "口訣：historic＝making history；historical＝about the past。",
+    "phr": [["a historic moment","歷史性的一刻"]]
+  },
+  "historical": {
+    "near": [["historic","adj. 歷史性的","★ historical＝與歷史有關的；historic＝重大的"]],
+    "gram": "形容詞：a historical figure／novel（歷史人物/小說）。",
+    "ext": "historical evidence＝史料。",
+    "phr": [["a historical figure","歷史人物"]]
+  },
+  "historian": {
+    "near": [["history","n. 歷史","historian＝歷史學家（人）；history＝歷史"]],
+    "gram": "可數：a famous historian。",
+    "ext": "字尾 -ian 表『……學家/從事者』。",
+    "phr": [["a famous historian","著名歷史學家"]]
+  },
+  "entrance": {
+    "near": [["entrance","n./v. 入口；使著迷","名詞 /ˈentrəns/ 入口；動詞 /ɪnˈtrɑːns/ 使入迷，重音不同"],["entry","n. 進入","近義；entrance 偏『入口（處）』"]],
+    "gram": "可數：the main entrance；an entrance exam（入學考）。",
+    "ext": "相反 exit。",
+    "phr": [["the main entrance","正門入口"],["an entrance exam","入學考試"]]
+  },
+  "magnificent": {
+    "near": [["magnify","vt. 放大","字首 magn（大）相同；magnificent＝壯麗的"]],
+    "gram": "形容詞：a magnificent view／building（宏偉的）。",
+    "ext": "= splendid／spectacular。",
+    "phr": [["a magnificent view","壯麗的景色"]]
+  },
+  "breathtaking": {
+    "near": [["breathe","vi. 呼吸","breathtaking＝令人屏息的（breath + taking）"]],
+    "gram": "形容詞：breathtaking scenery（美得令人屏息）。",
+    "ext": "由 breath（氣息）+ taking（奪走）組成。",
+    "phr": [["breathtaking scenery","令人屏息的景色"]]
+  },
+  "leisurely": {
+    "near": [["leisure","n. 閒暇","leisurely 形容詞/副詞（悠閒的）；leisure 名詞"]],
+    "gram": "形容詞/副詞：a leisurely walk；walk leisurely。注意字尾 -ly 這裡是形容詞。",
+    "ext": "at a leisurely pace＝以悠閒的步調。",
+    "phr": [["a leisurely walk","悠閒的散步"]]
+  },
+  "leisure": {
+    "near": [["leisurely","adj. 悠閒的","leisure 名詞；leisurely 形容詞"]],
+    "gram": "不可數：leisure time／activities；at one's leisure（有空時）。",
+    "ext": "發音 /ˈleʒər/（美）或 /ˈleʒə/（英）。",
+    "phr": [["leisure time","閒暇時間"]]
+  },
+  "stunning": {
+    "near": [["stun","vt. 使震驚","stunning 形容詞；stun 動詞"]],
+    "gram": "形容詞：a stunning view／dress（極美的/令人驚艷的）。",
+    "ext": "口語盛讚『驚艷』。",
+    "phr": [["a stunning view","令人驚艷的景色"]]
+  },
+  "stun": {
+    "near": [["stunning","adj. 驚艷的","stun 動詞；stunning 形容詞"],["stung","（sting 過去式）","拼法近，意思不同"]],
+    "gram": "及物：be stunned by（被……震驚）。動詞變化 stunned。",
+    "ext": "stunned silence＝震驚的沉默。",
+    "phr": [["be stunned by","被……震驚"]]
+  },
+  "delicate": {
+    "near": [["delicacy","n. 精緻；佳餚","delicate 形容詞；delicacy 名詞"],["delicious","adj. 美味的","字首像，意思不同"]],
+    "gram": "形容詞：delicate skin／a delicate situation（細緻的/棘手的）。",
+    "ext": "handle with care＝delicate 物品要小心。",
+    "phr": [["a delicate situation","微妙棘手的情況"]]
+  },
+  "delicacy": {
+    "near": [["delicate","adj. 精緻的","delicacy 名詞；delicate 形容詞"]],
+    "gram": "可不可數：a local delicacy（當地美食，可數）；handle with delicacy（謹慎，不可數）。",
+    "ext": "常指『珍饈美味』。",
+    "phr": [["a local delicacy","當地佳餚"]]
+  },
+  "distinctive": {
+    "near": [["distinct","adj. 明顯的","★ distinctive＝獨特的（有辨識度）；distinct＝清楚明顯的/不同的"],["distinction","n. 差別","名詞形式"]],
+    "gram": "形容詞：a distinctive style／flavor（獨特的）。",
+    "ext": "= characteristic。",
+    "phr": [["a distinctive style","獨特的風格"]]
+  },
+  "distinction": {
+    "near": [["distinctive","adj. 獨特的","distinction 名詞（差別/殊榮）；distinctive 形容詞"]],
+    "gram": "可不可數：make/draw a distinction between（區別）；with distinction（優異地）。",
+    "ext": "graduate with distinction＝以優異成績畢業。",
+    "phr": [["make a distinction between","區分……"]]
+  },
+  "distinct": {
+    "near": [["distinctive","adj. 獨特的","distinct＝明顯的/截然不同的；distinctive＝有特色的"]],
+    "gram": "形容詞：two distinct groups（截然不同的）；a distinct possibility（明顯的）。be distinct from。",
+    "ext": "副詞 distinctly＝清楚地。",
+    "phr": [["be distinct from","與……截然不同"]]
+  },
+  "elegant": {
+    "near": [["elegance","n. 優雅","elegant 形容詞；elegance 名詞"]],
+    "gram": "形容詞：an elegant design／solution（優雅/簡潔巧妙的）。",
+    "ext": "an elegant solution＝巧妙俐落的解法。",
+    "phr": [["an elegant design","優雅的設計"]]
+  },
+  "elegance": {
+    "near": [["elegant","adj. 優雅的","elegance 名詞；elegant 形容詞"]],
+    "gram": "不可數：with elegance（優雅地）。",
+    "ext": "= grace／style。",
+    "phr": [["with elegance","優雅地"]]
+  },
+  "appearance": {
+    "near": [["appear","vi. 出現","appearance 名詞；appear 動詞"],["appearance","n. 外表","多義：外表、出現、登場"]],
+    "gram": "可不可數：physical appearance（外表）；make an appearance（露面）。",
+    "ext": "Appearances can be deceptive.（外表會騙人）。",
+    "phr": [["physical appearance","外表"],["make an appearance","露面"]]
+  },
+  "appear": {
+    "near": [["appearance","n. 外表","appear 動詞；appearance 名詞"],["disappear","vi. 消失","相反詞"]],
+    "gram": "不及物：appear（出現/似乎）；appear to do／appear + 形容詞（似乎）。",
+    "ext": "It appears that…＝似乎……。",
+    "phr": [["appear to do sth","似乎做某事"]]
+  },
+  "literature": {
+    "near": [["literary","adj. 文學的","literature 名詞；literary 形容詞；literate 識字的"]],
+    "gram": "不可數：English literature；also『（某主題的）文獻資料』。",
+    "ext": "classic literature＝經典文學。",
+    "phr": [["English literature","英國文學"]]
+  },
+  "literary": {
+    "near": [["literacy","n. 讀寫能力","★ literary＝文學的；literacy＝識字率/素養；literally＝字面上地"]],
+    "gram": "形容詞：literary works／devices（文學作品/手法）。",
+    "ext": "三兄弟 literary/literacy/literally 易混。",
+    "phr": [["literary works","文學作品"]]
+  },
+  "deliberate": {
+    "near": [["deliberately","adv. 故意地","deliberate 形容詞/動詞；deliberately 副詞"]],
+    "gram": "形容詞 /dɪˈlɪbərət/（故意的/審慎的）；動詞 /dɪˈlɪbəreɪt/（仔細考慮），尾音不同。",
+    "ext": "a deliberate attempt＝蓄意的企圖。",
+    "phr": [["a deliberate choice","刻意的選擇"]]
+  },
+  "destination": {
+    "near": [["destiny","n. 命運","字首像；destination 目的地；destiny 命運"]],
+    "gram": "可數：a popular tourist destination（熱門觀光地）；the final destination。",
+    "ext": "a dream destination＝夢想的旅遊地。",
+    "phr": [["a tourist destination","觀光目的地"]]
+  },
+  "turn...into...": {
+    "near": [["turn to","片語 轉向/求助","turn A into B＝把 A 變成 B；turn to 另義"]],
+    "gram": "turn A into B；also 不及物 turn into（變成）：The caterpillar turned into a butterfly.",
+    "ext": "= transform A into B。",
+    "phr": [["turn A into B","把 A 變成 B"]]
+  },
+  "feast one’s eyes on": {
+    "near": [["feast on","片語 盡情享用（食物）","feast one's eyes on＝大飽眼福；feast on＝（嘴巴）大吃"]],
+    "gram": "固定片語後接名詞：feast your eyes on the view。",
+    "ext": "強調『視覺享受』。",
+    "phr": [["feast one's eyes on","盡情欣賞；大飽眼福"]]
+  },
+  "face to face": {
+    "near": [["in person","片語 親自","face to face＝面對面（當面）；近義 in person"]],
+    "gram": "副詞片語：meet face to face；come face to face with（正面遭遇）。",
+    "ext": "face-to-face（加連字號當形容詞）：a face-to-face meeting。",
+    "phr": [["meet face to face","面對面會面"]]
+  },
+  "stand out": {
+    "near": [["stand out from the crowd","片語 出類拔萃","stand out＝突出/顯眼"]],
+    "gram": "不及物：stand out（醒目）；stand out from／among（在……中突出）。",
+    "ext": "make sb/sth stand out＝使……突出。",
+    "phr": [["stand out from the crowd","出類拔萃"]]
+  },
+  "fall in love with": {
+    "near": [["be in love with","片語 愛著","★ fall in love with＝愛上（開始）；be in love with＝正愛著（狀態）"]],
+    "gram": "fall in love with sb/sth（過去式 fell）。",
+    "ext": "love at first sight＝一見鍾情。",
+    "phr": [["fall in love with","愛上……"]]
+  }
+}

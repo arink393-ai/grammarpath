@@ -1,0 +1,134 @@
+{
+  "mystery": {
+    "near": [["mysterious","adj. 神祕的","mystery 名詞；mysterious 形容詞"]],
+    "gram": "可數：solve a mystery；It's a mystery to me.（我想不通）。",
+    "ext": "a murder mystery＝推理（謀殺）小說。",
+    "phr": [["solve a mystery","解開謎團"]]
+  },
+  "evidence": {
+    "near": [["evident","adj. 明顯的","evidence 名詞（不可數）；evident 形容詞"],["proof","n. 證明","evidence＝（支持的）證據；proof＝（確鑿的）證明"]],
+    "gram": "不可數：evidence of/for sth；a piece of evidence（不說 an evidence）。",
+    "ext": "scientific evidence＝科學證據。",
+    "phr": [["evidence of sth","……的證據"]]
+  },
+  "harsh": {
+    "near": [["harass","vt. 騷擾","字首像，意思不同"]],
+    "gram": "形容詞：harsh conditions／criticism／weather（嚴苛/刺耳的）。",
+    "ext": "副詞 harshly＝嚴厲地。",
+    "phr": [["harsh conditions","嚴苛的環境"]]
+  },
+  "phenomenon": {
+    "near": [["phenomena","n. 現象（複數）","★ 單數 phenomenon；複數 phenomena（源自希臘文）"]],
+    "gram": "可數：a natural phenomenon；複數 phenomena。",
+    "ext": "a social phenomenon＝社會現象。",
+    "phr": [["a natural phenomenon","自然現象"]]
+  },
+  "factor": {
+    "near": [["factory","n. 工廠","factor＝因素；factory＝工廠"]],
+    "gram": "可數：a key factor；a factor in sth（……的因素）。",
+    "ext": "contributing factor＝促成因素。",
+    "phr": [["a key factor","關鍵因素"]]
+  },
+  "shrink": {
+    "near": [["sink","vi. 下沉","拼法近，意思不同"]],
+    "gram": "不及物，三態 shrink-shrank-shrunk：The sweater shrank.（縮水）。",
+    "ext": "shrink from sth＝畏縮/逃避。",
+    "phr": [["shrink in size","體積縮小"]]
+  },
+  "resource": {
+    "near": [["resourceful","adj. 機智的","resource 名詞；resourceful 形容詞"],["source","n. 來源","字尾像；resource 資源；source 來源"]],
+    "gram": "常複數：natural resources（自然資源）；human resources (HR)。",
+    "ext": "resource 發音 /ˈriːsɔːrs/。",
+    "phr": [["natural resources","自然資源"]]
+  },
+  "contribute": {
+    "near": [["contribution","n. 貢獻","contribute 動詞；contribution 名詞"],["distribute","vt. 分配","字尾 -tribute 相同，意思不同"]],
+    "gram": "contribute to sth（促成/貢獻於）；contribute sth to sth（捐獻）。",
+    "ext": "contributing factor＝促成因素。",
+    "phr": [["contribute to sth","促成／貢獻於某事"]]
+  },
+  "pesticide": {
+    "near": [["insecticide","n. 殺蟲劑","pesticide 泛指農藥；字尾 -cide＝殺（同 suicide）"]],
+    "gram": "可數：use pesticides（使用農藥）。",
+    "ext": "pesticide-free＝無農藥的。",
+    "phr": [["use pesticides","使用農藥"]]
+  },
+  "supply": {
+    "near": [["supplies","n. 補給品","★ 單數 supply＝供應（量）；複數 supplies＝物資/補給品"],["demand","n. 需求","相對：supply and demand（供需）"]],
+    "gram": "可不可數名詞/及物動詞：supply sb with sth；in short supply（短缺）。",
+    "ext": "supply and demand＝供給與需求。",
+    "phr": [["supply and demand","供需"]]
+  },
+  "reproduce": {
+    "near": [["produce","vt. 生產","reproduce＝繁殖/複製（re-+produce）"],["reproduction","n. 繁殖","名詞形式"]],
+    "gram": "不及物（繁殖）或及物（reproduce an image＝複製）。",
+    "ext": "animals reproduce＝動物繁殖。",
+    "phr": [["reproduce rapidly","快速繁殖"]]
+  },
+  "dairy": {
+    "near": [["diary","n. 日記","★ 字母順序超像：dairy 乳製品；diary 日記"]],
+    "gram": "不可數/形容詞：dairy products（乳製品）；a dairy farm（酪農場）。",
+    "ext": "dairy-free＝不含乳製品的。",
+    "phr": [["dairy products","乳製品"]]
+  },
+  "pollinate": {
+    "near": [["pollute","vt. 汙染","字首像，意思不同；pollinate＝授粉；pollination 名詞"]],
+    "gram": "及物：Bees pollinate flowers.（蜜蜂為花授粉）。",
+    "ext": "cross-pollinate＝異花授粉。",
+    "phr": [["pollinate flowers","為花授粉"]]
+  },
+  "deserve": {
+    "near": [["reserve","vt. 保留","拼法近，意思不同"]],
+    "gram": "及物：deserve sth／deserve to do sth（應得）。",
+    "ext": "You deserve it.＝這是你應得的。",
+    "phr": [["deserve to do sth","應該得到／值得做某事"]]
+  },
+  "credit": {
+    "near": [["credit","n. 讚揚；信用；學分","多義：讚揚、信用、學分、貸方"]],
+    "gram": "不可數（讚揚）：take/give credit；get the credit for sth。also credit card。",
+    "ext": "to sb's credit＝值得稱讚的是。",
+    "phr": [["take credit for sth","把……的功勞歸於自己"],["give sb credit","肯定某人"]]
+  },
+  "thrive": {
+    "near": [["thrive","vi. 茁壯","thrive on sth＝在……中如魚得水；形容詞 thriving（興旺的）"]],
+    "gram": "不及物：businesses thrive；thrive on challenges。",
+    "ext": "= flourish／prosper。",
+    "phr": [["thrive on sth","在……中蓬勃發展"]]
+  },
+  "nowhere to be found": {
+    "near": [["nowhere in sight","片語 遍尋不著","同義；nowhere to be found＝到處都找不到"]],
+    "gram": "固定片語當補語：My keys were nowhere to be found.",
+    "ext": "強調『完全不見蹤影』。",
+    "phr": [["nowhere to be found","遍尋不著"]]
+  },
+  "leave...behind": {
+    "near": [["leave out","片語 遺漏","leave behind＝留下/遺落/超越；leave out＝省略"]],
+    "gram": "可分片語動詞：leave sth behind（遺落）；leave sb behind（把某人甩在後面）。",
+    "ext": "get left behind＝落後、被淘汰。",
+    "phr": [["leave sth behind","遺落某物"]]
+  },
+  "result from": {
+    "near": [["result in","片語 導致","★ result from＝起因於（A results from B：A 由 B 引起）；result in＝導致（A results in B）"]],
+    "gram": "result from sth（因……而起）；result in sth（造成）。方向相反！",
+    "ext": "口訣：from＝原因在後；in＝結果在後。",
+    "phr": [["result from sth","起因於某事"]]
+  },
+  "in no time": {
+    "near": [["in time","片語 及時","★ in no time＝很快（馬上）；in time＝及時"]],
+    "gram": "時間片語放句尾：We'll be there in no time.",
+    "ext": "= very quickly／soon。",
+    "phr": [["in no time","很快；馬上"]]
+  },
+  "on top of": {
+    "near": [["on top of that","片語 除此之外","on top of＝在……之上/除……之外/掌控（on top of sth＝掌握得宜）"]],
+    "gram": "on top of + 名詞：On top of everything, it rained.（除此之外）。",
+    "ext": "stay on top of sth＝掌控、跟上。",
+    "phr": [["on top of that","除此之外"]]
+  },
+  "in the long run": {
+    "near": [["in the short term","片語 短期而言","相反：in the long run（長遠來看）↔ in the short term"]],
+    "gram": "時間片語放句首/句尾：In the long run, it pays off.",
+    "ext": "= eventually／over time。",
+    "phr": [["in the long run","從長遠來看"]]
+  }
+}

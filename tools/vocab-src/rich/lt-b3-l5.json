@@ -1,0 +1,260 @@
+{
+  "joyous": {
+    "near": [["joyful","adj. 歡樂的","近義；joyous 較文學/正式，joyful 較常用"],["joy","n. 喜悅","名詞形式"]],
+    "gram": "形容詞：a joyous occasion（歡樂的場合）。",
+    "ext": "常形容節慶、場合。",
+    "phr": [["a joyous occasion","歡樂的場合"]]
+  },
+  "accompany": {
+    "near": [["company","n. 陪伴；公司","accompany 動詞；company 名詞（字根相同）"]],
+    "gram": "及物：accompany sb (to a place)（陪同）；be accompanied by（伴隨）。",
+    "ext": "also『伴奏』：accompany a singer。",
+    "phr": [["accompany sb to a place","陪某人去某處"]]
+  },
+  "company": {
+    "near": [["accompany","vt. 陪伴","company 名詞（陪伴/公司）；accompany 動詞"]],
+    "gram": "不可數（陪伴）：keep sb company（陪某人）；可數（公司）：a company。",
+    "ext": "Two's company, three's a crowd.（兩人成伴，三人不歡）。",
+    "phr": [["keep sb company","陪伴某人"]]
+  },
+  "essential": {
+    "near": [["essence","n. 本質","essential 形容詞；essence 名詞"]],
+    "gram": "be essential to/for sth（對……必不可少）；the essentials（必需品/要點）。",
+    "ext": "本身即『極重要』，不加 very。",
+    "phr": [["be essential to sth","對……不可或缺"]]
+  },
+  "concept": {
+    "near": [["conception","n. 概念；受孕","concept＝概念（想法）；conception 另有『構想/受孕』義"]],
+    "gram": "可數：the concept of sth；a difficult concept。",
+    "ext": "a concept car＝概念車。",
+    "phr": [["the concept of sth","……的概念"]]
+  },
+  "mourn": {
+    "near": [["morning","n. 早上","★ 同音 /mɔːrn/：mourn 哀悼；morning 早上"],["mournful","adj. 悲慟的","動詞 vs 形容詞"]],
+    "gram": "及物/不及物：mourn (for) sb；mourn the loss of sth。",
+    "ext": "in mourning＝服喪中。",
+    "phr": [["mourn the loss of","哀悼……的逝去"]]
+  },
+  "mournful": {
+    "near": [["mourn","vt. 哀悼","mournful 形容詞；mourn 動詞"]],
+    "gram": "形容詞：a mournful song／expression（哀傷的）。",
+    "ext": "= sorrowful／sad。",
+    "phr": [["a mournful song","哀傷的歌"]]
+  },
+  "sorrow": {
+    "near": [["sorrowful","adj. 悲傷的","sorrow 名詞；sorrowful 形容詞"],["sorry","adj. 抱歉的","字首像，意思相關但不同"]],
+    "gram": "可不可數：deep sorrow；the sorrows of life。",
+    "ext": "drown one's sorrows＝借酒澆愁。",
+    "phr": [["deep sorrow","深深的悲傷"]]
+  },
+  "sorrowful": {
+    "near": [["sorrow","n. 悲傷","sorrowful 形容詞；sorrow 名詞"]],
+    "gram": "形容詞：a sorrowful look（悲傷的神情）。",
+    "ext": "= mournful／grief-stricken。",
+    "phr": [["a sorrowful look","悲傷的神情"]]
+  },
+  "occasion": {
+    "near": [["occasional","adj. 偶爾的","occasion 名詞；occasional 形容詞"],["occasionally","adv. 偶爾","副詞形式"]],
+    "gram": "可數：a special occasion；on this occasion（這次）。注意拼字雙 c 單 s。",
+    "ext": "on occasion＝偶爾。",
+    "phr": [["a special occasion","特別的場合"]]
+  },
+  "occasional": {
+    "near": [["occasion","n. 場合","occasional 形容詞；occasion 名詞"]],
+    "gram": "形容詞 only before noun：an occasional drink（偶爾的）。",
+    "ext": "副詞 occasionally＝偶爾。",
+    "phr": [["an occasional treat","偶爾的犒賞"]]
+  },
+  "reunion": {
+    "near": [["reunite","vt. 重聚","reunion 名詞；reunite 動詞"],["union","n. 聯盟","re-（再）+ union"]],
+    "gram": "可數：a family/class reunion（團聚/同學會）。",
+    "ext": "a high school reunion＝高中同學會。",
+    "phr": [["a family reunion","家庭團聚"]]
+  },
+  "reunite": {
+    "near": [["reunion","n. 團聚","reunite 動詞；reunion 名詞"],["unite","vt. 聯合","re-（再）+ unite"]],
+    "gram": "及物（常被動）：be reunited with sb（與某人重逢）。",
+    "ext": "reunite a family＝使一家團圓。",
+    "phr": [["be reunited with sb","與某人重逢"]]
+  },
+  "anticipate": {
+    "near": [["anticipation","n. 期待","anticipate 動詞；anticipation 名詞"],["participate","vi. 參加","字尾像，意思不同"]],
+    "gram": "及物：anticipate sth／doing sth／that…（預期、期盼）。",
+    "ext": "= expect／look forward to。",
+    "phr": [["anticipate a problem","預料到問題"]]
+  },
+  "anticipation": {
+    "near": [["anticipate","vt. 期盼","anticipation 名詞；anticipate 動詞"]],
+    "gram": "不可數：in anticipation of（預期……而）；with anticipation（滿懷期待）。",
+    "ext": "in eager anticipation＝殷切期盼。",
+    "phr": [["in anticipation of","預期……而"]]
+  },
+  "arrival": {
+    "near": [["arrive","vi. 到達","arrival 名詞；arrive 動詞"],["departure","n. 離開","相反詞"]],
+    "gram": "可不可數：on arrival（一到達）；the arrival of sth。",
+    "ext": "a new arrival＝新到的人/嬰兒/貨品。",
+    "phr": [["on arrival","一抵達"]]
+  },
+  "decorate": {
+    "near": [["decoration","n. 裝飾","decorate 動詞；decoration 名詞"]],
+    "gram": "及物：decorate sth with sth（用……裝飾）。",
+    "ext": "also『頒勳』：be decorated for bravery。",
+    "phr": [["decorate sth with sth","用……裝飾某物"]]
+  },
+  "decoration": {
+    "near": [["decorate","vt. 裝飾","decoration 名詞；decorate 動詞"]],
+    "gram": "可不可數：Christmas decorations（裝飾品）。",
+    "ext": "常用複數指『裝飾品』。",
+    "phr": [["Christmas decorations","聖誕裝飾"]]
+  },
+  "preference": {
+    "near": [["prefer","vt. 偏愛","preference 名詞；prefer 動詞"]],
+    "gram": "可不可數：a preference for sth；in preference to（優先於）。",
+    "ext": "personal preference＝個人喜好。",
+    "phr": [["a preference for sth","對……的偏愛"]]
+  },
+  "prefer": {
+    "near": [["preference","n. 偏愛","prefer 動詞；preference 名詞"]],
+    "gram": "prefer A to B（喜歡 A 勝過 B）；prefer to do／prefer doing。動詞變化 preferred。",
+    "ext": "I'd prefer…＝我比較想……。",
+    "phr": [["prefer A to B","喜歡 A 勝過 B"]]
+  },
+  "reception": {
+    "near": [["receptionist","n. 接待員","reception＝接待/招待會/收訊；receptionist＝接待員"],["receive","vt. 接收","字根相同"]],
+    "gram": "可不可數：a warm reception（熱情款待）；a wedding reception（喜宴）；good reception（收訊好）。",
+    "ext": "the reception (desk)＝櫃台。",
+    "phr": [["a warm reception","熱情的接待"]]
+  },
+  "receptionist": {
+    "near": [["reception","n. 接待","receptionist＝人；reception＝接待/招待"]],
+    "gram": "可數：a hotel receptionist。",
+    "ext": "= front-desk staff。",
+    "phr": [["a hotel receptionist","飯店接待員"]]
+  },
+  "feast": {
+    "near": [["fast","vi. 禁食","★ 意思相反：feast 盛宴/大吃；fast 禁食"]],
+    "gram": "名詞（a wedding feast）或不及物動詞（feast on sth＝盡情享用）。",
+    "ext": "feast one's eyes on＝大飽眼福。",
+    "phr": [["feast on sth","盡情享用某物"]]
+  },
+  "dawn": {
+    "near": [["dusk","n. 黃昏","相反：dawn 黎明 ↔ dusk 黃昏"],["down","adv. 向下","拼法近，意思不同"]],
+    "gram": "不可數：at dawn（破曉時）；from dawn till dusk。動詞 it dawns on sb（某人恍然大悟）。",
+    "ext": "It dawned on me that…＝我忽然明白……。",
+    "phr": [["at dawn","破曉時"],["it dawns on sb","某人恍然大悟"]]
+  },
+  "transform": {
+    "near": [["transformation","n. 轉變","transform 動詞；transformation 名詞"]],
+    "gram": "及物：transform A into B（使……徹底改變）。",
+    "ext": "transform 強調『徹底、巨大的改變』。",
+    "phr": [["transform A into B","把 A 變成 B"]]
+  },
+  "transformation": {
+    "near": [["transform","vt. 轉變","transformation 名詞；transform 動詞"]],
+    "gram": "可不可數：a complete transformation（徹底轉變）。",
+    "ext": "undergo a transformation＝經歷轉變。",
+    "phr": [["a complete transformation","徹底的轉變"]]
+  },
+  "resemble": {
+    "near": [["resemblance","n. 相似","resemble 動詞；resemblance 名詞"],["assemble","vt. 組裝","★ 拼法近，意思不同"]],
+    "gram": "及物（無進行式、無被動）：resemble sb/sth（看起來像）。",
+    "ext": "closely resemble＝非常相似。",
+    "phr": [["resemble sb","長得像某人"]]
+  },
+  "resemblance": {
+    "near": [["resemble","vt. 相似","resemblance 名詞；resemble 動詞"]],
+    "gram": "可不可數：a resemblance to sb；bear a resemblance to（與……相似）。",
+    "ext": "a strong/striking resemblance＝極為相似。",
+    "phr": [["bear a resemblance to","與……相似"]]
+  },
+  "participate": {
+    "near": [["participation","n. 參與","participate 動詞；participation 名詞"],["participant","n. 參與者","參與的人"]],
+    "gram": "不及物：participate in sth（參加）——用 in。",
+    "ext": "= take part in。",
+    "phr": [["participate in sth","參加某事"]]
+  },
+  "participation": {
+    "near": [["participate","vi. 參加","participation 名詞；participate 動詞"]],
+    "gram": "不可數：active participation（積極參與）；participation in sth。",
+    "ext": "audience participation＝觀眾互動。",
+    "phr": [["active participation","積極參與"]]
+  },
+  "mock": {
+    "near": [["mock","vt./adj. 嘲弄；模擬的","動詞『嘲笑』；形容詞『模擬的』：a mock exam（模擬考）"]],
+    "gram": "及物：mock sb（嘲笑）；形容詞 mock test／interview。",
+    "ext": "mockery＝嘲弄。",
+    "phr": [["a mock exam","模擬考"]]
+  },
+  "recognize": {
+    "near": [["recognition","n. 認可","recognize 動詞；recognition 名詞"]],
+    "gram": "及物：recognize sb/sth（認出）；recognize that…（承認）。英式拼 recognise。",
+    "ext": "recognize sb's effort＝肯定某人的努力。",
+    "phr": [["recognize sb","認出某人"]]
+  },
+  "recognition": {
+    "near": [["recognize","vt. 認出","recognition 名詞；recognize 動詞"]],
+    "gram": "不可數：in recognition of（表彰……）；gain recognition（獲得肯定）。",
+    "ext": "facial recognition＝臉部辨識。",
+    "phr": [["in recognition of","為了表彰……"]]
+  },
+  "inevitable": {
+    "near": [["inevitably","adv. 不可避免地","inevitable 形容詞；inevitably 副詞"]],
+    "gram": "形容詞：an inevitable result；It's inevitable that…。",
+    "ext": "the inevitable＝必然會發生的事。",
+    "phr": [["an inevitable result","必然的結果"]]
+  },
+  "cycle": {
+    "near": [["recycle","vt. 回收","cycle＝循環/騎車；recycle＝回收（re-+cycle）"]],
+    "gram": "可數名詞（the water cycle）或動詞（cycle to work＝騎車）。",
+    "ext": "a vicious cycle＝惡性循環。",
+    "phr": [["the water cycle","水循環"],["a vicious cycle","惡性循環"]]
+  },
+  "annual": {
+    "near": [["annually","adv. 每年","annual 形容詞；annually 副詞"]],
+    "gram": "形容詞：an annual event（每年的）。",
+    "ext": "annual income＝年收入。",
+    "phr": [["an annual event","年度盛事"]]
+  },
+  "await": {
+    "near": [["wait","vi. 等待","★ await 及物（await sth，不加 for）；wait 不及物（wait for sth）"]],
+    "gram": "及物：await a reply（等待）——不說 await for。較正式。",
+    "ext": "eagerly await＝殷切等待。",
+    "phr": [["await a reply","等待回覆"]]
+  },
+  "escape": {
+    "near": [["escape","vt./vi. 逃脫；避免","escape from（從……逃出）；escape sth（避開）"]],
+    "gram": "escape from a place；escape (doing) sth（避免）。a narrow escape＝死裡逃生。",
+    "ext": "escape one's notice＝未被某人注意到。",
+    "phr": [["escape from","從……逃脫"],["a narrow escape","死裡逃生"]]
+  },
+  "scare...to death": {
+    "near": [["frighten to death","片語 嚇死","同義誇飾；scare sb to death＝把某人嚇得半死"]],
+    "gram": "固定片語：You scared me to death!",
+    "ext": "口語誇張說法。",
+    "phr": [["scare sb to death","把某人嚇得半死"]]
+  },
+  "make one’s hair stand on end": {
+    "near": [["send shivers down one's spine","片語 不寒而慄","同義意象；make one's hair stand on end＝令人毛骨悚然"]],
+    "gram": "固定意象片語：The story made my hair stand on end.",
+    "ext": "形容極度恐懼。",
+    "phr": [["make one's hair stand on end","使人毛骨悚然"]]
+  },
+  "in honor of": {
+    "near": [["in memory of","片語 紀念（逝者）","in honor of＝為紀念/向……致敬（可對生者）；in memory of 多對逝者"]],
+    "gram": "介系詞片語後接名詞：a party in honor of sb。",
+    "ext": "英式拼 in honour of。",
+    "phr": [["in honor of sb","為紀念某人；向某人致敬"]]
+  },
+  "in advance (of...)": {
+    "near": [["beforehand","adv. 事先","同義；in advance＝事先/提前"]],
+    "gram": "in advance（事先，單獨用）；in advance of + 名詞（在……之前）。",
+    "ext": "book in advance＝事先預訂。",
+    "phr": [["in advance","事先；提前"]]
+  },
+  "die out": {
+    "near": [["die down","片語 漸漸平息","die out＝（物種/習俗）逐漸消失/絕種；die down＝（聲音/風）平息"]],
+    "gram": "不及物：Many species are dying out.（逐漸絕種）。",
+    "ext": "= become extinct。",
+    "phr": [["die out","逐漸消失；絕種"]]
+  }
+}

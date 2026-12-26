@@ -1,0 +1,248 @@
+{
+  "theory": {
+    "near": [["theoretical","adj. 理論的","theory 名詞；theoretical 形容詞"]],
+    "gram": "可不可數：a theory about sth；in theory（理論上）。",
+    "ext": "in theory ↔ in practice（理論上 ↔ 實際上）。",
+    "phr": [["in theory","理論上"]]
+  },
+  "theoretical": {
+    "near": [["theory","n. 理論","theoretical 形容詞；theory 名詞"]],
+    "gram": "形容詞：theoretical knowledge（理論知識）。",
+    "ext": "相對 practical（實務的）。",
+    "phr": [["theoretical knowledge","理論知識"]]
+  },
+  "psychology": {
+    "near": [["psychological","adj. 心理的","psychology 名詞；psychological 形容詞"],["psychologist","n. 心理學家","字尾 -ist＝人"]],
+    "gram": "不可數：study psychology。字首 psych- 的 p 不發音。",
+    "ext": "reverse psychology＝逆向心理。",
+    "phr": [["study psychology","研讀心理學"]]
+  },
+  "psychological": {
+    "near": [["psychology","n. 心理學","psychological 形容詞；psychology 名詞"]],
+    "gram": "形容詞：psychological effects／pressure（心理上的）。",
+    "ext": "副詞 psychologically。",
+    "phr": [["psychological effects","心理影響"]]
+  },
+  "demonstrate": {
+    "near": [["demonstration","n. 示範；示威","demonstrate 動詞；demonstration 名詞"]],
+    "gram": "及物：demonstrate sth／that…／how to do（展示/證明）。also『示威』。",
+    "ext": "demonstrate against sth＝示威抗議。",
+    "phr": [["demonstrate how to do sth","示範如何做某事"]]
+  },
+  "demonstration": {
+    "near": [["demonstrate","vt. 展示","demonstration 名詞；demonstrate 動詞"]],
+    "gram": "可數：a demonstration of sth（示範）；a street demonstration（示威）。",
+    "ext": "a cooking demonstration＝烹飪示範。",
+    "phr": [["a demonstration of sth","……的示範"]]
+  },
+  "interpret": {
+    "near": [["interpretation","n. 詮釋","interpret 動詞；interpretation 名詞；interpreter 口譯員"]],
+    "gram": "及物：interpret sth as…（把……理解為）；also『口譯』。",
+    "ext": "interpret 偏『口譯』；translate 偏『筆譯』。",
+    "phr": [["interpret sth as","把……理解為"]]
+  },
+  "interpretation": {
+    "near": [["interpret","vt. 詮釋","interpretation 名詞；interpret 動詞"]],
+    "gram": "可不可數：open to interpretation（有多種解讀）。",
+    "ext": "a different interpretation＝不同的解讀。",
+    "phr": [["open to interpretation","有多種解讀空間"]]
+  },
+  "stiff": {
+    "near": [["stuff","n. 東西","拼法近，意思不同"],["still","adj. 靜止的","拼法近，意思不同"]],
+    "gram": "形容詞：a stiff neck（落枕）；stiff competition（激烈競爭）。副詞 bored stiff（無聊透頂）。",
+    "ext": "a stiff drink＝烈酒。",
+    "phr": [["a stiff neck","落枕；脖子僵硬"]]
+  },
+  "scratch": {
+    "near": [["scatch（拼錯）","正確 scratch","注意 scr-"]],
+    "gram": "及物/名詞：scratch an itch（抓癢）；from scratch（從零開始）；a scratch（刮痕）。",
+    "ext": "scratch the surface＝只觸及皮毛。",
+    "phr": [["from scratch","從零開始"],["scratch the surface","只觸及表面"]]
+  },
+  "exhibit": {
+    "near": [["exhibition","n. 展覽","exhibit 動詞/名詞；exhibition 名詞"],["inhibit","vt. 抑制","字尾像，意思不同"]],
+    "gram": "及物：exhibit signs of sth（表現出）；also 名詞『展品』。字母 h 不發音。",
+    "ext": "exhibit symptoms＝出現症狀。",
+    "phr": [["exhibit signs of sth","表現出……的跡象"]]
+  },
+  "exhibition": {
+    "near": [["exhibit","vt. 展出","exhibition 名詞；exhibit 動詞"]],
+    "gram": "可數：an art exhibition；on exhibition（展出中）。",
+    "ext": "= a show／display。",
+    "phr": [["an art exhibition","藝術展覽"]]
+  },
+  "gesture": {
+    "near": [["posture","n. 姿勢","gesture＝手勢/姿態；posture＝（身體）姿勢"]],
+    "gram": "可數名詞/不及物動詞：make a gesture；gesture to sb（示意）。",
+    "ext": "a kind gesture＝善意的舉動。",
+    "phr": [["make a gesture","做手勢；表示姿態"]]
+  },
+  "moreover": {
+    "near": [["however","adv. 然而","★ moreover＝此外（補充）；however＝然而（轉折）"]],
+    "gram": "連接副詞放句首：Moreover, …（此外）。較正式。",
+    "ext": "= furthermore／in addition。",
+    "phr": [["Moreover, …","此外，……"]]
+  },
+  "conscious": {
+    "near": [["conscience","n. 良心","★ 拼法近：conscious 有意識的；conscience 良心"],["consciousness","n. 意識","名詞形式"]],
+    "gram": "be conscious of sth（意識到）；be conscious（清醒的）。",
+    "ext": "self-conscious＝不自在的、拘謹的。",
+    "phr": [["be conscious of sth","意識到某事"]]
+  },
+  "consciousness": {
+    "near": [["conscious","adj. 有意識的","consciousness 名詞；conscious 形容詞"]],
+    "gram": "不可數：lose/regain consciousness（失去/恢復意識）。",
+    "ext": "raise consciousness＝提高意識。",
+    "phr": [["lose consciousness","失去意識"]]
+  },
+  "observe": {
+    "near": [["observation","n. 觀察","observe 動詞；observation 名詞；observer 觀察者"]],
+    "gram": "及物：observe sb/sth（觀察）；observe that…（評論）；also『遵守（規定）』。",
+    "ext": "observe a rule＝遵守規則。",
+    "phr": [["observe sb/sth","觀察某人／某物"]]
+  },
+  "observation": {
+    "near": [["observe","vt. 觀察","observation 名詞；observe 動詞"]],
+    "gram": "可不可數：under observation（受觀察中）；make an observation（評論）。",
+    "ext": "powers of observation＝觀察力。",
+    "phr": [["under observation","受到觀察"]]
+  },
+  "reverse": {
+    "near": [["reserve","vt. 保留","★ 拼法近：reverse 反轉；reserve 保留"]],
+    "gram": "動詞（reverse a decision＝撤銷）或名詞（the reverse＝相反）或形容詞（reverse order）。",
+    "ext": "in reverse＝倒著/相反地。",
+    "phr": [["reverse a decision","撤銷決定"]]
+  },
+  "significant": {
+    "near": [["significance","n. 重要性","significant 形容詞；significance 名詞"]],
+    "gram": "形容詞：a significant difference／increase（顯著的）。",
+    "ext": "a significant other＝另一半。",
+    "phr": [["a significant difference","顯著的差異"]]
+  },
+  "significance": {
+    "near": [["significant","adj. 重要的","significance 名詞；significant 形容詞"]],
+    "gram": "不可數：the significance of sth；of great significance（極重要）。",
+    "ext": "historical significance＝歷史意義。",
+    "phr": [["the significance of sth","……的重要性"]]
+  },
+  "circumstance": {
+    "near": [["circumstance","n. 情況","常用複數 circumstances；under the circumstances＝在這種情況下"]],
+    "gram": "常複數：under no circumstances（絕不，否定倒裝）；depending on circumstances。",
+    "ext": "Under no circumstances should you…（絕不可……，倒裝）。",
+    "phr": [["under the circumstances","在這種情況下"]]
+  },
+  "initially": {
+    "near": [["initial","adj. 最初的","initially 副詞；initial 形容詞/名詞"]],
+    "gram": "副詞：Initially, …（起初）。",
+    "ext": "= at first。",
+    "phr": [["Initially, …","起初，……"]]
+  },
+  "initial": {
+    "near": [["initially","adv. 最初地","initial 形容詞；initially 副詞"]],
+    "gram": "形容詞（the initial stage＝初始階段）或名詞（initials＝姓名首字母）。",
+    "ext": "sign your initials＝簽姓名縮寫。",
+    "phr": [["the initial stage","初始階段"]]
+  },
+  "glance": {
+    "near": [["glimpse","n. 瞥見","glance＝（主動）匆匆一看；glimpse＝（偶然）瞥見到"],["glare","vi. 怒視","拼法近，意思不同"]],
+    "gram": "不及物/名詞：glance at sth（瞄一眼）；at a glance（一眼就）。",
+    "ext": "at first glance＝乍看之下。",
+    "phr": [["glance at sth","瞄一眼某物"],["at first glance","乍看之下"]]
+  },
+  "automatically": {
+    "near": [["automatic","adj. 自動的","automatically 副詞；automatic 形容詞"]],
+    "gram": "副詞：happen automatically（自動地/不假思索地）。",
+    "ext": "= without thinking。",
+    "phr": [["happen automatically","自動發生"]]
+  },
+  "automatic": {
+    "near": [["automatically","adv. 自動地","automatic 形容詞；automatically 副詞"]],
+    "gram": "形容詞：an automatic door；automatic response（反射反應）。",
+    "ext": "字首 auto-＝自己。",
+    "phr": [["an automatic door","自動門"]]
+  },
+  "track": {
+    "near": [["trace","vt. 追溯","track＝追蹤（持續）；trace＝追溯（溯源）"]],
+    "gram": "及物：track sb/sth（追蹤）；track down（追查到）。名詞 keep track of（掌握）。",
+    "ext": "lose track of time＝忘了時間。",
+    "phr": [["keep track of","掌握……的動態"],["track down","追查到"]]
+  },
+  "adore": {
+    "near": [["adorn","vt. 裝飾","★ 拼法近：adore 愛慕；adorn 裝飾"]],
+    "gram": "及物（無進行式）：adore sb/sth（深愛/超喜歡）。",
+    "ext": "程度比 love 更強（崇拜式喜愛）。",
+    "phr": [["adore sb","深愛某人"]]
+  },
+  "affection": {
+    "near": [["affect","vt. 影響","字首像；affection＝喜愛/情感；affect＝影響"]],
+    "gram": "不可數/單數：affection for sb（喜愛）；show affection。",
+    "ext": "a term of affection＝暱稱。",
+    "phr": [["affection for sb","對某人的喜愛"]]
+  },
+  "interact": {
+    "near": [["interaction","n. 互動","interact 動詞；interaction 名詞"]],
+    "gram": "不及物：interact with sb（互動）——用 with。",
+    "ext": "interactive＝互動式的。",
+    "phr": [["interact with sb","與某人互動"]]
+  },
+  "interaction": {
+    "near": [["interact","vi. 互動","interaction 名詞；interact 動詞"]],
+    "gram": "可不可數：social interaction；interaction between A and B。",
+    "ext": "human interaction＝人際互動。",
+    "phr": [["social interaction","社交互動"]]
+  },
+  "meaningful": {
+    "near": [["meaningless","adj. 無意義的","相反詞：-ful ↔ -less"]],
+    "gram": "形容詞：a meaningful relationship／conversation（有意義的）。",
+    "ext": "= significant。",
+    "phr": [["a meaningful conversation","有意義的對話"]]
+  },
+  "fellow": {
+    "near": [["follow","vt. 跟隨","★ 拼法近：fellow 同伴（的）；follow 跟隨"]],
+    "gram": "形容詞 only before noun：fellow students／citizens（同學/同胞）；名詞 a fellow（傢伙）。",
+    "ext": "fellow 強調『同一類/同處境的人』。",
+    "phr": [["fellow students","同學們"]]
+  },
+  "account for": {
+    "near": [["account","n. 帳戶；描述","account for＝佔（比例）/解釋（原因）"]],
+    "gram": "account for sth（佔……比例／說明原因）：Women account for 60%.",
+    "ext": "There's no accounting for taste.（人各有所好）。",
+    "phr": [["account for","佔……；解釋"]]
+  },
+  "as well": {
+    "near": [["as well as","片語 以及","★ as well 放句尾（也）；as well as 連接兩者（除……之外還）"]],
+    "gram": "副詞放句尾：I'll come as well.（我也去）。",
+    "ext": "= too／also。",
+    "phr": [["… as well","……也"]]
+  },
+  "in the case of...": {
+    "near": [["in case","片語 以防","★ in the case of＝關於/以……為例；in case＝以防萬一"]],
+    "gram": "in the case of + 名詞：In the case of an emergency, …。",
+    "ext": "別和 in case（以防）混。",
+    "phr": [["in the case of sth","關於……；以……而言"]]
+  },
+  "under the circumstances": {
+    "near": [["in the circumstances","片語 在此情況下","同義；under the circumstances＝在這種情況下"]],
+    "gram": "固定片語，常放句首/句尾。",
+    "ext": "表『考量目前狀況』。",
+    "phr": [["under the circumstances","在這種情況下"]]
+  },
+  "follow suit": {
+    "near": [["do the same","片語 照做","follow suit＝跟著做（源自撲克牌跟出同花色）"]],
+    "gram": "不及物片語：Others soon followed suit.",
+    "ext": "= do likewise。",
+    "phr": [["follow suit","跟著照做"]]
+  },
+  "aside from": {
+    "near": [["apart from","片語 除……之外","同義（aside from 美式常用）"]],
+    "gram": "aside from + 名詞：Aside from the price, it's perfect.",
+    "ext": "可表『除……之外（都）』或『除……之外（還）』。",
+    "phr": [["aside from sth","除了……之外"]]
+  },
+  "best of all": {
+    "near": [["worst of all","片語 最糟的是","相反；best of all＝最棒的是"]],
+    "gram": "插入語放句首：Best of all, it's free!",
+    "ext": "用來點出最好的一點。",
+    "phr": [["Best of all, …","最棒的是，……"]]
+  }
+}

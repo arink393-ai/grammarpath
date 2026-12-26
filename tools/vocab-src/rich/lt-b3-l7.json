@@ -1,0 +1,254 @@
+{
+  "slope": {
+    "near": [["slip","vi. 滑","拼法近，意思不同"]],
+    "gram": "可數：a steep slope（陡坡）；動詞 slope（傾斜）。",
+    "ext": "a slippery slope＝（比喻）每況愈下的危險開端。",
+    "phr": [["a steep slope","陡坡"]]
+  },
+  "tumble": {
+    "near": [["stumble","vi. 絆倒","★ 拼法近：tumble 滾落/翻滾；stumble 絆倒/結巴"]],
+    "gram": "不及物：tumble down the stairs（滾下樓）。also『（價格）暴跌』。",
+    "ext": "名詞 take a tumble＝跌一跤/（股價）下跌。",
+    "phr": [["tumble down","滾落下來"]]
+  },
+  "bruised": {
+    "near": [["bruise","vt./n. 瘀傷","bruised 形容詞；bruise 動詞/名詞"]],
+    "gram": "形容詞：a bruised knee；比喻 a bruised ego（受創的自尊）。",
+    "ext": "bruised and battered＝遍體鱗傷。",
+    "phr": [["a bruised knee","瘀青的膝蓋"]]
+  },
+  "bruise": {
+    "near": [["bruised","adj. 瘀傷的","bruise 動詞/名詞；bruised 形容詞"]],
+    "gram": "及物/名詞：bruise one's arm；get a bruise。",
+    "ext": "bruise easily＝容易瘀青。",
+    "phr": [["get a bruise","瘀青"]]
+  },
+  "superior": {
+    "near": [["inferior","adj. 較差的","相反詞"],["superiority","n. 優越","形容詞 vs 名詞"]],
+    "gram": "be superior to sth（優於……）——用 to，不用 than。also 名詞『上司』。",
+    "ext": "a superiority complex＝優越感（情結）。",
+    "phr": [["be superior to","優於……"]]
+  },
+  "superiority": {
+    "near": [["superior","adj. 更好的","superiority 名詞；superior 形容詞"],["inferiority","n. 自卑","相反詞"]],
+    "gram": "不可數：a sense of superiority（優越感）；superiority over sb。",
+    "ext": "相反 inferiority。",
+    "phr": [["a sense of superiority","優越感"]]
+  },
+  "intimately": {
+    "near": [["intimate","adj. 親密的","intimately 副詞；intimate 形容詞"]],
+    "gram": "副詞：be intimately connected（密切相連）；know sth intimately（了如指掌）。",
+    "ext": "= closely。",
+    "phr": [["be intimately connected","密切相關"]]
+  },
+  "intimate": {
+    "near": [["intimacy","n. 親密","intimate 形容詞；intimacy 名詞"],["ultimate","adj. 最終的","拼法近，意思不同"]],
+    "gram": "形容詞：an intimate relationship／an intimate knowledge of（熟稔）。",
+    "ext": "an intimate setting＝溫馨私密的場合。",
+    "phr": [["an intimate relationship","親密的關係"]]
+  },
+  "intimacy": {
+    "near": [["intimate","adj. 親密的","intimacy 名詞；intimate 形容詞"]],
+    "gram": "不可數：emotional intimacy（情感上的親密）。",
+    "ext": "= closeness。",
+    "phr": [["emotional intimacy","情感的親密"]]
+  },
+  "skillfully": {
+    "near": [["skillful","adj. 熟練的","skillfully 副詞；skillful 形容詞"]],
+    "gram": "副詞：handle sth skillfully（熟練地）。英式拼 skilfully。",
+    "ext": "= expertly。",
+    "phr": [["handle sth skillfully","熟練地處理某事"]]
+  },
+  "skillful": {
+    "near": [["skilled","adj. 有技術的","skillful 偏『（做某事）靈巧熟練』；skilled 偏『受過訓練、有技能』"]],
+    "gram": "be skillful at (doing) sth。英式拼 skilful。",
+    "ext": "a skillful player＝技術高超的選手。",
+    "phr": [["be skillful at sth","擅長某事"]]
+  },
+  "crop": {
+    "near": [["crap","（粗俗詞，避免）","注意拼字 crop＝作物"]],
+    "gram": "可數：grow crops（種作物）；a good crop（收成）。動詞 crop up＝突然出現。",
+    "ext": "cash crop＝經濟作物。",
+    "phr": [["grow crops","種植作物"]]
+  },
+  "path": {
+    "near": [["pass","vt. 經過","拼法近，意思不同"],["bath","n. 洗澡","韻腳像，意思不同"]],
+    "gram": "可數：a narrow path；the path to success（成功之路）。",
+    "ext": "cross paths with sb＝與某人不期而遇。",
+    "phr": [["the path to success","成功之路"]]
+  },
+  "navigate": {
+    "near": [["navigation","n. 導航","navigate 動詞；navigation 名詞"]],
+    "gram": "及物/不及物：navigate (through) sth（航行/摸索穿越）；navigate a website。",
+    "ext": "navigate difficulties＝度過難關。",
+    "phr": [["navigate through sth","在……中找路/摸索前進"]]
+  },
+  "navigation": {
+    "near": [["navigate","vi. 航行","navigation 名詞；navigate 動詞"]],
+    "gram": "不可數：GPS navigation（衛星導航）。",
+    "ext": "a navigation system＝導航系統。",
+    "phr": [["a navigation system","導航系統"]]
+  },
+  "outsider": {
+    "near": [["insider","n. 圈內人","相反詞：out- ↔ in-"]],
+    "gram": "可數：feel like an outsider（局外人）。",
+    "ext": "an outsider's view＝旁觀者的看法。",
+    "phr": [["feel like an outsider","覺得自己是局外人"]]
+  },
+  "adapt": {
+    "near": [["adopt","vt. 採用；收養","★ 超常考：adapt 適應/改編；adopt 採用/收養"],["adaptation","n. 適應；改編","名詞形式"]],
+    "gram": "adapt to sth（適應）；adapt sth for/into（改編）。",
+    "ext": "a film adaptation＝電影改編。",
+    "phr": [["adapt to sth","適應某事"]]
+  },
+  "adaptation": {
+    "near": [["adapt","vt. 適應","adaptation 名詞；adapt 動詞"]],
+    "gram": "可不可數：a film adaptation（改編作）；adaptation to sth（適應）。",
+    "ext": "biological adaptation＝生物適應。",
+    "phr": [["a film adaptation","電影改編"]]
+  },
+  "cling": {
+    "near": [["climb","vi. 攀爬","拼法近，意思不同"]],
+    "gram": "不及物，三態 cling-clung-clung：cling to sth（緊抓/堅持）。",
+    "ext": "clingy＝（人）黏人的。",
+    "phr": [["cling to sth","緊抓住；堅持某物"]]
+  },
+  "twinkle": {
+    "near": [["sprinkle","vt. 灑","韻腳像，意思不同"]],
+    "gram": "不及物：stars twinkle（星星閃爍）；a twinkle in one's eye（眼中的光芒）。",
+    "ext": "Twinkle, Twinkle, Little Star（童謠）。",
+    "phr": [["a twinkle in one's eye","眼中閃著光"]]
+  },
+  "pity": {
+    "near": [["pitiful","adj. 可憐的","pity 名詞/動詞；pitiful 形容詞"]],
+    "gram": "不可數名詞/及物動詞：feel pity for sb；What a pity!（真可惜）。",
+    "ext": "It's a pity (that)…＝可惜……。",
+    "phr": [["What a pity!","真可惜！"],["feel pity for sb","同情某人"]]
+  },
+  "awe": {
+    "near": [["awesome","adj. 很棒的","awe 名詞（敬畏）；awesome 形容詞（源自 awe）"],["owe","vt. 欠","★ 同音 /ɔː/，意思不同"]],
+    "gram": "不可數：in awe of sb/sth（對……敬畏）。",
+    "ext": "awe-inspiring＝令人敬畏的。",
+    "phr": [["in awe of","對……敬畏"]]
+  },
+  "smoothness": {
+    "near": [["smooth","adj. 平滑的","smoothness 名詞；smooth 形容詞"]],
+    "gram": "不可數：the smoothness of sth（光滑/順暢）。",
+    "ext": "由 smooth + -ness。",
+    "phr": [["the smoothness of sth","……的平滑"]]
+  },
+  "smooth": {
+    "near": [["smoothly","adv. 順利地","smooth 形容詞；smoothly 副詞"],["rough","adj. 粗糙的","相反詞"]],
+    "gram": "形容詞（smooth skin）或動詞（smooth out＝撫平）。",
+    "ext": "go smoothly＝進行順利。",
+    "phr": [["smooth skin","光滑的皮膚"]]
+  },
+  "opposition": {
+    "near": [["oppose","vt. 反對","opposition 名詞；oppose 動詞"]],
+    "gram": "不可數：opposition to sth（反對）；in opposition to（與……對立）。",
+    "ext": "the opposition＝（政治）反對黨。",
+    "phr": [["opposition to sth","對……的反對"]]
+  },
+  "oppose": {
+    "near": [["opposite","adj. 相反的","oppose 動詞；opposite 形容詞/名詞"],["propose","vt. 提議","字尾像，意思不同"]],
+    "gram": "及物：oppose a plan（反對）。形容詞 opposed：be opposed to sth。",
+    "ext": "as opposed to＝相對於、而非。",
+    "phr": [["oppose a plan","反對計畫"],["be opposed to","反對……"]]
+  },
+  "peculiar": {
+    "near": [["particular","adj. 特定的","拼法有點像，意思不同"]],
+    "gram": "形容詞：a peculiar smell（奇怪的）；be peculiar to（為……所特有）。",
+    "ext": "= strange／odd。",
+    "phr": [["a peculiar smell","奇怪的氣味"]]
+  },
+  "confront": {
+    "near": [["confrontation","n. 衝突","confront 動詞；confrontation 名詞"],["confound","vt. 使困惑","字首像，意思不同"]],
+    "gram": "及物：confront a problem（面對）；confront sb (about/with sth)（當面質問）。",
+    "ext": "be confronted with＝面臨。",
+    "phr": [["confront a problem","面對問題"]]
+  },
+  "confrontation": {
+    "near": [["confront","vt. 面對","confrontation 名詞；confront 動詞"]],
+    "gram": "可不可數：avoid confrontation（避免衝突）；a confrontation with sb。",
+    "ext": "= conflict／clash。",
+    "phr": [["avoid confrontation","避免衝突"]]
+  },
+  "dilemma": {
+    "near": [["dilemma","n. 困境","a dilemma＝兩難（兩個都不好的選擇）；注意拼字雙 m 前單 m"]],
+    "gram": "可數：face a dilemma；be in a dilemma。",
+    "ext": "a moral dilemma＝道德兩難。",
+    "phr": [["face a dilemma","面臨兩難"]]
+  },
+  "nevertheless": {
+    "near": [["nonetheless","adv. 儘管如此","同義，可互換，皆正式"]],
+    "gram": "連接副詞放句首/句中：It was hard; nevertheless, we succeeded.",
+    "ext": "= however／even so。",
+    "phr": [["Nevertheless, …","儘管如此，……"]]
+  },
+  "gaze": {
+    "near": [["gaze","vi. 凝視","gaze at（長時間凝視，常帶讚嘆/出神）；比 stare 更溫和"],["graze","vi. 吃草","拼法近，意思不同"]],
+    "gram": "不及物/名詞：gaze at the stars；a steady gaze。",
+    "ext": "gaze into the distance＝凝望遠方。",
+    "phr": [["gaze at sth","凝視某物"]]
+  },
+  "envision": {
+    "near": [["vision","n. 願景","envision＝想像/預見（en-+vision）"],["envisage","vt. 設想","近義（英式）"]],
+    "gram": "及物：envision a future／envision doing sth。",
+    "ext": "= imagine／picture。",
+    "phr": [["envision a future","想像未來"]]
+  },
+  "flee": {
+    "near": [["free","adj. 自由的","拼法近，意思不同"],["flea","n. 跳蚤","同音，意思不同"]],
+    "gram": "及物/不及物，三態 flee-fled-fled：flee (from) a place（逃離）。",
+    "ext": "flee the country＝逃離該國。",
+    "phr": [["flee from","逃離"]]
+  },
+  "set off": {
+    "near": [["set out","片語 出發；著手","set off＝出發/引爆/觸發；set out＝出發/著手做"]],
+    "gram": "不及物 set off (for)（出發）；及物 set off an alarm（觸發）。",
+    "ext": "set off fireworks＝放煙火。",
+    "phr": [["set off for","出發前往"]]
+  },
+  "come upon": {
+    "near": [["come across","片語 偶然發現","近義；come upon＝偶然遇到/發現（較文學）"]],
+    "gram": "片語動詞＋受詞：come upon an old letter。",
+    "ext": "= stumble upon。",
+    "phr": [["come upon sth","偶然發現某物"]]
+  },
+  "care for": {
+    "near": [["care about","片語 在乎","★ care for＝照顧/喜歡；care about＝關心/在意"]],
+    "gram": "care for sb（照顧）；would you care for…?（要不要……，禮貌）。",
+    "ext": "not care for＝不太喜歡。",
+    "phr": [["care for sb","照顧某人"]]
+  },
+  "cling to": {
+    "near": [["hold on to","片語 緊抓住","近義；cling to＝緊抓/固守（信念、希望）"]],
+    "gram": "片語動詞＋受詞：cling to hope／the past。",
+    "ext": "= hold on to。",
+    "phr": [["cling to hope","固守希望"]]
+  },
+  "lay eyes on": {
+    "near": [["set eyes on","片語 看見","同義；lay/set eyes on＝（第一次）看見"]],
+    "gram": "固定片語：the first time I laid eyes on her（過去式 laid）。",
+    "ext": "常搭 the first time／never。",
+    "phr": [["lay eyes on sth","看見某物"]]
+  },
+  "worst of all": {
+    "near": [["best of all","片語 最棒的是","相反：worst of all（最糟的是）"]],
+    "gram": "插入語放句首：Worst of all, we missed the train.",
+    "ext": "用來點出最糟的一點。",
+    "phr": [["Worst of all, …","最糟的是，……"]]
+  },
+  "in return (for)": {
+    "near": [["in exchange for","片語 以交換","近義；in return for＝作為回報"]],
+    "gram": "in return（作為回報，單獨用）；in return for sth。",
+    "ext": "ask for nothing in return＝不求回報。",
+    "phr": [["in return for","作為……的回報"]]
+  },
+  "for sb.’s sake/for the sake of sb.": {
+    "near": [["for the sake of","片語 為了","for sb's sake＝為了某人（著想）"]],
+    "gram": "for the sake of + 名詞／for one's sake：for the sake of the children。",
+    "ext": "for goodness' sake＝（感嘆）看在老天份上。",
+    "phr": [["for the sake of sb","為了某人"]]
+  }
+}

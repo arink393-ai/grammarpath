@@ -1,0 +1,212 @@
+{
+  "humankind": {
+    "near": [["mankind","n. 人類","humankind 較中性（不分性別）；mankind 傳統用法"],["humanity","n. 人類；人性","humanity 兼指『全人類』與『人性/人道』"]],
+    "gram": "不可數，視為單數：Humankind has…。",
+    "ext": "= the human race。",
+    "phr": [["the future of humankind","人類的未來"]]
+  },
+  "universe": {
+    "near": [["universal","adj. 普遍的","universe 名詞；universal 形容詞"],["university","n. 大學","字首像，意思不同"]],
+    "gram": "the universe（宇宙，加 the）。",
+    "ext": "the known universe＝已知宇宙。",
+    "phr": [["the universe","宇宙"]]
+  },
+  "universal": {
+    "near": [["universe","n. 宇宙","universal 形容詞；universe 名詞"]],
+    "gram": "形容詞：universal values／truth（普世的）。",
+    "ext": "universal language＝通用語言。",
+    "phr": [["universal values","普世價值"]]
+  },
+  "fur": {
+    "near": [["further","adv. 更遠","拼法近，意思不同"],["for","prep. 為了","同音近，注意拼法"]],
+    "gram": "不可數：animal fur；a fur coat（皮草大衣）。",
+    "ext": "faux fur＝人造皮草。",
+    "phr": [["a fur coat","皮草大衣"]]
+  },
+  "enable": {
+    "near": [["able","adj. 能夠的","enable＝使能夠（動詞）；able 形容詞"],["disable","vt. 使失去能力","相反詞"]],
+    "gram": "enable sb to do sth（使某人能夠做）。",
+    "ext": "Technology enables us to…。",
+    "phr": [["enable sb to do sth","使某人能夠做某事"]]
+  },
+  "upright": {
+    "near": [["uptight","adj. 緊張拘謹的","★ 拼法近：upright 直立的/正直的；uptight 緊張的"]],
+    "gram": "副詞/形容詞：stand upright（直立站著）；sit upright。",
+    "ext": "also『正直的』：an upright citizen。",
+    "phr": [["stand upright","直立站著"]]
+  },
+  "generous": {
+    "near": [["generosity（拼錯）","正確 generosity","generous 形容詞；generosity 名詞"],["genuine","adj. 真誠的","字首像，意思不同"]],
+    "gram": "be generous with sth（慷慨給予）；It's generous of you。",
+    "ext": "a generous portion＝（食物）份量大方。",
+    "phr": [["be generous with sth","在……上很大方"]]
+  },
+  "generosity": {
+    "near": [["generous","adj. 慷慨的","generosity 名詞；generous 形容詞"]],
+    "gram": "不可數：thank sb for their generosity。",
+    "ext": "an act of generosity＝慷慨之舉。",
+    "phr": [["an act of generosity","慷慨之舉"]]
+  },
+  "conflict": {
+    "near": [["conflict","n./v. 衝突","名詞 /ˈkɒnflɪkt/；動詞 /kənˈflɪkt/（conflict with＝抵觸），重音不同"]],
+    "gram": "名詞 a conflict between A and B；動詞 conflict with（與……相衝突）。",
+    "ext": "a conflict of interest＝利益衝突。",
+    "phr": [["a conflict between","……之間的衝突"],["conflict with","與……抵觸"]]
+  },
+  "distribution": {
+    "near": [["distribute","vt. 分配","distribution 名詞；distribute 動詞"]],
+    "gram": "可不可數：the distribution of sth（分配/分布）。",
+    "ext": "wealth distribution＝財富分配。",
+    "phr": [["the distribution of sth","……的分配／分布"]]
+  },
+  "distribute": {
+    "near": [["contribute","vi. 貢獻","字尾 -tribute 相同，意思不同"]],
+    "gram": "及物：distribute sth to/among sb（分發）。",
+    "ext": "distribute evenly＝平均分配。",
+    "phr": [["distribute sth to sb","把某物分發給某人"]]
+  },
+  "benefit": {
+    "near": [["beneficial","adj. 有益的","benefit 名詞/動詞；beneficial 形容詞"],["profit","n. 利潤","benefit 偏『廣義好處』；profit 偏『金錢利潤』"]],
+    "gram": "名詞/動詞：the benefits of sth；benefit from sth（從……受益）；benefit sb（對某人有益）。",
+    "ext": "for the benefit of＝為了……的利益。",
+    "phr": [["benefit from sth","從……受益"]]
+  },
+  "beneficial": {
+    "near": [["benefit","n. 益處","beneficial 形容詞；benefit 名詞"]],
+    "gram": "be beneficial to sb/sth（對……有益）。",
+    "ext": "mutually beneficial＝互惠的。",
+    "phr": [["be beneficial to","對……有益"]]
+  },
+  "slaughter": {
+    "near": [["laughter","n. 笑聲","★ 只差一個 s：slaughter 屠殺；laughter 笑聲"]],
+    "gram": "及物/名詞：slaughter animals；the slaughter of sth。",
+    "ext": "like a lamb to the slaughter＝任人宰割。",
+    "phr": [["slaughter animals","宰殺動物"]]
+  },
+  "underneath": {
+    "near": [["beneath","prep. 在……下方","近義；underneath 口語，強調『正下方/被遮蓋處』"]],
+    "gram": "介系詞/副詞：underneath the table（在桌子底下）。",
+    "ext": "= under／below。",
+    "phr": [["underneath sth","在……下面"]]
+  },
+  "freeze": {
+    "near": [["frozen","adj. 冷凍的","freeze 動詞（三態 freeze-froze-frozen）；frozen 形容詞"],["breeze","n. 微風","韻腳像，意思不同"]],
+    "gram": "不及物（結冰/呆住）或及物（冷凍）：freeze to death；freeze the food。",
+    "ext": "Freeze!＝別動！（警察用語）。",
+    "phr": [["freeze to death","凍死"]]
+  },
+  "victim": {
+    "near": [["victor","n. 勝利者","★ 意思相反：victim 受害者；victor 勝利者"]],
+    "gram": "可數：a victim of sth；fall victim to（受害於）。",
+    "ext": "play the victim＝裝可憐。",
+    "phr": [["a victim of sth","……的受害者"],["fall victim to","成為……的受害者"]]
+  },
+  "miserable": {
+    "near": [["misery","n. 痛苦","miserable 形容詞；misery 名詞"]],
+    "gram": "形容詞：feel miserable（悲慘/痛苦）；miserable weather。",
+    "ext": "make sb's life miserable＝讓某人日子難過。",
+    "phr": [["feel miserable","感到悲慘"]]
+  },
+  "misery": {
+    "near": [["miserable","adj. 悲慘的","misery 名詞；miserable 形容詞"]],
+    "gram": "可不可數：in misery（痛苦中）；the miseries of war。",
+    "ext": "put sb out of their misery＝終結某人的痛苦。",
+    "phr": [["in misery","在痛苦中"]]
+  },
+  "hollow": {
+    "near": [["hallow","vt. 使神聖","拼法近，意思不同（Halloween 的字源）"],["shallow","adj. 淺的","韻腳像，意思不同"]],
+    "gram": "形容詞：a hollow tree（中空的）；a hollow promise（空洞的承諾）。",
+    "ext": "hollow words＝空話。",
+    "phr": [["a hollow tree","中空的樹"]]
+  },
+  "furious": {
+    "near": [["fury","n. 狂怒","furious 形容詞；fury 名詞"],["curious","adj. 好奇的","韻腳像，意思不同"]],
+    "gram": "be furious with sb／about sth／that…（勃然大怒）。",
+    "ext": "程度比 angry 強很多。",
+    "phr": [["be furious with sb","對某人大發雷霆"]]
+  },
+  "fury": {
+    "near": [["furious","adj. 暴怒的","fury 名詞；furious 形容詞"],["bury","vt. 掩埋","拼法近、發音不同"]],
+    "gram": "不可數：in a fury（盛怒中）。",
+    "ext": "程度強於 anger。",
+    "phr": [["in a fury","盛怒中"]]
+  },
+  "theft": {
+    "near": [["thief","n. 小偷","theft＝偷竊（行為）；thief＝小偷（人）"],["thieve","vi. 偷竊","動詞形式"]],
+    "gram": "可不可數：car theft；commit theft。",
+    "ext": "identity theft＝身分盜用。",
+    "phr": [["identity theft","身分盜用"]]
+  },
+  "punish": {
+    "near": [["punishment","n. 懲罰","punish 動詞；punishment 名詞"]],
+    "gram": "及物：punish sb for sth（因某事處罰某人）。",
+    "ext": "被動 be punished。",
+    "phr": [["punish sb for sth","因某事處罰某人"]]
+  },
+  "punishment": {
+    "near": [["punish","vt. 懲罰","punishment 名詞；punish 動詞"]],
+    "gram": "可不可數：capital punishment（死刑）；as a punishment。",
+    "ext": "The punishment should fit the crime.（罰當其罪）。",
+    "phr": [["capital punishment","死刑"]]
+  },
+  "banish": {
+    "near": [["vanish","vi. 消失","★ 拼法近：banish 放逐（使消失）；vanish 消失"],["banishment","n. 放逐","banish 動詞；banishment 名詞"]],
+    "gram": "及物：banish sb from a place（驅逐）；banish a thought（打消念頭）。",
+    "ext": "較文言/正式。",
+    "phr": [["banish sb from","把某人逐出……"]]
+  },
+  "banishment": {
+    "near": [["banish","vt. 放逐","banishment 名詞；banish 動詞"]],
+    "gram": "不可數：banishment from a country。",
+    "ext": "= exile。",
+    "phr": [["banishment from","被逐出……"]]
+  },
+  "torture": {
+    "near": [["torment","vt. 折磨","近義；torture 偏『（肉體/精神）酷刑折磨』"]],
+    "gram": "及物/名詞：torture sb；mental torture（精神折磨）。",
+    "ext": "口語誇飾 It was torture.＝簡直是折磨。",
+    "phr": [["mental torture","精神折磨"]]
+  },
+  "civilization": {
+    "near": [["civilize","vt. 使開化","civilization 名詞；civilize 動詞；civil 形容詞"]],
+    "gram": "可不可數：ancient civilizations；modern civilization。英式拼 civilisation。",
+    "ext": "Western civilization＝西方文明。",
+    "phr": [["ancient civilizations","古文明"]]
+  },
+  "run out (of...)": {
+    "near": [["run out of","片語 用完","run out＝（存量）耗盡；run out of sth＝用完某物"]],
+    "gram": "run out of sth（主詞是人）；sth runs out（主詞是物）：Time is running out.",
+    "ext": "別和 run out on sb（拋棄某人）混。",
+    "phr": [["run out of sth","用完某物"]]
+  },
+  "make up for": {
+    "near": [["make up","片語 和好；編造","make up for＝彌補（損失）；make up 另有和好/編造義"]],
+    "gram": "固定片語後接名詞：make up for lost time（彌補失去的時間）。",
+    "ext": "= compensate for。",
+    "phr": [["make up for sth","彌補某事"]]
+  },
+  "as a result": {
+    "near": [["as a result of","片語 由於","★ as a result＝因此（單獨用）；as a result of + 名詞＝由於"]],
+    "gram": "as a result（連接副詞，放句首）；as a result of sth（因為……）。",
+    "ext": "= therefore／consequently。",
+    "phr": [["As a result, …","因此，……"],["as a result of sth","由於……"]]
+  },
+  "fall victim to": {
+    "near": [["fall prey to","片語 淪為……獵物","近義；fall victim to＝成為……的受害者"]],
+    "gram": "固定片語：fall victim to a scam（受騙上當）。",
+    "ext": "= become a victim of。",
+    "phr": [["fall victim to","成為……的受害者"]]
+  },
+  "feed on": {
+    "near": [["feed","vt. 餵","feed on sth＝以……為食（主詞是動物）"]],
+    "gram": "feed on sth：Owls feed on mice.（貓頭鷹以老鼠為食）。",
+    "ext": "比喻 feed on fear＝靠恐懼滋長。",
+    "phr": [["feed on sth","以……為食"]]
+  },
+  "set the stage for": {
+    "near": [["pave the way for","片語 為……鋪路","近義；set the stage for＝為……做好準備/埋下伏筆"]],
+    "gram": "固定片語後接名詞：set the stage for change。",
+    "ext": "= prepare the way for。",
+    "phr": [["set the stage for","為……作好準備"]]
+  }
+}

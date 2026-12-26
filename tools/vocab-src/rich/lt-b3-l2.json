@@ -1,0 +1,242 @@
+{
+  "innovative": {
+    "near": [["innovation","n. 創新","innovative 形容詞；innovation 名詞；innovate 動詞"]],
+    "gram": "形容詞：an innovative idea／design。",
+    "ext": "= creative／groundbreaking。",
+    "phr": [["an innovative idea","創新的點子"]]
+  },
+  "innovate": {
+    "near": [["innovative","adj. 創新的","innovate 動詞；innovative 形容詞"]],
+    "gram": "不及物：companies must innovate（創新）。",
+    "ext": "innovate or die＝不創新就淘汰。",
+    "phr": [["innovate constantly","不斷創新"]]
+  },
+  "innovation": {
+    "near": [["invention","n. 發明","innovation 偏『創新（改良/新做法）』；invention 偏『發明（全新事物）』"]],
+    "gram": "可不可數：technological innovation；an innovation。",
+    "ext": "常搭 technological／digital。",
+    "phr": [["technological innovation","科技創新"]]
+  },
+  "promise": {
+    "near": [["promising","adj. 有前途的","promise 動詞/名詞；promising 形容詞（有希望的）"]],
+    "gram": "promise to do／promise sb sth／promise that…。名詞 keep/break a promise。",
+    "ext": "show promise＝展現潛力。",
+    "phr": [["keep a promise","信守承諾"],["break a promise","違背承諾"]]
+  },
+  "material": {
+    "near": [["materialistic","adj. 物質主義的","material 名詞/形容詞；materialistic 形容詞"]],
+    "gram": "可不可數：raw materials（原料）；reading material。形容詞 material goods（物質的）。",
+    "ext": "building materials＝建材。",
+    "phr": [["raw materials","原料"]]
+  },
+  "mention": {
+    "near": [["mansion","n. 豪宅","拼法近，意思不同"]],
+    "gram": "及物：mention sth (to sb)；mention that…。Don't mention it.＝不客氣。",
+    "ext": "not to mention＝更不用說。",
+    "phr": [["mention sth to sb","向某人提到某事"],["not to mention","更不用說"]]
+  },
+  "structure": {
+    "near": [["construct","vt. 建造","structure 名詞（結構）；construct 動詞（建造）"]],
+    "gram": "可不可數：the structure of sth；a structure（建築物）。動詞 structure＝組織安排。",
+    "ext": "sentence structure＝句子結構。",
+    "phr": [["the structure of sth","……的結構"]]
+  },
+  "capable": {
+    "near": [["capability","n. 能力","capable 形容詞；capability 名詞"],["capacity","n. 容量","capable 偏『有能力的』；capacity 偏『容量/能耐』"]],
+    "gram": "be capable of (doing) sth（有能力做）——用 of + Ving。",
+    "ext": "相反 incapable。",
+    "phr": [["be capable of doing sth","有能力做某事"]]
+  },
+  "capability": {
+    "near": [["capable","adj. 有能力的","capability 名詞；capable 形容詞"]],
+    "gram": "可不可數：the capability to do sth；within one's capabilities。",
+    "ext": "= ability。",
+    "phr": [["the capability to do sth","做……的能力"]]
+  },
+  "collaborate": {
+    "near": [["collaboration","n. 合作","collaborate 動詞；collaboration 名詞"],["cooperate","vi. 合作","collaborate 偏『（共同創作/專案）協作』；cooperate 偏『配合』"]],
+    "gram": "不及物：collaborate with sb on sth。",
+    "ext": "= work together。",
+    "phr": [["collaborate with sb","與某人協作"]]
+  },
+  "collaboration": {
+    "near": [["collaborate","vi. 合作","collaboration 名詞；collaborate 動詞"]],
+    "gram": "可不可數：in collaboration with（與……合作）。",
+    "ext": "a collaboration between A and B。",
+    "phr": [["in collaboration with","與……合作"]]
+  },
+  "architect": {
+    "near": [["architecture","n. 建築（學）","architect＝建築師（人）；architecture＝建築（學/風格）"]],
+    "gram": "可數：a famous architect。字母 ch 發 /k/。",
+    "ext": "比喻『締造者』：the architect of the plan。",
+    "phr": [["a famous architect","知名建築師"]]
+  },
+  "architecture": {
+    "near": [["architect","n. 建築師","architecture＝建築；architect＝建築師"]],
+    "gram": "多為不可數：modern architecture（現代建築）。",
+    "ext": "也指『（電腦）架構』。",
+    "phr": [["modern architecture","現代建築"]]
+  },
+  "graduate": {
+    "near": [["graduation","n. 畢業","graduate 動詞/名詞；graduation 名詞"]],
+    "gram": "名詞 /ˈɡrædʒuət/（a graduate）；動詞 /ˈɡrædʒueɪt/（graduate from），重音/尾音不同。",
+    "ext": "a graduate student＝研究生。",
+    "phr": [["graduate from","從……畢業"]]
+  },
+  "graduation": {
+    "near": [["graduate","vi. 畢業","graduation 名詞；graduate 動詞"]],
+    "gram": "不可數：after graduation（畢業後）；a graduation ceremony。",
+    "ext": "搭配 ceremony／gown。",
+    "phr": [["after graduation","畢業後"]]
+  },
+  "construct": {
+    "near": [["construction","n. 建造","construct 動詞；construction 名詞"],["instruct","vt. 指示","字尾 -struct 相同，意思不同"]],
+    "gram": "及物：construct a bridge／an argument（建造/構築）。",
+    "ext": "相反 destruct／destroy。",
+    "phr": [["construct a building","建造建築物"]]
+  },
+  "construction": {
+    "near": [["construct","vt. 建造","construction 名詞；construct 動詞"]],
+    "gram": "不可數（建造）：under construction（施工中）；可數指『建築物』。",
+    "ext": "a construction site＝工地。",
+    "phr": [["under construction","施工中"]]
+  },
+  "constructive": {
+    "near": [["destructive","adj. 破壞性的","相反詞"]],
+    "gram": "形容詞：constructive criticism／feedback（有建設性的）。",
+    "ext": "常搭 criticism／feedback。",
+    "phr": [["constructive criticism","有建設性的批評"]]
+  },
+  "slightly": {
+    "near": [["slight","adj. 輕微的","slightly 副詞；slight 形容詞"]],
+    "gram": "副詞：slightly different（略微不同）。",
+    "ext": "常修飾比較級：slightly bigger。",
+    "phr": [["slightly different","略微不同"]]
+  },
+  "slight": {
+    "near": [["slim","adj. 苗條的","拼法近，意思不同"]],
+    "gram": "形容詞：a slight change／problem（輕微的）。",
+    "ext": "not in the slightest＝一點也不。",
+    "phr": [["a slight change","輕微的變化"]]
+  },
+  "rank": {
+    "near": [["rang","（ring 過去式）","拼法近，意思不同"]],
+    "gram": "動詞 rank (as)／be ranked（排名）；名詞 a high rank（階級/名次）。",
+    "ext": "rank first＝排名第一。",
+    "phr": [["be ranked first","排名第一"]]
+  },
+  "ranking": {
+    "near": [["rank","vt. 排名","ranking 名詞；rank 動詞/名詞"]],
+    "gram": "可數：world rankings（世界排名）。",
+    "ext": "a ranking of…＝……的排行榜。",
+    "phr": [["world rankings","世界排名"]]
+  },
+  "unique": {
+    "near": [["union","（字首像）","避免混淆；unique＝獨一無二的"]],
+    "gram": "形容詞：be unique to sth（為……所獨有）。本身即『獨一無二』，不加 very（可用 truly unique）。",
+    "ext": "one-of-a-kind＝獨一無二的。",
+    "phr": [["be unique to sth","為……所獨有"]]
+  },
+  "adjust": {
+    "near": [["adjustment","n. 調整","adjust 動詞；adjustment 名詞"],["adapt","vt. 適應","adjust 偏『微調』；adapt 偏『（較大地）適應/改造』"]],
+    "gram": "及物（adjust the settings）或不及物（adjust to a new life＝適應）。",
+    "ext": "adjust to sth＝適應某事。",
+    "phr": [["adjust to sth","適應某事"]]
+  },
+  "adjustment": {
+    "near": [["adjust","vt. 調整","adjustment 名詞；adjust 動詞"]],
+    "gram": "可不可數：make adjustments (to sth)。",
+    "ext": "minor adjustments＝小幅調整。",
+    "phr": [["make adjustments","做調整"]]
+  },
+  "rely": {
+    "near": [["reliable","adj. 可靠的","rely 動詞；reliable 形容詞；reliance 名詞"]],
+    "gram": "不及物：rely on sb/sth (to do/for sth)（依賴）。",
+    "ext": "= depend on／count on。",
+    "phr": [["rely on sb","依賴某人"]]
+  },
+  "reliable": {
+    "near": [["rely","vi. 依賴","reliable 形容詞；rely 動詞"],["reliant","adj. 依賴的","reliable＝可靠的（值得信賴）；reliant＝依賴的"]],
+    "gram": "形容詞：a reliable source／person（可靠的）。",
+    "ext": "相反 unreliable。",
+    "phr": [["a reliable source","可靠的來源"]]
+  },
+  "feedback": {
+    "near": [["feed","vt. 餵","feedback＝回饋意見（不可數）"]],
+    "gram": "不可數：give/get feedback (on sth)（不說 a feedback／feedbacks）。",
+    "ext": "positive/negative feedback＝正/負面回饋。",
+    "phr": [["give feedback on sth","對……給予回饋"]]
+  },
+  "element": {
+    "near": [["elementary","adj. 基礎的","element 名詞（要素/元素）；elementary 形容詞"]],
+    "gram": "可數：a key element（關鍵要素）；（化學）an element。",
+    "ext": "the elements＝惡劣天候。",
+    "phr": [["a key element","關鍵要素"]]
+  },
+  "elementary": {
+    "near": [["element","n. 要素","elementary 形容詞；element 名詞"]],
+    "gram": "形容詞：elementary school（小學）；elementary level（初級）。",
+    "ext": "Elementary, my dear Watson.（名句）。",
+    "phr": [["elementary school","小學"]]
+  },
+  "stability": {
+    "near": [["stable","adj. 穩定的","stability 名詞；stable 形容詞"]],
+    "gram": "不可數：financial/political stability。",
+    "ext": "相反 instability。",
+    "phr": [["financial stability","財務穩定"]]
+  },
+  "stable": {
+    "near": [["stability","n. 穩定","stable 形容詞；stability 名詞"],["stable","n. 馬廄","同形異義：stable 也可是名詞『馬廄』"]],
+    "gram": "形容詞：a stable job／relationship。",
+    "ext": "相反 unstable。",
+    "phr": [["a stable job","穩定的工作"]]
+  },
+  "route": {
+    "near": [["root","n. 根","★ route /ruːt/ 路線；root /ruːt/ 根（可同音，意思不同）"],["routine","n. 例行","字首像，意思不同"]],
+    "gram": "可數：take a different route（走不同路線）；a bus route。",
+    "ext": "en route＝在途中。",
+    "phr": [["take a different route","走不同的路線"]]
+  },
+  "explore": {
+    "near": [["exploration","n. 探索","explore 動詞；exploration 名詞；explorer 探險家"]],
+    "gram": "及物：explore a place／an idea（探索）。",
+    "ext": "explore options＝研究各種選項。",
+    "phr": [["explore options","探究各種選擇"]]
+  },
+  "exploration": {
+    "near": [["explore","vt. 探索","exploration 名詞；explore 動詞"]],
+    "gram": "可不可數：space exploration（太空探索）。",
+    "ext": "常搭 space／deep-sea。",
+    "phr": [["space exploration","太空探索"]]
+  },
+  "trial and error": {
+    "near": [["trial","n. 試驗；審判","trial and error＝反覆試驗（錯中學）"]],
+    "gram": "固定片語（不可數）：learn by trial and error。",
+    "ext": "強調『嘗試—犯錯—修正』的過程。",
+    "phr": [["by trial and error","反覆試驗"]]
+  },
+  "in charge": {
+    "near": [["in charge of","片語 負責","in charge（主事/負責）；in charge of + 名詞"]],
+    "gram": "be in charge (of sth)：Who's in charge here?",
+    "ext": "別和 in the charge of（由……照管）混。",
+    "phr": [["be in charge of","負責……"]]
+  },
+  "figure out": {
+    "near": [["work out","片語 想出；解決","figure out＝想通/弄清楚；近義 work out"]],
+    "gram": "可分片語動詞：figure out a problem／how to do sth。",
+    "ext": "= understand／solve。",
+    "phr": [["figure out how to do sth","想出如何做某事"]]
+  },
+  "roll up one’s sleeves": {
+    "near": [["get to work","片語 開始做事","roll up one's sleeves＝捲起袖子（準備動手做）"]],
+    "gram": "固定意象片語：Let's roll up our sleeves and begin.",
+    "ext": "表『準備認真動手』。",
+    "phr": [["roll up one's sleeves","捲起袖子（準備動手）"]]
+  },
+  "get down to...": {
+    "near": [["get down to business","片語 開始正事","get down to (doing) sth＝著手做某事（認真開始）"]],
+    "gram": "★ to 是介系詞，後接名詞/Ving：get down to work／getting things done。",
+    "ext": "get down to business＝言歸正傳。",
+    "phr": [["get down to business","開始做正事"]]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "employ": {
+    "near": [["employee","n. 員工","★ employer（雇主，-er 給工作者）vs employee（員工，-ee 受僱者）"],["employment","n. 就業","employ 動詞；employment 名詞"]],
+    "gram": "及物：employ sb（僱用）；also『運用』：employ a method。",
+    "ext": "be employed as＝受僱擔任。",
+    "phr": [["employ sb","僱用某人"]]
+  },
+  "employer": {
+    "near": [["employee","n. 員工","★ 超常考：-er 是雇主（給工作的人）；-ee 是員工（被僱的人）"]],
+    "gram": "可數：a good employer。",
+    "ext": "記口訣：employ-ER 是老闆（主動）。",
+    "phr": [["a good employer","好雇主"]]
+  },
+  "employee": {
+    "near": [["employer","n. 雇主","★ -ee 結尾＝動作接受者（受僱者）"]],
+    "gram": "可數：a full-time employee。重音在最後 /ɪmplɔɪˈiː/。",
+    "ext": "employees＝全體員工。",
+    "phr": [["a full-time employee","全職員工"]]
+  },
+  "employment": {
+    "near": [["unemployment","n. 失業","相反詞：un- 否定"]],
+    "gram": "不可數：find employment（找到工作）；employment opportunities。",
+    "ext": "the employment rate＝就業率。",
+    "phr": [["find employment","找到工作"]]
+  },
+  "corporation": {
+    "near": [["cooperation","n. 合作","★ 拼法近：corporation 大公司；cooperation 合作"],["corporate","adj. 公司的","corporation 名詞；corporate 形容詞"]],
+    "gram": "可數：a multinational corporation（跨國企業）。",
+    "ext": "縮寫 Corp.。",
+    "phr": [["a multinational corporation","跨國企業"]]
+  },
+  "corporate": {
+    "near": [["corporation","n. 公司","corporate 形容詞；corporation 名詞"]],
+    "gram": "形容詞 only before noun：corporate culture／image（企業的）。",
+    "ext": "corporate social responsibility (CSR)。",
+    "phr": [["corporate culture","企業文化"]]
+  },
+  "suffer": {
+    "near": [["suffer","vi./vt. 受苦","suffer from（長期受……所苦，如疾病）；suffer sth（遭受損失/痛苦）"]],
+    "gram": "suffer from an illness（不及物+from）；suffer a loss（及物）。",
+    "ext": "名詞 suffering＝苦難。",
+    "phr": [["suffer from sth","受……所苦"]]
+  },
+  "terminal": {
+    "near": [["terminate","vt. 終止","terminal 形容詞/名詞；terminate 動詞"]],
+    "gram": "形容詞（terminal illness＝末期疾病）或名詞（a bus/airport terminal＝總站/航廈）。",
+    "ext": "terminally ill＝病入膏肓。",
+    "phr": [["a terminal illness","末期疾病"]]
+  },
+  "illness": {
+    "near": [["ill","adj. 生病的","illness 名詞；ill 形容詞"],["disease","n. 疾病","illness 偏『生病狀態』；disease 偏『（有名的）疾病』"]],
+    "gram": "可不可數：a serious illness；mental illness（精神疾病）。",
+    "ext": "recover from an illness＝病癒。",
+    "phr": [["a serious illness","重病"]]
+  },
+  "ill": {
+    "near": [["sick","adj. 生病的","ill 英式常用（放 be 動詞後）；sick 美式常用，也可放名詞前（a sick child）"]],
+    "gram": "形容詞：be/feel ill。also『不好的』：ill effects（不良影響）。",
+    "ext": "fall ill＝生病。",
+    "phr": [["fall ill","生病"]]
+  },
+  "tremendously": {
+    "near": [["tremendous","adj. 巨大的","tremendously 副詞；tremendous 形容詞"]],
+    "gram": "副詞加強：tremendously helpful（非常有幫助）。",
+    "ext": "= enormously／hugely。",
+    "phr": [["tremendously helpful","非常有幫助"]]
+  },
+  "tremendous": {
+    "near": [["tremble","vi. 發抖","字首像，意思不同"]],
+    "gram": "形容詞：a tremendous amount／effort（巨大的）。",
+    "ext": "多帶正面『驚人的、了不起的』。",
+    "phr": [["a tremendous amount","巨大的量"]]
+  },
+  "laughter": {
+    "near": [["laugh","vi. 笑","laughter 名詞（笑聲，不可數）；laugh 動詞/名詞（一次笑）"],["slaughter","vt. 屠殺","★ 只差一個 s，意思天差地遠！"]],
+    "gram": "不可數：burst into laughter（放聲大笑）。",
+    "ext": "Laughter is the best medicine.（歡笑是良藥）。",
+    "phr": [["burst into laughter","放聲大笑"]]
+  },
+  "frighten": {
+    "near": [["fright","n. 驚嚇","frighten 動詞；fright 名詞"],["frightened","adj. 害怕的","frightened（人）/frightening（事物）"]],
+    "gram": "及物：frighten sb；被動 be frightened of（害怕）。",
+    "ext": "frighten sb off／away＝嚇跑。",
+    "phr": [["be frightened of","害怕……"]]
+  },
+  "fright": {
+    "near": [["frighten","vt. 使驚嚇","fright 名詞；frighten 動詞"]],
+    "gram": "不可數：give sb a fright（嚇某人一跳）；in fright（驚恐地）。",
+    "ext": "stage fright＝怯場。",
+    "phr": [["give sb a fright","嚇某人一跳"]]
+  },
+  "contact": {
+    "near": [["contract","n. 合約","★ 拼法近：contact 接觸/聯絡；contract 合約"]],
+    "gram": "名詞/動詞：keep in contact with sb（保持聯絡）；contact sb（聯絡某人）。",
+    "ext": "eye contact＝眼神接觸；contact lens＝隱形眼鏡。",
+    "phr": [["keep in contact with","與……保持聯絡"]]
+  },
+  "germ": {
+    "near": [["term","n. 學期；用語","拼法近，意思不同"]],
+    "gram": "可數（常複數）：spread germs（傳播細菌）。",
+    "ext": "口語泛指『病菌』（＝bacteria）。",
+    "phr": [["spread germs","傳播細菌"]]
+  },
+  "warmth": {
+    "near": [["warm","adj. 溫暖的","warmth 名詞；warm 形容詞。注意拼字 warm-th"]],
+    "gram": "不可數：the warmth of the sun（陽光的溫暖）；也指『熱情』。",
+    "ext": "human warmth＝人情溫暖。",
+    "phr": [["the warmth of the sun","陽光的溫暖"]]
+  },
+  "frail": {
+    "near": [["fragile","adj. 脆弱的","frail 偏『（人體）虛弱的』；fragile 偏『（物品）易碎的』"],["fail","vi. 失敗","拼法近，意思不同"]],
+    "gram": "形容詞：a frail old man（體弱的老人）。",
+    "ext": "frail health＝虛弱的健康。",
+    "phr": [["a frail old man","體弱的老人"]]
+  },
+  "prompt": {
+    "near": [["prompt","vt./adj. 促使；迅速的","動詞『促使』；形容詞『及時的』；名詞『提示』"]],
+    "gram": "動詞 prompt sb to do sth（促使）；形容詞 a prompt reply（迅速的回覆）。",
+    "ext": "AI 的『提示詞』也叫 prompt。",
+    "phr": [["prompt sb to do sth","促使某人做某事"]]
+  },
+  "confine": {
+    "near": [["define","vt. 定義","字尾 -fine 相同，意思不同"],["confined","adj. 侷限的","confine 動詞；confined 形容詞"]],
+    "gram": "confine sth to…（侷限於）；be confined to bed（臥床）。",
+    "ext": "a confined space＝狹小封閉的空間。",
+    "phr": [["be confined to bed","臥床不起"]]
+  },
+  "sparkle": {
+    "near": [["spark","n. 火花","sparkle＝閃爍/神采（持續閃）；spark＝火花/引發（單一）"]],
+    "gram": "名詞/不及物動詞：eyes sparkle with joy（眼睛閃著喜悅）。",
+    "ext": "形容詞 sparkling＝閃亮的/氣泡的（sparkling water）。",
+    "phr": [["sparkle with joy","閃著喜悅的光芒"]]
+  },
+  "hug": {
+    "near": [["hub","n. 中心","拼法近，意思不同"]],
+    "gram": "名詞/動詞：give sb a hug（抱一下）；hug sb。動詞變化 hugged。",
+    "ext": "a bear hug＝熊抱。",
+    "phr": [["give sb a hug","給某人一個擁抱"]]
+  },
+  "drowsy": {
+    "near": [["sleepy","adj. 想睡的","近義；drowsy 常指『（藥物/無聊使）昏昏欲睡』"]],
+    "gram": "形容詞：feel drowsy（昏昏欲睡）。",
+    "ext": "藥物標示 may cause drowsiness＝可能引起嗜睡。",
+    "phr": [["feel drowsy","昏昏欲睡"]]
+  },
+  "stretch": {
+    "near": [["stress","n. 壓力","拼法近，意思不同"]],
+    "gram": "及物/不及物：stretch one's legs（伸展）；stretch out（伸出/延展）。名詞 a stretch。",
+    "ext": "at a stretch＝連續不停地。",
+    "phr": [["stretch one's legs","伸展腿腳"],["stretch out","伸出；延展"]]
+  },
+  "refuse": {
+    "near": [["refuse","n. 垃圾","★ 一字兩音：動詞 /rɪˈfjuːz/ 拒絕；名詞 /ˈrefjuːs/ 垃圾（正式）"],["reject","vt. 拒絕","refuse 偏『不願（做/給）』；reject 偏『（審核後）駁回』"]],
+    "gram": "refuse to do sth（拒絕做）；refuse sth／refuse sb sth。",
+    "ext": "refuse 後接不定詞（to do），不接動名詞。",
+    "phr": [["refuse to do sth","拒絕做某事"]]
+  },
+  "refusal": {
+    "near": [["refuse","vt. 拒絕","refusal 名詞；refuse 動詞"]],
+    "gram": "可不可數：a flat refusal（斷然拒絕）；refusal to do sth。",
+    "ext": "first refusal＝優先購買/選擇權。",
+    "phr": [["a flat refusal","斷然拒絕"]]
+  },
+  "hesitate": {
+    "near": [["hesitation","n. 猶豫","hesitate 動詞；hesitation 名詞"]],
+    "gram": "hesitate to do sth（遲疑做）。Don't hesitate to ask.＝儘管問別客氣。",
+    "ext": "He who hesitates is lost.（猶豫者失良機）。",
+    "phr": [["hesitate to do sth","遲疑做某事"]]
+  },
+  "hesitation": {
+    "near": [["hesitate","vi. 猶豫","hesitation 名詞；hesitate 動詞"]],
+    "gram": "不可數：without hesitation（毫不猶豫地）。",
+    "ext": "寫作好用：…, without (a moment's) hesitation。",
+    "phr": [["without hesitation","毫不猶豫地"]]
+  },
+  "pass on...to...": {
+    "near": [["pass down","片語 傳承（世代）","pass on to＝把……傳/轉交給；pass down 偏『代代相傳』"]],
+    "gram": "pass sth on to sb（把某物傳給某人）。",
+    "ext": "pass on＝也委婉指『過世』。",
+    "phr": [["pass sth on to sb","把某物傳給某人"]]
+  },
+  "cheer...up": {
+    "near": [["cheer on","片語 加油打氣","cheer sb up＝使某人振作/開心；cheer sb on＝為某人加油"]],
+    "gram": "可分片語動詞：cheer sb up；Cheer up!（振作點！）。",
+    "ext": "cheer up 也可不及物。",
+    "phr": [["cheer sb up","使某人開心起來"]]
+  },
+  "turn...down": {
+    "near": [["turn up","片語 調大聲；出現","★ turn down＝拒絕/調小聲；turn up＝調大聲/出現"]],
+    "gram": "可分片語動詞：turn down an offer（拒絕）；turn the music down（調小聲）。",
+    "ext": "= reject（拒絕義）。",
+    "phr": [["turn down an offer","拒絕提議"]]
+  },
+  "be about to": {
+    "near": [["be going to","片語 將要","be about to＝即將（馬上就要）；be going to＝打算/將要（時間較寬）"]],
+    "gram": "be about to do sth（正要……）；常接 when：I was about to leave when…。",
+    "ext": "強調『就在這一刻之前』。",
+    "phr": [["be about to do sth","即將做某事"]]
+  },
+  "after all": {
+    "near": [["in the end","片語 最後","★ after all＝畢竟（提出理由）或『結果竟然（出乎意料）』；in the end＝最終"]],
+    "gram": "放句首（畢竟）或句尾（結果還是）：He came after all.（他結果還是來了）。",
+    "ext": "兩義看位置與語境。",
+    "phr": [["after all","畢竟；結果還是"]]
+  },
+  "pass away": {
+    "near": [["pass out","片語 昏倒","★ pass away＝過世（委婉）；pass out＝昏倒"]],
+    "gram": "不及物：He passed away last year.（委婉說 die）。",
+    "ext": "較 die 委婉禮貌。",
+    "phr": [["pass away","過世"]]
+  },
+  "make a difference": {
+    "near": [["make no difference","片語 沒差別","相反：make a difference（有影響）↔ make no difference（沒差）"]],
+    "gram": "make a difference (to sb/sth)：You can make a difference.",
+    "ext": "常用來鼓勵『你能帶來改變』。",
+    "phr": [["make a difference","帶來改變；有影響"]]
+  }
+}

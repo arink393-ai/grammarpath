@@ -1,0 +1,254 @@
+{
+  "pilgrimage": {
+    "near": [["pilgrim","n. 朝聖者","pilgrimage＝朝聖之旅；pilgrim＝朝聖者（人）"]],
+    "gram": "可數：go on a pilgrimage（去朝聖）。",
+    "ext": "a pilgrimage to Mecca＝到麥加朝聖。",
+    "phr": [["go on a pilgrimage","去朝聖"]]
+  },
+  "pilgrim": {
+    "near": [["pilgrimage","n. 朝聖之旅","pilgrim＝人；pilgrimage＝旅程"]],
+    "gram": "可數：thousands of pilgrims。",
+    "ext": "the Pilgrims＝（大寫）美國早期清教徒移民。",
+    "phr": [["thousands of pilgrims","成千上萬的香客"]]
+  },
+  "unify": {
+    "near": [["unite","vt. 聯合","近義；unify 偏『整合成一體』；unite 偏『團結起來』"],["unity","n. 團結","名詞形式"]],
+    "gram": "及物：unify a country／people。名詞 unification。",
+    "ext": "字根 uni-（一）。",
+    "phr": [["unify the people","凝聚人心"]]
+  },
+  "exaggeration": {
+    "near": [["exaggerate","vi. 誇大","exaggeration 名詞；exaggerate 動詞"]],
+    "gram": "可不可數：It's no exaggeration to say…（這麼說並不誇張）。",
+    "ext": "a slight exaggeration＝略微誇大。",
+    "phr": [["It's no exaggeration to say…","毫不誇張地說……"]]
+  },
+  "exaggerate": {
+    "near": [["exaggeration","n. 誇張","exaggerate 動詞；exaggeration 名詞"]],
+    "gram": "及物/不及物：exaggerate (sth)（誇大）。注意拼字雙 g。",
+    "ext": "Don't exaggerate.＝別誇張了。",
+    "phr": [["exaggerate the facts","誇大事實"]]
+  },
+  "undoubtedly": {
+    "near": [["doubtless","adv. 無疑","近義；undoubtedly＝無疑地（b 不發音）"]],
+    "gram": "句子副詞放句首：Undoubtedly, …（無疑地）。",
+    "ext": "= without a doubt。",
+    "phr": [["Undoubtedly, …","無疑地，……"]]
+  },
+  "exact": {
+    "near": [["exactly","adv. 確切地","exact 形容詞；exactly 副詞"]],
+    "gram": "形容詞：the exact time／amount（確切的）。",
+    "ext": "to be exact＝確切地說。",
+    "phr": [["the exact time","確切的時間"]]
+  },
+  "authorities": {
+    "near": [["authority","n. 權力（單數）","★ 複數 authorities＝（政府）當局；單數 authority＝權力/權威"]],
+    "gram": "複數時指『當局』：the local authorities（地方當局，視為複數）。",
+    "ext": "notify the authorities＝通報當局。",
+    "phr": [["the local authorities","地方當局"]]
+  },
+  "authority": {
+    "near": [["authorities","n. 當局","單數偏『權力/權威』；複數偏『當局』"]],
+    "gram": "不可數（權力）：have authority over sb；可數（權威人士）：an authority on sth。",
+    "ext": "in authority＝有權在位的。",
+    "phr": [["have authority over sb","對某人有權力"]]
+  },
+  "cast": {
+    "near": [["cast","vt./n. 投擲；演員陣容","三態同形 cast-cast-cast；also 名詞『全體演員』"]],
+    "gram": "及物：cast a shadow／doubt（投下陰影/疑慮）；cast a vote（投票）。",
+    "ext": "the cast＝全體演員。",
+    "phr": [["cast a shadow","投下陰影"],["cast a vote","投票"]]
+  },
+  "devotion": {
+    "near": [["devote","vt. 投入","devotion 名詞；devote 動詞"]],
+    "gram": "不可數：devotion to sb/sth（虔誠/投入/深愛）。",
+    "ext": "religious devotion＝虔誠的信仰。",
+    "phr": [["devotion to sth","對……的投入／虔誠"]]
+  },
+  "devote": {
+    "near": [["devotion","n. 投入","devote 動詞；devotion 名詞"]],
+    "gram": "devote sth to sth；devote oneself to（致力於）。to 後接名詞/Ving。",
+    "ext": "形容詞 devoted＝忠誠投入的。",
+    "phr": [["devote oneself to sth","致力於某事"]]
+  },
+  "throng": {
+    "near": [["crowd","n. 人群","近義；throng 偏『（擁擠的）一大群人』，較文學"]],
+    "gram": "可數名詞/動詞：a throng of people；throng (into) a place（蜂擁）。",
+    "ext": "= a crowd／a multitude。",
+    "phr": [["a throng of people","一大群人"]]
+  },
+  "explosive": {
+    "near": [["explode","vi. 爆炸","explosive 形容詞/名詞；explode 動詞；explosion 名詞"]],
+    "gram": "形容詞（explosive growth＝爆炸性成長）或名詞（explosives＝炸藥）。",
+    "ext": "an explosive temper＝一點就炸的脾氣。",
+    "phr": [["explosive growth","爆炸性成長"]]
+  },
+  "explode": {
+    "near": [["explosion","n. 爆炸","explode 動詞；explosion 名詞"],["explore","vt. 探索","拼法近，意思不同"]],
+    "gram": "不及物/及物：The bomb exploded.；explode with anger（勃然大怒）。",
+    "ext": "口語 explode＝發飆。",
+    "phr": [["explode with anger","勃然大怒"]]
+  },
+  "explosion": {
+    "near": [["explode","vi. 爆炸","explosion 名詞；explode 動詞"]],
+    "gram": "可數：a huge explosion；a population explosion（人口爆炸）。",
+    "ext": "常搭 huge／massive。",
+    "phr": [["a population explosion","人口爆炸"]]
+  },
+  "pierce": {
+    "near": [["peace","n. 和平","拼法/發音有點像，意思不同"],["piece","n. 一片","拼法近，意思不同"]],
+    "gram": "及物/不及物：pierce the skin（刺穿）；a scream pierced the air（劃破）。",
+    "ext": "get one's ears pierced＝穿耳洞。",
+    "phr": [["pierce the skin","刺穿皮膚"]]
+  },
+  "emerge": {
+    "near": [["emergency","n. 緊急情況","字根相關；emerge＝浮現/出現；emergency 緊急狀況"],["merge","vi. 合併","emerge（e-+merge）＝浮出"]],
+    "gram": "不及物：emerge from sth（出現/浮現）；it emerges that…（結果顯示）。",
+    "ext": "emerging markets＝新興市場。",
+    "phr": [["emerge from","從……中浮現"]]
+  },
+  "blessing": {
+    "near": [["bless","vt. 祝福","blessing 名詞；bless 動詞"]],
+    "gram": "可數：a blessing（福氣/祝福）；count one's blessings（知足感恩）。",
+    "ext": "a blessing in disguise＝因禍得福。",
+    "phr": [["a blessing in disguise","因禍得福"]]
+  },
+  "bless": {
+    "near": [["blessing","n. 祝福","bless 動詞；blessing 名詞"]],
+    "gram": "及物：God bless you；be blessed with sth（有幸擁有）。",
+    "ext": "Bless you!＝（打噴嚏後）保重！",
+    "phr": [["be blessed with sth","有幸擁有……"]]
+  },
+  "kneel": {
+    "near": [["knee","n. 膝蓋","kneel 動詞（跪，k 不發音）；knee 名詞（膝蓋）"]],
+    "gram": "不及物，三態 kneel-knelt-knelt：kneel down（跪下）。",
+    "ext": "kneel in prayer＝跪著禱告。",
+    "phr": [["kneel down","跪下"]]
+  },
+  "pavement": {
+    "near": [["pave","vt. 鋪（路）","pavement 名詞；pave 動詞"]],
+    "gram": "不可數：on the pavement（在人行道/路面上）。英式＝人行道；美式＝路面。",
+    "ext": "pave the way for＝為……鋪路。",
+    "phr": [["on the pavement","在路面上"]]
+  },
+  "hospitality": {
+    "near": [["hospitable","adj. 好客的","hospitality 名詞；hospitable 形容詞"],["hospital","n. 醫院","字首像，意思不同"]],
+    "gram": "不可數：warm hospitality（熱情款待）。",
+    "ext": "the hospitality industry＝餐旅業。",
+    "phr": [["warm hospitality","熱情的款待"]]
+  },
+  "hospitable": {
+    "near": [["hospitality","n. 好客","hospitable 形容詞；hospitality 名詞"]],
+    "gram": "形容詞：a hospitable host（好客的）。",
+    "ext": "相反 inhospitable（不友善的/荒涼的）。",
+    "phr": [["a hospitable host","好客的主人"]]
+  },
+  "enthusiastically": {
+    "near": [["enthusiastic","adj. 熱情的","enthusiastically 副詞；enthusiastic 形容詞"]],
+    "gram": "副詞：respond enthusiastically（熱烈回應）。",
+    "ext": "= eagerly。",
+    "phr": [["respond enthusiastically","熱烈回應"]]
+  },
+  "enthusiastic": {
+    "near": [["enthusiasm","n. 熱情","enthusiastic 形容詞；enthusiasm 名詞"]],
+    "gram": "be enthusiastic about sth（對……有熱情）。",
+    "ext": "= keen／eager。",
+    "phr": [["be enthusiastic about sth","對……充滿熱情"]]
+  },
+  "enthusiasm": {
+    "near": [["enthusiastic","adj. 熱情的","enthusiasm 名詞；enthusiastic 形容詞"]],
+    "gram": "不可數：enthusiasm for sth；show enthusiasm。注意拼字 enthu-si-asm。",
+    "ext": "lose enthusiasm＝失去熱情。",
+    "phr": [["enthusiasm for sth","對……的熱情"]]
+  },
+  "facilities": {
+    "near": [["facility","n. 場所（單數）","★ 複數 facilities＝（公共）設施；單數 facility＝場所/機構/才能"]],
+    "gram": "複數：sports facilities（運動設施）。",
+    "ext": "public facilities＝公共設施。",
+    "phr": [["sports facilities","運動設施"]]
+  },
+  "facility": {
+    "near": [["facilities","n. 設施","單數偏『場所/機構』；複數偏『設施』"]],
+    "gram": "可數：a research facility（研究機構）；a facility for sth（才能/功能）。",
+    "ext": "a storage facility＝倉儲場所。",
+    "phr": [["a research facility","研究機構"]]
+  },
+  "accommodations": {
+    "near": [["accommodate","vt. 容納","accommodations＝（美式）住宿；英式用不可數 accommodation"]],
+    "gram": "美式常用複數 accommodations（住宿）；英式 accommodation（不可數）。",
+    "ext": "注意拼字雙 c 雙 m。",
+    "phr": [["find accommodations","找住宿"]]
+  },
+  "accommodate": {
+    "near": [["accommodations","n. 住宿","accommodate 動詞；accommodation(s) 名詞"]],
+    "gram": "及物：accommodate 200 people（容納）；accommodate sb's needs（迎合）。",
+    "ext": "拼字口訣：兩個 c、兩個 m。",
+    "phr": [["accommodate 200 people","容納 200 人"]]
+  },
+  "religious": {
+    "near": [["religion","n. 宗教","religious 形容詞；religion 名詞"]],
+    "gram": "形容詞：religious beliefs／freedom。also『虔誠的、一絲不苟的』。",
+    "ext": "religiously＝（比喻）極規律地。",
+    "phr": [["religious beliefs","宗教信仰"]]
+  },
+  "religion": {
+    "near": [["religious","adj. 宗教的","religion 名詞；religious 形容詞"]],
+    "gram": "可不可數：practice a religion；freedom of religion。",
+    "ext": "organized religion＝建制化宗教。",
+    "phr": [["freedom of religion","宗教自由"]]
+  },
+  "humanity": {
+    "near": [["humankind","n. 人類","humanity 兼指『人類』與『人性/仁慈』；humankind 只指人類"]],
+    "gram": "不可數：crimes against humanity（反人類罪）；show humanity（展現仁慈）。",
+    "ext": "the humanities＝人文學科。",
+    "phr": [["crimes against humanity","反人類罪行"]]
+  },
+  "ritual": {
+    "near": [["routine","n. 例行","ritual 偏『（有意義的）儀式』；routine 偏『例行公事』"]],
+    "gram": "可數：a religious ritual；a bedtime ritual（睡前習慣）。",
+    "ext": "也可當形容詞『儀式性的』。",
+    "phr": [["a religious ritual","宗教儀式"]]
+  },
+  "designate": {
+    "near": [["design","vt. 設計","字首像，意思不同"]],
+    "gram": "及物：designate sth as…（指定為）；a designated area（指定區域）。",
+    "ext": "a designated driver＝指定駕駛（代駕/不喝酒的人）。",
+    "phr": [["designate sth as","把……指定為"]]
+  },
+  "heritage": {
+    "near": [["heritage","n. 遺產（文化）","heritage＝（文化）遺產；別和 inheritance（繼承的財產）混"]],
+    "gram": "通常單數：cultural heritage；a World Heritage Site（世界遺產）。",
+    "ext": "preserve our heritage＝保存文化遺產。",
+    "phr": [["cultural heritage","文化遺產"]]
+  },
+  "set out": {
+    "near": [["set off","片語 出發","近義（出發）；set out 另有『著手做/闡明』義"]],
+    "gram": "不及物 set out (for)（出發）；set out to do sth（著手做）。",
+    "ext": "set out one's views＝闡明觀點。",
+    "phr": [["set out to do sth","著手做某事"]]
+  },
+  "send...off": {
+    "near": [["see sb off","片語 送行","send sb off＝送行/寄出/（球賽）罰下；see sb off 偏『到場送別』"]],
+    "gram": "可分片語動詞：send sb off；send off a letter（寄出）。",
+    "ext": "a send-off＝歡送會。",
+    "phr": [["send sb off","為某人送行"]]
+  },
+  "in the meantime": {
+    "near": [["meanwhile","adv. 同時","同義；in the meantime＝在這期間/同時"]],
+    "gram": "連接副詞放句首/句尾：In the meantime, wait here.",
+    "ext": "= meanwhile。",
+    "phr": [["in the meantime","在這期間；同時"]]
+  },
+  "all manner of": {
+    "near": [["all kinds of","片語 各種","同義；all manner of＝各式各樣的（較正式/文學）"]],
+    "gram": "all manner of + 名詞：all manner of problems。",
+    "ext": "= all sorts of。",
+    "phr": [["all manner of","各式各樣的"]]
+  },
+  "be looking to...": {
+    "near": [["aim to","片語 力求","be looking to do sth＝打算/試圖做某事"]],
+    "gram": "be looking to do sth：We're looking to expand.",
+    "ext": "= intend to／plan to。",
+    "phr": [["be looking to do sth","試圖做某事"]]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "fashion": {
+    "near": [["fashionable","adj. 時髦的","fashion 名詞；fashionable 形容詞"]],
+    "gram": "不可數：in fashion（流行）↔ out of fashion（退流行）。also『方式』：in a similar fashion。",
+    "ext": "the fashion industry＝時尚產業。",
+    "phr": [["in fashion","流行中"],["out of fashion","退流行"]]
+  },
+  "decade": {
+    "near": [["decode","vt. 解碼","拼法近，意思不同"]],
+    "gram": "可數：for decades（數十年來）；the past decade（過去十年）。",
+    "ext": "decade＝10 年；century＝100 年。",
+    "phr": [["the past decade","過去十年"]]
+  },
+  "affordable": {
+    "near": [["afford","vt. 負擔得起","affordable 形容詞；afford 動詞"]],
+    "gram": "形容詞：affordable prices／housing（負擔得起的）。",
+    "ext": "affordable 強調『價格親民』。",
+    "phr": [["affordable prices","親民的價格"]]
+  },
+  "dominate": {
+    "near": [["dominant","adj. 主要的","dominate 動詞；dominant 形容詞；domination 名詞"]],
+    "gram": "及物/不及物：dominate the market（主宰市場）。",
+    "ext": "= control／rule over。",
+    "phr": [["dominate the market","主宰市場"]]
+  },
+  "trend": {
+    "near": [["trendy","adj. 時髦的","trend 名詞；trendy 形容詞"]],
+    "gram": "可數：a growing trend；set a trend（開創潮流）。",
+    "ext": "a trend toward sth＝朝……的趨勢。",
+    "phr": [["a growing trend","日益增長的趨勢"]]
+  },
+  "access": {
+    "near": [["assess","vt. 評估","★ 拼法近：access 途徑/存取；assess 評估"],["excess","n. 過量","拼法近，意思不同"]],
+    "gram": "不可數名詞/及物動詞：have access to sth（能取得/使用）；access a website。",
+    "ext": "gain access to＝取得……的使用權。",
+    "phr": [["have access to sth","能取得／使用某物"]]
+  },
+  "stylish": {
+    "near": [["style","n. 風格","stylish 形容詞；style 名詞"]],
+    "gram": "形容詞：a stylish outfit（時髦的）。",
+    "ext": "= fashionable／chic。",
+    "phr": [["a stylish outfit","時髦的穿搭"]]
+  },
+  "devastating": {
+    "near": [["devastate","vt. 使毀滅","devastating 形容詞；devastate 動詞"]],
+    "gram": "形容詞：a devastating effect／flood（毀滅性的/令人震驚的）。",
+    "ext": "devastated（人）＝深受打擊的。",
+    "phr": [["a devastating effect","毀滅性的影響"]]
+  },
+  "manufacture": {
+    "near": [["manufacturer","n. 製造商","manufacture 動詞/名詞；manufacturer 名詞（廠商）"]],
+    "gram": "及物：manufacture goods（大量製造）。",
+    "ext": "manufactured goods＝工業製品。",
+    "phr": [["manufacture goods","製造商品"]]
+  },
+  "regulation": {
+    "near": [["regulate","vt. 管制","regulation 名詞；regulate 動詞"],["regular","adj. 規律的","字首像，意思不同"]],
+    "gram": "可不可數：safety regulations（安全法規）；rules and regulations。",
+    "ext": "government regulation＝政府管制。",
+    "phr": [["safety regulations","安全法規"]]
+  },
+  "exploit": {
+    "near": [["explore","vt. 探索","★ 拼法近：exploit 剝削/善用；explore 探索"],["exploitation","n. 剝削","名詞形式"]],
+    "gram": "及物：exploit workers（剝削）；exploit resources／an opportunity（善用）。",
+    "ext": "名詞 /ˈeksplɔɪt/＝英勇事蹟；動詞 /ɪkˈsplɔɪt/。",
+    "phr": [["exploit workers","剝削勞工"]]
+  },
+  "minimal": {
+    "near": [["minimum","n. 最低限度","minimal 形容詞（極少的）；minimum 名詞/形容詞（最低的）"],["maximal","adj. 最大的","相反概念"]],
+    "gram": "形容詞：minimal effort／impact（極少的）。",
+    "ext": "minimalism＝極簡主義。",
+    "phr": [["minimal effort","最少的力氣"]]
+  },
+  "toxic": {
+    "near": [["toxin","n. 毒素","toxic 形容詞；toxin 名詞"]],
+    "gram": "形容詞：toxic chemicals／waste。also 比喻『有毒的（關係）』。",
+    "ext": "a toxic relationship＝有毒的關係。",
+    "phr": [["toxic chemicals","有毒化學物質"]]
+  },
+  "dye": {
+    "near": [["die","vi. 死","★ 同音 /daɪ/：dye 染色；die 死。dye 的 Ving 是 dyeing（die 是 dying）"]],
+    "gram": "及物：dye one's hair（染髮）。Ving＝dyeing。",
+    "ext": "hair dye＝染髮劑。",
+    "phr": [["dye one's hair","染頭髮"]]
+  },
+  "responsible": {
+    "near": [["responsibility","n. 責任","responsible 形容詞；responsibility 名詞"]],
+    "gram": "be responsible for sth/sb（負責）；a responsible adult（負責任的）。",
+    "ext": "hold sb responsible＝要某人負責。",
+    "phr": [["be responsible for sth","對……負責"]]
+  },
+  "discard": {
+    "near": [["discord","n. 不和","拼法近，意思不同"]],
+    "gram": "及物：discard sth（丟棄）。較正式（＝throw away）。",
+    "ext": "discard old clothes＝丟棄舊衣。",
+    "phr": [["discard sth","丟棄某物"]]
+  },
+  "situation": {
+    "near": [["situate","vt. 使位於","situation 名詞；situate 動詞"]],
+    "gram": "可數：a difficult situation；in this situation。",
+    "ext": "the current situation＝目前情況。",
+    "phr": [["a difficult situation","困難的處境"]]
+  },
+  "sustainably": {
+    "near": [["sustainable","adj. 永續的","sustainably 副詞；sustainable 形容詞；sustain 動詞"]],
+    "gram": "副詞：produced sustainably（以永續方式）。",
+    "ext": "sustainable development＝永續發展。",
+    "phr": [["produced sustainably","以永續方式生產"]]
+  },
+  "wage": {
+    "near": [["salary","n. 薪水","wage 偏『（按時/週計的）工資』；salary 偏『（年薪/月薪）薪水』"]],
+    "gram": "可數（常複數）：minimum wage（最低工資）；earn a wage。",
+    "ext": "動詞 wage war＝發動戰爭。",
+    "phr": [["minimum wage","最低工資"]]
+  },
+  "make one’s way to": {
+    "near": [["head for","片語 前往","make one's way to＝（設法）前往；強調過程"]],
+    "gram": "make one's way to + 地點：make your way to the exit。",
+    "ext": "make one's way in life＝闖出一片天。",
+    "phr": [["make one's way to","前往"]]
+  },
+  "at the drop of a hat": {
+    "near": [["without hesitation","片語 毫不猶豫","同義；at the drop of a hat＝一聲令下就/立刻（毫不猶豫）"]],
+    "gram": "固定片語放句尾：He'd help at the drop of a hat.",
+    "ext": "口語誇飾『馬上、二話不說』。",
+    "phr": [["at the drop of a hat","毫不猶豫地"]]
+  },
+  "have one’s roots in": {
+    "near": [["originate from","片語 源自","have one's roots in＝根源在於……"]],
+    "gram": "固定片語：Jazz has its roots in blues.",
+    "ext": "= stem from。",
+    "phr": [["have one's roots in","根源在於……"]]
+  },
+  "so as to": {
+    "near": [["in order to","片語 為了","同義；so as to + 原形＝為了（表目的，較正式）"]],
+    "gram": "so as to do sth；否定 so as not to do sth。",
+    "ext": "= in order to。",
+    "phr": [["so as to do sth","為了做某事"]]
+  }
+}

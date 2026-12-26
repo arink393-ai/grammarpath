@@ -1,0 +1,230 @@
+{
+  "abuse": {
+    "near": [["abuse","n./v. 虐待；濫用","名詞 /əˈbjuːs/；動詞 /əˈbjuːz/（虐待/濫用），字尾清濁不同"]],
+    "gram": "名詞/動詞：child abuse；abuse power／drugs（濫用）。",
+    "ext": "substance abuse＝藥物濫用。",
+    "phr": [["child abuse","虐童"],["abuse power","濫用權力"]]
+  },
+  "highlight": {
+    "near": [["highlight","vt./n. 強調；精彩片段","動詞『強調/標示』；名詞『最精彩處』"]],
+    "gram": "及物：highlight a problem（強調）；highlight the text（反白標示）。",
+    "ext": "the highlight of the trip＝旅程最精彩的部分。",
+    "phr": [["highlight a problem","強調問題"]]
+  },
+  "economy": {
+    "near": [["economic","adj. 經濟的","economy 名詞；economic/economical 形容詞"]],
+    "gram": "可數：a strong economy；also『節約』：economy class（經濟艙）。",
+    "ext": "the global economy＝全球經濟。",
+    "phr": [["a strong economy","強勁的經濟"]]
+  },
+  "economic": {
+    "near": [["economical","adj. 節約的","★ 超常考：economic＝經濟的（與經濟有關）；economical＝節省的（省錢）"]],
+    "gram": "形容詞：economic growth／policy（經濟的）。",
+    "ext": "economics＝經濟學。",
+    "phr": [["economic growth","經濟成長"]]
+  },
+  "economical": {
+    "near": [["economic","adj. 經濟的","★ economical＝划算/省錢的；economic＝（總體）經濟的"]],
+    "gram": "形容詞：an economical car（省油的車）；be economical with sth（節省）。",
+    "ext": "economical＝money-saving。",
+    "phr": [["an economical car","省油的車"]]
+  },
+  "demand": {
+    "near": [["supply","n. 供應","相對：supply and demand（供需）"]],
+    "gram": "名詞 demand for sth；in demand（搶手）；動詞 demand sth／demand that sb (should) do。",
+    "ext": "supply and demand＝供需法則。",
+    "phr": [["demand for sth","對……的需求"],["in demand","搶手的"]]
+  },
+  "illegally": {
+    "near": [["illegal","adj. 非法的","illegally 副詞；illegal 形容詞"],["legally","adv. 合法地","相反詞"]],
+    "gram": "副詞：park illegally（違規停車）。",
+    "ext": "相反 legally。",
+    "phr": [["park illegally","違規停車"]]
+  },
+  "illegal": {
+    "near": [["legal","adj. 合法的","相反詞：il- 否定"]],
+    "gram": "形容詞：It's illegal to do sth。",
+    "ext": "illegal drugs／immigration。",
+    "phr": [["It's illegal to do sth","做……是違法的"]]
+  },
+  "legal": {
+    "near": [["illegal","adj. 非法的","相反詞"],["legal","adj. 法律的","多義：合法的/法律的（legal advice＝法律諮詢）"]],
+    "gram": "形容詞：legal rights／action（合法的/法律的）。",
+    "ext": "take legal action＝採取法律行動。",
+    "phr": [["legal rights","合法權利"]]
+  },
+  "lure": {
+    "near": [["cure","vt. 治療","韻腳像，意思不同"]],
+    "gram": "及物/名詞：lure sb into (doing) sth（引誘）；the lure of sth（誘惑）。",
+    "ext": "lure sb in＝把某人誘騙進來。",
+    "phr": [["lure sb into sth","引誘某人做某事"]]
+  },
+  "herd": {
+    "near": [["heard","(hear 過去式)","★ 同音 /hɜːrd/：herd 獸群；heard 聽（過去式）"]],
+    "gram": "可數：a herd of cattle（一群牛）；動詞 herd（驅趕）。",
+    "ext": "herd mentality＝從眾心理。",
+    "phr": [["a herd of cattle","一群牛"]]
+  },
+  "brutal": {
+    "near": [["brutal","adj. 殘暴的","brutal honesty＝殘酷的坦白（毫不留情）"]],
+    "gram": "形容詞：a brutal attack；brutal honesty。副詞 brutally。",
+    "ext": "名詞 brutality＝殘暴。",
+    "phr": [["a brutal attack","殘暴的攻擊"]]
+  },
+  "operator": {
+    "near": [["operate","vi. 經營","operator＝經營者/接線生；operate 動詞"]],
+    "gram": "可數：a tour operator（旅遊業者）；a telephone operator。",
+    "ext": "= business runner。",
+    "phr": [["a tour operator","旅遊業者"]]
+  },
+  "operate": {
+    "near": [["operation","n. 營運；手術","operate 動詞；operation 名詞"]],
+    "gram": "不及物（operate＝運作/營運）或 operate on sb（為某人動手術）。",
+    "ext": "operate machinery＝操作機器。",
+    "phr": [["operate on sb","為某人動手術"]]
+  },
+  "operation": {
+    "near": [["operate","vi. 運作","operation 名詞；operate 動詞"]],
+    "gram": "可數：undergo an operation（動手術）；in operation（運作中）。",
+    "ext": "a rescue operation＝救援行動。",
+    "phr": [["undergo an operation","接受手術"],["in operation","運作中"]]
+  },
+  "mercilessly": {
+    "near": [["merciless","adj. 無情的","mercilessly 副詞；merciless 形容詞；mercy 名詞"]],
+    "gram": "副詞：treat sb mercilessly（冷酷無情地對待）。",
+    "ext": "相反 mercifully。",
+    "phr": [["treat sb mercilessly","冷酷地對待某人"]]
+  },
+  "merciless": {
+    "near": [["mercy","n. 慈悲","merciless＝無慈悲的（mercy + -less）"]],
+    "gram": "形容詞：a merciless ruler（殘酷的統治者）。",
+    "ext": "= ruthless／cruel。",
+    "phr": [["a merciless ruler","殘酷的統治者"]]
+  },
+  "mercy": {
+    "near": [["merciful","adj. 仁慈的","mercy 名詞；merciful 形容詞"]],
+    "gram": "不可數：show mercy（展現慈悲）；at the mercy of（任由……擺布）。",
+    "ext": "beg for mercy＝求饒。",
+    "phr": [["show mercy","展現慈悲"],["at the mercy of","任由……擺布"]]
+  },
+  "strike": {
+    "near": [["strike","vt./n. 打擊；罷工","多義：打擊、罷工、（災難）侵襲、（想法）突然出現"]],
+    "gram": "及物，三態 strike-struck-struck：strike sb；go on strike（罷工）。",
+    "ext": "It strikes me that…＝我突然覺得……。",
+    "phr": [["go on strike","罷工"]]
+  },
+  "commit": {
+    "near": [["commitment","n. 承諾","commit 動詞；commitment 名詞"]],
+    "gram": "commit a crime（犯罪）；commit to sth／commit oneself to（投入）。動詞變化 committed。",
+    "ext": "commit suicide＝自殺。",
+    "phr": [["commit a crime","犯罪"],["commit to sth","致力於某事"]]
+  },
+  "commitment": {
+    "near": [["commit","vt. 投入","commitment 名詞；commit 動詞"]],
+    "gram": "可不可數：a commitment to sth；make a commitment。",
+    "ext": "fear of commitment＝不敢做承諾。",
+    "phr": [["make a commitment","做出承諾"]]
+  },
+  "obedient": {
+    "near": [["obedience","n. 服從","obedient 形容詞；obedience 名詞"],["obey","vt. 服從","動詞形式"]],
+    "gram": "形容詞：an obedient dog／child。相反 disobedient。",
+    "ext": "= compliant。",
+    "phr": [["an obedient child","聽話的孩子"]]
+  },
+  "obedience": {
+    "near": [["obedient","adj. 服從的","obedience 名詞；obedient 形容詞"]],
+    "gram": "不可數：obedience to sb/sth（服從）。",
+    "ext": "blind obedience＝盲目服從。",
+    "phr": [["obedience to authority","對權威的服從"]]
+  },
+  "tame": {
+    "near": [["tame","vt./adj. 馴服","動詞『馴服』；形容詞『溫馴的/（內容）平淡的』"],["team","n. 隊伍","拼法近，意思不同"]],
+    "gram": "及物（tame a wild animal）或形容詞（a tame rabbit）。",
+    "ext": "相反 wild。",
+    "phr": [["tame a wild animal","馴服野生動物"]]
+  },
+  "vulnerable": {
+    "near": [["valuable","adj. 有價值的","拼法有點像，意思不同"]],
+    "gram": "be vulnerable to sth（易受……傷害）。注意拼字 vul-ner-able。",
+    "ext": "the vulnerable＝弱勢族群。",
+    "phr": [["be vulnerable to sth","易受……傷害"]]
+  },
+  "permanent": {
+    "near": [["temporary","adj. 暫時的","相反詞"]],
+    "gram": "形容詞：a permanent job／solution。",
+    "ext": "副詞 permanently＝永久地。",
+    "phr": [["a permanent solution","永久的解決辦法"]]
+  },
+  "adequate": {
+    "near": [["adequately","adv. 充分地","adequate 形容詞；adequately 副詞"],["inadequate","adj. 不足的","相反詞"]],
+    "gram": "形容詞：adequate food／time（足夠的）；be adequate for sth。",
+    "ext": "= sufficient／enough。",
+    "phr": [["adequate food","足夠的食物"]]
+  },
+  "exhaustion": {
+    "near": [["exhaust","vt. 使筋疲力盡","exhaustion 名詞；exhaust 動詞/名詞（排氣）"]],
+    "gram": "不可數：physical exhaustion（體力透支）；die of exhaustion。",
+    "ext": "mental exhaustion＝精神耗竭。",
+    "phr": [["physical exhaustion","體力透支"]]
+  },
+  "exhaust": {
+    "near": [["exhausted","adj. 精疲力竭的","exhaust 動詞；exhausted（人）/exhausting（事物）"]],
+    "gram": "及物：exhaust sb（使累垮）；exhaust resources（耗盡）。名詞 exhaust＝廢氣。",
+    "ext": "an exhausting day＝累人的一天。",
+    "phr": [["be exhausted","精疲力竭"]]
+  },
+  "complex": {
+    "near": [["complicated","adj. 複雜的","近義；complex 偏『（結構）複雜』；complicated 偏『（難懂）複雜』"]],
+    "gram": "形容詞（a complex issue）或名詞（a sports complex＝綜合場館；an inferiority complex＝情結）。",
+    "ext": "名詞重音 /ˈkɒmpleks/。",
+    "phr": [["a complex issue","複雜的議題"]]
+  },
+  "intelligent": {
+    "near": [["intelligence","n. 智力","intelligent 形容詞；intelligence 名詞"],["intelligible","adj. 可理解的","拼法近，意思不同"]],
+    "gram": "形容詞：an intelligent child／decision。",
+    "ext": "artificial intelligence (AI)。",
+    "phr": [["an intelligent decision","明智的決定"]]
+  },
+  "intelligence": {
+    "near": [["intelligent","adj. 聰明的","intelligence 名詞；intelligent 形容詞"]],
+    "gram": "不可數：artificial intelligence；emotional intelligence (EQ)。also『情報』。",
+    "ext": "intelligence agency＝情報機構。",
+    "phr": [["artificial intelligence","人工智慧"]]
+  },
+  "lead to": {
+    "near": [["result in","片語 導致","近義；lead to＝導致/通往"]],
+    "gram": "lead to + 名詞/Ving：Stress can lead to illness.（過去式 led）。",
+    "ext": "one thing leads to another＝一環接一環。",
+    "phr": [["lead to sth","導致某事"]]
+  },
+  "what’s more": {
+    "near": [["moreover","adv. 此外","同義；what's more 較口語"]],
+    "gram": "連接語放句首：What's more, it's free.",
+    "ext": "用來補充更強的一點。",
+    "phr": [["What's more, …","此外（更重要的是），……"]]
+  },
+  "worse still": {
+    "near": [["even worse","片語 更糟","同義；worse still＝更糟的是"]],
+    "gram": "插入語放句首：Worse still, it started to rain.",
+    "ext": "= to make matters worse。",
+    "phr": [["Worse still, …","更糟的是，……"]]
+  },
+  "deal with": {
+    "near": [["deal in","片語 買賣（經營）","deal with＝處理/應付；deal in＝經營買賣"]],
+    "gram": "片語動詞＋受詞：deal with a problem／difficult people。",
+    "ext": "= handle／cope with。",
+    "phr": [["deal with a problem","處理問題"]]
+  },
+  "take pleasure in": {
+    "near": [["take delight in","片語 以……為樂","同義；take pleasure in (doing) sth＝樂於做某事"]],
+    "gram": "★ in 是介系詞，後接名詞/Ving：take pleasure in helping others。",
+    "ext": "= enjoy。",
+    "phr": [["take pleasure in doing sth","樂於做某事"]]
+  },
+  "go about": {
+    "near": [["go through","片語 經歷","go about (doing) sth＝著手進行某事（以某種方式）"]],
+    "gram": "go about + 名詞/Ving：How should I go about it?（我該怎麼著手？）。",
+    "ext": "= set about。",
+    "phr": [["go about doing sth","著手做某事"]]
+  }
+}

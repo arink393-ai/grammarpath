@@ -1,0 +1,134 @@
+{
+  "artificial": {
+    "near": [["natural","adj. 天然的","相反詞"],["artful","adj. 狡猾的","字首像，意思不同"]],
+    "gram": "形容詞：artificial intelligence (AI)；artificial flavoring。",
+    "ext": "artificial 與 natural 相對。",
+    "phr": [["artificial intelligence","人工智慧"]]
+  },
+  "coral reef": {
+    "near": [["coral","n. 珊瑚","coral reef＝珊瑚礁（coral 珊瑚 + reef 礁）"]],
+    "gram": "可數：protect coral reefs。",
+    "ext": "coral bleaching＝珊瑚白化。",
+    "phr": [["protect coral reefs","保護珊瑚礁"]]
+  },
+  "ridiculous": {
+    "near": [["ridicule","vt./n. 嘲笑","ridiculous 形容詞（荒謬的）；ridicule 動詞/名詞（嘲笑）"]],
+    "gram": "形容詞：a ridiculous idea（荒謬的）。",
+    "ext": "口語 That's ridiculous!＝太離譜了！",
+    "phr": [["a ridiculous idea","荒謬的想法"]]
+  },
+  "layer": {
+    "near": [["lawyer","n. 律師","★ 發音近：layer /ˈleɪər/ 層；lawyer /ˈlɔɪər/ 律師"]],
+    "gram": "可數：a layer of sth；動詞 layer（分層堆疊）。",
+    "ext": "the ozone layer＝臭氧層。",
+    "phr": [["a layer of sth","一層……"]]
+  },
+  "electronic": {
+    "near": [["electric","adj. 電動的","★ electronic＝電子的（含晶片，如手機）；electric＝用電的（如電動車）；electrical＝與電有關的"]],
+    "gram": "形容詞：electronic devices（電子裝置）。",
+    "ext": "electronics＝電子產品/電子學。",
+    "phr": [["electronic devices","電子裝置"]]
+  },
+  "equip": {
+    "near": [["equipment","n. 設備","equip 動詞；equipment 名詞（不可數）"]],
+    "gram": "equip sb/sth with sth（配備）。被動 be equipped with。動詞變化 equipped。",
+    "ext": "well-equipped＝設備齊全的。",
+    "phr": [["be equipped with","配備有……"]]
+  },
+  "flex": {
+    "near": [["flexible","adj. 有彈性的","flex 動詞（活動/彎曲）；flexible 形容詞"]],
+    "gram": "及物：flex one's muscles（活動肌肉）。",
+    "ext": "口語 flex＝炫耀。",
+    "phr": [["flex one's muscles","活動筋骨；展現實力"]]
+  },
+  "relatively": {
+    "near": [["relative","adj./n. 相對的；親戚","relatively 副詞；relative 形容詞/名詞"]],
+    "gram": "副詞：relatively cheap（相對便宜）。",
+    "ext": "= comparatively。",
+    "phr": [["relatively cheap","相對便宜"]]
+  },
+  "temperature": {
+    "near": [["temper","n. 脾氣","字首像；temperature 溫度；temper 脾氣"]],
+    "gram": "可數：room temperature；take sb's temperature（量體溫）；run a temperature（發燒）。",
+    "ext": "注意拼字 temper-a-ture。",
+    "phr": [["room temperature","室溫"],["take sb's temperature","量體溫"]]
+  },
+  "precious": {
+    "near": [["precise","adj. 精確的","字首像，意思不同"]],
+    "gram": "形容詞：precious time／metals（珍貴的）。",
+    "ext": "precious few＝少得可憐。",
+    "phr": [["precious time","寶貴的時間"]]
+  },
+  "balance": {
+    "near": [["balanced","adj. 均衡的","balance 名詞/動詞；balanced 形容詞"]],
+    "gram": "不可數名詞/及物動詞：keep/lose balance；balance work and life。",
+    "ext": "a balanced diet＝均衡飲食。strike a balance＝取得平衡。",
+    "phr": [["keep one's balance","保持平衡"],["a balanced diet","均衡飲食"]]
+  },
+  "protect": {
+    "near": [["protection","n. 保護","protect 動詞；protection 名詞；protective 形容詞"]],
+    "gram": "protect sb/sth from/against sth（保護免受）。",
+    "ext": "protect the environment＝保護環境。",
+    "phr": [["protect sb from sth","保護某人免於……"]]
+  },
+  "habitat": {
+    "near": [["habit","n. 習慣","habitat＝棲息地；habit＝習慣"],["inhabit","vt. 居住於","同字根"]],
+    "gram": "可數：a natural habitat（自然棲地）。",
+    "ext": "habitat loss＝棲地喪失。",
+    "phr": [["a natural habitat","自然棲地"]]
+  },
+  "texture": {
+    "near": [["structure","n. 結構","字尾 -ture 相同，意思不同"]],
+    "gram": "可不可數：a rough/smooth texture（質地）。",
+    "ext": "the texture of food＝食物口感。",
+    "phr": [["a smooth texture","光滑的質地"]]
+  },
+  "erect": {
+    "near": [["erupt","vi. 爆發","拼法近，意思不同"]],
+    "gram": "及物（erect a building／statue＝建造/豎立）或形容詞（直立的）。較正式。",
+    "ext": "= put up／build。",
+    "phr": [["erect a statue","豎立雕像"]]
+  },
+  "reduce": {
+    "near": [["reduction","n. 減少","reduce 動詞；reduction 名詞"],["produce","vt. 生產","字尾 -duce 相同，意思不同"]],
+    "gram": "及物：reduce costs／waste；reduce sth by/to（減少……）。",
+    "ext": "reduce, reuse, recycle（3R）。",
+    "phr": [["reduce waste","減少廢棄物"]]
+  },
+  "assemble": {
+    "near": [["resemble","vt. 相似","★ 拼法近：assemble 組裝/集合；resemble 看起來像"],["assembly","n. 組裝；集會","名詞形式"]],
+    "gram": "及物（assemble furniture＝組裝）或不及物（crowds assembled＝聚集）。",
+    "ext": "an assembly line＝生產線。",
+    "phr": [["assemble furniture","組裝家具"]]
+  },
+  "individual": {
+    "near": [["individually","adv. 個別地","individual 形容詞/名詞；individually 副詞"]],
+    "gram": "形容詞（individual needs）或名詞（an individual＝個人）。",
+    "ext": "individual 與 group／collective 相對。",
+    "phr": [["individual needs","個別需求"]]
+  },
+  "cost an arm and a leg": {
+    "near": [["cost a fortune","片語 花一大筆錢","同義誇飾；cost an arm and a leg＝非常昂貴"]],
+    "gram": "固定片語：It cost me an arm and a leg.",
+    "ext": "口語誇張說法。",
+    "phr": [["cost an arm and a leg","貴得要命"]]
+  },
+  "give...a hand": {
+    "near": [["lend sb a hand","片語 幫忙","同義；give sb a hand＝幫某人一把/鼓掌"]],
+    "gram": "give sb a hand (with sth)。also『鼓掌』：give sb a big hand。",
+    "ext": "兩義看語境。",
+    "phr": [["give sb a hand","幫某人一把"]]
+  },
+  "build on": {
+    "near": [["build up","片語 累積","build on sth＝以……為基礎（進一步發展）；build up＝逐漸累積"]],
+    "gram": "片語動詞＋受詞：build on previous success（在既有成果上發展）。",
+    "ext": "= develop further。",
+    "phr": [["build on sth","以……為基礎發展"]]
+  },
+  "map out": {
+    "near": [["plan out","片語 詳細規劃","近義；map out＝詳細規劃（如繪製藍圖）"]],
+    "gram": "可分片語動詞：map out a plan／one's future。",
+    "ext": "= plan in detail。",
+    "phr": [["map out a plan","詳細規劃"]]
+  }
+}
