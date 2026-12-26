@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: whoever (pron.); meaning: 無論是誰; example: Whoever wins will get a prize.; 無論誰贏都會得到獎品。
+Cell 2: furniture (n.); meaning: 家具; example: We bought some new furniture.; 我們買了一些新家具。
+Cell 3: operate (v.); meaning: 操作；運作；動手術; example: Do you know how to operate this machine?; 你知道怎麼操作這台機器嗎？
+Cell 4: alike (adj.); meaning: 相像的; example: The twins look alike.; 那對雙胞胎長得很像。
+Cell 5: exact (adj.); meaning: 精確的; example: What is the exact time?; 現在確切的時間是幾點？
+Cell 6: scene (n.); meaning: 場景；現場; example: This is my favorite scene in the movie.; 這是我最喜歡的電影場景。
+Cell 7: wheel (n.); meaning: 輪子; example: A bicycle has two wheels.; 腳踏車有兩個輪子。
+Cell 8: mixture (n.); meaning: 混合物; example: The cake is a mixture of flour, eggs, and milk.; 蛋糕是麵粉、蛋和牛奶的混合物。
+Cell 9: deaf (adj.); meaning: 聾的; example: The old man is a little deaf.; 那位老先生有點重聽。
+Cell 10: birth (n.); meaning: 出生; example: What is your date of birth?; 你的出生日期是什麼時候？
+Cell 11: aloud (adv.); meaning: 大聲地；出聲地; example: Please read the text aloud.; 請把課文唸出聲。
+Cell 12: fit (v./adj.); meaning: 適合；健康的; example: These shoes don't fit me.; 這雙鞋不合我的腳。

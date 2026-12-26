@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: nephew (n.); meaning: 姪子；外甥; example: My nephew is five years old.; 我的姪子五歲。
+Cell 2: wine (n.); meaning: 葡萄酒; example: They had a glass of red wine.; 他們喝了一杯紅酒。
+Cell 3: host (n./v.); meaning: 主人；主持人；主辦; example: Taiwan hosted the Universiade in 2017.; 台灣在 2017 年主辦了世大運。
+Cell 4: empty (adj.); meaning: 空的; example: The box is empty.; 箱子是空的。
+Cell 5: region (n.); meaning: 地區; example: This region is famous for tea.; 這個地區以茶聞名。
+Cell 6: bone (n.); meaning: 骨頭; example: The dog is eating a bone.; 那隻狗在啃骨頭。
+Cell 7: create (v.); meaning: 創造; example: The artist created a beautiful painting.; 那位藝術家創作了一幅美麗的畫。
+Cell 8: neither (adj./pron.); meaning: 兩者都不; example: Neither of them came.; 他們兩個都沒來。
+Cell 9: curtain (n.); meaning: 窗簾; example: Please close the curtains.; 請拉上窗簾。
+Cell 10: spot (n./v.); meaning: 地點；斑點；發現; example: This is a good spot for a picnic.; 這是野餐的好地點。
+Cell 11: legal (adj.); meaning: 合法的；法律的; example: Is it legal to park here?; 在這裡停車合法嗎？
+Cell 12: dialogue (n.); meaning: 對話; example: Practice the dialogue with a partner.; 和夥伴練習這段對話。
