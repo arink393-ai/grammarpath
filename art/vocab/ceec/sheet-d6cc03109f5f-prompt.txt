@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: criminal (n./adj.); meaning: 罪犯；犯罪的; example: The criminal was sent to prison.; 那名罪犯被送進監獄。
+Cell 2: adventure (n.); meaning: 冒險; example: The trip was a great adventure.; 這趟旅行是一次很棒的冒險。
+Cell 3: jazz (n.); meaning: 爵士樂; example: He loves jazz music.; 他熱愛爵士樂。
+Cell 4: owl (n.); meaning: 貓頭鷹; example: Owls hunt at night.; 貓頭鷹在夜間獵食。
+Cell 5: koala (n.); meaning: 無尾熊; example: Koalas sleep most of the day.; 無尾熊大部分時間都在睡覺。
+Cell 6: knit (v.); meaning: 編織; example: My grandma is knitting a sweater.; 我奶奶在織毛衣。
+Cell 7: hallway (n.); meaning: 走廊; example: Don't run in the hallway.; 不要在走廊上奔跑。
+Cell 8: donkey (n.); meaning: 驢子; example: The donkey carried the bags up the hill.; 驢子把袋子馱上山。
+Cell 9: tide (n.); meaning: 潮汐; example: The tide is coming in.; 漲潮了。
+Cell 10: shrimp (n.); meaning: 蝦; example: I love fried shrimp.; 我愛炸蝦。
+Cell 11: necessity (n.); meaning: 必需品; example: Water is a necessity of life.; 水是生活必需品。
+Cell 12: admire (v.); meaning: 欽佩；欣賞; example: I admire her courage.; 我欽佩她的勇氣。

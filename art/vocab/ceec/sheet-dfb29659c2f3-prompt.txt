@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: countable (adj.); meaning: 可數的; example: "Apple" is a countable noun.; apple 是可數名詞。
+Cell 2: dislike (v./n.); meaning: 不喜歡; example: I dislike waiting in line.; 我不喜歡排隊。
+Cell 3: lettuce (n.); meaning: 萵苣; example: Put some lettuce in the sandwich.; 在三明治裡放一些萵苣。
+Cell 4: mental (adj.); meaning: 心理的；精神的; example: Mental health is as important as physical health.; 心理健康和身體健康一樣重要。
+Cell 5: statue (n.); meaning: 雕像; example: There is a statue in the park.; 公園裡有一座雕像。
+Cell 6: cough (n./v.); meaning: 咳嗽; example: He has had a cough for a week.; 他已經咳嗽一週了。
+Cell 7: threaten (v.); meaning: 威脅; example: The storm threatened the town.; 暴風雨威脅著小鎮。
+Cell 8: explore (v.); meaning: 探索; example: Let's explore the old town.; 我們去探索老城區吧。
+Cell 9: stubborn (adj.); meaning: 固執的; example: He is as stubborn as a mule.; 他像騾子一樣固執。
+Cell 10: jaw (n.); meaning: 下巴；顎; example: He hurt his jaw in the fight.; 他在打架中傷了下巴。
+Cell 11: concert (n.); meaning: 演唱會；音樂會; example: We went to a concert last night.; 我們昨晚去聽演唱會。
+Cell 12: sum (n.); meaning: 總數；金額; example: He paid a large sum of money.; 他付了一大筆錢。

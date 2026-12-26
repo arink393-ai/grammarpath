@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: afford (v.); meaning: 負擔得起; example: I can't afford a new car.; 我買不起新車。
+Cell 2: float (v.); meaning: 漂浮; example: Wood floats on water.; 木頭浮在水上。
+Cell 3: vest (n.); meaning: 背心; example: He wore a vest over his shirt.; 他在襯衫外穿了一件背心。
+Cell 4: glory (n.); meaning: 光榮; example: The team returned home in glory.; 隊伍光榮返鄉。
+Cell 5: impress (v.); meaning: 使印象深刻; example: Her speech impressed everyone.; 她的演講讓大家印象深刻。
+Cell 6: chest (n.); meaning: 胸部；箱子; example: He has a pain in his chest.; 他胸口痛。
+Cell 7: deepen (v.); meaning: 加深; example: The friendship deepened over the years.; 這份友誼隨著歲月加深。
+Cell 8: yolk (n.); meaning: 蛋黃; example: I don't like egg yolk.; 我不喜歡蛋黃。
+Cell 9: zipper (n.); meaning: 拉鍊; example: The zipper on my jacket is broken.; 我外套的拉鍊壞了。
+Cell 10: summary (n.); meaning: 摘要; example: Write a summary of the story.; 寫下這個故事的摘要。
+Cell 11: regret (v./n.); meaning: 後悔; example: I regret saying that.; 我後悔說了那句話。
+Cell 12: similarity (n.); meaning: 相似處; example: There are many similarities between the two.; 兩者有很多相似之處。
