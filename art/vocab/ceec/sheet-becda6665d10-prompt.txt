@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: field (n.); meaning: 田野；領域; example: Cows are eating grass in the field.; 牛在田裡吃草。
+Cell 2: secondary (adj.); meaning: 次要的；中等的; example: Money is secondary to health.; 金錢比健康次要。
+Cell 3: eyebrow (n.); meaning: 眉毛; example: She raised her eyebrows in surprise.; 她驚訝地揚起眉毛。
+Cell 4: trash (n.); meaning: 垃圾; example: Please pick up the trash.; 請把垃圾撿起來。
+Cell 5: tissue (n.); meaning: （生物）組織；面紙; example: Muscle tissue needs protein to grow.; 肌肉組織需要蛋白質才能生長。
+Cell 6: active (adj.); meaning: 活躍的；主動的; example: She is an active student in class.; 她在課堂上是個積極的學生。
+Cell 7: feature (n./v.); meaning: 特色；以…為特色; example: The phone has many new features.; 這支手機有很多新功能。
+Cell 8: sleepy (adj.); meaning: 想睡的; example: I'm sleepy. I want to go to bed.; 我好睏，想去睡覺。
+Cell 9: whole (adj.); meaning: 全部的; example: I ate the whole cake.; 我吃掉了整個蛋糕。
+Cell 10: existence (n.); meaning: 存在; example: Do you believe in the existence of aliens?; 你相信外星人存在嗎？
+Cell 11: whatever (pron./adj.); meaning: 無論什麼; example: You can eat whatever you like.; 你喜歡吃什麼都可以。
+Cell 12: guava (n.); meaning: 芭樂; example: Guavas are popular in Taiwan.; 芭樂在台灣很受歡迎。

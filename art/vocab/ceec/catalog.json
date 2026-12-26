@@ -13489,6 +13489,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "field": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "田野；領域",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "secondary": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "次要的；中等的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eyebrow": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "眉毛",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trash": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "垃圾",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tissue": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "（生物）組織；面紙",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "active": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "活躍的；主動的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "feature": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "特色；以…為特色",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sleepy": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "想睡的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whole": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "全部的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "existence": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "存在",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whatever": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "無論什麼",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guava": {
+      "file": "art/vocab/ceec/sheet-becda6665d10.webp",
+      "status": "reviewed",
+      "alt": "芭樂",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "broad": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "寬廣的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chase": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "追逐",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "football": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "足球；美式足球",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "improve": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "改善",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trick": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "把戲；訣竅",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unit": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "單位；單元",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "such": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "如此的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bathe": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "洗澡；替…洗澡",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "youth": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "青春；年輕人",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "keeper": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "管理員；看守人",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nervous": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "緊張的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conflict": {
+      "file": "art/vocab/ceec/sheet-a8d5ed549933.webp",
+      "status": "reviewed",
+      "alt": "衝突",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "debate": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "辯論",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stage": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "舞台；階段",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "task": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "任務；工作",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rub": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "摩擦；揉",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "highly": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "非常；高度地",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "arrival": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "抵達",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gardener": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "園丁",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "snack": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "點心；零食",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "postcard": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "明信片",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "state": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "州；狀態",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "natural": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "自然的；天然的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kilogram": {
+      "file": "art/vocab/ceec/sheet-27257bf07187.webp",
+      "status": "reviewed",
+      "alt": "公斤",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "entrance": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "入口",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "countryside": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "鄉間",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "basis": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "基礎；根據",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "silence": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "安靜；沉默",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "danger": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "危險",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "teens": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "十幾歲（13–19 歲）",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "industry": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "工業；產業",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "organ": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "器官；風琴",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "solution": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "解決辦法；溶液",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "triangle": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "三角形",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "due": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "到期的；預定的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "encourage": {
+      "file": "art/vocab/ceec/sheet-f9bb5998c3f5.webp",
+      "status": "reviewed",
+      "alt": "鼓勵",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

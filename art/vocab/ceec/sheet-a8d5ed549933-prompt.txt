@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: broad (adj.); meaning: 寬廣的; example: The river is broad and deep.; 這條河又寬又深。
+Cell 2: chase (v.); meaning: 追逐; example: The cat is chasing a mouse.; 貓在追一隻老鼠。
+Cell 3: football (n.); meaning: 足球；美式足球; example: Football is popular in Europe.; 足球在歐洲很受歡迎。
+Cell 4: improve (v.); meaning: 改善; example: I want to improve my English.; 我想改善我的英文。
+Cell 5: trick (n.); meaning: 把戲；訣竅; example: He showed us a card trick.; 他表演了一個紙牌把戲給我們看。
+Cell 6: unit (n.); meaning: 單位；單元; example: We are studying Unit 5 this week.; 我們這週上第五課。
+Cell 7: such (adj.); meaning: 如此的; example: It was such a nice day.; 那是如此美好的一天。
+Cell 8: bathe (v.); meaning: 洗澡；替…洗澡; example: Mom bathes the baby every night.; 媽媽每天晚上幫寶寶洗澡。
+Cell 9: youth (n.); meaning: 青春；年輕人; example: In his youth, he was a good athlete.; 他年輕時是個好運動員。
+Cell 10: keeper (n.); meaning: 管理員；看守人; example: The zoo keeper feeds the lions.; 動物園管理員餵獅子。
+Cell 11: nervous (adj.); meaning: 緊張的; example: I'm nervous about the exam.; 我對考試感到緊張。
+Cell 12: conflict (n.); meaning: 衝突; example: The two countries are in conflict.; 這兩個國家處於衝突中。

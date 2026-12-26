@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: entrance (n.); meaning: 入口; example: Meet me at the entrance.; 在入口跟我碰面。
+Cell 2: countryside (n.); meaning: 鄉間; example: We spent the weekend in the countryside.; 我們在鄉下度過週末。
+Cell 3: basis (n.); meaning: 基礎；根據; example: We meet on a weekly basis.; 我們每週見一次面。
+Cell 4: silence (n.); meaning: 安靜；沉默; example: There was silence in the room.; 房間裡一片寂靜。
+Cell 5: danger (n.); meaning: 危險; example: The sign means "Danger!"; 這個標誌的意思是「危險！」
+Cell 6: teens (n.); meaning: 十幾歲（13–19 歲）; example: She started singing in her teens.; 她十幾歲就開始唱歌。
+Cell 7: industry (n.); meaning: 工業；產業; example: Tourism is a big industry in Taiwan.; 觀光業是台灣的大產業。
+Cell 8: organ (n.); meaning: 器官；風琴; example: The heart is an important organ.; 心臟是重要的器官。
+Cell 9: solution (n.); meaning: 解決辦法；溶液; example: We need to find a solution quickly.; 我們需要盡快找到解決辦法。
+Cell 10: triangle (n.); meaning: 三角形; example: A triangle has three sides.; 三角形有三個邊。
+Cell 11: due (adj.); meaning: 到期的；預定的; example: The report is due on Friday.; 報告週五到期。
+Cell 12: encourage (v.); meaning: 鼓勵; example: My teacher encouraged me to join the contest.; 老師鼓勵我參加比賽。
