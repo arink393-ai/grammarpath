@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: carpet (n.); meaning: 地毯; example: The carpet is soft.; 地毯很柔軟。
+Cell 2: magical (adj.); meaning: 魔法的；神奇的; example: It was a magical night.; 那是神奇的一夜。
+Cell 3: gang (n.); meaning: 幫派；一夥人; example: The police arrested the gang members.; 警方逮捕了幫派成員。
+Cell 4: comparison (n.); meaning: 比較; example: In comparison with last year, sales are up.; 和去年相比，銷售量上升了。
+Cell 5: horrible (adj.); meaning: 可怕的; example: I had a horrible dream last night.; 我昨晚做了一個可怕的夢。
+Cell 6: grocery (n.); meaning: 雜貨; example: I need to buy some groceries.; 我需要買一些雜貨。
+Cell 7: optimistic (adj.); meaning: 樂觀的; example: She is optimistic about the future.; 她對未來很樂觀。
+Cell 8: budget (n./v.); meaning: 預算; example: We have a small budget for the trip.; 我們這趟旅行的預算不多。
+Cell 9: dose (n.); meaning: 劑量; example: Take one dose of medicine every six hours.; 每六小時服用一劑藥。
+Cell 10: drown (v.); meaning: 淹死; example: He almost drowned in the river.; 他差點在河裡溺水。
+Cell 11: headline (n.); meaning: 標題; example: The news made headlines.; 這則新聞登上頭條。
+Cell 12: reveal (v.); meaning: 揭露; example: The report revealed the truth.; 這份報告揭露了真相。

@@ -27889,6 +27889,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "onion": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "洋蔥",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bleed": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "流血",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dip": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "浸；蘸",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trunk": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "樹幹；後車廂；象鼻",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bud": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "芽；花苞",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "performance": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "表演；表現",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elect": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "選舉",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "frequent": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "頻繁的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hug": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "擁抱",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vacant": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "空著的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lightning": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "閃電",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spy": {
+      "file": "art/vocab/ceec/sheet-1795e75872c5.webp",
+      "status": "reviewed",
+      "alt": "間諜",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kingdom": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "王國",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "union": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "聯盟；工會",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "connect": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "連接",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gap": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "差距；縫隙",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scream": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "尖叫",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swell": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "腫脹",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terrific": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "極好的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ton": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "噸",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bacon": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "培根",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "portrait": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "肖像",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suck": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "吸",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sauce": {
+      "file": "art/vocab/ceec/sheet-196f3b9b99c9.webp",
+      "status": "reviewed",
+      "alt": "醬汁",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carpet": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "地毯",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "magical": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "魔法的；神奇的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gang": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "幫派；一夥人",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comparison": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "比較",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "horrible": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "可怕的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grocery": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "雜貨",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "optimistic": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "樂觀的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "budget": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "預算",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dose": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "劑量",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drown": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "淹死",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "headline": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "標題",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reveal": {
+      "file": "art/vocab/ceec/sheet-a181b55ded96.webp",
+      "status": "reviewed",
+      "alt": "揭露",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "powder": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "粉",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "leap": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "跳躍",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stir": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "攪拌",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reaction": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "反應",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flock": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "一群（鳥、羊）",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "splash": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "濺起",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "advanced": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "進階的；先進的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "protection": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "保護",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unite": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "團結；聯合",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pit": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "坑；果核",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "limb": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "肢體；樹枝",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "troop": {
+      "file": "art/vocab/ceec/sheet-eab828c30fcc.webp",
+      "status": "reviewed",
+      "alt": "部隊",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

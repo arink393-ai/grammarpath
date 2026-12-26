@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: onion (n.); meaning: 洋蔥; example: Cutting onions makes me cry.; 切洋蔥讓我流淚。
+Cell 2: bleed (v.); meaning: 流血; example: Your nose is bleeding.; 你流鼻血了。
+Cell 3: dip (v./n.); meaning: 浸；蘸; example: Dip the fries in ketchup.; 把薯條沾番茄醬。
+Cell 4: trunk (n.); meaning: 樹幹；後車廂；象鼻; example: Put the bags in the trunk.; 把袋子放進後車廂。
+Cell 5: bud (n./v.); meaning: 芽；花苞; example: The trees are in bud.; 樹正在發芽。
+Cell 6: performance (n.); meaning: 表演；表現; example: Her performance was amazing.; 她的表演很精彩。
+Cell 7: elect (v.); meaning: 選舉; example: We elected a new class leader.; 我們選出新的班長。
+Cell 8: frequent (adj.); meaning: 頻繁的; example: Typhoons are frequent in summer.; 夏天常有颱風。
+Cell 9: hug (v./n.); meaning: 擁抱; example: She hugged her mother.; 她擁抱了她的媽媽。
+Cell 10: vacant (adj.); meaning: 空著的; example: Is this seat vacant?; 這個座位空著嗎？
+Cell 11: lightning (n.); meaning: 閃電; example: The tree was struck by lightning.; 那棵樹被閃電擊中。
+Cell 12: spy (n./v.); meaning: 間諜; example: He was a spy during the war.; 他在戰爭期間是個間諜。
