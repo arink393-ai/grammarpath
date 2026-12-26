@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: offense (n.); meaning: 冒犯；罪行; example: No offense, but I disagree.; 無意冒犯，但我不同意。
+Cell 2: distribute (v.); meaning: 分配；分發; example: The teacher distributed the test papers.; 老師發下了考卷。
+Cell 3: philosophical (adj.); meaning: 哲學的；達觀的; example: He is philosophical about losing.; 他對輸贏很看得開。
+Cell 4: converse (v.); meaning: 交談; example: They conversed in English.; 他們用英文交談。
+Cell 5: assurance (n.); meaning: 保證；自信; example: He gave me his assurance.; 他給了我保證。
+Cell 6: bridegroom (n.); meaning: 新郎; example: The bridegroom looked nervous.; 新郎看起來很緊張。
+Cell 7: tumble (v./n.); meaning: 跌倒; example: The boy tumbled down the stairs.; 男孩從樓梯上摔下來。
+Cell 8: invade (v.); meaning: 侵略; example: The army invaded the country.; 軍隊入侵了那個國家。
+Cell 9: bargain (n./v.); meaning: 便宜貨；討價還價; example: This coat was a real bargain.; 這件大衣真便宜。
+Cell 10: defensive (adj.); meaning: 防禦的; example: He became defensive when I asked.; 我問的時候他變得很防衛。
+Cell 11: communication (n.); meaning: 溝通; example: Good communication is important.; 良好的溝通很重要。
+Cell 12: gigantic (adj.); meaning: 巨大的; example: The ship is gigantic.; 那艘船很巨大。

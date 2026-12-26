@@ -46321,6 +46321,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "characteristic": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "特徵",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commerce": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "商業",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "essential": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "必要的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "riddle": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "謎語",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "publication": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "出版；刊物",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tendency": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "傾向",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inspection": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "檢查",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obtain": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "獲得",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "differ": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "不同",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grateful": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "感激的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "autograph": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "親筆簽名",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prominent": {
+      "file": "art/vocab/ceec/sheet-c2add653abdb.webp",
+      "status": "reviewed",
+      "alt": "著名的；突出的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "offense": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "冒犯；罪行",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distribute": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "分配；分發",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "philosophical": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "哲學的；達觀的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "converse": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "交談",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assurance": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "保證；自信",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bridegroom": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "新郎",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tumble": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "跌倒",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "invade": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "侵略",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bargain": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "便宜貨；討價還價",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "defensive": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "防禦的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "communication": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "溝通",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gigantic": {
+      "file": "art/vocab/ceec/sheet-09f012d0aeb8.webp",
+      "status": "reviewed",
+      "alt": "巨大的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spiritual": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "精神的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "violation": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "違反",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "liar": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "說謊者",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rainfall": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "降雨量",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "miner": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "礦工",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vacancy": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "空缺；空房",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jealousy": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "嫉妒",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prevention": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "預防",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eliminate": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "消除；淘汰",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "route": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "路線",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rusty": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "生鏽的；生疏的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "adequate": {
+      "file": "art/vocab/ceec/sheet-a4a02492ce85.webp",
+      "status": "reviewed",
+      "alt": "足夠的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disaster": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "災難",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "engineering": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "工程學",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "generosity": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "慷慨",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "landmark": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "地標",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "claw": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "爪子",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "triumph": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "勝利",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recreation": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "娛樂；消遣",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "divine": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "神的；神聖的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "opera": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "歌劇",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exaggerate": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "誇大",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flea": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "跳蚤",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "respectable": {
+      "file": "art/vocab/ceec/sheet-7539963ac788.webp",
+      "status": "reviewed",
+      "alt": "值得尊敬的；體面的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

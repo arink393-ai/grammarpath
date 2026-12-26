@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: characteristic (n./adj.); meaning: 特徵; example: Honesty is her best characteristic.; 誠實是她最好的特質。
+Cell 2: commerce (n.); meaning: 商業; example: E-commerce is growing fast.; 電子商務成長快速。
+Cell 3: essential (adj./n.); meaning: 必要的; example: Water is essential for life.; 水是生命所必需的。
+Cell 4: riddle (n.); meaning: 謎語; example: Can you solve this riddle?; 你能解開這個謎語嗎？
+Cell 5: publication (n.); meaning: 出版；刊物; example: The book is ready for publication.; 這本書準備出版了。
+Cell 6: tendency (n.); meaning: 傾向; example: He has a tendency to be late.; 他有遲到的傾向。
+Cell 7: inspection (n.); meaning: 檢查; example: The car needs an inspection.; 這輛車需要檢驗。
+Cell 8: obtain (v.); meaning: 獲得; example: You need to obtain a visa.; 你需要取得簽證。
+Cell 9: differ (v.); meaning: 不同; example: Our opinions differ.; 我們的意見不同。
+Cell 10: grateful (adj.); meaning: 感激的; example: I'm grateful for your help.; 我很感激你的幫忙。
+Cell 11: autograph (n./v.); meaning: 親筆簽名; example: Can I have your autograph?; 我可以要你的簽名嗎？
+Cell 12: prominent (adj.); meaning: 著名的；突出的; example: He is a prominent scientist.; 他是一位著名的科學家。
