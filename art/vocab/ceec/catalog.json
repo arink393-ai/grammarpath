@@ -43441,6 +43441,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "dominate": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "支配；主導",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "genius": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "天才",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "promotion": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "升職；促銷",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "calorie": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "卡路里",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "concrete": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "具體的；混凝土",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tickle": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "搔癢",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "biography": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "傳記",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "funeral": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "葬禮",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surroundings": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "環境",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "audio": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "聲音的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intend": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "打算",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rescue": {
+      "file": "art/vocab/ceec/sheet-e1a3eea6b3aa.webp",
+      "status": "reviewed",
+      "alt": "救援",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relaxation": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "放鬆",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "isolate": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "隔離；孤立",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lean": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "倚靠；瘦的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "protein": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "蛋白質",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nuclear": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "核子的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "infant": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "嬰兒",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diploma": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "文憑",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beggar": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "乞丐",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "economical": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "節省的；經濟實惠的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shave": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "刮鬍子",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "popularity": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "受歡迎",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expose": {
+      "file": "art/vocab/ceec/sheet-cb7f51312b4f.webp",
+      "status": "reviewed",
+      "alt": "暴露；揭發",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "allowance": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "零用錢；津貼",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sue": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "控告",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rhythm": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "節奏",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "empire": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "帝國",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plum": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "李子；梅子",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guarantee": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "保證",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "protest": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "抗議",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "summarize": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "總結",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expansion": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "擴張",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "potential": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "潛在的；潛力",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contribute": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "貢獻；導致",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "perfume": {
+      "file": "art/vocab/ceec/sheet-616d91443b5f.webp",
+      "status": "reviewed",
+      "alt": "香水",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pregnant": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "懷孕的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "minister": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "部長；牧師",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fertile": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "肥沃的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sprinkle": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "撒；灑",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distribution": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "分配",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "continual": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "不斷的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guilty": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "有罪的；內疚的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accountant": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "會計師",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "earphone": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "耳機",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "moreover": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "此外",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drill": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "演習；鑽孔",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mechanical": {
+      "file": "art/vocab/ceec/sheet-9b1364a19b8a.webp",
+      "status": "reviewed",
+      "alt": "機械的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

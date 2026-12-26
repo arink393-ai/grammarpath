@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: allowance (n.); meaning: 零用錢；津貼; example: I get an allowance every week.; 我每週都有零用錢。
+Cell 2: sue (v.); meaning: 控告; example: He sued the company.; 他控告了那家公司。
+Cell 3: rhythm (n.); meaning: 節奏; example: The song has a nice rhythm.; 這首歌節奏很好。
+Cell 4: empire (n.); meaning: 帝國; example: The Roman Empire lasted for centuries.; 羅馬帝國延續了數個世紀。
+Cell 5: plum (n.); meaning: 李子；梅子; example: Plum blossoms bloom in winter.; 梅花在冬天綻放。
+Cell 6: guarantee (v./n.); meaning: 保證; example: I guarantee you will like it.; 我保證你會喜歡。
+Cell 7: protest (n./v.); meaning: 抗議; example: People protested against the new law.; 人們抗議新法律。
+Cell 8: summarize (v.); meaning: 總結; example: Please summarize the story.; 請總結這個故事。
+Cell 9: expansion (n.); meaning: 擴張; example: The expansion of the city is fast.; 這座城市擴張得很快。
+Cell 10: potential (adj./n.); meaning: 潛在的；潛力; example: She has great potential.; 她很有潛力。
+Cell 11: contribute (v.); meaning: 貢獻；導致; example: Everyone contributed ideas.; 每個人都貢獻了點子。
+Cell 12: perfume (n.); meaning: 香水; example: She wears expensive perfume.; 她擦昂貴的香水。

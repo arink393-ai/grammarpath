@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: relaxation (n.); meaning: 放鬆; example: Music helps with relaxation.; 音樂有助於放鬆。
+Cell 2: isolate (v.); meaning: 隔離；孤立; example: Sick patients were isolated.; 生病的患者被隔離了。
+Cell 3: lean (v./adj.); meaning: 倚靠；瘦的; example: Don't lean on the door.; 不要靠在門上。
+Cell 4: protein (n.); meaning: 蛋白質; example: Eggs are rich in protein.; 蛋富含蛋白質。
+Cell 5: nuclear (adj.); meaning: 核子的; example: Nuclear energy is controversial.; 核能具有爭議性。
+Cell 6: infant (n.); meaning: 嬰兒; example: The infant is sleeping.; 嬰兒正在睡覺。
+Cell 7: diploma (n.); meaning: 文憑; example: She received her high school diploma.; 她拿到了高中文憑。
+Cell 8: beggar (n.); meaning: 乞丐; example: A beggar asked me for money.; 一個乞丐向我要錢。
+Cell 9: economical (adj.); meaning: 節省的；經濟實惠的; example: This car is very economical.; 這輛車很省油。
+Cell 10: shave (v.); meaning: 刮鬍子; example: He shaves every morning.; 他每天早上刮鬍子。
+Cell 11: popularity (n.); meaning: 受歡迎; example: The singer's popularity is growing.; 那位歌手越來越受歡迎。
+Cell 12: expose (v.); meaning: 暴露；揭發; example: Don't expose your skin to the sun too long.; 別讓皮膚在陽光下曝曬太久。
