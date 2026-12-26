@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cinema (n.); meaning: 電影院; example: Let's go to the cinema tonight.; 我們今晚去看電影吧。
+Cell 2: oven (n.); meaning: 烤箱; example: Bake the cake in the oven.; 把蛋糕放進烤箱烤。
+Cell 3: steal (v.); meaning: 偷; example: It's wrong to steal.; 偷竊是不對的。
+Cell 4: mall (n.); meaning: 購物中心; example: Let's go to the mall.; 我們去購物中心吧。
+Cell 5: educate (v.); meaning: 教育; example: Parents should educate their children well.; 父母應該好好教育孩子。
+Cell 6: loser (n.); meaning: 失敗者；輸家; example: Don't be a bad loser.; 輸了別不服氣。
+Cell 7: wisdom (n.); meaning: 智慧; example: My grandpa is full of wisdom.; 我爺爺充滿智慧。
+Cell 8: breast (n.); meaning: 胸部; example: She held the baby to her breast.; 她把寶寶抱在胸前。
+Cell 9: fortune (n.); meaning: 財富；運氣; example: He made a fortune in business.; 他做生意發了大財。
+Cell 10: warn (v.); meaning: 警告; example: The teacher warned us not to be late.; 老師警告我們不要遲到。
+Cell 11: satisfactory (adj.); meaning: 令人滿意的; example: The result was satisfactory.; 結果令人滿意。
+Cell 12: staff (n.); meaning: 員工（總稱）; example: The hotel staff are very friendly.; 飯店員工都很友善。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: familiar (adj.); meaning: 熟悉的; example: The song sounds familiar.; 這首歌聽起來很耳熟。
+Cell 2: pottery (n.); meaning: 陶器; example: She is learning to make pottery.; 她在學做陶藝。
+Cell 3: tank (n.); meaning: 槽；坦克; example: The fish tank needs cleaning.; 魚缸需要清理了。
+Cell 4: spit (v.); meaning: 吐（口水）; example: Don't spit on the street.; 不要在街上吐痰。
+Cell 5: fare (n.); meaning: 車資; example: The bus fare is 15 dollars.; 公車車資是十五元。
+Cell 6: liberty (n.); meaning: 自由; example: They fought for liberty.; 他們為自由而戰。
+Cell 7: creator (n.); meaning: 創造者; example: He is the creator of the famous cartoon.; 他是那部知名卡通的創作者。
+Cell 8: meaningful (adj.); meaning: 有意義的; example: It was a meaningful experience.; 那是一次有意義的經驗。
+Cell 9: thread (n.); meaning: 線; example: She sewed the button with a needle and thread.; 她用針線縫鈕扣。
+Cell 10: meanwhile (adv.); meaning: 同時; example: I'll cook dinner. Meanwhile, you can set the table.; 我來煮晚餐，同時你可以擺餐具。
+Cell 11: brunch (n.); meaning: 早午餐; example: We had brunch at a café.; 我們在一家咖啡廳吃早午餐。
+Cell 12: weep (v.); meaning: 哭泣; example: It is natural to weep when you are sad.; 難過時哭泣是很自然的。

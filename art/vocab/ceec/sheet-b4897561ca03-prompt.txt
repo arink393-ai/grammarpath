@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: request (n./v.); meaning: 請求; example: I have a request.; 我有一個請求。
+Cell 2: maid (n.); meaning: 女僕；女傭; example: The maid cleans the rooms every day.; 女傭每天打掃房間。
+Cell 3: fuel (n.); meaning: 燃料; example: The car is running out of fuel.; 這輛車快沒油了。
+Cell 4: napkin (n.); meaning: 餐巾; example: Put the napkin on your lap.; 把餐巾放在腿上。
+Cell 5: cooker (n.); meaning: 炊具；鍋; example: We cook rice in a rice cooker.; 我們用電鍋煮飯。
+Cell 6: bunch (n.); meaning: 一串；一束; example: He gave her a bunch of flowers.; 他送她一束花。
+Cell 7: tricky (adj.); meaning: 棘手的; example: This is a tricky question.; 這是個棘手的問題。
+Cell 8: bind (v.); meaning: 綁；約束; example: The contract binds both sides.; 這份合約對雙方都有約束力。
+Cell 9: explode (v.); meaning: 爆炸; example: The bomb exploded.; 炸彈爆炸了。
+Cell 10: pity (n./v.); meaning: 可惜；同情; example: It's a pity that you can't come.; 可惜你不能來。
+Cell 11: semester (n.); meaning: 學期; example: The new semester starts in September.; 新學期九月開始。
+Cell 12: product (n.); meaning: 產品; example: This product is made in Taiwan.; 這個產品是台灣製造的。
