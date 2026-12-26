@@ -387,6 +387,8 @@ function home() {
     <article class="card route"><img class="scene" src="img/route-bus.webp" alt="清晨暖陽下，公車沿著林蔭大道行駛的插畫" width="960" height="536">
       <div class="stops">${stops.map(s => `<a class="stop ${s.done ? 'done' : s.id === nowId ? 'now' : ''}" href="#${s.id}"><span class="dot">${s.done ? I('check') : I(s.ic)}</span>
         <span class="grow"><b>${s.t}</b><small>${s.s}</small></span>${s.done ? '<span class="tag">已完成</span>' : s.id === nowId ? I('arrow') : ''}</a>`).join('')}</div></article>
+    <a class="card row cf-entry" href="#confusable" style="margin-top:14px;text-decoration:none"><span class="cf-entry-ic">📑</span>
+      <span class="grow"><b>易混淆字專線・隨身卡</b><br><span class="small muted">202 組最常錯的形近字・同音字・易混片語，點字聽發音</span></span>${I('arrow')}</a>
     <article class="card" style="margin-top:14px"><div class="row" style="justify-content:space-between"><h3>溫柔打卡月曆</h3><span class="small muted">每滿 5 天送 1 張誤點券</span></div>
       <div class="cal" aria-label="本週打卡">${cal}</div>
       <p class="small muted" style="margin-top:10px">${I('sun', 'sm')} 暖陽印章　${I('ticket', 'sm')} 用誤點券保住的日子　${I('bus', 'sm')} 今天</p></article>
@@ -1062,8 +1064,41 @@ function settings() {
   }));
 }
 
+/* ================= 易混淆字專線（隨身卡） ================= */
+function confusableView() {
+  focusMode(false); tabbar(''); MOD = null;
+  const D0 = (typeof BUSSTOP_CONFUSABLE !== 'undefined') ? BUSSTOP_CONFUSABLE : null;
+  if (!D0 || !D0.groups) { app.innerHTML = `<div class="fade stack"><div class="qtop"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><div class="grow"><div class="qtitle">易混淆字專線</div></div></div><p class="loading">資料載入中，請稍候再試。</p></div>`; return; }
+  const grp = g => `<section class="cf-grp"><h3 class="cf-h"><span class="cf-ic">${g.icon}</span>${esc(g.key)}<span class="cf-c">${g.items.length}</span></h3>
+    <p class="cf-d">${esc(g.desc)}</p>
+    <div class="cf-items">${g.items.map(it => `<div class="cf-row" data-s="${esc((it.a + ' ' + it.b + ' ' + it.note).toLowerCase())}">
+      <div class="cf-pair"><button class="cf-w a" data-act="sayw" data-w="${esc(it.a)}" title="點一下聽發音">${esc(it.a)}${I('vol', 'sm')}</button><span class="cf-vs">↔</span><button class="cf-w b" data-act="sayw" data-w="${esc(it.b)}" title="點一下聽發音">${esc(it.b)}${I('vol', 'sm')}</button></div>
+      <p class="cf-note">${esc(it.note)}</p><span class="cf-src">${esc(it.src)}</span></div>`).join('')}</div></section>`;
+  app.innerHTML = `<div class="fade stack">
+    <div class="qtop"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><div class="grow"><div class="qtitle">隨身卡・易混淆字專線</div></div></div>
+    <article class="card cf-intro"><h1 class="cf-title">易混淆字總表</h1>
+      <p class="cf-sub">龍騰 B1–B5 共 <b>${D0.total}</b> 組高頻易混淆字，依中招方式分類。<b>點單字可聽發音</b>。</p>
+      <div class="cf-searchbox">${I('book', 'sm')}<input class="cf-search" type="search" placeholder="搜尋英文或中文…例如 affect、保育、片語" oninput="cfFilter(this.value)" aria-label="搜尋易混淆字"></div>
+      <p class="cf-empty" hidden>找不到符合「<b></b>」的字。試試別的關鍵字。</p></article>
+    <div id="cflist">${D0.groups.map(grp).join('')}</div>
+    <p class="small muted center" style="padding:4px 0 10px">同一個字想看例句、文法與延伸用法，到<a href="#list"> 單字本 </a>查即可。</p>
+  </div>`;
+}
+window.cfFilter = function (q) {
+  q = (q || '').trim().toLowerCase();
+  const list = document.getElementById('cflist'); if (!list) return;
+  let shown = 0;
+  list.querySelectorAll('.cf-grp').forEach(sec => {
+    let n = 0;
+    sec.querySelectorAll('.cf-row').forEach(r => { const hit = !q || r.dataset.s.includes(q); r.hidden = !hit; if (hit) n++; });
+    sec.hidden = n === 0; shown += n;
+  });
+  const emp = document.querySelector('.cf-empty');
+  if (emp) { emp.hidden = shown !== 0; const b = emp.querySelector('b'); if (b) b.textContent = q; }
+};
+
 /* ================= 路由與互動 ================= */
-const ROUTES = { home, placement, warm, news, cloze, exam: ltExam, basket: basketView, settings, routes: routesView, list: listView };
+const ROUTES = { home, placement, warm, news, cloze, exam: ltExam, basket: basketView, settings, routes: routesView, list: listView, confusable: confusableView };
 function route() {
   if (location.hash.startsWith('#b=')) return importBook(location.hash.slice(3));
   const h = (location.hash.slice(1) || 'home').split('?')[0];
@@ -1071,7 +1106,7 @@ function route() {
   if (MOD && MOD.mod === 'news' && h !== 'news') { RUN++; try { A.pause(); speechSynthesis.cancel(); } catch (e) {} MOD = null; }
   if (MOD && MOD.mod !== h && !(MOD.mod === 'basket' && h === 'basket')) MOD = null;
   if (h === 'placement' && ROUTE.id !== 'gsat') { useRoute('gsat').then(route); return; }
-  if (ROUTE.id === 'gsat' && !S.start && !['placement', 'settings', 'routes', 'list', 'exam'].includes(h)) { location.replace('#placement'); return placement(); }
+  if (ROUTE.id === 'gsat' && !S.start && !['placement', 'settings', 'routes', 'list', 'exam', 'confusable'].includes(h)) { location.replace('#placement'); return placement(); }
   (ROUTES[h] || home)();
   window.scrollTo(0, 0);
 }
