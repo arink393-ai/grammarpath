@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: stomachache (n.); meaning: 胃痛; example: I have a stomachache.; 我胃痛。
+Cell 2: organization (n.); meaning: 組織; example: She works for a health organization.; 她在一個衛生組織工作。
+Cell 3: tube (n.); meaning: 管子; example: A tube of toothpaste costs 80 dollars.; 一條牙膏八十元。
+Cell 4: flow (v./n.); meaning: 流動; example: The river flows into the sea.; 這條河流入大海。
+Cell 5: fry (v.); meaning: 油炸；煎; example: Mom is frying some eggs.; 媽媽正在煎蛋。
+Cell 6: coal (n.); meaning: 煤; example: Coal is a fossil fuel.; 煤是一種化石燃料。
+Cell 7: hardly (adv.); meaning: 幾乎不; example: I can hardly hear you.; 我幾乎聽不到你說話。
+Cell 8: attend (v.); meaning: 參加；出席; example: Over 200 people attended the meeting.; 超過 200 人出席了這場會議。
+Cell 9: remove (v.); meaning: 移除；拿走; example: Please remove your shoes.; 請脫鞋。
+Cell 10: alive (adj.); meaning: 活著的; example: The fish is still alive.; 那條魚還活著。
+Cell 11: subway (n.); meaning: 地鐵; example: We took the subway to the museum.; 我們搭地鐵去博物館。
+Cell 12: court (n.); meaning: 球場；法院; example: We play basketball on the court.; 我們在球場上打籃球。

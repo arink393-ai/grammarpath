@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: insist (v.); meaning: 堅持; example: He insisted on paying.; 他堅持要付錢。
+Cell 2: worm (n.); meaning: 蟲; example: The early bird catches the worm.; 早起的鳥兒有蟲吃。
+Cell 3: evil (adj.); meaning: 邪惡的; example: The evil queen wanted to hurt Snow White.; 邪惡的皇后想傷害白雪公主。
+Cell 4: barber (n.); meaning: 理髮師; example: I got my hair cut at the barber's.; 我在理髮店剪了頭髮。
+Cell 5: metal (n.); meaning: 金屬; example: This box is made of metal.; 這個盒子是金屬做的。
+Cell 6: disease (n.); meaning: 疾病; example: Heart disease is a common cause of death.; 心臟病是常見的死因。
+Cell 7: centimeter (n.); meaning: 公分; example: The pencil is fifteen centimeters long.; 這支鉛筆長十五公分。
+Cell 8: phrase (n.); meaning: 片語；詞組; example: Learn this useful phrase by heart.; 把這個實用的片語背起來。
+Cell 9: iron (n./v.); meaning: 鐵；熨斗；熨燙; example: My mom irons my shirts.; 我媽媽幫我燙襯衫。
+Cell 10: lift (v.); meaning: 舉起; example: Can you help me lift this box?; 你可以幫我抬這個箱子嗎？
+Cell 11: deer (n.); meaning: 鹿; example: There are many deer in the park.; 公園裡有很多鹿。
+Cell 12: enemy (n.); meaning: 敵人; example: Laziness is your biggest enemy.; 懶惰是你最大的敵人。

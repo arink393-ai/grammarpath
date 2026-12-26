@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sense (n.); meaning: 感覺；意義; example: He has a good sense of direction.; 他方向感很好。
+Cell 2: apply (v.); meaning: 申請；應用; example: She applied for a job at the bank.; 她應徵了銀行的工作。
+Cell 3: prefer (v.); meaning: 比較喜歡; example: I prefer tea to coffee.; 比起咖啡我比較喜歡茶。
+Cell 4: tofu (n.); meaning: 豆腐; example: Stinky tofu is a famous Taiwanese snack.; 臭豆腐是有名的台灣小吃。
+Cell 5: whenever (conj./adv.); meaning: 每當；無論何時; example: Call me whenever you need help.; 需要幫忙隨時打給我。
+Cell 6: cure (v./n.); meaning: 治癒；療法; example: The doctor cured my illness.; 醫生治好了我的病。
+Cell 7: dentist (n.); meaning: 牙醫; example: I go to the dentist twice a year.; 我一年看兩次牙醫。
+Cell 8: spirit (n.); meaning: 精神; example: The team has a great spirit.; 這支隊伍很有團隊精神。
+Cell 9: travel (v./n.); meaning: 旅行; example: I want to travel around the world.; 我想環遊世界。
+Cell 10: shock (n./v.); meaning: 震驚; example: The news came as a shock.; 這個消息令人震驚。
+Cell 11: wherever (conj./adv.); meaning: 無論哪裡; example: I'll follow you wherever you go.; 無論你去哪裡我都跟著你。
+Cell 12: flight (n.); meaning: 班機；飛行; example: Our flight leaves at nine.; 我們的班機九點起飛。

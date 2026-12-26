@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: leadership (n.); meaning: 領導（能力）; example: She showed great leadership.; 她展現了很強的領導力。
+Cell 2: term (n.); meaning: 學期；用語; example: The new term begins next week.; 新學期下週開始。
+Cell 3: waist (n.); meaning: 腰; example: She wore a belt around her waist.; 她在腰上繫了一條皮帶。
+Cell 4: describe (v.); meaning: 描述; example: Can you describe the man?; 你能描述那個人嗎？
+Cell 5: gold (n.); meaning: 金; example: She has a gold ring.; 她有一枚金戒指。
+Cell 6: swimsuit (n.); meaning: 泳衣; example: Don't forget your swimsuit.; 別忘了帶泳衣。
+Cell 7: soul (n.); meaning: 靈魂; example: Music is food for the soul.; 音樂是靈魂的食糧。
+Cell 8: riches (n.); meaning: 財富; example: Health is better than riches.; 健康勝過財富。
+Cell 9: crowd (n.); meaning: 人群; example: There was a big crowd at the concert.; 演唱會上人山人海。
+Cell 10: weekday (n.); meaning: 平日; example: I go to school on weekdays.; 我平日去上學。
+Cell 11: forward (adv.); meaning: 向前; example: Please step forward.; 請向前一步。
+Cell 12: tradition (n.); meaning: 傳統; example: Eating mooncakes is a Mid-Autumn tradition.; 吃月餅是中秋節的傳統。

@@ -19249,6 +19249,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "leadership": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "領導（能力）",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "term": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "學期；用語",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "waist": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "腰",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "describe": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "描述",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gold": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "金",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swimsuit": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "泳衣",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soul": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "靈魂",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "riches": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "財富",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crowd": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "人群",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "weekday": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "平日",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forward": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "向前",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tradition": {
+      "file": "art/vocab/ceec/sheet-c288329232fa.webp",
+      "status": "reviewed",
+      "alt": "傳統",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sense": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "感覺；意義",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "apply": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "申請；應用",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prefer": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "比較喜歡",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tofu": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "豆腐",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whenever": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "每當；無論何時",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cure": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "治癒；療法",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dentist": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "牙醫",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spirit": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "精神",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "travel": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "旅行",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shock": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "震驚",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wherever": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "無論哪裡",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flight": {
+      "file": "art/vocab/ceec/sheet-61ee9e664320.webp",
+      "status": "reviewed",
+      "alt": "班機；飛行",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stomachache": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "胃痛",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "organization": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "組織",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tube": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "管子",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flow": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "流動",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fry": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "油炸；煎",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coal": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "煤",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hardly": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "幾乎不",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "attend": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "參加；出席",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "remove": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "移除；拿走",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alive": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "活著的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "subway": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "地鐵",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "court": {
+      "file": "art/vocab/ceec/sheet-34552c1a2de8.webp",
+      "status": "reviewed",
+      "alt": "球場；法院",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "insist": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "堅持",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "worm": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "蟲",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evil": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "邪惡的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barber": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "理髮師",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "metal": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "金屬",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disease": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "疾病",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "centimeter": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "公分",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "phrase": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "片語；詞組",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "iron": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "鐵；熨斗；熨燙",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lift": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "舉起",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deer": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "鹿",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "enemy": {
+      "file": "art/vocab/ceec/sheet-9dddc607cce6.webp",
+      "status": "reviewed",
+      "alt": "敵人",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
