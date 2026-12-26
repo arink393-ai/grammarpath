@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: approval (n.); meaning: 批准；贊同; example: We need the principal's approval.; 我們需要校長的批准。
+Cell 2: emerge (v.); meaning: 出現; example: The sun emerged from behind the clouds.; 太陽從雲層後面出現了。
+Cell 3: scoop (n./v.); meaning: 勺；舀; example: I'd like two scoops of ice cream.; 我要兩球冰淇淋。
+Cell 4: merchant (n.); meaning: 商人; example: The merchant sold silk.; 那位商人賣絲綢。
+Cell 5: stocking (n.); meaning: 長襪; example: She hung a stocking for Christmas.; 她為聖誕節掛了一隻長襪。
+Cell 6: cunning (adj.); meaning: 狡猾的; example: The fox is cunning.; 狐狸很狡猾。
+Cell 7: nightmare (n.); meaning: 惡夢; example: I had a nightmare last night.; 我昨晚做了惡夢。
+Cell 8: acid (n./adj.); meaning: 酸; example: Lemons contain acid.; 檸檬含有酸。
+Cell 9: virtue (n.); meaning: 美德; example: Patience is a virtue.; 耐心是一種美德。
+Cell 10: flexible (adj.); meaning: 有彈性的; example: My schedule is flexible.; 我的時間很有彈性。
+Cell 11: offensive (adj.); meaning: 冒犯的; example: His words were offensive.; 他的話很冒犯人。
+Cell 12: fireplace (n.); meaning: 壁爐; example: We sat by the fireplace.; 我們坐在壁爐旁。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: observation (n.); meaning: 觀察; example: The patient is under observation.; 病人在觀察中。
+Cell 2: imaginary (adj.); meaning: 虛構的; example: The story is about an imaginary world.; 這個故事是關於一個虛構的世界。
+Cell 3: ministry (n.); meaning: （政府的）部; example: The Ministry of Education made a new policy.; 教育部制定了新政策。
+Cell 4: facility (n.); meaning: 設施; example: The school has good sports facilities.; 這所學校有很好的運動設施。
+Cell 5: foam (n.); meaning: 泡沫; example: The waves left foam on the beach.; 浪花在沙灘上留下泡沫。
+Cell 6: waken (v.); meaning: 喚醒; example: The noise wakened the baby.; 噪音吵醒了寶寶。
+Cell 7: parachute (n./v.); meaning: 降落傘; example: He jumped out of the plane with a parachute.; 他帶著降落傘跳出飛機。
+Cell 8: clash (n./v.); meaning: 衝突; example: There was a clash between the two groups.; 兩個團體之間發生了衝突。
+Cell 9: criticize (v.); meaning: 批評; example: Don't criticize others.; 不要批評別人。
+Cell 10: annoy (v.); meaning: 使惱怒; example: The noise annoyed me.; 那噪音讓我很煩。
+Cell 11: boast (v.); meaning: 自誇; example: He likes to boast about his grades.; 他喜歡炫耀自己的成績。
+Cell 12: lawful (adj.); meaning: 合法的; example: It is not lawful to drive without a license.; 無照駕駛是不合法的。

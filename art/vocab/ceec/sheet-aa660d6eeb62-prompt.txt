@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fluent (adj.); meaning: 流利的; example: She is fluent in three languages.; 她能流利地說三種語言。
+Cell 2: apparent (adj.); meaning: 明顯的; example: It was apparent that she was tired.; 很明顯她累了。
+Cell 3: mysterious (adj.); meaning: 神祕的; example: The house looks mysterious.; 那棟房子看起來很神祕。
+Cell 4: feedback (n.); meaning: 回饋; example: Thank you for your feedback.; 謝謝你的回饋。
+Cell 5: exposure (n.); meaning: 暴露；接觸; example: Too much exposure to the sun is bad for your skin.; 過度曝曬對皮膚不好。
+Cell 6: alcohol (n.); meaning: 酒精; example: Don't drink alcohol and drive.; 酒後不要開車。
+Cell 7: devise (v.); meaning: 設計；想出; example: They devised a new plan.; 他們想出了一個新計畫。
+Cell 8: economist (n.); meaning: 經濟學家; example: The economist predicted a recession.; 那位經濟學家預測會有經濟衰退。
+Cell 9: modest (adj.); meaning: 謙虛的; example: She is modest about her success.; 她對自己的成功很謙虛。
+Cell 10: illustration (n.); meaning: 插圖; example: The book has beautiful illustrations.; 這本書有美麗的插圖。
+Cell 11: sympathy (n.); meaning: 同情; example: I have sympathy for the victims.; 我同情那些受害者。
+Cell 12: endure (v.); meaning: 忍受; example: She endured the pain.; 她忍受了疼痛。
