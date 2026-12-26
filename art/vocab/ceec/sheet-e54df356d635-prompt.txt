@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sway (v.); meaning: 搖擺; example: The trees swayed in the wind.; 樹在風中搖曳。
+Cell 2: demonstrate (v.); meaning: 示範；證明; example: The teacher demonstrated the experiment.; 老師示範了實驗。
+Cell 3: imaginative (adj.); meaning: 富有想像力的; example: She is an imaginative writer.; 她是一位富有想像力的作家。
+Cell 4: impression (n.); meaning: 印象; example: She made a good impression on everyone.; 她給大家留下了好印象。
+Cell 5: shelter (n./v.); meaning: 庇護所; example: We took shelter from the rain.; 我們躲雨。
+Cell 6: murderer (n.); meaning: 謀殺犯; example: The murderer was caught.; 那名謀殺犯被抓到了。
+Cell 7: acquaintance (n.); meaning: 熟人；認識; example: He is just an acquaintance, not a close friend.; 他只是點頭之交，不是好朋友。
+Cell 8: laboratory (n.); meaning: 實驗室; example: The students are working in the laboratory.; 學生們在實驗室工作。
+Cell 9: overthrow (v.); meaning: 推翻; example: The people wanted to overthrow the king.; 人民想要推翻國王。
+Cell 10: spark (n./v.); meaning: 火花；引發; example: The fire started from a spark.; 火災從一個火花開始。
+Cell 11: appropriate (adj.); meaning: 適當的; example: Wear appropriate clothes for the interview.; 面試要穿適當的服裝。
+Cell 12: conventional (adj.); meaning: 傳統的; example: She doesn't like conventional ideas.; 她不喜歡傳統的觀念。

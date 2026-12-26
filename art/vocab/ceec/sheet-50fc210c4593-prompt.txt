@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: endanger (v.); meaning: 危及; example: Pollution endangers wildlife.; 污染危害野生動物。
+Cell 2: courtesy (n.); meaning: 禮貌; example: Please show courtesy to others.; 請對別人有禮貌。
+Cell 3: intention (n.); meaning: 意圖; example: I have no intention of leaving.; 我無意離開。
+Cell 4: lousy (adj.); meaning: 糟糕的; example: The weather is lousy today.; 今天天氣很糟。
+Cell 5: machinery (n.); meaning: 機械（總稱）; example: The factory has new machinery.; 這家工廠有新的機械設備。
+Cell 6: ginger (n.); meaning: 薑; example: Ginger tea is good for colds.; 薑茶對感冒有益。
+Cell 7: research (n./v.); meaning: 研究; example: She is doing research on climate change.; 她正在研究氣候變遷。
+Cell 8: attraction (n.); meaning: 吸引力；景點; example: Taipei 101 is a popular tourist attraction.; 台北 101 是熱門的觀光景點。
+Cell 9: legend (n.); meaning: 傳說; example: There is a legend about this lake.; 這座湖有一個傳說。
+Cell 10: convention (n.); meaning: 大會；慣例; example: The comic convention attracted thousands of fans.; 漫畫博覽會吸引了數千名粉絲。
+Cell 11: admission (n.); meaning: 入場；入學許可; example: Admission is free.; 免費入場。
+Cell 12: intimate (adj.); meaning: 親密的; example: They are intimate friends.; 他們是親密的朋友。
