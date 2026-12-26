@@ -121,7 +121,7 @@ const levelLabel = w => w.vf ? `第 ${w.vf.g} 組・${w.vf.gt}` : ROUTE && ROUTE
 function loadInfo(word) {
   const c = /^[a-z]/i.test(word) ? word[0].toLowerCase() : '_';
   if (infoLoaded.has(c)) return Promise.resolve();
-  return loadScript('../vocab/info/' + c + '.js?v=15').catch(() => {});
+  return loadScript('../vocab/info/' + c + '.js?v=16').catch(() => {});
 }
 function fillPh(w) { loadInfo(w.w).then(() => {   // 只補「目前畫面上那個字」的音標與英文解釋
   const p = $('#ph'); if (p && p.dataset.k === w.k && !p.textContent) p.textContent = ph(w);
@@ -909,17 +909,32 @@ function wordDetail(box, k) {
       ${[['過去式 V2', w.vf.past, w.vf.v2.split('/')[0]], ['完成式／被動 V3', w.vf.perf, w.vf.v3.split('/').pop()], ['進行式 V-ing', w.vf.prog, w.vf.ving]].filter(x => x[1]).map(([lab, sent, f]) => `<div class="colh">${lab}</div><button class="colrow" data-act="sayw" data-w="${esc(sent.replace('_', f))}"><span>${esc(sent.split('_')[0])}<b>${esc(f)}</b>${esc(sent.split('_').slice(1).join('_'))}</span>${I('vol', 'sm')}</button>`).join('')}`; return; }
   const paint = () => { const d = INFO[k] || INFO[w.w] || {};
     const row = (en, sub) => `<button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(sub || '')}</span>${I('vol', 'sm')}</button>`;
-    box.innerHTML = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
+    const head = `<p><span class="pos">${esc(w.pos || '')}</span>${esc(w.zh)}</p>
       ${LEVELS.includes(w.b) ? window.VocabPictures?.render(w.w, "../") || "" : ""}
       ${d.def ? `<div class="colh">英文解釋</div><button class="edef" data-act="sayw" data-w="${esc(d.def)}"><span class="edef-tag">EN</span><span class="edef-t">${esc(d.def)}</span></button>` : ''}
       <div class="phrow"><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">英 <span class="mono">${esc(d.uk || '')}</span> ${I('vol', 'sm')}</button><button class="chip" data-act="sayw" data-w="${esc(w.w)}" style="cursor:pointer">美 <span class="mono">${esc(d.us || '')}</span> ${I('vol', 'sm')}</button></div>
-      ${w.ex ? `<div class="ex" data-act="sayw" data-w="${esc(w.ex)}" style="cursor:pointer"><div class="en">${markEx(w)} ${I('vol', 'sm')}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}
-      ${w.col && w.col.length ? `<div class="colh">常見搭配</div>${w.col.map(([en, zh]) => row(en, zh)).join('')}` : ''}
-      ${d.der && d.der.length ? `<div class="colh">派生詞</div>${d.der.map(([en, pos, zh]) => row(en, (pos ? pos + ' ' : '') + zh)).join('')}` : ''}
-      ${d.rt ? `<div class="colh">詞根拆解</div><p class="rt">${esc(d.rt)}</p>` : ''}
-      ${d.syn && d.syn.length ? `<div class="colh">同義詞</div><div class="syns">${d.syn.map(([en, zh]) => `<button class="chip" data-act="sayw" data-w="${esc(en)}" style="cursor:pointer"><b>${esc(en)}</b> ${esc(zh || '')}</button>`).join('')}</div>` : ''}
-      <div class="ygbox" data-w="${esc(w.w)}"><button class="btn block" data-act="yg" style="margin-top:12px">🎬 聽真人怎麼說<span class="small muted">（YouGlish 影片片段）</span></button></div>
-      ${cambLink(w, 'btn block camb-btn')}`; };
+      ${w.ex ? `<div class="ex" data-act="sayw" data-w="${esc(w.ex)}" style="cursor:pointer"><div class="en">${markEx(w)} ${I('vol', 'sm')}</div><div class="zh">${esc(w.exZh || '')}</div></div>` : ''}`;
+    const rtSyn = `${d.rt ? `<div class="colh">詞根拆解</div><p class="rt">${esc(d.rt)}</p>` : ''}
+      ${d.syn && d.syn.length ? `<div class="colh">同義詞</div><div class="syns">${d.syn.map(([en, zh]) => `<button class="chip" data-act="sayw" data-w="${esc(en)}" style="cursor:pointer"><b>${esc(en)}</b> ${esc(zh || '')}</button>`).join('')}</div>` : ''}`;
+    const tail = `<div class="ygbox" data-w="${esc(w.w)}"><button class="btn block" data-act="yg" style="margin-top:12px">🎬 聽真人怎麼說<span class="small muted">（YouGlish 影片片段）</span></button></div>
+      ${cambLink(w, 'btn block camb-btn')}`;
+    if (d.near || d.gram || d.ext || d.phr) {   // 進階分頁卡：有補充內容的字（龍騰各課）才分頁
+      const tabs = [];
+      if (d.der && d.der.length) tabs.push(['衍生字', d.der.map(([en, pos, zh]) => row(en, (pos ? pos + ' ' : '') + zh)).join('')]);
+      if (d.near && d.near.length) tabs.push(['近似字', d.near.map(([en, zh, note]) => `<div class="wnear"><button class="colrow" data-act="sayw" data-w="${esc(en)}"><b>${esc(en)}</b><span>${esc(zh || '')}</span>${I('vol', 'sm')}</button>${note ? `<p class="wnote">${esc(note).replace(/★/g, '<span class="wstar">★</span>')}</p>` : ''}</div>`).join('')]);
+      if (d.gram) tabs.push(['文法', `<p class="wbox wg">${esc(d.gram)}</p>`]);
+      if (d.ext) tabs.push(['延伸用法', `<p class="wbox wu">${esc(d.ext)}</p>`]);
+      const phrItems = [...(d.phr || []), ...(w.col || [])];
+      if (phrItems.length) tabs.push(['片語', phrItems.map(([en, zh]) => row(en, zh)).join('')]);
+      const bar = `<div class="wtabs">${tabs.map(([t], i) => `<button class="wtab ${i ? '' : 'on'}" data-act="wtab" data-i="${i}">${esc(t)}</button>`).join('')}</div>`;
+      const panes = tabs.map(([, html], i) => `<div class="wpane ${i ? '' : 'on'}" data-p="${i}">${html}</div>`).join('');
+      box.innerHTML = head + rtSyn + `<div class="wrich">${bar}${panes}</div>` + tail;
+      return;
+    }
+    box.innerHTML = head
+      + (w.col && w.col.length ? `<div class="colh">常見搭配</div>${w.col.map(([en, zh]) => row(en, zh)).join('')}` : '')
+      + (d.der && d.der.length ? `<div class="colh">派生詞</div>${d.der.map(([en, pos, zh]) => row(en, (pos ? pos + ' ' : '') + zh)).join('')}` : '')
+      + rtSyn + tail; };
   paint(); loadInfo(w.w).then(() => { if (box.isConnected) paint(); });
 }
 
@@ -1086,6 +1101,9 @@ document.addEventListener('click', e => {
   if (a === 'lmore') { LMAX += 60; return listView(); }
   if (a === 'lx') { const box = el.nextElementSibling, w = BY[el.dataset.k]; box.hidden = !box.hidden; if (!box.hidden && !box.dataset.done) { box.dataset.done = 1; wordDetail(box, el.dataset.k); } say(w.vf ? vfForms(w) : w.w, S.set.rate); return; }
   if (a === 'sayw') { e.stopPropagation(); return say(el.dataset.w, S.set.rate); }
+  if (a === 'wtab') { const box = el.closest('.wrich'); if (!box) return; const i = el.dataset.i;
+    box.querySelectorAll('.wtab').forEach(t => t.classList.toggle('on', t === el));
+    box.querySelectorAll('.wpane').forEach(p => p.classList.toggle('on', p.dataset.p === i)); return; }
   if (a === 'yg') return openYG(el.closest('.ygbox'));
   if (a === 'ygreplay' || a === 'ygnext') { if (YGW) { YGW.armed = true; try { a === 'ygnext' ? YGW.widget.next() : YGW.widget.replay(); } catch (_) {} } return; }
   if (a === 'pl-say') return say(PL.words[PL.lv][PL.i].w);

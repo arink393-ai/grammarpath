@@ -289,3 +289,20 @@ body.focus #tabbar { display: none; }
 .camb-row { margin: 8px 0 0; font-size: 13.5px; }
 .camb { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .camb-btn { margin-top: 8px; color: var(--ink); text-align: center; }
+
+/* 進階分頁單字卡（衍生字／近似字／文法／延伸用法／片語） */
+.wrich { margin-top: 12px; }
+.wtabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.wtabs::-webkit-scrollbar { display: none; }
+.wtab { flex: 0 0 auto; font-family: var(--display); font-weight: 800; font-size: 13.5px; color: var(--ink-2); background: var(--card-2); border: 1px solid transparent; border-radius: 999px; padding: 7px 14px; white-space: nowrap; cursor: pointer; }
+.wtab.on { color: var(--on-caramel, #fff); background: var(--caramel); }
+.wpane { display: none; margin-top: 10px; }
+.wpane.on { display: block; animation: wfade .18s ease; }
+@keyframes wfade { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+.wnear { padding: 2px 0; border-bottom: 1px dashed color-mix(in srgb, var(--line) 60%, transparent); }
+.wnear:last-child { border-bottom: 0; }
+.wnote { margin: 2px 2px 8px; font-size: 13px; line-height: 1.55; color: var(--sage-ink); }
+.wstar { color: var(--caramel-deep); font-weight: 800; }
+.wbox { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--ink); background: var(--card-2); border-radius: 12px; padding: 11px 13px; }
+.wbox.wg { border-left: 3px solid var(--sage); }
+.wbox.wu { border-left: 3px solid var(--caramel); }

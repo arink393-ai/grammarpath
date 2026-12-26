@@ -1,0 +1,260 @@
+{
+  "memorable": {
+    "der": [["memory","n.","記憶；回憶"],["memorize","vt.","記住；背下來"],["memorably","adv.","令人難忘地"]],
+    "near": [["memorial","n./adj. 紀念碑；紀念的","長得像，但 memorable 是『難忘的』，memorial 是『紀念』"],["unforgettable","adj. 難忘的","意思接近，但語氣更強，指『無法忘記』"]],
+    "gram": "形容詞，直接修飾名詞：a memorable day／moment。也可放 be 動詞後：The trip was memorable.",
+    "ext": "多用在正面、值得回味的經驗。想更口語可用 one to remember：a day to remember。",
+    "phr": [["a memorable experience","難忘的經驗"],["make sth memorable","讓某事令人難忘"]]
+  },
+  "memorize": {
+    "der": [["memory","n.","記憶"],["memorable","adj.","難忘的"],["memorization","n.","熟記；背誦"]],
+    "near": [["remember","vt. 記得","remember 是『想起、記得』（自然的）；memorize 是『刻意背下來』"],["recall","vt. 回想起","recall 偏『回想過去的事』"]],
+    "gram": "及物動詞，後面一定要接受詞：memorize the vocabulary（○）。不要說 memorize to…（✗）。",
+    "ext": "常說 memorize sth by heart（背得滾瓜爛熟）。英式拼法為 memorise。",
+    "phr": [["memorize a speech","背一篇講稿"],["memorize by heart","牢記"]]
+  },
+  "memory": {
+    "der": [["memorize","vt.","記住"],["memorable","adj.","難忘的"]],
+    "near": [["memorial","n. 紀念碑；adj. 紀念的","拼法相近，但 memory 是『記憶／回憶』"],["souvenir","n. 紀念品","中文都和『紀念』有關，但 souvenir 指實物"]],
+    "gram": "可數也可不可數：a happy memory（一段回憶，可數）；have a good memory（好記性，不可數）。",
+    "ext": "常見 in memory of（紀念…）、from memory（憑記憶）、lose one's memory（失憶）。",
+    "phr": [["childhood memories","童年回憶"],["in memory of","紀念……"],["from memory","憑記憶"]]
+  },
+  "reply": {
+    "der": [["reply","n.","回答；回覆"]],
+    "near": [["answer","vt./vi./n. 回答","answer 可直接接受詞：answer the question；reply 要加 to"],["respond","vi. 回應","respond 較正式，也要 respond to"]],
+    "gram": "當動詞多為不及物，要加 to：reply to the email（○），不要說 reply the email（✗）。也可 reply that…。",
+    "ext": "名詞用法：in reply to your letter（回覆你的信）。口語常見 reply to a message／text。",
+    "phr": [["reply to sb／sth","回覆某人／某事"],["in reply to","回覆……"]]
+  },
+  "yell": {
+    "der": [["yelling","n.","喊叫"]],
+    "near": [["shout","vi./vt. 大叫","一般的大聲叫"],["scream","vi. 尖叫","因害怕或痛而尖叫，聲音更尖"],["whisper","vi. 低聲說","相反詞，可一起記"]],
+    "gram": "常為不及物，對象用 at／to：yell at sb（對某人吼，含怒氣）；yell to sb（喊給某人聽，為了讓對方聽到）。",
+    "ext": "yell at 帶有生氣、責罵的語氣；單純『喊』用 shout 較中性。",
+    "phr": [["yell at sb","對某人大吼"],["yell for help","大喊求救"]]
+  },
+  "perfect": {
+    "der": [["perfection","n.","完美"],["perfectly","adv.","完美地；完全地"],["perfectionist","n.","完美主義者"]],
+    "near": [["ideal","adj. 理想的","理想中最好的，不一定毫無缺點"],["flawless","adj. 無瑕的","強調『沒有任何瑕疵』"]],
+    "gram": "當形容詞不宜加 very（已是最高）：almost perfect／absolutely perfect。也可當動詞 perfect /pərˈfekt/（使完美），重音在後。",
+    "ext": "口語 perfectly 常作『完全地』：perfectly fine（完全沒問題）。Practice makes perfect.（熟能生巧）",
+    "phr": [["practice makes perfect","熟能生巧"],["a perfect fit","完全合身／合適"]]
+  },
+  "accidentally": {
+    "der": [["accident","n.","意外；事故"],["accidental","adj.","意外的"]],
+    "near": [["on purpose","片語 故意地","相反詞，常一起考：by accident ↔ on purpose"],["accidently","（常見拼錯）","正確拼法是 accidentally，有兩個 l"]],
+    "gram": "副詞，修飾動詞：I accidentally deleted it.（我不小心刪掉了）。位置多放主詞後、動詞前。",
+    "ext": "同義片語 by accident／by mistake。相反為 on purpose／deliberately（故意地）。",
+    "phr": [["accidentally delete","不小心刪除"],["= by accident","出於意外"]]
+  },
+  "accident": {
+    "der": [["accidental","adj.","意外的"],["accidentally","adv.","意外地"]],
+    "near": [["incident","n. 事件","incident 是『（通常不嚴重的）事件』；accident 多指『意外、事故』"],["crash","n. 撞擊、墜毀","具體的碰撞事故"]],
+    "gram": "可數名詞：a car accident、have an accident。『意外地』用介系詞片語 by accident。",
+    "ext": "區分 by accident（出於意外）與 by chance（碰巧、不一定壞事）。",
+    "phr": [["a car accident","車禍"],["by accident","意外地"],["have an accident","發生意外"]]
+  },
+  "accidental": {
+    "der": [["accident","n.","意外"],["accidentally","adv.","意外地"]],
+    "near": [["intentional","adj. 故意的","相反詞"],["deliberate","adj. 蓄意的","相反詞，較正式"]],
+    "gram": "形容詞，修飾名詞：an accidental discovery（意外的發現）。",
+    "ext": "常見 accidental damage（意外損壞，保險用語）。",
+    "phr": [["accidental damage","意外損壞"]]
+  },
+  "failure": {
+    "der": [["fail","vi./vt.","失敗；不及格"],["failing","n.","缺點；失敗"]],
+    "near": [["mistake","n. 錯誤","單一的錯誤，程度較小"],["defeat","n. 落敗","比賽、競爭的輸"]],
+    "gram": "可數也可不可數：a failure（一次失敗／失敗的人事物，可數）；fear of failure（對失敗的恐懼，不可數）。",
+    "ext": "failure to do sth＝沒能做到某事：failure to pay（未繳款）。名言 Failure is the mother of success.",
+    "phr": [["end in failure","以失敗收場"],["failure to do sth","未能做到……"]]
+  },
+  "recall": {
+    "der": [["recall","n.","回想；召回"]],
+    "near": [["remember","vt. 記得","remember 最口語常用"],["recollect","vt. 回憶","較正式、文言"],["remind","vt. 提醒","recall 是『自己想起』，remind 是『提醒別人』"]],
+    "gram": "及物動詞：recall sth（想起某事）、recall doing sth（想起做過某事）。較正式，考試閱讀常見。",
+    "ext": "另有『召回（瑕疵商品）』之意：The company recalled the cars.（公司召回車輛）。",
+    "phr": [["recall doing sth","想起做過某事"],["beyond recall","無法挽回／記不起來"]]
+  },
+  "presentation": {
+    "der": [["present","vt.","提交；呈現"],["presenter","n.","報告者；主持人"]],
+    "near": [["speech","n. 演說","speech 偏正式演講；presentation 多搭配投影片、報告"],["lecture","n. 講課","授課式的講述"]],
+    "gram": "可數名詞：give／make a presentation（做一場報告）。介紹主題用 on：a presentation on climate change。",
+    "ext": "口語常說 do a presentation。也指『呈現方式、外觀』：the presentation of the dish（擺盤）。",
+    "phr": [["give a presentation","做報告"],["a presentation on sth","關於……的報告"]]
+  },
+  "present": {
+    "der": [["presentation","n.","報告；呈現"],["presence","n.","出席；存在"],["presently","adv.","不久；目前"]],
+    "near": [["gift","n. 禮物","present 當名詞＝禮物時，與 gift 同義（present 較口語）"],["introduce","vt. 介紹","present 作『正式介紹、頒給』時與 introduce 近"]],
+    "gram": "一字多音多義：名詞／形容詞 present /ˈprezənt/（禮物；出席的；現在的）；動詞 present /prɪˈzent/（提交、頒發），重音在後。",
+    "ext": "動詞句型 present sb with sth＝present sth to sb（把某物頒給某人）。片語 at present（目前）。",
+    "phr": [["present sb with sth","頒給某人某物"],["at present","目前"],["the present","現在；現狀"]]
+  },
+  "skip": {
+    "der": [["skipping","n.","跳繩；略過"]],
+    "near": [["omit","vt. 省略","omit 較正式"],["miss","vt. 錯過","miss 偏『錯過、沒趕上』"],["jump","vi. 跳","skip 是輕快地蹦跳，和 jump 不同"]],
+    "gram": "及物或不及物：skip breakfast（不吃早餐）、skip class（翹課）、skip over sth（略過）。重複子音：skip→skipped。",
+    "ext": "口語常見 skip ahead（跳到後面）、skip a grade（跳級）。也指『跳繩』：skip rope。",
+    "phr": [["skip class","翹課"],["skip breakfast","不吃早餐"],["skip over","略過"]]
+  },
+  "ruin": {
+    "der": [["ruined","adj.","毀壞的"],["ruins","n.","廢墟；遺跡"]],
+    "near": [["destroy","vt. 摧毀","destroy 程度最強、徹底破壞"],["damage","vt. 損害","damage 程度較輕、可修復"],["spoil","vt. 破壞（興致）","spoil the fun 掃興"]],
+    "gram": "及物動詞：ruin one's chances／health／plans。名詞複數 ruins＝廢墟：ancient ruins。",
+    "ext": "常形容『毀了（某件事、某人的）』：The rain ruined our picnic.（雨毀了我們的野餐）。片語 in ruins（成了廢墟／泡湯）。",
+    "phr": [["ruin one's plans","毀了某人的計畫"],["in ruins","成廢墟；徹底泡湯"]]
+  },
+  "embarrassed": {
+    "der": [["embarrass","vt.","使尷尬"],["embarrassing","adj.","令人尷尬的"],["embarrassment","n.","尷尬"]],
+    "near": [["embarrassing","adj. 令人尷尬的","★易混淆：人覺得尷尬用 -ed（I felt embarrassed）；事物令人尷尬用 -ing（an embarrassing moment）"],["ashamed","adj. 羞愧的","ashamed 程度較重，含道德上的羞愧"]],
+    "gram": "情緒形容詞 -ed 用於『人』：be／feel embarrassed。接介系詞 about／by：embarrassed about the mistake。注意雙 r 雙 s 的拼法。",
+    "ext": "embarrassed to do sth（不好意思做某事）：too embarrassed to ask。",
+    "phr": [["feel embarrassed","覺得尷尬"],["embarrassed about sth","對某事感到難為情"]]
+  },
+  "embarrassing": {
+    "der": [["embarrass","vt.","使尷尬"],["embarrassed","adj.","感到尷尬的"],["embarrassment","n.","尷尬"]],
+    "near": [["embarrassed","adj. 感到尷尬的","★易混淆：-ing 修飾『令人…的事物』；-ed 用於『感到…的人』"]],
+    "gram": "情緒形容詞 -ing 用於『事物』：an embarrassing situation／question。",
+    "ext": "口語常說 How embarrassing!（真尷尬！）。最高級 the most embarrassing moment（最尷尬的時刻）。",
+    "phr": [["an embarrassing moment","尷尬的時刻"],["How embarrassing!","真尷尬！"]]
+  },
+  "embarrass": {
+    "der": [["embarrassed","adj.","感到尷尬的"],["embarrassing","adj.","令人尷尬的"],["embarrassment","n.","尷尬"]],
+    "near": [["humiliate","vt. 羞辱","humiliate 程度更重，含『當眾羞辱』"]],
+    "gram": "及物動詞：embarrass sb（使某人尷尬）。常用被動 be embarrassed。拼字重點：em-barr-ass（雙 r 雙 s）。",
+    "ext": "embarrass oneself＝出糗、丟臉。",
+    "phr": [["embarrass sb","使某人難堪"],["embarrass oneself","出糗"]]
+  },
+  "embarrassment": {
+    "der": [["embarrass","vt.","使尷尬"],["embarrassed","adj.","感到尷尬的"],["embarrassing","adj.","令人尷尬的"]],
+    "near": [["shame","n. 羞愧","shame 程度較重，偏『羞恥』"]],
+    "gram": "多為不可數：to one's embarrassment（令某人尷尬的是）。也可數指『尷尬的人／事』：a social embarrassment。",
+    "ext": "片語 to sb's embarrassment 常放句首，是學測作文好用的句型。",
+    "phr": [["to one's embarrassment","令某人尷尬的是"],["in embarrassment","尷尬地"]]
+  },
+  "depressed": {
+    "der": [["depress","vt.","使沮喪"],["depressing","adj.","令人沮喪的"],["depression","n.","沮喪；憂鬱症"]],
+    "near": [["depressing","adj. 令人沮喪的","★易混淆：人感到沮喪用 -ed；事物令人沮喪用 -ing"],["upset","adj. 難過的","upset 偏一時的難過；depressed 較持續、低落"]],
+    "gram": "-ed 情緒形容詞用於『人』：feel／get depressed。接 about：depressed about the result。",
+    "ext": "醫學上 be clinically depressed＝患憂鬱症。日常也可指一時心情低落。",
+    "phr": [["feel depressed","感到沮喪"],["depressed about sth","為某事沮喪"]]
+  },
+  "depress": {
+    "der": [["depressed","adj.","沮喪的"],["depressing","adj.","令人沮喪的"],["depression","n.","沮喪；憂鬱症"]],
+    "near": [["discourage","vt. 使氣餒","discourage sb from doing（勸阻）"]],
+    "gram": "及物動詞：The news depressed everyone.（這消息使大家沮喪）。字根 de-（向下）+ press（壓）→ 壓下情緒。",
+    "ext": "另有『壓下、使（經濟、價格）低落』之意：depress prices。",
+    "phr": [["depress sb","使某人沮喪"]]
+  },
+  "depression": {
+    "der": [["depress","vt.","使沮喪"],["depressed","adj.","沮喪的"],["depressing","adj.","令人沮喪的"]],
+    "near": [["sadness","n. 悲傷","sadness 是一般的傷心；depression 較持續、嚴重，亦指『憂鬱症』"],["recession","n. 經濟衰退","經濟上 the Great Depression＝經濟大蕭條"]],
+    "gram": "多為不可數（情緒）：suffer from depression（受憂鬱所苦）。指『經濟蕭條』時可數：an economic depression。",
+    "ext": "大寫 the Great Depression 指 1930 年代經濟大蕭條（歷史、閱讀常見）。",
+    "phr": [["suffer from depression","為憂鬱症所苦"],["the Great Depression","經濟大蕭條"]]
+  },
+  "upset": {
+    "der": [["upsetting","adj.","令人難過的"]],
+    "near": [["angry","adj. 生氣的","upset 偏『難過、心煩』，不一定是生氣"],["disappointed","adj. 失望的","失望偏『期待落空』"]],
+    "gram": "三態同形 upset-upset-upset（不規則，不加 -ed）。作動詞：upset sb（使某人難過）；作形容詞：be upset about／with。",
+    "ext": "另有『打翻、弄亂』之意：upset a glass（打翻杯子）、upset the plan（打亂計畫）。名詞指『爆冷門』。",
+    "phr": [["be upset about sth","為某事難過"],["upset the plan","打亂計畫"]]
+  },
+  "reflect": {
+    "der": [["reflection","n.","倒影；反思"],["reflective","adj.","反射的；深思的"]],
+    "near": [["ponder","vi. 沉思","較文言的『思考』"],["consider","vt. 考慮","consider 偏『考慮、斟酌』"]],
+    "gram": "兩個意思、兩種句型：① vt. 映出（The lake reflects the sky.）；② vi. 反思，接 on：reflect on one's mistakes。",
+    "ext": "also『反映、顯示』：The results reflect your effort.（結果反映你的努力）。",
+    "phr": [["reflect on sth","反思某事"],["reflect the truth","反映真相"]]
+  },
+  "reflection": {
+    "der": [["reflect","vi./vt.","反思；映出"],["reflective","adj.","深思的"]],
+    "near": [["shadow","n. 影子","shadow 是光被擋住的『陰影』；reflection 是鏡／水面的『倒影』"],["image","n. 影像","較廣義的影像"]],
+    "gram": "可數（具體倒影）：see one's reflection in the mirror；不可數（反思）：on reflection（再想想）。",
+    "ext": "片語 on reflection＝(重新)想想之後，常放句首表轉折。a reflection of sth＝某事的反映。",
+    "phr": [["on reflection","再想想之後"],["a reflection of sth","……的反映"]]
+  },
+  "remind": {
+    "der": [["reminder","n.","提醒（物）；通知"]],
+    "near": [["remember","vt. 記得","remember 是『自己記得』；remind 是『提醒別人』，一定有受詞"],["recall","vt. 回想","自己想起過去"]],
+    "gram": "及物，兩大句型：remind sb to do sth（提醒某人去做）、remind sb of sth／sb（使某人想起）。",
+    "ext": "You remind me of my sister.（你讓我想起我妹）。設定提醒：set a reminder。",
+    "phr": [["remind sb to do sth","提醒某人做某事"],["remind sb of sth","使某人想起……"]]
+  },
+  "realize": {
+    "der": [["realization","n.","領悟；實現"],["real","adj.","真實的"]],
+    "near": [["notice","vt. 注意到","notice 是『察覺到（表面現象）』；realize 是『意識到、想通』"],["recognize","vt. 認出","認出已知的人事物"]],
+    "gram": "及物，常接 that 子句：I realized that I was wrong. 也接 wh- 子句：realize how important it is。英式拼 realise。",
+    "ext": "另有『實現（夢想）』之意：realize one's dream。",
+    "phr": [["realize that…","意識到……"],["realize one's dream","實現夢想"]]
+  },
+  "traditional": {
+    "der": [["tradition","n.","傳統"],["traditionally","adv.","傳統上；向來"]],
+    "near": [["conventional","adj. 傳統／常規的","conventional 偏『依慣例、不新奇』"],["classical","adj. 古典的","classical 指古典（音樂、文學）"]],
+    "gram": "形容詞修飾名詞：traditional food／culture／clothes。",
+    "ext": "相反詞 modern／contemporary。副詞 traditionally 常放句首：Traditionally, families gather on this day.",
+    "phr": [["traditional culture","傳統文化"],["a traditional festival","傳統節日"]]
+  },
+  "tradition": {
+    "der": [["traditional","adj.","傳統的"],["traditionally","adv.","傳統上"]],
+    "near": [["custom","n. 習俗","custom 偏『特定的風俗習慣』；tradition 偏『代代相傳的傳統』"],["habit","n. 習慣","habit 是個人習慣"]],
+    "gram": "可數也可不可數：a long tradition（一項傳統，可數）；by tradition（按照傳統，不可數）。",
+    "ext": "常見 keep／carry on a tradition（延續傳統）、It's a tradition to do sth。",
+    "phr": [["keep a tradition","延續傳統"],["by tradition","按照傳統"]]
+  },
+  "fortunately": {
+    "der": [["fortunate","adj.","幸運的"],["fortune","n.","運氣；財富"]],
+    "near": [["luckily","adv. 幸好","luckily 較口語；fortunately 稍正式，意思相同"],["unfortunately","adv. 不幸地","相反詞，常一起記"]],
+    "gram": "句子副詞，常放句首加逗號：Fortunately, no one was hurt.（幸好沒人受傷）。",
+    "ext": "寫作轉折好用：用 Fortunately／Unfortunately 開頭帶出結果。",
+    "phr": [["Fortunately, …","幸好，……"]]
+  },
+  "fortunate": {
+    "der": [["fortunately","adv.","幸運地"],["fortune","n.","運氣；財富"],["unfortunate","adj.","不幸的"]],
+    "near": [["lucky","adj. 幸運的","lucky 較口語；fortunate 稍正式"]],
+    "gram": "形容詞，句型 be fortunate to do sth（很幸運能…）、be fortunate enough to do。",
+    "ext": "the less fortunate＝較不幸的人（弱勢）。相反 unfortunate（不幸的）。",
+    "phr": [["be fortunate to do sth","幸運地能做某事"],["the less fortunate","弱勢者"]]
+  },
+  "the rest (of)": {
+    "gram": "the rest 後接 of + 名詞；動詞單複數看 of 後面的名詞：The rest of the cake is…（單數）；The rest of the students are…（複數）。",
+    "ext": "可單獨使用代替前面提過的東西：I'll do the rest.（其餘的我來）。",
+    "phr": [["the rest of the day","當天剩下的時間"],["for the rest of one's life","餘生"]]
+  },
+  "in person": {
+    "near": [["in person","親自（到場）","強調本人到場"],["personally","adv. 就個人而言／親自","personally 多作『就我個人而言』"]],
+    "gram": "介系詞片語，當副詞用，多放句尾：I'd like to thank you in person.（我想當面謝你）。",
+    "ext": "相對於 online／by phone／by email，強調『面對面、本人』。",
+    "phr": [["meet in person","當面見面"],["apologize in person","當面道歉"]]
+  },
+  "take...seriously": {
+    "near": [["seriously","adv. 認真地；嚴重地","take sth seriously＝認真看待；seriously 也可指『嚴重地』"]],
+    "gram": "固定搭配 take sb／sth seriously，受詞放中間：Take the warning seriously.（認真看待這警告）。",
+    "ext": "相反概念 take sth as a joke（當成玩笑）。常用否定：Don't take it too seriously.（別太認真）。",
+    "phr": [["take sb seriously","認真看待某人"],["take it seriously","當一回事"]]
+  },
+  "let...down": {
+    "near": [["let down","使失望","片語動詞，受詞多放中間：let me down"],["disappoint","vt. 使失望","disappoint 是單字，較正式；let down 較口語"]],
+    "gram": "可分片語動詞：受詞是代名詞時一定放中間——let me down（○），不可 let down me（✗）。",
+    "ext": "也有『放下（頭髮、窗）』之意：let your hair down（字面放下頭髮；引申為放鬆）。",
+    "phr": [["let sb down","讓某人失望"],["don't let me down","別讓我失望"]]
+  },
+  "make sure": {
+    "near": [["make sure","確保、務必","後接 that 子句或 of + 名詞"],["ensure","vt. 確保","ensure 是單字、較正式，後面直接接 that 子句"]],
+    "gram": "兩種句型：make sure (that) + 子句（Make sure you lock the door.）；make sure of + 名詞。叮嚀時常用祈使句開頭。",
+    "ext": "口語叮嚀最常用。較正式的同義有 ensure／make certain。",
+    "phr": [["make sure (that)…","務必／確保……"],["make sure of sth","確認某事"]]
+  },
+  "put...first": {
+    "near": [["prioritize","vt. 優先處理","put sth first＝把某事擺第一；prioritize 是單字、較正式"]],
+    "gram": "固定搭配 put sb／sth first，受詞放中間：put family first（以家庭為重）。",
+    "ext": "相反概念 put sth last／come first（居首位）。",
+    "phr": [["put family first","以家庭為重"],["put safety first","安全第一"]]
+  },
+  "dress up": {
+    "near": [["dress up","盛裝打扮；裝扮成","dress up as＝裝扮成…"],["dress down","穿得隨便","相反的片語動詞，一起記"]],
+    "gram": "片語動詞（不及物為主）：dress up for the party（為派對盛裝）；dress up as a witch（裝扮成女巫）。",
+    "ext": "相反 dress down（穿便服／刻意穿隨意）。Halloween 常用 dress up as…。",
+    "phr": [["dress up as…","裝扮成……"],["dress up for sth","為……盛裝打扮"]]
+  }
+}

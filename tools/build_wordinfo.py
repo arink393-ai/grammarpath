@@ -27,8 +27,13 @@ def bank():
     d = {}
     for f in sorted(glob.glob(os.path.join(REPO, 'vocab', 'data', '*.js'))) + [os.path.join(REPO, 'vocab', 'books.js')]:
         s = open(f, encoding='utf-8').read()
-        for m in re.finditer(r'\{"w":"((?:[^"\\]|\\.)*)","pos":"((?:[^"\\]|\\.)*)","zh":"((?:[^"\\]|\\.)*)"', s):
-            w, pos, zh = (json.loads('"%s"' % x) for x in m.groups())
+        # 物件以 "w" 開頭，pos／zh 不限順序（龍騰資料檔為 w,zh,pos）
+        for m in re.finditer(r'\{"w":"((?:[^"\\]|\\.)*)"([^{}]*)\}', s):
+            w = json.loads('"%s"' % m.group(1)); body = m.group(2)
+            pm = re.search(r'"pos":"((?:[^"\\]|\\.)*)"', body)
+            zm = re.search(r'"zh":"((?:[^"\\]|\\.)*)"', body)
+            pos = json.loads('"%s"' % pm.group(1)) if pm else ''
+            zh = json.loads('"%s"' % zm.group(1)) if zm else ''
             d.setdefault(w.lower(), (w, pos, zh))
         for m in re.finditer(r"\bw:\s*'([^']+)'[^}]*?pos:\s*'([^']*)'[^}]*?zh:\s*'([^']*)'", s):
             d.setdefault(m.group(1).lower(), m.groups())
@@ -94,6 +99,41 @@ def main():
             if len(head) >= 3 and re.search(r'(?<![a-z])' + re.escape(head) + r'(?![a-z])', df.lower()):
                 errs.append(f'{where} {w}：英文解釋裡不可出現單字本身'); continue
             info.setdefault(k, {})['def'] = df; n_def += 1
+    # 進階卡片內容（本站編寫）：衍生字 der、近似字 near、文法 gram、延伸用法 ext、片語 phr
+    # 來源 tools/vocab-src/rich/*.json：{ "單字": {"der":[[en,pos,zh]], "near":[[en,zh,說明]], "gram":"…", "ext":"…", "phr":[[en,zh]]} }
+    n_rich, rseen = 0, {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'vocab-src', 'rich', '*.json'))):
+        base = os.path.basename(f)
+        try:
+            rj = json.load(open(f, encoding='utf-8'))
+        except Exception as ex:
+            errs.append(f'rich/{base}：JSON 解析失敗 {ex}'); continue
+        for w, fields in rj.items():
+            k = w.lower()
+            where = f'rich/{base} {w}'
+            if k not in B: errs.append(f'{where}：字庫沒有這個字'); continue
+            if k in rseen: errs.append(f'{where}：重複（{rseen[k]}）'); continue
+            rseen[k] = where
+            if not isinstance(fields, dict): errs.append(f'{where}：格式要是物件'); continue
+            e = info.setdefault(k, {})
+            ok = True
+            for fld in ('der', 'near', 'phr'):
+                v = fields.get(fld)
+                if v is None: continue
+                if not (isinstance(v, list) and all(isinstance(r, list) and r for r in v)):
+                    errs.append(f'{where}：{fld} 要是陣列的陣列'); ok = False; continue
+            for fld in ('gram', 'ext'):
+                v = fields.get(fld)
+                if v is None: continue
+                if not isinstance(v, str) or not v.strip():
+                    errs.append(f'{where}：{fld} 要是非空字串'); ok = False
+            if not ok: continue
+            if PLACEHOLDER.search(json.dumps(fields, ensure_ascii=False)):
+                errs.append(f'{where}：有未完成的註記'); continue
+            for fld in ('der', 'near', 'gram', 'ext', 'phr'):
+                if fields.get(fld): e[fld] = fields[fld]
+            n_rich += 1
+
     os.makedirs(OUT, exist_ok=True)
     shards = {}
     for k, v in info.items():
@@ -106,7 +146,7 @@ def main():
         js += 'VOCAB_INFO_ADD(%s,%s);\n' % (json.dumps(c), json.dumps(d, ensure_ascii=False, separators=(',', ':'), sort_keys=True))
         open(os.path.join(OUT, c + '.js'), 'w', encoding='utf-8').write(js)
     tot = len(B)
-    print(f'字庫 {tot} 字｜音標 {sum(1 for k in B if info.get(k,{}).get("uk"))}｜派生 {sum(1 for k in B if info.get(k,{}).get("der"))}｜詞根 {n_rt}｜同義 {n_syn}｜英文解釋 {n_def}｜已寫 {len(seen)}｜錯誤 {len(errs)}')
+    print(f'字庫 {tot} 字｜音標 {sum(1 for k in B if info.get(k,{}).get("uk"))}｜派生 {sum(1 for k in B if info.get(k,{}).get("der"))}｜詞根 {n_rt}｜同義 {n_syn}｜英文解釋 {n_def}｜進階卡 {n_rich}｜已寫 {len(seen)}｜錯誤 {len(errs)}')
     for e in errs[:40]: print('  ✗', e)
     missing = [B[k][0] for k in B if k not in seen]
     if '--todo' in sys.argv: print('未寫：', ' '.join(missing[:int(sys.argv[sys.argv.index('--todo')+1])]))
