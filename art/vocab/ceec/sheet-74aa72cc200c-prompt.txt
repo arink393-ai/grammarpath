@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: survivor (n.); meaning: 倖存者; example: He was the only survivor.; 他是唯一的倖存者。
+Cell 2: monk (n.); meaning: 僧侶; example: The monk lives in a temple.; 那位僧侶住在寺廟裡。
+Cell 3: determine (v.); meaning: 決定；確定; example: Your attitude determines your success.; 你的態度決定你的成功。
+Cell 4: weekly (adj./adv.); meaning: 每週的; example: We have a weekly meeting.; 我們每週開一次會。
+Cell 5: capture (v./n.); meaning: 捕獲；捕捉; example: The police captured the thief.; 警方抓到了小偷。
+Cell 6: weapon (n.); meaning: 武器; example: Weapons are not allowed on the plane.; 飛機上禁止攜帶武器。
+Cell 7: saving (n.); meaning: 儲蓄; example: She used her savings to travel.; 她用存款去旅行。
+Cell 8: parade (n.); meaning: 遊行; example: We watched the parade on the street.; 我們在街上看遊行。
+Cell 9: emergency (n.); meaning: 緊急情況; example: In an emergency, call 119.; 緊急時撥 119。
+Cell 10: rely (v.); meaning: 依賴; example: You can rely on me.; 你可以依靠我。
+Cell 11: responsibility (n.); meaning: 責任; example: It's your responsibility to clean your room.; 打掃你的房間是你的責任。
+Cell 12: quote (v./n.); meaning: 引用; example: He quoted a famous saying.; 他引用了一句名言。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: inspector (n.); meaning: 檢查員；督察; example: The inspector checked the building.; 檢查員檢查了那棟大樓。
+Cell 2: hint (n.); meaning: 暗示；提示; example: Can you give me a hint?; 你能給我一點提示嗎？
+Cell 3: paradise (n.); meaning: 天堂; example: This island is a paradise.; 這座島是個天堂。
+Cell 4: fountain (n.); meaning: 噴泉; example: The kids are playing near the fountain.; 孩子們在噴泉附近玩。
+Cell 5: indoors (adv.); meaning: 在室內; example: Let's stay indoors today.; 我們今天待在室內吧。
+Cell 6: gallon (n.); meaning: 加侖; example: The car uses one gallon of gas every 30 miles.; 這輛車每三十英里用一加侖油。
+Cell 7: tutor (n.); meaning: 家教; example: I have a math tutor.; 我有數學家教。
+Cell 8: holy (adj.); meaning: 神聖的; example: This is a holy place.; 這是一個神聖的地方。
+Cell 9: learning (n.); meaning: 學習；學問; example: Learning never stops.; 學習永無止境。
+Cell 10: slender (adj.); meaning: 苗條的; example: She is tall and slender.; 她又高又苗條。
+Cell 11: stuff (n./v.); meaning: 東西；塞; example: I have a lot of stuff to do.; 我有很多事要做。
+Cell 12: cock (n.); meaning: 公雞; example: The cock crows every morning.; 公雞每天早上啼叫。

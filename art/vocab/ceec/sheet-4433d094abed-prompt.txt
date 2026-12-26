@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: temper (n.); meaning: 脾氣; example: He has a bad temper.; 他脾氣很壞。
+Cell 2: leopard (n.); meaning: 豹; example: A leopard can run very fast.; 豹可以跑得很快。
+Cell 3: bait (n./v.); meaning: 誘餌; example: He used worms as bait.; 他用蟲當魚餌。
+Cell 4: risk (n./v.); meaning: 風險; example: Smoking increases the risk of cancer.; 抽菸會增加罹癌風險。
+Cell 5: permit (v./n.); meaning: 允許；許可證; example: Smoking is not permitted here.; 這裡禁止吸菸。
+Cell 6: mosquito (n.); meaning: 蚊子; example: I was bitten by a mosquito.; 我被蚊子咬了。
+Cell 7: greenhouse (n.); meaning: 溫室; example: The plants grow in a greenhouse.; 這些植物在溫室裡生長。
+Cell 8: spin (v./n.); meaning: 旋轉; example: The dancer spins on stage.; 舞者在台上旋轉。
+Cell 9: dump (v./n.); meaning: 傾倒；垃圾場; example: Don't dump trash in the river.; 不要把垃圾倒進河裡。
+Cell 10: aboard (prep./adv.); meaning: 在（船、車、機）上; example: All passengers are now aboard the ship.; 所有乘客都已上船。
+Cell 11: suspect (v./n.); meaning: 懷疑；嫌疑犯; example: The police arrested the suspect.; 警方逮捕了嫌疑犯。
+Cell 12: innocent (adj.); meaning: 無辜的；天真的; example: He is innocent.; 他是無辜的。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: reduce (v.); meaning: 減少; example: We should reduce waste.; 我們應該減少浪費。
+Cell 2: disk (n.); meaning: 磁碟；光碟; example: Save the file on the disk.; 把檔案存在磁碟上。
+Cell 3: unique (adj.); meaning: 獨特的; example: Every person is unique.; 每個人都是獨一無二的。
+Cell 4: original (adj./n.); meaning: 原本的；原創的; example: This is the original painting.; 這是原畫。
+Cell 5: talkative (adj.); meaning: 健談的; example: She is very talkative.; 她非常健談。
+Cell 6: ripe (adj.); meaning: 成熟的; example: The bananas are ripe.; 香蕉熟了。
+Cell 7: prevent (v.); meaning: 預防；阻止; example: Washing hands can prevent disease.; 洗手可以預防疾病。
+Cell 8: permission (n.); meaning: 許可; example: You need permission to enter.; 你需要許可才能進入。
+Cell 9: leather (n.); meaning: 皮革; example: This bag is made of leather.; 這個包包是皮革做的。
+Cell 10: jar (n.); meaning: 罐子; example: She keeps cookies in a jar.; 她把餅乾放在罐子裡。
+Cell 11: desirable (adj.); meaning: 值得擁有的；理想的; example: This is a desirable job.; 這是一份令人嚮往的工作。
+Cell 12: mystery (n.); meaning: 謎；神祕; example: How he escaped is still a mystery.; 他怎麼逃走的仍是個謎。
