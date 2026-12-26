@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ache (n./v.); meaning: 疼痛; example: My legs ache after the long hike.; 長途健行後我的腿很痠痛。
+Cell 2: coach (n./v.); meaning: 教練; example: The coach trains the team every day.; 教練每天訓練隊伍。
+Cell 3: property (n.); meaning: 財產; example: This house is my property.; 這間房子是我的財產。
+Cell 4: flash (n./v.); meaning: 閃光；閃爍; example: There was a flash of lightning.; 一道閃電劃過。
+Cell 5: destroy (v.); meaning: 破壞; example: The fire destroyed the old house.; 大火燒毀了那棟老房子。
+Cell 6: peanut (n.); meaning: 花生; example: He is allergic to peanuts.; 他對花生過敏。
+Cell 7: crash (n./v.); meaning: 撞擊；墜毀; example: The car crashed into a tree.; 那輛車撞上了一棵樹。
+Cell 8: kangaroo (n.); meaning: 袋鼠; example: Kangaroos carry their babies in pouches.; 袋鼠把寶寶放在育兒袋裡。
+Cell 9: nickname (n.); meaning: 綽號; example: His nickname is "Little Tiger."; 他的綽號是「小老虎」。
+Cell 10: awaken (v.); meaning: 喚醒；使意識到; example: The news awakened people to the danger.; 這則新聞讓人們意識到危險。
+Cell 11: dishonest (adj.); meaning: 不誠實的; example: It is dishonest to cheat on a test.; 考試作弊是不誠實的。
+Cell 12: transport (n./v.); meaning: 運輸; example: Public transport is convenient in Taipei.; 台北的大眾運輸很方便。

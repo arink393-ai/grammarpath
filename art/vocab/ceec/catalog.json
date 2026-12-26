@@ -26161,6 +26161,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "palace": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "宮殿",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glance": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "瞥見",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "anxious": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "焦慮的；渴望的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "background": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "背景",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wicked": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "邪惡的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bundle": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "捆",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "survey": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "調查",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "separation": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "分離",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hairdresser": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "美髮師",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "passenger": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "乘客",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pill": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "藥丸",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skip": {
+      "file": "art/vocab/ceec/sheet-6c4395af9ed8.webp",
+      "status": "reviewed",
+      "alt": "跳過；略過",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "neighborhood": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "鄰近地區",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "structure": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "結構",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rid": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "擺脫",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inventor": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "發明家",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "campus": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "校園",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "helmet": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "安全帽",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wheat": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "小麥",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motel": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "汽車旅館",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assume": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "假定；以為",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ray": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "光線",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surround": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "包圍",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vanish": {
+      "file": "art/vocab/ceec/sheet-e51c7bda36ca.webp",
+      "status": "reviewed",
+      "alt": "消失",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ache": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "疼痛",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coach": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "教練",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "property": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "財產",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flash": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "閃光；閃爍",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "destroy": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "破壞",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peanut": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "花生",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crash": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "撞擊；墜毀",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kangaroo": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "袋鼠",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nickname": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "綽號",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "awaken": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "喚醒；使意識到",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dishonest": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "不誠實的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transport": {
+      "file": "art/vocab/ceec/sheet-6ce253aff844.webp",
+      "status": "reviewed",
+      "alt": "運輸",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "badly": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "嚴重地；很差地",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "roar": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "吼叫",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tribe": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "部落",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "confuse": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "使困惑",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vitamin": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "維他命",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dizzy": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "頭暈的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "squeeze": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "擠壓",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "studio": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "工作室；攝影棚",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cotton": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "棉花",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aside": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "在旁邊；撇開",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bloody": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "流血的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "baggage": {
+      "file": "art/vocab/ceec/sheet-c9f766991f61.webp",
+      "status": "reviewed",
+      "alt": "行李",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: palace (n.); meaning: 宮殿; example: The king lived in a palace.; 國王住在宮殿裡。
+Cell 2: glance (v./n.); meaning: 瞥見; example: She glanced at her watch.; 她瞥了一眼手錶。
+Cell 3: anxious (adj.); meaning: 焦慮的；渴望的; example: She was anxious about her exam results.; 她對考試結果感到焦慮。
+Cell 4: background (n.); meaning: 背景; example: She comes from a musical background.; 她出身音樂世家。
+Cell 5: wicked (adj.); meaning: 邪惡的; example: The wicked witch put a spell on the princess.; 邪惡的女巫對公主下了咒。
+Cell 6: bundle (n.); meaning: 捆; example: She carried a bundle of clothes.; 她提著一捆衣服。
+Cell 7: survey (n./v.); meaning: 調查; example: The survey shows that most students like sports.; 調查顯示大多數學生喜歡運動。
+Cell 8: separation (n.); meaning: 分離; example: The separation from his family made him sad.; 和家人分開讓他很難過。
+Cell 9: hairdresser (n.); meaning: 美髮師; example: I went to the hairdresser yesterday.; 我昨天去美髮院。
+Cell 10: passenger (n.); meaning: 乘客; example: All passengers must wear seat belts.; 所有乘客都必須繫安全帶。
+Cell 11: pill (n.); meaning: 藥丸; example: Take two pills after meals.; 飯後吃兩顆藥丸。
+Cell 12: skip (v.); meaning: 跳過；略過; example: Don't skip breakfast.; 不要不吃早餐。
