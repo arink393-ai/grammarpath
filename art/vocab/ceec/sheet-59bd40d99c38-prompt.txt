@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: responsible (adj.); meaning: 負責任的; example: You are responsible for your actions.; 你要為你的行為負責。
+Cell 2: burden (n./v.); meaning: 負擔; example: I don't want to be a burden to my family.; 我不想成為家人的負擔。
+Cell 3: downstairs (adv.); meaning: 在樓下; example: Mom is downstairs in the kitchen.; 媽媽在樓下的廚房。
+Cell 4: loss (n.); meaning: 損失；失去; example: The company had a big loss this year.; 公司今年虧損很大。
+Cell 5: terrorism (n.); meaning: 恐怖主義; example: Many countries fight against terrorism.; 許多國家打擊恐怖主義。
+Cell 6: thirsty (adj.); meaning: 口渴的; example: I'm thirsty. Can I have some water?; 我口渴了，可以給我一些水嗎？
+Cell 7: true (adj.); meaning: 真的; example: Is it true?; 是真的嗎？
+Cell 8: nerve (n.); meaning: 神經；勇氣; example: It takes nerve to speak in public.; 公開演講需要勇氣。
+Cell 9: dot (n.); meaning: 點; example: Connect the dots.; 把點連起來。
+Cell 10: object (n.); meaning: 物體；目標; example: What is that object in the sky?; 天空中那個物體是什麼？
+Cell 11: barbecue (n.); meaning: 烤肉; example: We have a barbecue on Moon Festival.; 我們中秋節烤肉。
+Cell 12: earthquake (n.); meaning: 地震; example: There was a big earthquake last night.; 昨晚有一場大地震。

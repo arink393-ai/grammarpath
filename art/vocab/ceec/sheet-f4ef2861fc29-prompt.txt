@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: challenge (n./v.); meaning: 挑戰; example: Learning a new language is a big challenge.; 學一種新語言是很大的挑戰。
+Cell 2: complete (v./adj.); meaning: 完成；完整的; example: Please complete the form.; 請填完這張表格。
+Cell 3: clothing (n.); meaning: 衣服（總稱）; example: Bring warm clothing for the trip.; 這趟旅行要帶保暖的衣物。
+Cell 4: nearly (adv.); meaning: 幾乎; example: It's nearly ten o'clock.; 快十點了。
+Cell 5: government (n.); meaning: 政府; example: The government built a new park.; 政府建了一座新公園。
+Cell 6: melody (n.); meaning: 旋律; example: The song has a beautiful melody.; 這首歌有優美的旋律。
+Cell 7: sort (n./v.); meaning: 種類；分類; example: What sort of music do you like?; 你喜歡哪一類音樂？
+Cell 8: liver (n.); meaning: 肝臟; example: Drinking too much hurts the liver.; 喝太多酒會傷肝。
+Cell 9: throughout (prep./adv.); meaning: 遍及；從頭到尾; example: It rained throughout the day.; 雨下了一整天。
+Cell 10: method (n.); meaning: 方法; example: This is a good method of learning English.; 這是學英文的好方法。
+Cell 11: soybean (n.); meaning: 黃豆; example: Tofu is made from soybeans.; 豆腐是用黃豆做的。
+Cell 12: slippers (n.); meaning: 拖鞋; example: Put on your slippers.; 穿上你的拖鞋。

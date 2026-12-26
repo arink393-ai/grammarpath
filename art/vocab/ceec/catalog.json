@@ -20977,6 +20977,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "responsible": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "負責任的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "burden": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "負擔",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "downstairs": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "在樓下",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "loss": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "損失；失去",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terrorism": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "恐怖主義",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thirsty": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "口渴的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "true": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "真的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nerve": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "神經；勇氣",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dot": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "點",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "object": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "物體；目標",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barbecue": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "烤肉",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "earthquake": {
+      "file": "art/vocab/ceec/sheet-59bd40d99c38.webp",
+      "status": "reviewed",
+      "alt": "地震",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "struggle": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "掙扎；奮鬥",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "advance": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "前進；預先的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shopkeeper": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "店主",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "individual": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "個人；個別的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "charge": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "收費；充電",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compare": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "比較",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "minor": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "較小的；次要的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "particular": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "特定的；挑剔的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brush": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "刷；刷子",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "internal": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "內部的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mix": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "混合",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diet": {
+      "file": "art/vocab/ceec/sheet-792e9aa81d04.webp",
+      "status": "reviewed",
+      "alt": "飲食；節食",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "steel": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "鋼",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hunt": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "打獵；搜尋",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cancel": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "取消",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chopsticks": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "筷子",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "temperature": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "溫度",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diary": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "日記",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thus": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "因此",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peaceful": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "和平的；寧靜的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forgive": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "原諒",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "heaven": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "天堂",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commercial": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "商業的；廣告",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dragon": {
+      "file": "art/vocab/ceec/sheet-8c303f4a5fcf.webp",
+      "status": "reviewed",
+      "alt": "龍",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "challenge": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "挑戰",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "complete": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "完成；完整的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clothing": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "衣服（總稱）",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nearly": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "幾乎",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "government": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "政府",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "melody": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "旋律",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sort": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "種類；分類",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "liver": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "肝臟",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "throughout": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "遍及；從頭到尾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "method": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "方法",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soybean": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "黃豆",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slippers": {
+      "file": "art/vocab/ceec/sheet-f4ef2861fc29.webp",
+      "status": "reviewed",
+      "alt": "拖鞋",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

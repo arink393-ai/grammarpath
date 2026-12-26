@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: struggle (v./n.); meaning: 掙扎；奮鬥; example: He struggled to finish the race.; 他奮力跑完比賽。
+Cell 2: advance (n./v./adj.); meaning: 前進；預先的; example: Please book your ticket in advance.; 請事先訂票。
+Cell 3: shopkeeper (n.); meaning: 店主; example: The shopkeeper is very friendly.; 那位店主很友善。
+Cell 4: individual (n./adj.); meaning: 個人；個別的; example: Each individual has different needs.; 每個人有不同的需求。
+Cell 5: charge (v./n.); meaning: 收費；充電; example: My phone needs to be charged.; 我的手機需要充電。
+Cell 6: compare (v.); meaning: 比較; example: Don't compare yourself with others.; 不要拿自己跟別人比。
+Cell 7: minor (adj.); meaning: 較小的；次要的; example: It's just a minor problem.; 這只是個小問題。
+Cell 8: particular (adj.); meaning: 特定的；挑剔的; example: Is there any particular reason?; 有什麼特別的理由嗎？
+Cell 9: brush (v./n.); meaning: 刷；刷子; example: Brush your teeth before bed.; 睡前刷牙。
+Cell 10: internal (adj.); meaning: 內部的; example: The company had internal problems.; 這家公司有內部問題。
+Cell 11: mix (v.); meaning: 混合; example: Mix the flour with the eggs.; 把麵粉和蛋混合。
+Cell 12: diet (n.); meaning: 飲食；節食; example: You need a healthy diet.; 你需要健康的飲食。
