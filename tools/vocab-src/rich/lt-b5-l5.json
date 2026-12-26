@@ -1,0 +1,254 @@
+{
+  "prominent": {
+    "near": [["prominence","n. 顯著","prominent 形容詞；prominence 名詞"],["permanent","adj. 永久的","拼法有點像，意思不同"]],
+    "gram": "形容詞：a prominent figure／role（著名的/顯眼的）。",
+    "ext": "rise to prominence＝嶄露頭角。",
+    "phr": [["a prominent figure","重要人物"]]
+  },
+  "commerce": {
+    "near": [["commercial","adj. 商業的","commerce 名詞；commercial 形容詞/名詞（廣告）"]],
+    "gram": "不可數：trade and commerce；e-commerce（電子商務）。",
+    "ext": "the Chamber of Commerce＝商會。",
+    "phr": [["trade and commerce","貿易與商業"]]
+  },
+  "tranquil": {
+    "near": [["tranquility","n. 寧靜","tranquil 形容詞；tranquility 名詞"]],
+    "gram": "形容詞：a tranquil lake／scene（平靜的）。",
+    "ext": "= peaceful／calm。",
+    "phr": [["a tranquil lake","平靜的湖"]]
+  },
+  "vast": {
+    "near": [["fast","adj. 快的","拼法近，意思不同"],["cast","vt. 投擲","韻腳像，意思不同"]],
+    "gram": "形容詞：a vast area／majority（廣大的/絕大的）。",
+    "ext": "the vast majority＝絕大多數。",
+    "phr": [["a vast area","廣大的區域"]]
+  },
+  "literally": {
+    "near": [["literal","adj. 字面的","literally 副詞；literal 形容詞"],["literary","adj. 文學的","★ 別混：literally 字面上/真的；literary 文學的"]],
+    "gram": "副詞：literally（字面上/真的，用於強調）。",
+    "ext": "口語常用來強調（非字面）。",
+    "phr": [["literally","字面上；真的"]]
+  },
+  "literal": {
+    "near": [["literally","adv. 字面上","literal 形容詞；literally 副詞"]],
+    "gram": "形容詞：the literal meaning（字面意義）。",
+    "ext": "相對 figurative（比喻的）。",
+    "phr": [["the literal meaning","字面意義"]]
+  },
+  "tide": {
+    "near": [["tidy","adj. 整潔的","拼法近，意思不同"],["tie","vt. 綁","拼法近，意思不同"]],
+    "gram": "可不可數：high/low tide（漲/退潮）；the tide turns（情勢逆轉）。",
+    "ext": "go against the tide＝逆流而行。",
+    "phr": [["high tide","漲潮"]]
+  },
+  "surge": {
+    "near": [["serge（罕）","避免混淆","surge＝湧動/激增"],["urge","vt. 力勸","拼法近，意思不同"]],
+    "gram": "不及物/名詞：prices surge（飆升）；a surge in demand（激增）；a surge of anger（一陣怒意）。",
+    "ext": "a power surge＝電壓突波。",
+    "phr": [["a surge in demand","需求激增"]]
+  },
+  "likelihood": {
+    "near": [["likely","adj. 可能的","likelihood 名詞；likely 形容詞/副詞"]],
+    "gram": "不可數：the likelihood of sth／that…；in all likelihood（很可能）。",
+    "ext": "increase the likelihood＝提高可能性。",
+    "phr": [["the likelihood of sth","……的可能性"],["in all likelihood","很可能"]]
+  },
+  "solid": {
+    "near": [["solidarity","n. 團結","字根相關；solid＝固體的/堅固的"],["liquid","adj. 液體的","相對：solid 固體 ↔ liquid 液體"]],
+    "gram": "形容詞：solid ground（堅實的）；solid evidence（確鑿的）；名詞 a solid（固體）。",
+    "ext": "solid gold＝純金。",
+    "phr": [["solid evidence","確鑿的證據"]]
+  },
+  "shift": {
+    "near": [["shaft","n. 軸","拼法近，意思不同"]],
+    "gram": "動詞/名詞：shift the focus（轉移）；a shift in attitude（轉變）；a night shift（夜班）。",
+    "ext": "a paradigm shift＝典範轉移。",
+    "phr": [["a shift in sth","……的轉變"]]
+  },
+  "beneath": {
+    "near": [["underneath","prep. 在……下","近義；beneath 較正式/文學"],["beneath","prep. 在……之下","also『不值得』：beneath sb"]],
+    "gram": "介系詞：beneath the surface（表面之下）。",
+    "ext": "beneath sb＝某人不屑於（有失身分）。",
+    "phr": [["beneath the surface","表面之下"]]
+  },
+  "elevation": {
+    "near": [["elevate","vt. 提升","elevation 名詞；elevate 動詞；elevator 電梯"]],
+    "gram": "可不可數：at a high elevation（海拔）；the elevation of sth（晉升）。",
+    "ext": "high elevation＝高海拔。",
+    "phr": [["a high elevation","高海拔"]]
+  },
+  "elevate": {
+    "near": [["elevation","n. 提升","elevate 動詞；elevation 名詞"]],
+    "gram": "及物：elevate sth（提高/提拔）；elevate one's status。",
+    "ext": "elevated（形容詞）＝高架的/升高的。",
+    "phr": [["elevate one's status","提升地位"]]
+  },
+  "elevator": {
+    "near": [["elevate","vt. 提升","elevator＝電梯（名詞）；elevate 動詞"],["escalator","n. 電扶梯","elevator 電梯；escalator 電扶梯"]],
+    "gram": "可數：take the elevator（搭電梯）。英式 lift。",
+    "ext": "an elevator pitch＝電梯簡報（極短推銷）。",
+    "phr": [["take the elevator","搭電梯"]]
+  },
+  "sustain": {
+    "near": [["sustainable","adj. 永續的","sustain 動詞；sustainable 形容詞"],["maintain","vt. 維持","近義"]],
+    "gram": "及物：sustain life／growth（維持）；sustain an injury（遭受）。",
+    "ext": "sustained effort＝持續的努力。",
+    "phr": [["sustain growth","維持成長"]]
+  },
+  "accelerate": {
+    "near": [["acceleration","n. 加速","accelerate 動詞；acceleration 名詞"],["celebrate","vt. 慶祝","拼法有點像，意思不同"]],
+    "gram": "及物/不及物：accelerate growth；The car accelerated.",
+    "ext": "相反 decelerate／slow down。",
+    "phr": [["accelerate growth","加速成長"]]
+  },
+  "acceleration": {
+    "near": [["accelerate","vt. 加速","acceleration 名詞；accelerate 動詞"]],
+    "gram": "不可數：rapid acceleration（加速）。",
+    "ext": "物理學也用 acceleration（加速度）。",
+    "phr": [["rapid acceleration","快速加速"]]
+  },
+  "contend": {
+    "near": [["content","adj. 滿足的","拼法近，意思不同"],["contend with","片語 應付","contend＝競爭/主張；contend with＝應付"]],
+    "gram": "不及物（contend for sth＝爭奪）；及物（contend that…＝主張）。",
+    "ext": "a contender＝競爭者。",
+    "phr": [["contend that…","主張……"]]
+  },
+  "fuel": {
+    "near": [["fool","n. 傻瓜","拼法近，意思不同"]],
+    "gram": "名詞/動詞：fossil fuel（化石燃料）；fuel growth／tension（助長）。",
+    "ext": "add fuel to the fire＝火上加油。",
+    "phr": [["fossil fuel","化石燃料"],["fuel tension","加劇緊張"]]
+  },
+  "excessive": {
+    "near": [["excess","n./adj. 過量","excessive 形容詞；excess 名詞/形容詞"],["excellent","adj. 優秀的","字首像，意思不同"]],
+    "gram": "形容詞：excessive use／force（過度的）。",
+    "ext": "副詞 excessively＝過度地。",
+    "phr": [["excessive use","過度使用"]]
+  },
+  "melt": {
+    "near": [["smelt","vt. 冶煉","拼法近，意思不同"]],
+    "gram": "不及物/及物：ice melts（融化）；melt away（消融/漸漸消失）。",
+    "ext": "melt into tears＝（感動）落淚。",
+    "phr": [["melt away","逐漸消融"]]
+  },
+  "polar": {
+    "near": [["pole","n. 極；桿","polar 形容詞；pole 名詞"],["solar","adj. 太陽的","韻腳像，意思不同"]],
+    "gram": "形容詞 only before noun：polar ice／bears（極地的）。",
+    "ext": "polar opposites＝截然相反。",
+    "phr": [["polar ice caps","極地冰帽"]]
+  },
+  "pole": {
+    "near": [["polar","adj. 極地的","pole 名詞；polar 形容詞"],["poll","n. 民調","同音 /pəʊl/，意思不同"]],
+    "gram": "可數：the North/South Pole（南/北極）；a flagpole（旗桿）。",
+    "ext": "poles apart＝天差地遠。",
+    "phr": [["the North Pole","北極"]]
+  },
+  "overall": {
+    "near": [["overalls","n. 工作服","★ overall＝整體的（形容詞/副詞）；overalls（複數）＝吊帶工作褲"]],
+    "gram": "形容詞/副詞：the overall result；Overall, it was good.",
+    "ext": "= in general／on the whole。",
+    "phr": [["Overall, …","整體而言，……"]]
+  },
+  "confirm": {
+    "near": [["conform","vi. 遵從","★ 拼法近：confirm 證實；conform 順從/符合"],["confirmation","n. 確認","動詞 vs 名詞"]],
+    "gram": "及物：confirm a booking／that…（確認/證實）。",
+    "ext": "confirm one's attendance＝確認出席。",
+    "phr": [["confirm a booking","確認預訂"]]
+  },
+  "incidence": {
+    "near": [["incident","n. 事件","★ 別混：incidence＝發生率；incident＝事件"]],
+    "gram": "通常單數：the incidence of sth（發生率）。",
+    "ext": "a high incidence of＝……的高發生率。",
+    "phr": [["the incidence of sth","……的發生率"]]
+  },
+  "sweep": {
+    "near": [["sweet","adj. 甜的","拼法近，意思不同"]],
+    "gram": "不及物/及物，三態 sweep-swept-swept：sweep the floor；sweep across（席捲）。",
+    "ext": "sweep sth under the carpet＝掩蓋問題。",
+    "phr": [["sweep across","席捲"]]
+  },
+  "extraordinary": {
+    "near": [["ordinary","adj. 普通的","相反詞：extra- 加前綴"]],
+    "gram": "形容詞：an extraordinary talent／event（非凡的）。",
+    "ext": "由 extra + ordinary（超乎尋常）。",
+    "phr": [["an extraordinary talent","非凡的才華"]]
+  },
+  "outlook": {
+    "near": [["lookout","n. 瞭望","★ 詞序：outlook＝展望/看法；lookout＝瞭望（處）"]],
+    "gram": "通常單數：the economic outlook（前景）；an outlook on life（人生觀）。",
+    "ext": "a positive outlook＝正面的態度。",
+    "phr": [["the economic outlook","經濟前景"]]
+  },
+  "joint": {
+    "near": [["joined","adj. 連接的","joint＝聯合的/關節；joined 是 join 的過去分詞"]],
+    "gram": "形容詞（a joint effort＝共同的）或名詞（a knee joint＝關節）。",
+    "ext": "a joint venture＝合資企業。",
+    "phr": [["a joint effort","共同的努力"]]
+  },
+  "curb": {
+    "near": [["curve","n. 曲線","拼法近，意思不同"],["curl","vt. 捲","拼法近，意思不同"]],
+    "gram": "及物/名詞：curb inflation／spending（遏制）。",
+    "ext": "curb one's enthusiasm＝按捺熱情。",
+    "phr": [["curb spending","抑制開支"]]
+  },
+  "acknowledge": {
+    "near": [["knowledge","n. 知識","acknowledge＝承認/致謝（ac-+knowledge）"],["acknowledgement","n. 承認","動詞 vs 名詞"]],
+    "gram": "及物：acknowledge sth／that…（承認）；acknowledge sb（打招呼/致意）。",
+    "ext": "acknowledge receipt＝確認收到。",
+    "phr": [["acknowledge that…","承認……"]]
+  },
+  "acknowledgement": {
+    "near": [["acknowledge","vt. 承認","acknowledgement 名詞；acknowledge 動詞"]],
+    "gram": "可不可數：in acknowledgement of（以表彰）。",
+    "ext": "（書籍）Acknowledgements＝致謝。",
+    "phr": [["in acknowledgement of","以表彰……"]]
+  },
+  "generation": {
+    "near": [["generate","vt. 產生","generation 名詞（世代/產生）；generate 動詞"]],
+    "gram": "可數：the younger generation；from generation to generation（代代相傳）。",
+    "ext": "the next generation＝下一代。",
+    "phr": [["the younger generation","年輕世代"]]
+  },
+  "set...apart (from...)": {
+    "near": [["stand out","片語 突出","set sb/sth apart＝使與眾不同；stand out＝顯眼"]],
+    "gram": "set sb/sth apart (from…)：Her talent sets her apart.",
+    "ext": "= distinguish。",
+    "phr": [["set sb apart from","使某人與……不同"]]
+  },
+  "in consequence": {
+    "near": [["as a consequence","片語 因此","同義；in consequence＝因此（較正式）"]],
+    "gram": "連接副詞放句首/句尾：In consequence, prices rose.",
+    "ext": "= as a result／consequently。",
+    "phr": [["in consequence","因此"]]
+  },
+  "contend with": {
+    "near": [["deal with","片語 應付","contend with＝（費力地）應付/對抗；deal with 一般處理"]],
+    "gram": "contend with sth：contend with difficulties。",
+    "ext": "= cope with／grapple with。",
+    "phr": [["contend with difficulties","應付困難"]]
+  },
+  "result in": {
+    "near": [["result from","片語 起因於","★ result in＝導致（結果在後）；result from＝起因於（原因在後）"]],
+    "gram": "result in sth：The storm resulted in floods.",
+    "ext": "= lead to／cause。",
+    "phr": [["result in sth","導致某事"]]
+  },
+  "as a matter of fact": {
+    "near": [["in fact","片語 事實上","同義；as a matter of fact＝事實上（補充/糾正）"]],
+    "gram": "插入語放句首：As a matter of fact, I agree.",
+    "ext": "= actually／in fact。",
+    "phr": [["As a matter of fact, …","事實上，……"]]
+  },
+  "owing to": {
+    "near": [["due to","片語 由於","同義；owing to＝由於（後接名詞）"]],
+    "gram": "介系詞片語後接名詞：Owing to the rain, …。",
+    "ext": "= because of／due to。",
+    "phr": [["owing to sth","由於……"]]
+  },
+  "far from": {
+    "near": [["far from it","片語 絕非如此","far from + 形容詞/Ving＝完全不……；遠非"]],
+    "gram": "far from + 形容詞/名詞/Ving：far from perfect（遠非完美）。",
+    "ext": "Far from it!＝才不是呢！",
+    "phr": [["far from perfect","遠非完美"]]
+  }
+}

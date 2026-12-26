@@ -1,0 +1,254 @@
+{
+  "define": {
+    "near": [["definition","n. 定義","define 動詞；definition 名詞"],["defy","vt. 違抗","拼法近，意思不同"]],
+    "gram": "及物：define a word／define A as B（定義）。",
+    "ext": "clearly defined＝界定清楚的。",
+    "phr": [["define A as B","把 A 定義為 B"]]
+  },
+  "definition": {
+    "near": [["define","vt. 定義","definition 名詞；define 動詞"]],
+    "gram": "可不可數：the definition of sth；by definition（根據定義）。",
+    "ext": "high definition (HD)＝高畫質。",
+    "phr": [["the definition of sth","……的定義"]]
+  },
+  "misleading": {
+    "near": [["mislead","vt. 誤導","misleading 形容詞；mislead 動詞"]],
+    "gram": "形容詞：misleading information（誤導的）。",
+    "ext": "由 mis-（錯）+ leading。",
+    "phr": [["misleading information","誤導性的資訊"]]
+  },
+  "mislead": {
+    "near": [["misleading","adj. 誤導的","mislead 動詞；misleading 形容詞"]],
+    "gram": "及物，三態 mislead-misled-misled：mislead sb into (doing) sth。",
+    "ext": "被動 be misled by。",
+    "phr": [["mislead sb","誤導某人"]]
+  },
+  "truthful": {
+    "near": [["truth","n. 真相","truthful 形容詞；truth 名詞"],["truthfully","adv. 誠實地","副詞形式"]],
+    "gram": "形容詞：a truthful answer（誠實的）；be truthful with sb。",
+    "ext": "= honest。",
+    "phr": [["a truthful answer","誠實的回答"]]
+  },
+  "deceive": {
+    "near": [["deceit","n. 欺騙","deceive 動詞；deceit 名詞；deceptive 形容詞"],["receive","vt. 收到","拼法近，意思不同（i before e）"]],
+    "gram": "及物：deceive sb (into doing sth)（欺騙）。",
+    "ext": "Appearances can deceive.＝外表會騙人。",
+    "phr": [["deceive sb","欺騙某人"]]
+  },
+  "journalism": {
+    "near": [["journalist","n. 記者","journalism＝新聞業；journalist＝記者（人）；journal 期刊"]],
+    "gram": "不可數：study journalism。",
+    "ext": "investigative journalism＝調查報導。",
+    "phr": [["study journalism","研讀新聞學"]]
+  },
+  "journalist": {
+    "near": [["journalism","n. 新聞業","journalist＝人；journalism＝行業"]],
+    "gram": "可數：a freelance journalist（自由記者）。",
+    "ext": "= reporter。",
+    "phr": [["a freelance journalist","自由記者"]]
+  },
+  "prior": {
+    "near": [["prior to","片語 在……之前","prior＝先前的；prior to＝在……之前（＝before）"]],
+    "gram": "形容詞 only before noun：prior experience／knowledge（先前的）。",
+    "ext": "prior to＝在……之前。",
+    "phr": [["prior experience","先前的經驗"]]
+  },
+  "political": {
+    "near": [["politics","n. 政治","political 形容詞；politics 名詞；politician 政客"]],
+    "gram": "形容詞：political parties／views（政治的）。",
+    "ext": "politically correct＝政治正確的。",
+    "phr": [["political parties","政黨"]]
+  },
+  "politics": {
+    "near": [["political","adj. 政治的","politics 名詞；political 形容詞"],["policy","n. 政策","拼法近，意思不同"]],
+    "gram": "不可數：go into politics（從政）；office politics（辦公室政治）。",
+    "ext": "視為單數：Politics is…。",
+    "phr": [["go into politics","從政"]]
+  },
+  "politician": {
+    "near": [["politics","n. 政治","politician＝從政者（人）；politics＝政治"]],
+    "gram": "可數：a corrupt politician（貪腐政客）。",
+    "ext": "常帶貶義（政客）。",
+    "phr": [["a corrupt politician","貪腐的政客"]]
+  },
+  "attempt": {
+    "near": [["attend","vt. 出席","字首像，意思不同"],["tempt","vt. 誘惑","字根相關"]],
+    "gram": "名詞/動詞：attempt to do sth；make an attempt (at sth)。",
+    "ext": "in an attempt to do＝試圖做……。",
+    "phr": [["attempt to do sth","試圖做某事"],["make an attempt","嘗試"]]
+  },
+  "candidate": {
+    "near": [["candid","adj. 坦率的","字首像，意思不同"]],
+    "gram": "可數：a candidate for sth（候選人/人選）。",
+    "ext": "a presidential candidate＝總統候選人。",
+    "phr": [["a candidate for sth","……的候選人"]]
+  },
+  "illustrate": {
+    "near": [["illustration","n. 插圖；例證","illustrate 動詞；illustration 名詞"]],
+    "gram": "及物：illustrate a point (with sth)（說明/舉例）；illustrate a book（配插圖）。",
+    "ext": "To illustrate, …＝舉例來說。",
+    "phr": [["illustrate a point","說明一個觀點"]]
+  },
+  "illustration": {
+    "near": [["illustrate","vt. 說明","illustration 名詞；illustrate 動詞"]],
+    "gram": "可不可數：an illustration（插圖/例證）；by way of illustration（舉例）。",
+    "ext": "= example／picture。",
+    "phr": [["a clear illustration","清楚的例證"]]
+  },
+  "extensive": {
+    "near": [["extension","n. 延伸","extensive 形容詞（廣泛的）；extension 名詞"],["intensive","adj. 密集的","★ extensive 廣泛的；intensive 密集深入的"]],
+    "gram": "形容詞：extensive research／damage（廣泛的）。",
+    "ext": "副詞 extensively＝廣泛地。",
+    "phr": [["extensive research","廣泛的研究"]]
+  },
+  "extend": {
+    "near": [["extent","n. 程度","extend 動詞；extent 名詞"],["extension","n. 延伸","動詞 vs 名詞"]],
+    "gram": "及物/不及物：extend a deadline／one's stay（延長）；extend from A to B。",
+    "ext": "extend a warm welcome＝致上熱烈歡迎。",
+    "phr": [["extend a deadline","延長期限"]]
+  },
+  "extension": {
+    "near": [["extend","vt. 延伸","extension 名詞；extend 動詞"]],
+    "gram": "可不可數：an extension（延期/分機/擴充）；get an extension（獲准延期）。",
+    "ext": "a browser extension＝瀏覽器擴充功能。",
+    "phr": [["get an extension","獲得延期"]]
+  },
+  "flawed": {
+    "near": [["flaw","n. 瑕疵","flawed 形容詞；flaw 名詞"],["flawless","adj. 無瑕的","相反詞"]],
+    "gram": "形容詞：a flawed argument／plan（有缺陷的）。",
+    "ext": "deeply flawed＝漏洞百出的。",
+    "phr": [["a flawed argument","有缺陷的論點"]]
+  },
+  "shatter": {
+    "near": [["scatter","vt. 散播","★ 拼法近：shatter 粉碎；scatter 散開"],["shutter","n. 百葉窗","拼法近，意思不同"]],
+    "gram": "及物/不及物：shatter glass（打碎）；shatter dreams（粉碎夢想）。",
+    "ext": "be shattered＝（心碎/累垮）。",
+    "phr": [["shatter dreams","粉碎夢想"]]
+  },
+  "subsequent": {
+    "near": [["consequent","adj. 隨之而來的","subsequent＝之後的（時間先後）；consequent＝因果相隨的"]],
+    "gram": "形容詞 only before noun：subsequent events（之後的）。",
+    "ext": "副詞 subsequently＝後來。",
+    "phr": [["subsequent events","後續事件"]]
+  },
+  "mainstream": {
+    "near": [["main","adj. 主要的","mainstream＝主流（的）（main + stream）"]],
+    "gram": "形容詞/名詞：mainstream media（主流媒體）；the mainstream。",
+    "ext": "go mainstream＝走入主流。",
+    "phr": [["mainstream media","主流媒體"]]
+  },
+  "panic": {
+    "near": [["picnic","n. 野餐","拼法尾段像；動詞變化都加 k：panicked／picnicked"]],
+    "gram": "不可數名詞/不及物動詞：in a panic（驚慌中）；Don't panic!。動詞變化 panicked。",
+    "ext": "a panic attack＝恐慌發作。",
+    "phr": [["in a panic","驚慌失措"]]
+  },
+  "necessity": {
+    "near": [["necessary","adj. 必要的","necessity 名詞；necessary 形容詞"]],
+    "gram": "可不可數：a necessity（必需品）；out of necessity（出於需要）。",
+    "ext": "Necessity is the mother of invention.（需要為發明之母）。",
+    "phr": [["out of necessity","出於需要"]]
+  },
+  "evaluate": {
+    "near": [["evaluation","n. 評估","evaluate 動詞；evaluation 名詞"],["value","n. 價值","字根相同"]],
+    "gram": "及物：evaluate sth（評估）；evaluate how/whether…。",
+    "ext": "= assess／appraise。",
+    "phr": [["evaluate sth","評估某事"]]
+  },
+  "evaluation": {
+    "near": [["evaluate","vt. 評估","evaluation 名詞；evaluate 動詞"]],
+    "gram": "可不可數：a careful evaluation（評估）。",
+    "ext": "self-evaluation＝自我評量。",
+    "phr": [["a careful evaluation","仔細的評估"]]
+  },
+  "validity": {
+    "near": [["valid","adj. 有效的","validity 名詞；valid 形容詞"]],
+    "gram": "不可數：the validity of an argument／a ticket（正確性/有效期）。",
+    "ext": "question the validity of＝質疑……的正確性。",
+    "phr": [["the validity of sth","……的正確性／有效性"]]
+  },
+  "valid": {
+    "near": [["validity","n. 有效性","valid 形容詞；validity 名詞"],["invalid","adj. 無效的","相反詞"]],
+    "gram": "形容詞：a valid point／ticket（合理的/有效的）。",
+    "ext": "no longer valid＝已失效。",
+    "phr": [["a valid point","合理的觀點"]]
+  },
+  "notable": {
+    "near": [["notably","adv. 尤其","notable 形容詞；notably 副詞"],["noticeable","adj. 顯著的","近義（看得出的）"]],
+    "gram": "形容詞：a notable example／achievement（值得注意的）。",
+    "ext": "notable for sth＝以……著稱。",
+    "phr": [["a notable example","值得注意的例子"]]
+  },
+  "biography": {
+    "near": [["autobiography","n. 自傳","biography＝傳記（他人寫）；autobiography＝自傳（auto-＝自己）"]],
+    "gram": "可數：write a biography of sb。字根 bio（生命）+ graphy（書寫）。",
+    "ext": "a biopic＝傳記電影。",
+    "phr": [["a biography of sb","某人的傳記"]]
+  },
+  "verify": {
+    "near": [["verification","n. 證實","verify 動詞；verification 名詞"],["clarify","vt. 澄清","字尾 -ify 相同，意思不同"]],
+    "gram": "及物：verify a claim／facts（查證）。",
+    "ext": "verify one's identity＝驗證身分。",
+    "phr": [["verify the facts","查證事實"]]
+  },
+  "verification": {
+    "near": [["verify","vt. 證實","verification 名詞；verify 動詞"]],
+    "gram": "不可數：require verification（需要查證）。",
+    "ext": "two-step verification＝兩步驟驗證。",
+    "phr": [["require verification","需要查證"]]
+  },
+  "credibility": {
+    "near": [["credible","adj. 可信的","credibility 名詞；credible 形容詞"],["credit","n. 信用","字根 cred（相信）相同"]],
+    "gram": "不可數：lose/gain credibility（可信度）。",
+    "ext": "street credibility (cred)＝江湖地位。",
+    "phr": [["lose credibility","失去公信力"]]
+  },
+  "credible": {
+    "near": [["credibility","n. 可信度","credible 形容詞；credibility 名詞"],["incredible","adj. 難以置信的","相反/相關"]],
+    "gram": "形容詞：a credible source／witness（可信的）。",
+    "ext": "相反 incredible（但 incredible 多作『驚人的』）。",
+    "phr": [["a credible source","可信的來源"]]
+  },
+  "cite": {
+    "near": [["site","n. 地點","★ 同音 /saɪt/：cite 引用；site 地點；sight 視力/景象"]],
+    "gram": "及物：cite a source／an example（引用/舉出）。",
+    "ext": "cite reasons＝列舉原因。",
+    "phr": [["cite a source","引用出處"]]
+  },
+  "objective": {
+    "near": [["subjective","adj. 主觀的","★ 意思相反：objective 客觀的；subjective 主觀的"]],
+    "gram": "形容詞（be objective＝客觀的）或名詞（the main objective＝目標）。",
+    "ext": "stay objective＝保持客觀。",
+    "phr": [["stay objective","保持客觀"],["the main objective","主要目標"]]
+  },
+  "prior to": {
+    "near": [["before","prep. 在……之前","同義；prior to 較正式"]],
+    "gram": "介系詞片語後接名詞/Ving：prior to the meeting。",
+    "ext": "= before。",
+    "phr": [["prior to sth","在……之前"]]
+  },
+  "stock up": {
+    "near": [["stock","n. 存貨","stock up (on sth)＝囤貨、備足"]],
+    "gram": "不及物：stock up on supplies（囤積補給）。",
+    "ext": "in stock ↔ out of stock（有貨/缺貨）。",
+    "phr": [["stock up on sth","囤積某物"]]
+  },
+  "mistake…for…": {
+    "near": [["take A for B","片語 把 A 當成 B","mistake A for B＝把 A 誤認為 B"]],
+    "gram": "mistake A for B（過去式 mistook）：I mistook him for his brother.",
+    "ext": "= confuse A with B。",
+    "phr": [["mistake A for B","把 A 誤認為 B"]]
+  },
+  "last but not least": {
+    "near": [["finally","adv. 最後","last but not least＝最後但同樣重要的（列舉收尾）"]],
+    "gram": "插入語放句首：Last but not least, thank you all.",
+    "ext": "列舉時用於最後一項、強調其重要。",
+    "phr": [["Last but not least, …","最後但同樣重要的是，……"]]
+  },
+  "fall for": {
+    "near": [["fall for","片語 受騙；愛上","多義：fall for a trick（上當）；fall for sb（愛上某人）"]],
+    "gram": "片語動詞＋受詞：fall for a scam（受騙）。",
+    "ext": "別上當：don't fall for it。",
+    "phr": [["fall for a trick","中計；上當"]]
+  }
+}

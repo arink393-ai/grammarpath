@@ -1,0 +1,760 @@
+{
+  "contemporary": {
+    "near": [
+      [
+        "temporary",
+        "adj. 暫時的",
+        "★ 拼法近：contemporary 當代的/同時代的；temporary 暫時的"
+      ]
+    ],
+    "gram": "形容詞（contemporary art＝當代的）或名詞（a contemporary of sb＝同時代的人）。",
+    "ext": "= modern／present-day。",
+    "phr": [
+      [
+        "contemporary art",
+        "當代藝術"
+      ]
+    ]
+  },
+  "complicated": {
+    "near": [
+      [
+        "complex",
+        "adj. 複雜的",
+        "近義；complicated 偏『難懂、麻煩』；complex 偏『結構複雜』"
+      ],
+      [
+        "complicate",
+        "vt. 使複雜",
+        "complicated 形容詞；complicate 動詞"
+      ]
+    ],
+    "gram": "形容詞：a complicated process／relationship。",
+    "ext": "It's complicated.＝一言難盡。",
+    "phr": [
+      [
+        "a complicated process",
+        "複雜的過程"
+      ]
+    ]
+  },
+  "complicate": {
+    "near": [
+      [
+        "complication",
+        "n. 複雜化",
+        "complicate 動詞；complication 名詞"
+      ]
+    ],
+    "gram": "及物：complicate matters（使事情更複雜）。",
+    "ext": "Don't complicate things.＝別把事情弄複雜。",
+    "phr": [
+      [
+        "complicate matters",
+        "使事情複雜化"
+      ]
+    ]
+  },
+  "complication": {
+    "near": [
+      [
+        "complicate",
+        "vt. 使複雜",
+        "complication 名詞；complicate 動詞"
+      ]
+    ],
+    "gram": "可數：a complication（複雜的因素）；醫學『併發症』。",
+    "ext": "medical complications＝併發症。",
+    "phr": [
+      [
+        "an unexpected complication",
+        "意外的變數"
+      ]
+    ]
+  },
+  "plain": {
+    "near": [
+      [
+        "plane",
+        "n. 飛機",
+        "★ 同音 /pleɪn/：plain 樸素的/平原；plane 飛機"
+      ]
+    ],
+    "gram": "形容詞：plain food／English（樸素/淺白的）；名詞 a plain（平原）。",
+    "ext": "in plain sight＝在顯眼處；plain and simple＝簡單明瞭。",
+    "phr": [
+      [
+        "plain English",
+        "淺白的英語"
+      ]
+    ]
+  },
+  "penetrating": {
+    "near": [
+      [
+        "penetrate",
+        "vt. 穿透",
+        "penetrating 形容詞；penetrate 動詞"
+      ]
+    ],
+    "gram": "形容詞：a penetrating question／gaze（犀利的/精闢的）。",
+    "ext": "a penetrating insight＝深刻的洞見。",
+    "phr": [
+      [
+        "a penetrating question",
+        "犀利的提問"
+      ]
+    ]
+  },
+  "penetrate": {
+    "near": [
+      [
+        "penetrating",
+        "adj. 精闢的",
+        "penetrate 動詞；penetrating 形容詞"
+      ]
+    ],
+    "gram": "及物/不及物：penetrate (into) sth（穿透/滲入）。",
+    "ext": "penetrate a market＝打進市場。",
+    "phr": [
+      [
+        "penetrate a market",
+        "打入市場"
+      ]
+    ]
+  },
+  "renowned": {
+    "near": [
+      [
+        "renown",
+        "n. 名聲",
+        "renowned 形容詞；renown 名詞"
+      ],
+      [
+        "renewed",
+        "adj. 重新的",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "be renowned for sth（以……聞名）。",
+    "ext": "= famous／celebrated。",
+    "phr": [
+      [
+        "be renowned for sth",
+        "以……聞名"
+      ]
+    ]
+  },
+  "outstanding": {
+    "near": [
+      [
+        "standing",
+        "n. 地位",
+        "out- + standing；outstanding＝傑出的/未償付的"
+      ]
+    ],
+    "gram": "形容詞：an outstanding achievement（傑出的）；also『未付的』：outstanding debts。",
+    "ext": "兩義：傑出的／（款項）未結清的。",
+    "phr": [
+      [
+        "an outstanding achievement",
+        "傑出的成就"
+      ]
+    ]
+  },
+  "publish": {
+    "near": [
+      [
+        "publication",
+        "n. 出版",
+        "publish 動詞；publication 名詞"
+      ],
+      [
+        "public",
+        "adj. 公開的",
+        "字根相同"
+      ]
+    ],
+    "gram": "及物：publish a book／a study。",
+    "ext": "a publishing house＝出版社。",
+    "phr": [
+      [
+        "publish a book",
+        "出版一本書"
+      ]
+    ]
+  },
+  "publication": {
+    "near": [
+      [
+        "publish",
+        "vt. 出版",
+        "publication 名詞；publish 動詞"
+      ]
+    ],
+    "gram": "可不可數：the publication of sth（出版）；a monthly publication（刊物）。",
+    "ext": "a scientific publication＝學術著作。",
+    "phr": [
+      [
+        "the publication of sth",
+        "……的出版"
+      ]
+    ]
+  },
+  "compose": {
+    "near": [
+      [
+        "composition",
+        "n. 組成；作文",
+        "compose 動詞；composition 名詞"
+      ],
+      [
+        "comprise",
+        "vt. 包含",
+        "近義（組成）"
+      ]
+    ],
+    "gram": "及物：compose music（創作）；be composed of（由……組成）。",
+    "ext": "compose oneself＝使自己鎮定。",
+    "phr": [
+      [
+        "be composed of",
+        "由……組成"
+      ]
+    ]
+  },
+  "composition": {
+    "near": [
+      [
+        "compose",
+        "vt. 組成",
+        "composition 名詞；compose 動詞"
+      ]
+    ],
+    "gram": "可不可數：the composition of sth（組成）；a musical composition（作品）。",
+    "ext": "also『作文』。",
+    "phr": [
+      [
+        "the composition of sth",
+        "……的組成"
+      ]
+    ]
+  },
+  "comment": {
+    "near": [
+      [
+        "commentary",
+        "n. 評論",
+        "comment＝（單則）評論；commentary＝（整體/現場）解說"
+      ]
+    ],
+    "gram": "名詞/動詞：make a comment；comment on sth（評論）。",
+    "ext": "No comment.＝無可奉告。",
+    "phr": [
+      [
+        "comment on sth",
+        "對某事發表評論"
+      ],
+      [
+        "No comment.",
+        "無可奉告"
+      ]
+    ]
+  },
+  "commentary": {
+    "near": [
+      [
+        "comment",
+        "n. 評論",
+        "commentary＝連續解說/評述；comment＝單則評論"
+      ]
+    ],
+    "gram": "可不可數：live commentary（現場轉播解說）；a commentary on sth。",
+    "ext": "social commentary＝社會評論。",
+    "phr": [
+      [
+        "live commentary",
+        "現場解說"
+      ]
+    ]
+  },
+  "indecision": {
+    "near": [
+      [
+        "decision",
+        "n. 決定",
+        "indecision＝猶豫不決（in-+decision）"
+      ],
+      [
+        "indecisive",
+        "adj. 優柔寡斷",
+        "名詞 vs 形容詞"
+      ]
+    ],
+    "gram": "不可數：a moment of indecision（猶豫）。",
+    "ext": "相反 decisiveness。",
+    "phr": [
+      [
+        "a moment of indecision",
+        "猶豫的一刻"
+      ]
+    ]
+  },
+  "indecisive": {
+    "near": [
+      [
+        "decisive",
+        "adj. 果斷的",
+        "相反詞：in- 否定"
+      ]
+    ],
+    "gram": "形容詞：an indecisive person（優柔寡斷的）。",
+    "ext": "相反 decisive。",
+    "phr": [
+      [
+        "an indecisive person",
+        "優柔寡斷的人"
+      ]
+    ]
+  },
+  "depict": {
+    "near": [
+      [
+        "depiction",
+        "n. 描繪",
+        "depict 動詞；depiction 名詞"
+      ],
+      [
+        "predict",
+        "vt. 預測",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "及物：depict sth as…（描繪/刻劃）。",
+    "ext": "= portray／represent。",
+    "phr": [
+      [
+        "depict sth as",
+        "把……描繪成"
+      ]
+    ]
+  },
+  "depiction": {
+    "near": [
+      [
+        "depict",
+        "vt. 描繪",
+        "depiction 名詞；depict 動詞"
+      ]
+    ],
+    "gram": "可數：a realistic depiction of sth（描繪）。",
+    "ext": "= portrayal。",
+    "phr": [
+      [
+        "a depiction of sth",
+        "對……的描繪"
+      ]
+    ]
+  },
+  "solitary": {
+    "near": [
+      [
+        "solitude",
+        "n. 獨處",
+        "solitary 形容詞；solitude 名詞"
+      ],
+      [
+        "solidarity",
+        "n. 團結",
+        "拼法有點像，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a solitary figure（孤獨的）；solitary confinement（單獨監禁）。",
+    "ext": "= lone／alone。",
+    "phr": [
+      [
+        "a solitary figure",
+        "孤單的身影"
+      ]
+    ]
+  },
+  "solitude": {
+    "near": [
+      [
+        "solitary",
+        "adj. 孤獨的",
+        "solitude 名詞；solitary 形容詞"
+      ],
+      [
+        "loneliness",
+        "n. 寂寞",
+        "solitude 偏『（享受的）獨處』；loneliness 偏『（難受的）寂寞』"
+      ]
+    ],
+    "gram": "不可數：in solitude（獨處）。",
+    "ext": "seek solitude＝尋求獨處。",
+    "phr": [
+      [
+        "in solitude",
+        "獨處"
+      ]
+    ]
+  },
+  "compelling": {
+    "near": [
+      [
+        "compel",
+        "vt. 迫使",
+        "compelling 形容詞（引人入勝的）；compel 動詞"
+      ]
+    ],
+    "gram": "形容詞：a compelling story／argument（扣人心弦的/有說服力的）。",
+    "ext": "compelling evidence＝強而有力的證據。",
+    "phr": [
+      [
+        "a compelling story",
+        "扣人心弦的故事"
+      ]
+    ]
+  },
+  "compel": {
+    "near": [
+      [
+        "compelling",
+        "adj. 引人入勝的",
+        "compel 動詞；compelling 形容詞"
+      ]
+    ],
+    "gram": "compel sb to do sth（迫使）。動詞變化 compelled。",
+    "ext": "被動 feel compelled to do＝覺得非做不可。",
+    "phr": [
+      [
+        "compel sb to do sth",
+        "迫使某人做某事"
+      ]
+    ]
+  },
+  "prediction": {
+    "near": [
+      [
+        "predict",
+        "vt. 預測",
+        "prediction 名詞；predict 動詞"
+      ]
+    ],
+    "gram": "可數：make a prediction（做預測）；a prediction about sth。",
+    "ext": "an accurate prediction＝準確的預測。",
+    "phr": [
+      [
+        "make a prediction",
+        "做出預測"
+      ]
+    ]
+  },
+  "acceptance": {
+    "near": [
+      [
+        "accept",
+        "vt. 接受",
+        "acceptance 名詞；accept 動詞"
+      ],
+      [
+        "acceptable",
+        "adj. 可接受的",
+        "形容詞形式"
+      ]
+    ],
+    "gram": "不可數：acceptance of sth；gain acceptance（獲得認可）。",
+    "ext": "self-acceptance＝自我接納。",
+    "phr": [
+      [
+        "acceptance of sth",
+        "對……的接受"
+      ]
+    ]
+  },
+  "acceptable": {
+    "near": [
+      [
+        "unacceptable",
+        "adj. 不可接受的",
+        "相反詞"
+      ],
+      [
+        "acceptance",
+        "n. 接受",
+        "形容詞 vs 名詞"
+      ]
+    ],
+    "gram": "be acceptable to sb（為某人所接受）。",
+    "ext": "socially acceptable＝社會可接受的。",
+    "phr": [
+      [
+        "socially acceptable",
+        "社會可接受的"
+      ]
+    ]
+  },
+  "declaration": {
+    "near": [
+      [
+        "declare",
+        "vt. 宣布",
+        "declaration 名詞；declare 動詞"
+      ]
+    ],
+    "gram": "可數：a declaration of sth；the Declaration of Independence（獨立宣言）。",
+    "ext": "a declaration of war＝宣戰。",
+    "phr": [
+      [
+        "a declaration of independence",
+        "獨立宣言"
+      ]
+    ]
+  },
+  "declare": {
+    "near": [
+      [
+        "declaration",
+        "n. 宣言",
+        "declare 動詞；declaration 名詞"
+      ]
+    ],
+    "gram": "及物：declare that…／declare sth（宣布）；declare goods（申報）。",
+    "ext": "declare independence＝宣布獨立。",
+    "phr": [
+      [
+        "declare that…",
+        "宣布……"
+      ]
+    ]
+  },
+  "unconventional": {
+    "near": [
+      [
+        "conventional",
+        "adj. 傳統的",
+        "相反詞：un- 否定"
+      ]
+    ],
+    "gram": "形容詞：an unconventional approach（不落俗套的）。",
+    "ext": "= unusual／original。",
+    "phr": [
+      [
+        "an unconventional approach",
+        "不落俗套的方法"
+      ]
+    ]
+  },
+  "conventional": {
+    "near": [
+      [
+        "convention",
+        "n. 慣例",
+        "conventional 形容詞；convention 名詞"
+      ],
+      [
+        "conventionally",
+        "adv. 傳統地",
+        "副詞形式"
+      ]
+    ],
+    "gram": "形容詞：conventional methods／wisdom（傳統的）。",
+    "ext": "conventional wisdom＝一般看法。",
+    "phr": [
+      [
+        "conventional wisdom",
+        "普遍看法"
+      ]
+    ]
+  },
+  "convention": {
+    "near": [
+      [
+        "conventional",
+        "adj. 傳統的",
+        "convention 名詞；conventional 形容詞"
+      ],
+      [
+        "convector（無關）",
+        "避免混淆",
+        "convention＝慣例/大會"
+      ]
+    ],
+    "gram": "可數：social conventions（社會習俗）；a convention（大會）。",
+    "ext": "by convention＝按慣例。",
+    "phr": [
+      [
+        "social conventions",
+        "社會習俗"
+      ]
+    ]
+  },
+  "justify": {
+    "near": [
+      [
+        "justification",
+        "n. 正當理由",
+        "justify 動詞；justification 名詞"
+      ],
+      [
+        "justice",
+        "n. 正義",
+        "字根相同"
+      ]
+    ],
+    "gram": "及物：justify sth／doing sth（證明……正當）。",
+    "ext": "The end justifies the means.（為達目的不擇手段）。",
+    "phr": [
+      [
+        "justify doing sth",
+        "為做某事找正當理由"
+      ]
+    ]
+  },
+  "justification": {
+    "near": [
+      [
+        "justify",
+        "vt. 辯護",
+        "justification 名詞；justify 動詞"
+      ]
+    ],
+    "gram": "可不可數：justification for sth（正當理由）。",
+    "ext": "There's no justification for…＝……毫無正當理由。",
+    "phr": [
+      [
+        "justification for sth",
+        "……的正當理由"
+      ]
+    ]
+  },
+  "encounter": {
+    "near": [
+      [
+        "counter",
+        "n. 櫃台",
+        "en- + counter；encounter＝遭遇"
+      ]
+    ],
+    "gram": "及物/名詞：encounter difficulties（遭遇）；a chance encounter（偶遇）。",
+    "ext": "= come across／run into。",
+    "phr": [
+      [
+        "encounter difficulties",
+        "遭遇困難"
+      ]
+    ]
+  },
+  "essence": {
+    "near": [
+      [
+        "essential",
+        "adj. 必要的",
+        "essence 名詞；essential 形容詞"
+      ],
+      [
+        "essay",
+        "n. 文章",
+        "字首像，意思不同"
+      ]
+    ],
+    "gram": "不可數：the essence of sth（本質）；in essence（本質上）。",
+    "ext": "capture the essence＝抓住精髓。",
+    "phr": [
+      [
+        "the essence of sth",
+        "……的本質"
+      ],
+      [
+        "in essence",
+        "本質上"
+      ]
+    ]
+  },
+  "walk of life": {
+    "near": [
+      [
+        "background",
+        "n. 背景",
+        "walk of life＝（人生的）行業/社會階層"
+      ]
+    ],
+    "gram": "固定片語：people from all walks of life（各行各業的人）。",
+    "ext": "常搭 from all walks of life。",
+    "phr": [
+      [
+        "all walks of life",
+        "各行各業"
+      ]
+    ]
+  },
+  "lay out": {
+    "near": [
+      [
+        "lay off",
+        "片語 解僱",
+        "lay out＝清楚說明/安排布局；lay off＝裁員"
+      ]
+    ],
+    "gram": "可分片語動詞：lay out a plan（詳細說明）；lay out a room（布置）。",
+    "ext": "名詞 layout＝版面配置。",
+    "phr": [
+      [
+        "lay out a plan",
+        "清楚說明計畫"
+      ]
+    ]
+  },
+  "stem from": {
+    "near": [
+      [
+        "result from",
+        "片語 起因於",
+        "近義；stem from＝源自（根源）"
+      ]
+    ],
+    "gram": "stem from sth：Her fear stems from a bad experience.",
+    "ext": "= originate from／arise from。",
+    "phr": [
+      [
+        "stem from sth",
+        "源自某事"
+      ]
+    ]
+  },
+  "get at": {
+    "near": [
+      [
+        "get to",
+        "片語 到達；開始",
+        "get at＝意指/點出（What are you getting at?）；也指搆到"
+      ]
+    ],
+    "gram": "片語動詞：What are you getting at?（你到底想說什麼？）。",
+    "ext": "= imply／mean。",
+    "phr": [
+      [
+        "What are you getting at?",
+        "你到底想說什麼？"
+      ]
+    ]
+  },
+  "strike a chord (with sb.)": {
+    "near": [
+      [
+        "ring a bell",
+        "片語 似曾耳聞",
+        "strike a chord＝引起共鳴；ring a bell＝聽起來耳熟"
+      ]
+    ],
+    "gram": "固定片語：The song struck a chord with listeners.",
+    "ext": "chord /kɔːrd/ 和弦，引申『共鳴』。",
+    "phr": [
+      [
+        "strike a chord with sb",
+        "引起某人的共鳴"
+      ]
+    ]
+  }
+}

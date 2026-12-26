@@ -1,0 +1,254 @@
+{
+  "march": {
+    "near": [["March","n. 三月","march（遊行/行進，小寫）；March（三月，大寫）"]],
+    "gram": "不及物/名詞：march for/against sth（遊行）；a protest march。",
+    "ext": "the March on Washington＝向華府進軍大遊行。",
+    "phr": [["a protest march","抗議遊行"]]
+  },
+  "memorial": {
+    "near": [["memory","n. 記憶","memorial＝紀念碑/紀念的；memory 記憶"],["memorable","adj. 難忘的","字根相同"]],
+    "gram": "可數/形容詞：a war memorial；a memorial service（追思會）。",
+    "ext": "the Lincoln Memorial＝林肯紀念堂。",
+    "phr": [["a memorial service","追思會"]]
+  },
+  "outline": {
+    "near": [["outlive","vt. 比……活得久","字首 out- 字族；outline＝概述/大綱"]],
+    "gram": "及物/名詞：outline a plan（概述）；an outline of sth（大綱）。",
+    "ext": "in outline＝大致上。",
+    "phr": [["outline a plan","概述計畫"]]
+  },
+  "racism": {
+    "near": [["racist","n. 種族主義者","racism＝種族主義（主義）；racist＝種族主義者（人）"],["racial","adj. 種族的","形容詞形式"]],
+    "gram": "不可數：fight racism（對抗種族歧視）。",
+    "ext": "institutional racism＝制度性種族歧視。",
+    "phr": [["fight racism","對抗種族歧視"]]
+  },
+  "racist": {
+    "near": [["racism","n. 種族主義","racist＝人/形容詞；racism＝主義"]],
+    "gram": "名詞/形容詞：a racist remark（種族歧視的言論）。",
+    "ext": "由 race + -ist。",
+    "phr": [["a racist remark","種族歧視的言論"]]
+  },
+  "racial": {
+    "near": [["racism","n. 種族主義","racial 形容詞；racism 名詞"],["radical","adj. 激進的","拼法有點像，意思不同"]],
+    "gram": "形容詞：racial equality／discrimination（種族的）。",
+    "ext": "racial harmony＝種族和諧。",
+    "phr": [["racial equality","種族平等"]]
+  },
+  "decisive": {
+    "near": [["decision","n. 決定","decisive 形容詞；decision 名詞；decide 動詞"],["indecisive","adj. 猶豫的","相反詞"]],
+    "gram": "形容詞：a decisive moment／victory（決定性的）；a decisive leader（果斷的）。",
+    "ext": "a decisive factor＝決定性因素。",
+    "phr": [["a decisive moment","決定性的時刻"]]
+  },
+  "civil": {
+    "near": [["civic","adj. 市民的","civil＝公民的/民事的/有禮的；civic＝市民/公民（責任）的"],["civilian","n. 平民","字根相同"]],
+    "gram": "形容詞：civil rights（公民權）；civil war（內戰）；be civil（有禮的）。",
+    "ext": "civil rights movement＝民權運動。",
+    "phr": [["civil rights","公民權利"]]
+  },
+  "grant": {
+    "near": [["grand","adj. 宏偉的","拼法近，意思不同"]],
+    "gram": "及物/名詞：grant sb sth（授予）；take sth for granted（視為理所當然）；a research grant（補助金）。",
+    "ext": "take sb/sth for granted＝不懂珍惜。",
+    "phr": [["take sth for granted","視……為理所當然"]]
+  },
+  "flame": {
+    "near": [["frame","n. 框","拼法近，意思不同"],["fame","n. 名聲","拼法近，意思不同"]],
+    "gram": "可數：in flames（著火）；burst into flames（起火）。",
+    "ext": "an old flame＝舊情人。",
+    "phr": [["burst into flames","突然起火"]]
+  },
+  "wither": {
+    "near": [["whither（古）","避免混淆","wither＝枯萎/凋零；weather 天氣（同音近）"]],
+    "gram": "不及物/及物：flowers wither（凋謝）；also『衰退』。",
+    "ext": "wither away＝逐漸凋零/消逝。",
+    "phr": [["wither away","逐漸凋零"]]
+  },
+  "captivity": {
+    "near": [["captive","n. 俘虜","captivity＝囚禁（狀態）；captive＝俘虜（人）/被囚的"]],
+    "gram": "不可數：in captivity（被囚禁中）。",
+    "ext": "相反 in the wild（野生）。",
+    "phr": [["in captivity","被囚禁"]]
+  },
+  "captive": {
+    "near": [["captivity","n. 囚禁","captive＝俘虜/被囚的；captivity＝囚禁狀態"],["capture","vt. 捕捉","字根相同"]],
+    "gram": "名詞/形容詞：hold sb captive（囚禁）；a captive audience（走不開的聽眾）。",
+    "ext": "take sb captive＝俘虜某人。",
+    "phr": [["hold sb captive","囚禁某人"]]
+  },
+  "cripple": {
+    "near": [["crumple","vt. 弄皺","拼法有點像，意思不同"]],
+    "gram": "及物：cripple sb（使傷殘）；cripple an economy（使癱瘓）。",
+    "ext": "crippling debt＝沉重到使人癱瘓的債務。",
+    "phr": [["cripple an economy","使經濟癱瘓"]]
+  },
+  "segregation": {
+    "near": [["segregate","vt. 隔離","segregation 名詞；segregate 動詞"],["integration","n. 融合","★ 意思相反：segregation 隔離；integration 融合"]],
+    "gram": "不可數：racial segregation（種族隔離）。",
+    "ext": "相反 integration。",
+    "phr": [["racial segregation","種族隔離"]]
+  },
+  "segregate": {
+    "near": [["segregation","n. 隔離","segregate 動詞；segregation 名詞"]],
+    "gram": "及物：segregate A from B（隔離）。常被動 be segregated。",
+    "ext": "= separate。",
+    "phr": [["segregate A from B","把 A 與 B 隔離"]]
+  },
+  "midst": {
+    "near": [["midst","n. 中間","in the midst of＝在……之中（正當……時）"],["mist","n. 薄霧","拼法近，意思不同"]],
+    "gram": "in the midst of sth（在……之中）；in our midst（在我們當中）。",
+    "ext": "= in the middle of。",
+    "phr": [["in the midst of","在……之中"]]
+  },
+  "exile": {
+    "near": [["exit","n. 出口","拼法近，意思不同"]],
+    "gram": "可不可數名詞/動詞：in exile（流亡中）；be exiled from（被放逐）。",
+    "ext": "go into exile＝流亡。",
+    "phr": [["in exile","流亡中"]]
+  },
+  "shameful": {
+    "near": [["shame","n. 羞恥","shameful 形容詞；shame 名詞"],["shameless","adj. 無恥的","★ shameful＝可恥的（事）；shameless＝不知羞恥的（人）"]],
+    "gram": "形容詞：a shameful act（可恥的）。",
+    "ext": "別和 shameless（厚顏無恥）混。",
+    "phr": [["a shameful act","可恥的行為"]]
+  },
+  "shame": {
+    "near": [["shameful","adj. 可恥的","shame 名詞；shameful 形容詞"]],
+    "gram": "不可數（羞恥）/單數（憾事）：What a shame!（真可惜）；put sb to shame（使相形見絀）。",
+    "ext": "Shame on you!＝你真可恥！",
+    "phr": [["What a shame!","真可惜！"]]
+  },
+  "fatigue": {
+    "near": [["fatigue","n. 疲勞","發音 /fəˈtiːɡ/；chronic fatigue＝慢性疲勞"]],
+    "gram": "不可數：suffer from fatigue（疲勞）。",
+    "ext": "metal fatigue＝金屬疲勞。",
+    "phr": [["suffer from fatigue","感到疲勞"]]
+  },
+  "mobility": {
+    "near": [["mobile","adj. 可移動的","mobility 名詞；mobile 形容詞"]],
+    "gram": "不可數：social mobility（社會流動）；upward mobility。",
+    "ext": "social mobility＝社會階層流動。",
+    "phr": [["social mobility","社會流動性"]]
+  },
+  "mobile": {
+    "near": [["mobility","n. 流動性","mobile 形容詞；mobility 名詞"]],
+    "gram": "形容詞：a mobile phone（行動電話）；be mobile（行動自如）。",
+    "ext": "美式 /ˈmoʊbəl/、英式 /ˈməʊbaɪl/。",
+    "phr": [["a mobile phone","行動電話"]]
+  },
+  "rob": {
+    "near": [["robber","n. 強盜","rob 動詞；robber 名詞；robbery 名詞（行為）"],["rub","vt. 摩擦","拼法近，意思不同"]],
+    "gram": "及物：rob sb of sth（搶奪/剝奪）；rob a bank。動詞變化 robbed。",
+    "ext": "★ rob 搶『人/地方』；steal 偷『東西』。",
+    "phr": [["rob sb of sth","剝奪某人某物"]]
+  },
+  "robber": {
+    "near": [["rob","vt. 搶劫","robber＝強盜（人）；rob 動詞；robbery 搶案"],["rubber","n. 橡膠","拼法近，意思不同"]],
+    "gram": "可數：a bank robber（銀行搶匪）。",
+    "ext": "cops and robbers＝警察抓小偷（遊戲）。",
+    "phr": [["a bank robber","銀行搶匪"]]
+  },
+  "robbery": {
+    "near": [["robber","n. 強盜","robbery＝搶劫（行為/案件）；robber＝人"]],
+    "gram": "可不可數：armed robbery（持械搶劫）；commit a robbery。",
+    "ext": "口語 It's a robbery!＝（價格）根本是搶錢！",
+    "phr": [["armed robbery","持械搶劫"]]
+  },
+  "dignity": {
+    "near": [["dignified","adj. 有尊嚴的","dignity 名詞；dignified 形容詞"]],
+    "gram": "不可數：with dignity（有尊嚴地）；human dignity（人性尊嚴）。",
+    "ext": "beneath one's dignity＝有失身分。",
+    "phr": [["with dignity","有尊嚴地"]]
+  },
+  "oppression": {
+    "near": [["oppress","vt. 壓迫","oppression 名詞；oppress 動詞"],["depression","n. 沮喪","字尾像，意思不同"]],
+    "gram": "不可數：political oppression（壓迫）。",
+    "ext": "= tyranny／persecution。",
+    "phr": [["political oppression","政治壓迫"]]
+  },
+  "oppress": {
+    "near": [["oppression","n. 壓迫","oppress 動詞；oppression 名詞"],["impress","vt. 使印象深刻","字尾 -press 相同，意思不同"]],
+    "gram": "及物，常被動 be oppressed（受壓迫）。",
+    "ext": "the oppressed＝受壓迫者。",
+    "phr": [["the oppressed","受壓迫的人"]]
+  },
+  "vicious": {
+    "near": [["viscous","adj. 黏稠的","拼法近，意思不同"],["vice","n. 惡習","字根相關"]],
+    "gram": "形容詞：a vicious attack／dog（兇殘的）；a vicious cycle（惡性循環）。",
+    "ext": "a vicious circle/cycle＝惡性循環。",
+    "phr": [["a vicious cycle","惡性循環"]]
+  },
+  "symphony": {
+    "near": [["symbol","n. 象徵","字首 sym- 相同；symphony＝交響樂"]],
+    "gram": "可數：a symphony orchestra（交響樂團）。",
+    "ext": "字首 sym-（共）+ phony（聲音）。",
+    "phr": [["a symphony orchestra","交響樂團"]]
+  },
+  "eloquence": {
+    "near": [["eloquent","adj. 雄辯的","eloquence 名詞；eloquent 形容詞"]],
+    "gram": "不可數：speak with eloquence（口才）。",
+    "ext": "= articulacy。",
+    "phr": [["speak with eloquence","口才便給地說"]]
+  },
+  "eloquent": {
+    "near": [["eloquence","n. 口才","eloquent 形容詞；eloquence 名詞"]],
+    "gram": "形容詞：an eloquent speech／speaker（雄辯的）。",
+    "ext": "副詞 eloquently。",
+    "phr": [["an eloquent speech","雄辯的演說"]]
+  },
+  "rhetorical": {
+    "near": [["rhetoric","n. 修辭","rhetorical 形容詞；rhetoric 名詞"]],
+    "gram": "形容詞：a rhetorical question（反問句，不求回答）。",
+    "ext": "rhetorical devices＝修辭手法。",
+    "phr": [["a rhetorical question","反詰問句"]]
+  },
+  "rhetoric": {
+    "near": [["rhetorical","adj. 修辭的","rhetoric 名詞；rhetorical 形容詞"]],
+    "gram": "不可數：political rhetoric（（空洞的）言辭）；the art of rhetoric（修辭術）。注意拼字 rh-。",
+    "ext": "常帶貶義『華而不實的言辭』。",
+    "phr": [["political rhetoric","政治言辭"]]
+  },
+  "conscience": {
+    "near": [["conscious","adj. 有意識的","★ 超常考：conscience＝良心（名詞）；conscious＝有意識的（形容詞）"]],
+    "gram": "可不可數：a guilty conscience（良心不安）；a clear conscience（問心無愧）。",
+    "ext": "a matter of conscience＝良心問題。",
+    "phr": [["a guilty conscience","內疚的良心"]]
+  },
+  "warrior": {
+    "near": [["worrier","n. 愛擔心的人","★ 發音近：warrior 戰士；worrier 愛操心的人"],["warn","vt. 警告","字首像，意思不同"]],
+    "gram": "可數：a brave warrior（勇士）。",
+    "ext": "a weekend warrior＝週末運動狂。",
+    "phr": [["a brave warrior","勇敢的戰士"]]
+  },
+  "go down in history": {
+    "near": [["make history","片語 創造歷史","go down in history＝載入史冊（被後世記得）"]],
+    "gram": "go down in history as sth：He'll go down in history as a hero.",
+    "ext": "強調『名留青史』。",
+    "phr": [["go down in history","名留青史"]]
+  },
+  "as long as": {
+    "near": [["so long as","片語 只要","同義；as long as＝只要（條件）；也指『長達』"]],
+    "gram": "連接詞：as long as + 子句（只要）；also as long as 10 years（長達）。",
+    "ext": "別和 as soon as（一……就）混。",
+    "phr": [["as long as + 子句","只要……"]]
+  },
+  "be heavy with": {
+    "near": [["be full of","片語 充滿","be heavy with sth＝充滿（沉甸甸地帶著某種氣氛/氣味）"]],
+    "gram": "be heavy with sth：The air was heavy with smoke.",
+    "ext": "較文學的『瀰漫、充滿』。",
+    "phr": [["be heavy with","充滿（某種氣氛）"]]
+  },
+  "live out": {
+    "near": [["live up to","片語 不辜負","live out＝實現（夢想）/度過（晚年）；live up to＝達到（期望）"]],
+    "gram": "可分片語動詞：live out one's dream（實現夢想）。",
+    "ext": "live out one's days＝度過餘生。",
+    "phr": [["live out one's dream","實現夢想"]]
+  },
+  "have yet to": {
+    "near": [["be yet to","片語 尚未","have yet to do sth＝還沒做某事（至今未）"]],
+    "gram": "have yet to do sth：We have yet to decide.（我們還沒決定）。",
+    "ext": "= have not done sth yet。",
+    "phr": [["have yet to do sth","還沒做某事"]]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "primitive": {
+    "near": [["primary","adj. 主要的","字首 prim（最初）相同；primitive＝原始的；primary 主要的"]],
+    "gram": "形容詞：primitive tools／society（原始的）。",
+    "ext": "相反 modern／advanced。",
+    "phr": [["primitive tools","原始工具"]]
+  },
+  "fiber": {
+    "near": [["fiber","n. 纖維","dietary fiber＝膳食纖維；英式拼 fibre"]],
+    "gram": "可不可數：dietary fiber；muscle fibers（肌纖維）。",
+    "ext": "optical fiber＝光纖。",
+    "phr": [["dietary fiber","膳食纖維"]]
+  },
+  "tissue": {
+    "near": [["issue","n. 議題","拼法尾段像，意思不同"]],
+    "gram": "不可數（人體組織）：muscle tissue；可數（紙巾）：a box of tissues。",
+    "ext": "connective tissue＝結締組織。",
+    "phr": [["muscle tissue","肌肉組織"]]
+  },
+  "provoke": {
+    "near": [["evoke","vt. 喚起","provoke 偏『激起（反應/怒氣）』；evoke 偏『喚起（回憶/情感）』"]],
+    "gram": "及物：provoke a reaction／anger；provoke sb into doing。",
+    "ext": "provoke debate＝引發爭論。",
+    "phr": [["provoke a reaction","激起反應"]]
+  },
+  "recent": {
+    "near": [["recently","adv. 最近","recent 形容詞；recently 副詞"],["decent","adj. 得體的","拼法近，意思不同"]],
+    "gram": "形容詞 only before noun：in recent years（近年來）。",
+    "ext": "a recent study＝近期的研究。",
+    "phr": [["in recent years","近年來"]]
+  },
+  "substantial": {
+    "near": [["substance","n. 物質","substantial 形容詞；substance 名詞"]],
+    "gram": "形容詞：a substantial amount／increase（大量/可觀的）。",
+    "ext": "副詞 substantially＝大幅地。",
+    "phr": [["a substantial amount","可觀的數量"]]
+  },
+  "unethical": {
+    "near": [["ethical","adj. 道德的","相反詞：un- 否定"]],
+    "gram": "形容詞：unethical behavior／practices（不道德的）。",
+    "ext": "相反 ethical。",
+    "phr": [["unethical behavior","不道德的行為"]]
+  },
+  "ethical": {
+    "near": [["ethics","n. 倫理","ethical 形容詞；ethics 名詞"],["ethnic","adj. 種族的","★ 拼法近：ethical 道德的；ethnic 種族的"]],
+    "gram": "形容詞：ethical issues／standards（道德的）。",
+    "ext": "ethically sourced＝符合道德地取得的。",
+    "phr": [["ethical issues","道德議題"]]
+  },
+  "ethics": {
+    "near": [["ethical","adj. 道德的","ethics 名詞；ethical 形容詞"]],
+    "gram": "複數/不可數：business ethics（商業倫理）；medical ethics。",
+    "ext": "a code of ethics＝道德準則。",
+    "phr": [["business ethics","商業倫理"]]
+  },
+  "torment": {
+    "near": [["torture","vt. 折磨","torment 偏『（精神）折磨煎熬』；torture 偏『（肉體）酷刑』"]],
+    "gram": "名詞/動詞：in torment（痛苦煎熬）；be tormented by guilt。",
+    "ext": "mental torment＝精神折磨。",
+    "phr": [["mental torment","精神折磨"]]
+  },
+  "livestock": {
+    "near": [["stock","n. 存貨","livestock＝家畜（live + stock）"]],
+    "gram": "不可數（集合）：raise livestock（養牲畜）；視為複數。",
+    "ext": "= farm animals。",
+    "phr": [["raise livestock","飼養牲畜"]]
+  },
+  "toll": {
+    "near": [["tool","n. 工具","拼法近，意思不同"],["toll","n. 通行費","multi-義：收費/傷亡人數/鐘聲"]],
+    "gram": "可數：the death toll（死亡人數）；take a toll on sth（造成損害）。",
+    "ext": "a toll road＝收費道路。",
+    "phr": [["the death toll","死亡人數"],["take a toll on","對……造成損害"]]
+  },
+  "estimate": {
+    "near": [["underestimate","vt. 低估","estimate＝估計；underestimate＝低估；overestimate＝高估"]],
+    "gram": "名詞 /ˈestɪmət/；動詞 /ˈestɪmeɪt/（estimate that…），尾音不同。",
+    "ext": "a rough estimate＝粗估。",
+    "phr": [["estimate that…","估計……"]]
+  },
+  "underestimate": {
+    "near": [["overestimate","vt. 高估","相反詞：under- ↔ over-"]],
+    "gram": "及物：underestimate sb/sth（低估）。",
+    "ext": "Never underestimate…＝切勿低估……。",
+    "phr": [["underestimate sb","低估某人"]]
+  },
+  "switch": {
+    "near": [["switch","vt./n. 轉換；開關","動詞『改變/調換』；名詞『開關』"]],
+    "gram": "不及物/及物：switch to sth（改用）；switch on/off（開/關）。",
+    "ext": "switch sides＝倒戈。",
+    "phr": [["switch to sth","改用某物"],["switch off","關掉"]]
+  },
+  "vitamin": {
+    "near": [["vital","adj. 至關重要的","字首像；vitamin 維他命；vital 關鍵的"]],
+    "gram": "可數：take vitamins（補充維他命）。美式 /ˈvaɪtəmɪn/。",
+    "ext": "vitamin C／D 等。",
+    "phr": [["take vitamins","補充維他命"]]
+  },
+  "mineral": {
+    "near": [["miner","n. 礦工","mineral＝礦物質；miner＝礦工（人）"]],
+    "gram": "可數：vitamins and minerals；mineral water（礦泉水）。",
+    "ext": "mineral resources＝礦產資源。",
+    "phr": [["vitamins and minerals","維他命與礦物質"]]
+  },
+  "concern": {
+    "near": [["concerning","prep. 關於","concern 名詞/動詞；concerning 介系詞/形容詞"],["concert","n. 音樂會","拼法近，意思不同"]],
+    "gram": "名詞/動詞：a cause for concern；concern about sth；be concerned about（擔心）。",
+    "ext": "To whom it may concern＝（書信）敬啟者。",
+    "phr": [["be concerned about","擔心……"]]
+  },
+  "concerning": {
+    "near": [["concern","n. 擔憂","concerning 介系詞（關於）；concern 名詞/動詞"]],
+    "gram": "介系詞：questions concerning sth（關於……）。also 形容詞『令人擔憂的』。",
+    "ext": "= about／regarding。",
+    "phr": [["concerning sth","關於……"]]
+  },
+  "infrastructure": {
+    "near": [["structure","n. 結構","infrastructure＝基礎建設（infra-＝下）；structure 結構"]],
+    "gram": "不可數：build/improve infrastructure。",
+    "ext": "public infrastructure＝公共基礎建設。",
+    "phr": [["build infrastructure","建設基礎設施"]]
+  },
+  "quantity": {
+    "near": [["quality","n. 品質","★ 別混：quantity 數量；quality 品質"]],
+    "gram": "可不可數：a large quantity of sth；in large quantities（大量）。",
+    "ext": "quantity over quality＝重量不重質。",
+    "phr": [["a large quantity of","大量的……"]]
+  },
+  "genetically": {
+    "near": [["genetic","adj. 基因的","genetically 副詞；genetic 形容詞"]],
+    "gram": "副詞：genetically modified (GM)（基因改造的）。",
+    "ext": "genetically identical＝基因完全相同的。",
+    "phr": [["genetically modified","基因改造的"]]
+  },
+  "genetic": {
+    "near": [["gene","n. 基因","genetic 形容詞；gene 名詞"]],
+    "gram": "形容詞：genetic disorders／engineering（基因的）。",
+    "ext": "genetic engineering＝基因工程。",
+    "phr": [["genetic engineering","基因工程"]]
+  },
+  "gene": {
+    "near": [["genetic","adj. 基因的","gene 名詞；genetic 形容詞"],["jean(s)","n. 牛仔褲","同音 /dʒiːn/，意思不同"]],
+    "gram": "可數：a dominant gene（顯性基因）。",
+    "ext": "It's in his genes.＝這是他的天性/遺傳。",
+    "phr": [["a dominant gene","顯性基因"]]
+  },
+  "latter": {
+    "near": [["former","n. 前者","★ 相對：the former（前者）↔ the latter（後者）"],["later","adv. 稍後","★ 拼法近：latter 後者；later 稍後"]],
+    "gram": "the latter（兩者中的後者）；形容詞 the latter half（後半）。",
+    "ext": "搭 the former 使用。",
+    "phr": [["the latter","後者"]]
+  },
+  "induce": {
+    "near": [["introduce","vt. 介紹","字尾 -duce 相同，意思不同"],["reduce","vt. 減少","字尾 -duce 相同，意思不同"]],
+    "gram": "及物：induce sb to do sth（誘使）；induce sleep／labor（引起）。",
+    "ext": "induced labor＝催生。",
+    "phr": [["induce sb to do sth","誘使某人做某事"]]
+  },
+  "allergic": {
+    "near": [["allergy","n. 過敏","allergic 形容詞；allergy 名詞"]],
+    "gram": "be allergic to sth（對……過敏）。",
+    "ext": "比喻 be allergic to＝非常討厭。",
+    "phr": [["be allergic to sth","對……過敏"]]
+  },
+  "allergy": {
+    "near": [["allergic","adj. 過敏的","allergy 名詞；allergic 形容詞"]],
+    "gram": "可數：a food allergy；have an allergy to sth。",
+    "ext": "seasonal allergies＝季節性過敏。",
+    "phr": [["a food allergy","食物過敏"]]
+  },
+  "reaction": {
+    "near": [["react","vi. 反應","reaction 名詞；react 動詞"]],
+    "gram": "可數：a reaction to sth；a chemical reaction。",
+    "ext": "an allergic reaction＝過敏反應。",
+    "phr": [["a reaction to sth","對……的反應"]]
+  },
+  "react": {
+    "near": [["reaction","n. 反應","react 動詞；reaction 名詞"]],
+    "gram": "不及物：react to sth（回應）；react with sth（起化學反應）。",
+    "ext": "react badly＝反應不佳。",
+    "phr": [["react to sth","對……做出反應"]]
+  },
+  "somewhat": {
+    "near": [["somehow","adv. 不知怎地","★ somewhat＝有幾分（程度）；somehow＝設法/不知怎地"]],
+    "gram": "副詞：somewhat different（有點不同）。",
+    "ext": "= a little／rather。",
+    "phr": [["somewhat different","有點不同"]]
+  },
+  "alter": {
+    "near": [["altar","n. 祭壇","★ 同音 /ˈɔːltər/：alter 改變；altar 祭壇"]],
+    "gram": "及物/不及物：alter a plan／one's appearance（改動）。",
+    "ext": "名詞 alteration＝（衣服）修改。",
+    "phr": [["alter a plan","更改計畫"]]
+  },
+  "suit": {
+    "near": [["suitable","adj. 合適的","suit 動詞/名詞；suitable 形容詞"]],
+    "gram": "及物：suit sb（合某人意/適合）；suit yourself（隨你便）。名詞『西裝/訴訟』。",
+    "ext": "follow suit＝跟著做。",
+    "phr": [["suit sb","適合某人"]]
+  },
+  "suitable": {
+    "near": [["suit","vt. 適合","suitable 形容詞；suit 動詞"],["sustainable","adj. 永續的","拼法有點像，意思不同"]],
+    "gram": "be suitable for sth/sb（適合的）。",
+    "ext": "相反 unsuitable。",
+    "phr": [["be suitable for sth","適合……"]]
+  },
+  "scale": {
+    "near": [["scale","n. 規模；秤；鱗","多義：規模、磅秤、刻度、魚鱗"]],
+    "gram": "可數：on a large scale（大規模地）；a scale of 1 to 10。",
+    "ext": "economies of scale＝規模經濟。",
+    "phr": [["on a large scale","大規模地"]]
+  },
+  "comprehensive": {
+    "near": [["comprehend","vt. 理解","字根相關；comprehensive＝全面的；comprehend 理解"],["comprehensible","adj. 可理解的","★ 別混：comprehensive 全面的；comprehensible 可理解的"]],
+    "gram": "形容詞：a comprehensive guide／review（詳盡的）。",
+    "ext": "comprehensive insurance＝全險。",
+    "phr": [["a comprehensive guide","詳盡的指南"]]
+  },
+  "have...at heart": {
+    "near": [["care about","片語 在乎","have sb's interests at heart＝真心為某人著想"]],
+    "gram": "have sth/sb's interests at heart：She has your best interests at heart.",
+    "ext": "表『由衷關心』。",
+    "phr": [["have sb's interests at heart","真心為某人著想"]]
+  },
+  "rest assured": {
+    "near": [["be assured","片語 放心","rest assured (that)…＝儘管放心（……）"]],
+    "gram": "祈使/固定片語：Rest assured that we'll help.",
+    "ext": "強調『保證、請放心』。",
+    "phr": [["rest assured that…","儘管放心……"]]
+  },
+  "better still": {
+    "near": [["even better","片語 更好的是","better still＝更好的是（補充更佳選項）"]],
+    "gram": "插入語放句首：Better still, it's free.",
+    "ext": "相對 worse still。",
+    "phr": [["Better still, …","更好的是，……"]]
+  },
+  "take a...toll": {
+    "near": [["take a toll on","片語 造成損害","take a heavy toll (on sth)＝造成重大損害"]],
+    "gram": "take a (heavy/high) toll on sth：Stress takes a toll on health.",
+    "ext": "強調『日積月累的損害』。",
+    "phr": [["take a toll on","對……造成損害"]]
+  },
+  "in theory": {
+    "near": [["in practice","片語 實際上","★ 相對：in theory（理論上）↔ in practice（實際上）"]],
+    "gram": "插入語放句首/句尾：In theory, it works.",
+    "ext": "常與 in practice 對照。",
+    "phr": [["In theory, …","理論上，……"]]
+  },
+  "at a price": {
+    "near": [["at any cost","片語 不惜代價","at a price＝需付出代價；（也指『以高價』）"]],
+    "gram": "片語放句尾：Success comes at a price.",
+    "ext": "強調『有代價的』。",
+    "phr": [["come at a price","需付出代價"]]
+  },
+  "jump to conclusions": {
+    "near": [["make assumptions","片語 妄加假設","jump to conclusions＝（未經查證）妄下結論"]],
+    "gram": "固定片語：Don't jump to conclusions.",
+    "ext": "勸人『別太快下定論』。",
+    "phr": [["jump to conclusions","妄下結論"]]
+  },
+  "keep a(n) (...) eye on…": {
+    "near": [["keep an eye out for","片語 留意","keep an eye on＝看顧/留意（既有對象）；keep an eye out for＝（主動）留意尋找"]],
+    "gram": "keep a close eye on sth/sb（密切注意）。",
+    "ext": "= watch over／monitor。",
+    "phr": [["keep an eye on","看顧；留意"]]
+  }
+}

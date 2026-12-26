@@ -1,0 +1,797 @@
+{
+  "differ": {
+    "near": [
+      [
+        "differ",
+        "vi. 不同",
+        "differ from（與……不同）；differ on/about（意見不合）"
+      ],
+      [
+        "defer",
+        "vi. 推遲",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "不及物：A differs from B；I beg to differ（恕我不同意）。",
+    "ext": "名詞 difference；形容詞 different。",
+    "phr": [
+      [
+        "differ from",
+        "與……不同"
+      ]
+    ]
+  },
+  "differentiate": {
+    "near": [
+      [
+        "differ",
+        "vi. 不同",
+        "differentiate＝區分（A 與 B）；differ＝（本身）不同"
+      ]
+    ],
+    "gram": "differentiate between A and B／differentiate A from B（區分）。",
+    "ext": "= distinguish／tell apart。",
+    "phr": [
+      [
+        "differentiate between A and B",
+        "區分 A 與 B"
+      ]
+    ]
+  },
+  "crew": {
+    "near": [
+      [
+        "crow",
+        "n. 烏鴉",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "可數（集合名詞）：the crew of a ship（全體船員）；a film crew。",
+    "ext": "cabin crew＝機艙組員。",
+    "phr": [
+      [
+        "a film crew",
+        "電影工作團隊"
+      ]
+    ]
+  },
+  "sailor": {
+    "near": [
+      [
+        "sail",
+        "vi. 航行",
+        "sailor＝水手（人）；sail 動詞/名詞（帆）"
+      ]
+    ],
+    "gram": "可數：an experienced sailor。",
+    "ext": "= seaman／mariner。",
+    "phr": [
+      [
+        "an experienced sailor",
+        "經驗豐富的水手"
+      ]
+    ]
+  },
+  "sail": {
+    "near": [
+      [
+        "sale",
+        "n. 拍賣",
+        "★ 同音 /seɪl/：sail 航行/帆；sale 出售"
+      ],
+      [
+        "sailor",
+        "n. 水手",
+        "sail 動詞；sailor 名詞"
+      ]
+    ],
+    "gram": "不及物/名詞：sail across the ocean；set sail（啟航）。",
+    "ext": "smooth sailing＝一帆風順。",
+    "phr": [
+      [
+        "set sail",
+        "啟航"
+      ]
+    ]
+  },
+  "settle": {
+    "near": [
+      [
+        "settlement",
+        "n. 協議；聚落",
+        "settle 動詞；settlement 名詞"
+      ]
+    ],
+    "gram": "不及物/及物：settle in a place（定居）；settle a dispute（解決）；settle down（安頓）。",
+    "ext": "settle down＝安定下來。",
+    "phr": [
+      [
+        "settle a dispute",
+        "解決爭端"
+      ],
+      [
+        "settle down",
+        "安頓下來"
+      ]
+    ]
+  },
+  "settlement": {
+    "near": [
+      [
+        "settle",
+        "vi. 定居",
+        "settlement 名詞；settle 動詞"
+      ]
+    ],
+    "gram": "可不可數：reach a settlement（達成協議）；an early settlement（聚落）。",
+    "ext": "a peace settlement＝和平協議。",
+    "phr": [
+      [
+        "reach a settlement",
+        "達成協議"
+      ]
+    ]
+  },
+  "settler": {
+    "near": [
+      [
+        "settle",
+        "vi. 定居",
+        "settler＝移民/殖民者（人）；settle 動詞"
+      ]
+    ],
+    "gram": "可數：early settlers（早期移民）。",
+    "ext": "= colonist／pioneer。",
+    "phr": [
+      [
+        "early settlers",
+        "早期移民"
+      ]
+    ]
+  },
+  "possess": {
+    "near": [
+      [
+        "possession",
+        "n. 擁有",
+        "possess 動詞；possession 名詞"
+      ]
+    ],
+    "gram": "及物（無進行式）：possess sth（擁有/具有）。較正式。",
+    "ext": "What possessed you?＝你是鬼迷心竅了嗎？",
+    "phr": [
+      [
+        "possess sth",
+        "擁有／具有某物"
+      ]
+    ]
+  },
+  "possession": {
+    "near": [
+      [
+        "possess",
+        "vt. 擁有",
+        "possession 名詞；possess 動詞"
+      ]
+    ],
+    "gram": "可不可數：in possession of sth（擁有）；personal possessions（私人物品）。",
+    "ext": "Possession is nine-tenths of the law.（佔有為王）。",
+    "phr": [
+      [
+        "in possession of sth",
+        "擁有某物"
+      ]
+    ]
+  },
+  "exceptional": {
+    "near": [
+      [
+        "exception",
+        "n. 例外",
+        "exceptional 形容詞；exception 名詞"
+      ],
+      [
+        "exceptionally",
+        "adv. 格外地",
+        "副詞形式"
+      ]
+    ],
+    "gram": "形容詞：exceptional talent（傑出的/罕見的）。",
+    "ext": "= outstanding／remarkable。",
+    "phr": [
+      [
+        "exceptional talent",
+        "非凡的才華"
+      ]
+    ]
+  },
+  "exception": {
+    "near": [
+      [
+        "exceptional",
+        "adj. 傑出的",
+        "exception 名詞；exceptional 形容詞"
+      ]
+    ],
+    "gram": "可不可數：with the exception of（除……之外）；make an exception（破例）。",
+    "ext": "The exception proves the rule.（有例外才顯出規則）。",
+    "phr": [
+      [
+        "with the exception of",
+        "除了……之外"
+      ],
+      [
+        "make an exception",
+        "破例"
+      ]
+    ]
+  },
+  "strategic": {
+    "near": [
+      [
+        "strategy",
+        "n. 策略",
+        "strategic 形容詞；strategy 名詞"
+      ]
+    ],
+    "gram": "形容詞：a strategic location／decision（戰略性的）。",
+    "ext": "副詞 strategically。",
+    "phr": [
+      [
+        "a strategic location",
+        "戰略性位置"
+      ]
+    ]
+  },
+  "opposite": {
+    "near": [
+      [
+        "oppose",
+        "vt. 反對",
+        "opposite 形容詞/名詞/介系詞；oppose 動詞"
+      ],
+      [
+        "apposite",
+        "adj. 貼切的",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "形容詞（the opposite direction）/名詞（the opposite）/介系詞（opposite the bank＝在對面）。",
+    "ext": "Opposites attract.＝異性相吸。",
+    "phr": [
+      [
+        "the opposite direction",
+        "反方向"
+      ]
+    ]
+  },
+  "core": {
+    "near": [
+      [
+        "core",
+        "n. 核心",
+        "the core of sth＝核心；to the core＝徹底地"
+      ],
+      [
+        "corps",
+        "n. 兵團",
+        "同音 /kɔːr/，意思不同"
+      ]
+    ],
+    "gram": "可數：the core of sth；core values（核心價值）。",
+    "ext": "rotten to the core＝壞到骨子裡。",
+    "phr": [
+      [
+        "the core of sth",
+        "……的核心"
+      ],
+      [
+        "core values",
+        "核心價值"
+      ]
+    ]
+  },
+  "considerably": {
+    "near": [
+      [
+        "considerable",
+        "adj. 相當大的",
+        "considerably 副詞；considerable 形容詞"
+      ],
+      [
+        "considerately",
+        "adv. 體貼地",
+        "★ 別混：considerably 相當地；considerately 體貼地"
+      ]
+    ],
+    "gram": "副詞：considerably higher（相當地高）。",
+    "ext": "= significantly／substantially。",
+    "phr": [
+      [
+        "considerably higher",
+        "高出許多"
+      ]
+    ]
+  },
+  "considerable": {
+    "near": [
+      [
+        "considerate",
+        "adj. 體貼的",
+        "★ considerable＝相當大的；considerate＝體貼的"
+      ]
+    ],
+    "gram": "形容詞：a considerable amount（相當大的）。",
+    "ext": "= significant／substantial。",
+    "phr": [
+      [
+        "a considerable amount",
+        "相當大的數量"
+      ]
+    ]
+  },
+  "densely": {
+    "near": [
+      [
+        "dense",
+        "adj. 密集的",
+        "densely 副詞；dense 形容詞"
+      ]
+    ],
+    "gram": "副詞：densely populated（人口稠密的）。",
+    "ext": "相反 sparsely（稀疏地）。",
+    "phr": [
+      [
+        "densely populated",
+        "人口稠密的"
+      ]
+    ]
+  },
+  "dense": {
+    "near": [
+      [
+        "density",
+        "n. 密度",
+        "dense 形容詞；density 名詞"
+      ],
+      [
+        "tense",
+        "adj. 緊張的",
+        "韻腳像，意思不同"
+      ]
+    ],
+    "gram": "形容詞：dense fog／forest（濃密的）。口語也指『（人）遲鈍』。",
+    "ext": "dense traffic＝車流密集。",
+    "phr": [
+      [
+        "dense fog",
+        "濃霧"
+      ]
+    ]
+  },
+  "density": {
+    "near": [
+      [
+        "dense",
+        "adj. 密集的",
+        "density 名詞；dense 形容詞"
+      ]
+    ],
+    "gram": "不可數：population density（人口密度）。",
+    "ext": "高中物理也用 density（密度）。",
+    "phr": [
+      [
+        "population density",
+        "人口密度"
+      ]
+    ]
+  },
+  "majestic": {
+    "near": [
+      [
+        "majesty",
+        "n. 莊嚴",
+        "majestic 形容詞；majesty 名詞"
+      ],
+      [
+        "magic",
+        "adj. 魔法的",
+        "字首像，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a majestic mountain／view（雄偉的）。",
+    "ext": "= grand／magnificent。",
+    "phr": [
+      [
+        "a majestic mountain",
+        "雄偉的山"
+      ]
+    ]
+  },
+  "majesty": {
+    "near": [
+      [
+        "majestic",
+        "adj. 雄偉的",
+        "majesty 名詞；majestic 形容詞"
+      ]
+    ],
+    "gram": "不可數（莊嚴）；Your Majesty＝陛下（尊稱）。",
+    "ext": "His/Her Majesty＝國王/女王陛下。",
+    "phr": [
+      [
+        "Your Majesty",
+        "陛下"
+      ]
+    ]
+  },
+  "soar": {
+    "near": [
+      [
+        "sore",
+        "adj. 痠痛的",
+        "★ 同音 /sɔːr/：soar 高飛/飆升；sore 痠痛的"
+      ],
+      [
+        "sour",
+        "adj. 酸的",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "不及物：prices soar（飆漲）；eagles soar（翱翔）。",
+    "ext": "soaring temperatures＝飆高的氣溫。",
+    "phr": [
+      [
+        "prices soar",
+        "價格飆漲"
+      ]
+    ]
+  },
+  "valley": {
+    "near": [
+      [
+        "value",
+        "n. 價值",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "可數：a deep valley（山谷）。",
+    "ext": "Silicon Valley＝矽谷。",
+    "phr": [
+      [
+        "a deep valley",
+        "深谷"
+      ]
+    ]
+  },
+  "stream": {
+    "near": [
+      [
+        "steam",
+        "n. 蒸氣",
+        "★ 拼法近：stream 溪流/串流；steam 蒸氣"
+      ]
+    ],
+    "gram": "可數名詞/動詞：a mountain stream；stream a movie（串流播放）。",
+    "ext": "a stream of sth＝一連串……。",
+    "phr": [
+      [
+        "a mountain stream",
+        "山間小溪"
+      ]
+    ]
+  },
+  "stark": {
+    "near": [
+      [
+        "stark",
+        "adj. 鮮明的",
+        "a stark contrast＝強烈對比；also『荒涼/赤裸』"
+      ],
+      [
+        "start",
+        "vi. 開始",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a stark contrast／difference（鮮明的）。副詞 stark naked（全裸）。",
+    "ext": "in stark contrast to＝與……形成鮮明對比。",
+    "phr": [
+      [
+        "a stark contrast",
+        "鮮明的對比"
+      ]
+    ]
+  },
+  "lively": {
+    "near": [
+      [
+        "live",
+        "adj. 現場的",
+        "lively＝活潑的（形容詞，注意不是副詞）；live 現場的"
+      ],
+      [
+        "likely",
+        "adj. 可能的",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a lively discussion／city（熱烈的/有活力的）。",
+    "ext": "lively 雖以 -ly 結尾卻是形容詞。",
+    "phr": [
+      [
+        "a lively discussion",
+        "熱烈的討論"
+      ]
+    ]
+  },
+  "cattle": {
+    "near": [
+      [
+        "kettle",
+        "n. 水壺",
+        "★ 拼法近：cattle 牛（群）；kettle 水壺"
+      ]
+    ],
+    "gram": "集合名詞，恆複數：The cattle are grazing.（不說 a cattle；一頭牛是 a cow/head of cattle）。",
+    "ext": "ten head of cattle＝十頭牛。",
+    "phr": [
+      [
+        "a herd of cattle",
+        "一群牛"
+      ]
+    ]
+  },
+  "agricultural": {
+    "near": [
+      [
+        "agriculture",
+        "n. 農業",
+        "agricultural 形容詞；agriculture 名詞"
+      ]
+    ],
+    "gram": "形容詞：agricultural products／land（農業的）。",
+    "ext": "agricultural 的 ch 發 /k/。",
+    "phr": [
+      [
+        "agricultural products",
+        "農產品"
+      ]
+    ]
+  },
+  "exceed": {
+    "near": [
+      [
+        "exceed",
+        "vt. 超過",
+        "exceed expectations＝超出預期；形容詞 excessive（過度的）"
+      ],
+      [
+        "succeed",
+        "vi. 成功",
+        "字尾 -ceed 相同，意思不同"
+      ]
+    ],
+    "gram": "及物：exceed the limit／expectations。",
+    "ext": "exceed the speed limit＝超速。",
+    "phr": [
+      [
+        "exceed expectations",
+        "超出預期"
+      ]
+    ]
+  },
+  "gorgeous": {
+    "near": [
+      [
+        "gorge",
+        "n. 峽谷",
+        "字首像，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a gorgeous view／dress（絢麗的/極美的）。",
+    "ext": "口語盛讚『美極了』。",
+    "phr": [
+      [
+        "a gorgeous view",
+        "絢麗的景色"
+      ]
+    ]
+  },
+  "lush": {
+    "near": [
+      [
+        "flush",
+        "vt. 沖洗",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "形容詞：lush greenery／vegetation（蒼翠茂盛的）。",
+    "ext": "lush green hills＝蒼翠的山丘。",
+    "phr": [
+      [
+        "lush vegetation",
+        "茂盛的植被"
+      ]
+    ]
+  },
+  "bustling": {
+    "near": [
+      [
+        "bustle",
+        "vi. 忙碌",
+        "bustling 形容詞；bustle 動詞/名詞"
+      ],
+      [
+        "rustling",
+        "adj. 沙沙響的",
+        "拼法近，意思不同"
+      ]
+    ],
+    "gram": "形容詞：a bustling market／city（熙來攘往的）。",
+    "ext": "bustling with activity＝熱鬧非凡。",
+    "phr": [
+      [
+        "a bustling market",
+        "熙攘的市場"
+      ]
+    ]
+  },
+  "bustle": {
+    "near": [
+      [
+        "bustling",
+        "adj. 繁忙的",
+        "bustle 動詞/名詞；bustling 形容詞"
+      ]
+    ],
+    "gram": "不及物/名詞：bustle about（忙進忙出）；the hustle and bustle（熙攘喧囂）。",
+    "ext": "hustle and bustle＝繁忙喧鬧。",
+    "phr": [
+      [
+        "the hustle and bustle",
+        "繁忙喧囂"
+      ]
+    ]
+  },
+  "mighty": {
+    "near": [
+      [
+        "might",
+        "n. 力量",
+        "mighty 形容詞；might 名詞/助動詞"
+      ]
+    ],
+    "gram": "形容詞：a mighty river／empire（強大的/巨大的）。",
+    "ext": "The pen is mightier than the sword.（筆勝於劍）。",
+    "phr": [
+      [
+        "a mighty river",
+        "浩蕩的大河"
+      ]
+    ]
+  },
+  "mountainous": {
+    "near": [
+      [
+        "mountain",
+        "n. 山",
+        "mountainous 形容詞；mountain 名詞"
+      ]
+    ],
+    "gram": "形容詞：a mountainous region（多山的）。",
+    "ext": "also『（數量）龐大的』：mountainous debts。",
+    "phr": [
+      [
+        "a mountainous region",
+        "多山的地區"
+      ]
+    ]
+  },
+  "take a look at": {
+    "near": [
+      [
+        "have a look at",
+        "片語 看一看",
+        "同義；take/have a look at＝看一下、檢視"
+      ]
+    ],
+    "gram": "take a (closer) look at sth：Take a look at this.",
+    "ext": "= examine／check。",
+    "phr": [
+      [
+        "take a look at",
+        "看一看；檢視"
+      ]
+    ]
+  },
+  "be worlds apart": {
+    "near": [
+      [
+        "be poles apart",
+        "片語 天差地遠",
+        "同義；be worlds apart＝有天壤之別"
+      ]
+    ],
+    "gram": "固定片語：Their views are worlds apart.",
+    "ext": "強調『差異極大』。",
+    "phr": [
+      [
+        "be worlds apart",
+        "有天壤之別"
+      ]
+    ]
+  },
+  "by contrast": {
+    "near": [
+      [
+        "in contrast",
+        "片語 相較之下",
+        "同義；by/in contrast＝相比之下（表對比）"
+      ]
+    ],
+    "gram": "連接副詞放句首：By contrast, the south is dry.",
+    "ext": "by contrast with＝與……相比。",
+    "phr": [
+      [
+        "By contrast, …",
+        "相較之下，……"
+      ]
+    ]
+  },
+  "make up": {
+    "near": [
+      [
+        "make up for",
+        "片語 彌補",
+        "★ make up＝構成/編造/和好/化妝；make up for＝彌補"
+      ]
+    ],
+    "gram": "多義片語：make up 60%（佔）；make up a story（編造）；make up (with sb)（和好）。",
+    "ext": "被動 be made up of＝由……組成。",
+    "phr": [
+      [
+        "make up 60%",
+        "佔 60%"
+      ],
+      [
+        "be made up of",
+        "由……組成"
+      ]
+    ]
+  },
+  "from far and wide": {
+    "near": [
+      [
+        "from all over",
+        "片語 從各地",
+        "同義；from far and wide＝從四面八方"
+      ]
+    ],
+    "gram": "副詞片語：People came from far and wide.",
+    "ext": "強調『從遠近各地』。",
+    "phr": [
+      [
+        "from far and wide",
+        "從四面八方"
+      ]
+    ]
+  },
+  "make for": {
+    "near": [
+      [
+        "make up",
+        "片語 構成",
+        "make for sth＝造成/有助於（也指『走向』）"
+      ]
+    ],
+    "gram": "片語動詞：make for a better future（有助於）；make for the exit（走向）。",
+    "ext": "makes for good reading＝很值得一讀。",
+    "phr": [
+      [
+        "make for a better future",
+        "有助於更好的未來"
+      ]
+    ]
+  }
+}
