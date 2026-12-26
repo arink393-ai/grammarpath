@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: valuable (adj.); meaning: 貴重的；有價值的; example: This ring is very valuable.; 這枚戒指非常貴重。
+Cell 2: damage (v./n.); meaning: 損害; example: The typhoon damaged many houses.; 颱風損壞了很多房子。
+Cell 3: peak (n./v.); meaning: 頂峰；達到高峰; example: Traffic is at its peak around 6 p.m.; 交通在晚上六點左右達到高峰。
+Cell 4: yam (n.); meaning: 山藥；番薯; example: Sweet potatoes are also called yams.; 番薯也被稱為 yam。
+Cell 5: cloudy (adj.); meaning: 多雲的; example: It's cloudy today.; 今天多雲。
+Cell 6: flu (n.); meaning: 流行性感冒; example: I caught the flu last week.; 我上週得了流感。
+Cell 7: appearance (n.); meaning: 外表；出現; example: Don't judge people by their appearance.; 不要以貌取人。
+Cell 8: pray (v.); meaning: 祈禱; example: People pray at the temple.; 人們在廟裡祈禱。
+Cell 9: local (adj.); meaning: 當地的; example: Let's try the local food.; 我們來嘗嘗當地的食物吧。
+Cell 10: niece (n.); meaning: 姪女；外甥女; example: My niece loves drawing.; 我的姪女喜歡畫畫。
+Cell 11: daily (adj./adv.); meaning: 每日的; example: Exercise is part of my daily life.; 運動是我日常生活的一部分。
+Cell 12: boil (v.); meaning: 煮沸; example: Water boils at 100°C.; 水在攝氏一百度沸騰。

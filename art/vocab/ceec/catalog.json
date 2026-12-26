@@ -14641,6 +14641,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "valuable": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "貴重的；有價值的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "damage": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "損害",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peak": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "頂峰；達到高峰",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yam": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "山藥；番薯",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cloudy": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "多雲的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flu": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "流行性感冒",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "appearance": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "外表；出現",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pray": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "祈禱",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "local": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "當地的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "niece": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "姪女；外甥女",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "daily": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "每日的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boil": {
+      "file": "art/vocab/ceec/sheet-a3ebefb6c5b5.webp",
+      "status": "reviewed",
+      "alt": "煮沸",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tongue": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "舌頭",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strict": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "嚴格的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bun": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "小圓麵包；包子",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "earn": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "賺",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "anytime": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "任何時候",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "typical": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "典型的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "realize": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "了解；實現",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spoon": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "湯匙",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chapter": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "章節",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ease": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "輕鬆；容易",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "folk": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "人們；民間的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trade": {
+      "file": "art/vocab/ceec/sheet-b0bdeacc9b05.webp",
+      "status": "reviewed",
+      "alt": "貿易；交換",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "duty": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "責任；職責",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chain": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "鏈子；連鎖店",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "effort": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "努力",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sandwich": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "三明治",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "solve": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "解決",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "patient": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "有耐心的；病人",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "post": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "郵件；職位；張貼",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ideal": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "理想的；理想",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "China": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "中國",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shut": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "關閉",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "found": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "創立",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "culture": {
+      "file": "art/vocab/ceec/sheet-b00c8b872001.webp",
+      "status": "reviewed",
+      "alt": "文化",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "excuse": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "藉口；原諒",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drama": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "戲劇",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "personality": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "個性",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nearby": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "附近的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "religion": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "宗教",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "burn": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "燃燒；燙傷",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "concern": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "擔心；關心",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "selfish": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "自私的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "policy": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "政策；保單",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "direction": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "方向",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comb": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "梳子；梳",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "energy": {
+      "file": "art/vocab/ceec/sheet-7448a327ad48.webp",
+      "status": "reviewed",
+      "alt": "能量；精力",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tongue (n.); meaning: 舌頭; example: The dog stuck out its tongue.; 那隻狗吐出了舌頭。
+Cell 2: strict (adj.); meaning: 嚴格的; example: Our teacher is strict but fair.; 我們老師很嚴格但很公平。
+Cell 3: bun (n.); meaning: 小圓麵包；包子; example: I had a steamed bun for breakfast.; 我早餐吃了一個包子。
+Cell 4: earn (v.); meaning: 賺; example: He earns money by teaching.; 他靠教書賺錢。
+Cell 5: anytime (adv.); meaning: 任何時候; example: Call me anytime.; 隨時打給我。
+Cell 6: typical (adj.); meaning: 典型的; example: This is a typical Taiwanese breakfast.; 這是典型的台灣早餐。
+Cell 7: realize (v.); meaning: 了解；實現; example: I didn't realize it was so late.; 我沒發現已經這麼晚了。
+Cell 8: spoon (n.); meaning: 湯匙; example: Eat your soup with a spoon.; 用湯匙喝湯。
+Cell 9: chapter (n.); meaning: 章節; example: Please read Chapter 3 for homework.; 回家請讀第三章。
+Cell 10: ease (n.); meaning: 輕鬆；容易; example: He finished the test with ease.; 他輕鬆地完成了考試。
+Cell 11: folk (n./adj.); meaning: 人們；民間的; example: We sang some old folk songs.; 我們唱了幾首老民謠。
+Cell 12: trade (n./v.); meaning: 貿易；交換; example: Taiwan trades with many countries.; 台灣和許多國家貿易往來。

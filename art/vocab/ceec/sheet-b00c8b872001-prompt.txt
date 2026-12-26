@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: duty (n.); meaning: 責任；職責; example: It's our duty to protect the Earth.; 保護地球是我們的責任。
+Cell 2: chain (n./v.); meaning: 鏈子；連鎖店; example: The store is part of a big chain.; 這家店是大型連鎖店之一。
+Cell 3: effort (n.); meaning: 努力; example: Learning English takes effort.; 學英文需要努力。
+Cell 4: sandwich (n.); meaning: 三明治; example: I made a sandwich for lunch.; 我做了一個三明治當午餐。
+Cell 5: solve (v.); meaning: 解決; example: Can you solve this problem?; 你能解決這個問題嗎？
+Cell 6: patient (adj./n.); meaning: 有耐心的；病人; example: Be patient with children.; 對孩子要有耐心。
+Cell 7: post (n./v.); meaning: 郵件；職位；張貼; example: She posted a photo online.; 她在網路上貼了一張照片。
+Cell 8: ideal (adj./n.); meaning: 理想的；理想; example: This is an ideal place for a picnic.; 這裡是野餐的理想地點。
+Cell 9: China (n.); meaning: 中國; example: The Great Wall is in China.; 長城在中國。
+Cell 10: shut (v.); meaning: 關閉; example: Shut the door, please.; 請關門。
+Cell 11: found (v.); meaning: 創立; example: The company was founded in 1998.; 這家公司創立於 1998 年。
+Cell 12: culture (n.); meaning: 文化; example: I'm interested in Japanese culture.; 我對日本文化有興趣。
