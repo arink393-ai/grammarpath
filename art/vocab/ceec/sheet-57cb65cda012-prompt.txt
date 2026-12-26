@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: disgust (n./v.); meaning: 厭惡; example: She looked at the food with disgust.; 她厭惡地看著那些食物。
+Cell 2: capacity (n.); meaning: 容量；能力; example: The stadium has a capacity of 50,000.; 這座體育場可容納五萬人。
+Cell 3: muddy (adj.); meaning: 泥濘的; example: The road is muddy after the rain.; 雨後路很泥濘。
+Cell 4: creativity (n.); meaning: 創造力; example: Art encourages creativity.; 藝術能激發創造力。
+Cell 5: regulation (n.); meaning: 規定; example: We must follow the regulations.; 我們必須遵守規定。
+Cell 6: behavior (n.); meaning: 行為; example: His behavior was rude.; 他的行為很無禮。
+Cell 7: concerning (prep.); meaning: 關於; example: I have a question concerning the homework.; 我有一個關於作業的問題。
+Cell 8: percent (n.); meaning: 百分之…; example: Sixty percent of the students are girls.; 百分之六十的學生是女生。
+Cell 9: install (v.); meaning: 安裝; example: He installed a new program.; 他安裝了新的程式。
+Cell 10: delightful (adj.); meaning: 令人愉快的; example: We had a delightful evening.; 我們度過了一個愉快的夜晚。
+Cell 11: charity (n.); meaning: 慈善；慈善機構; example: She gives money to charity.; 她捐錢給慈善機構。
+Cell 12: aspect (n.); meaning: 方面; example: We discussed every aspect of the problem.; 我們討論了這個問題的各個面向。

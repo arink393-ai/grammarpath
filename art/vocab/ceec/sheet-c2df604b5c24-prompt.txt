@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: adopt (v.); meaning: 採用；收養; example: They adopted a baby girl.; 他們收養了一個女嬰。
+Cell 2: confess (v.); meaning: 坦承; example: He confessed that he broke the window.; 他坦承是他打破了窗戶。
+Cell 3: cargo (n.); meaning: 貨物; example: The ship is carrying cargo to Japan.; 這艘船正載貨前往日本。
+Cell 4: clumsy (adj.); meaning: 笨拙的; example: I'm so clumsy. I dropped my phone again.; 我好笨手笨腳，又把手機摔了。
+Cell 5: founder (n.); meaning: 創辦人; example: He is the founder of the company.; 他是這家公司的創辦人。
+Cell 6: tolerance (n.); meaning: 容忍; example: We should show tolerance toward others.; 我們應該包容他人。
+Cell 7: quilt (n.); meaning: 被子; example: My grandma made this quilt.; 這條被子是我奶奶做的。
+Cell 8: negotiate (v.); meaning: 協商; example: The two sides negotiated a deal.; 雙方協商出一份協議。
+Cell 9: digest (v./n.); meaning: 消化；摘要; example: Some foods are hard to digest.; 有些食物很難消化。
+Cell 10: complicate (v.); meaning: 使複雜; example: Don't complicate things.; 別把事情弄複雜。
+Cell 11: transportation (n.); meaning: 交通運輸; example: Public transportation in Taipei is convenient.; 台北的大眾運輸很方便。
+Cell 12: authority (n.); meaning: 權威；當局; example: The local authorities closed the road.; 地方當局封閉了這條路。

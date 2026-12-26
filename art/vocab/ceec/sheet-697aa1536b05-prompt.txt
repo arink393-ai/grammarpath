@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: formula (n.); meaning: 公式；配方; example: Learn this math formula.; 學會這個數學公式。
+Cell 2: constitute (v.); meaning: 構成; example: Women constitute half of the population.; 女性佔人口的一半。
+Cell 3: occasional (adj.); meaning: 偶爾的; example: We have occasional rain in winter.; 冬天偶爾下雨。
+Cell 4: elsewhere (adv.); meaning: 在別處; example: Let's go elsewhere.; 我們去別的地方吧。
+Cell 5: scenery (n.); meaning: 風景; example: The scenery in Taroko is beautiful.; 太魯閣的風景很美。
+Cell 6: courageous (adj.); meaning: 勇敢的; example: It was courageous of her to speak up.; 她勇於發聲真是勇敢。
+Cell 7: external (adj.); meaning: 外部的; example: This medicine is for external use only.; 這種藥僅供外用。
+Cell 8: metaphor (n.); meaning: 隱喻; example: "Life is a journey" is a metaphor.; 「人生是一趟旅程」是一個隱喻。
+Cell 9: cocaine (n.); meaning: 古柯鹼; example: Cocaine is an illegal drug.; 古柯鹼是一種非法毒品。
+Cell 10: removal (n.); meaning: 移除; example: The removal of the old tree took a day.; 移除老樹花了一天。
+Cell 11: supervisor (n.); meaning: 主管；監督者; example: I need to ask my supervisor.; 我需要問我的主管。
+Cell 12: disclose (v.); meaning: 揭露; example: He refused to disclose his salary.; 他拒絕透露他的薪水。
