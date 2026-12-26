@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: rob (v.); meaning: 搶劫; example: Two men robbed the bank.; 兩名男子搶了銀行。
+Cell 2: hourly (adj./adv.); meaning: 每小時的; example: Buses leave hourly.; 公車每小時一班。
+Cell 3: bead (n.); meaning: 珠子; example: She made a necklace of beads.; 她用珠子做了一條項鍊。
+Cell 4: oral (adj.); meaning: 口頭的；口腔的; example: We have an oral test tomorrow.; 我們明天有口試。
+Cell 5: sting (v./n.); meaning: 叮；螫; example: Bees sting when they feel danger.; 蜜蜂感到危險時會螫人。
+Cell 6: alley (n.); meaning: 巷子; example: The restaurant is in a small alley.; 這家餐廳在一條小巷子裡。
+Cell 7: resource (n.); meaning: 資源; example: Water is a precious resource.; 水是珍貴的資源。
+Cell 8: rate (n.); meaning: 比率；速度; example: The birth rate is falling.; 出生率正在下降。
+Cell 9: elevator (n.); meaning: 電梯; example: Let's take the elevator.; 我們搭電梯吧。
+Cell 10: sorrow (n.); meaning: 悲傷; example: She felt deep sorrow.; 她感到深深的悲傷。
+Cell 11: committee (n.); meaning: 委員會; example: She is on the school committee.; 她是學校委員會的成員。
+Cell 12: county (n.); meaning: 縣; example: Hualien is the largest county in Taiwan.; 花蓮是台灣最大的縣。

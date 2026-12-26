@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: conclusion (n.); meaning: 結論; example: What is your conclusion?; 你的結論是什麼？
+Cell 2: pancake (n.); meaning: 鬆餅; example: I had pancakes for breakfast.; 我早餐吃了鬆餅。
+Cell 3: ambition (n.); meaning: 抱負；野心; example: Her ambition is to become a pilot.; 她的抱負是成為飛行員。
+Cell 4: poster (n.); meaning: 海報; example: There is a poster on the wall.; 牆上有一張海報。
+Cell 5: colorful (adj.); meaning: 色彩繽紛的; example: The market is full of colorful fruits.; 市場裡滿是五顏六色的水果。
+Cell 6: various (adj.); meaning: 各種的; example: There are various ways to learn English.; 學英文有各種方法。
+Cell 7: inn (n.); meaning: 小旅館; example: We stayed at a small inn.; 我們住在一間小旅館。
+Cell 8: dam (n.); meaning: 水壩; example: The dam provides water for the city.; 這座水壩為城市供水。
+Cell 9: drag (v.); meaning: 拖；拉; example: He dragged the heavy box across the floor.; 他把重箱子拖過地板。
+Cell 10: operation (n.); meaning: 手術；運作; example: He had an operation on his knee.; 他的膝蓋動了手術。
+Cell 11: tight (adj./adv.); meaning: 緊的; example: These shoes are too tight.; 這雙鞋太緊了。
+Cell 12: lately (adv.); meaning: 最近; example: Have you seen Tom lately?; 你最近有見到湯姆嗎？

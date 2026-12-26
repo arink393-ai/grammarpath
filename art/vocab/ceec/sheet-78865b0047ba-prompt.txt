@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: profit (n.); meaning: 利潤; example: The company made a big profit.; 這家公司賺了大筆利潤。
+Cell 2: naked (adj.); meaning: 赤裸的; example: You can see the stars with the naked eye.; 你可以用肉眼看到星星。
+Cell 3: frighten (v.); meaning: 使驚嚇; example: The loud noise frightened the baby.; 巨響嚇到了寶寶。
+Cell 4: awkward (adj.); meaning: 尷尬的；笨拙的; example: There was an awkward silence.; 出現了一陣尷尬的沉默。
+Cell 5: handy (adj.); meaning: 方便的；手巧的; example: A phone is handy for taking photos.; 手機拍照很方便。
+Cell 6: wrap (v.); meaning: 包裝; example: She wrapped the gift in red paper.; 她用紅紙包禮物。
+Cell 7: armed (adj.); meaning: 武裝的; example: The robbers were armed with guns.; 搶匪持有槍械。
+Cell 8: bet (v./n.); meaning: 打賭; example: I bet you can't do it.; 我打賭你做不到。
+Cell 9: mist (n.); meaning: 薄霧; example: The mountain is covered in mist.; 山被薄霧籠罩著。
+Cell 10: fairly (adv.); meaning: 相當地；公平地; example: The test was fairly easy.; 考試相當簡單。
+Cell 11: stormy (adj.); meaning: 暴風雨的; example: It was a stormy night.; 那是一個暴風雨的夜晚。
+Cell 12: pepper (n.); meaning: 胡椒；甜椒; example: Add some salt and pepper.; 加點鹽和胡椒。
