@@ -1,0 +1,218 @@
+{
+  "seek": {
+    "near": [["seek","vt. 尋求","三態 seek-sought-sought；seek 較正式（＝look for）"]],
+    "gram": "及物：seek help／advice；seek to do sth（力求做）。",
+    "ext": "seek out＝找出。",
+    "phr": [["seek help","尋求幫助"],["seek to do sth","力求做某事"]]
+  },
+  "audience": {
+    "near": [["spectator","n. 觀眾（比賽）","audience 偏『（演說/表演）觀眾聽眾』；spectator 偏『（體育賽事）觀眾』"]],
+    "gram": "集合名詞，可視單/複數：The audience was/were…。",
+    "ext": "a target audience＝目標受眾。",
+    "phr": [["a large audience","大批觀眾"]]
+  },
+  "series": {
+    "near": [["serious","adj. 嚴肅的","★ 別混：series 系列（名詞）；serious 嚴肅的（形容詞）"]],
+    "gram": "單複數同形：a series of（一系列，視為單數）；two series。",
+    "ext": "a TV series＝影集。",
+    "phr": [["a series of","一系列的"]]
+  },
+  "technology": {
+    "near": [["technological","adj. 科技的","technology 名詞；technological 形容詞"],["technique","n. 技巧","technology 整體科技；technique 具體技巧"]],
+    "gram": "可不可數：modern technology；new technologies。",
+    "ext": "information technology (IT)＝資訊科技。",
+    "phr": [["modern technology","現代科技"]]
+  },
+  "technological": {
+    "near": [["technology","n. 科技","technological 形容詞；technology 名詞"]],
+    "gram": "形容詞：technological advances／innovation（科技進步）。",
+    "ext": "常搭 advance/development/change。",
+    "phr": [["technological advances","科技進步"]]
+  },
+  "worth": {
+    "near": [["worthy","adj. 值得的","★ worth + 名詞/Ving（be worth doing）；worthy of + 名詞"],["worthwhile","adj. 值得做的","worthwhile 偏『值得花時間/精力』"]],
+    "gram": "be worth + 名詞/Ving：It's worth a try. The book is worth reading.（主動 Ving）。",
+    "ext": "worth one's while＝值得（花時間）。",
+    "phr": [["be worth doing","值得做"]]
+  },
+  "worthy": {
+    "near": [["worth","adj./n. 價值","worthy of + 名詞（值得）；worth + 名詞/Ving"]],
+    "gram": "be worthy of sth／be worthy to do。a worthy cause（有價值的目標）。",
+    "ext": "worthy 較正式。",
+    "phr": [["be worthy of","值得……"]]
+  },
+  "foundation": {
+    "near": [["found","vt. 創立","foundation 名詞（基金會/基礎）；found 動詞（創立）"]],
+    "gram": "可不可數：lay the foundation(s)（打基礎）；a charity foundation（基金會）。",
+    "ext": "別把 found（創立，三態 found-founded-founded）和 find 的過去式 found 混。",
+    "phr": [["lay the foundation","打下基礎"]]
+  },
+  "found": {
+    "near": [["find","vt. 找到","★ 易混：found（創立，規則變化 founded）≠ find 的過去式 found"]],
+    "gram": "及物：found a company／school（創立）。被動 be founded in 1920。",
+    "ext": "founding father＝創始者/開國元勳。",
+    "phr": [["found a company","創立公司"]]
+  },
+  "conference": {
+    "near": [["conversation","n. 對話","conference＝（正式）會議/研討會；conversation＝對話"]],
+    "gram": "可數：attend/hold a conference；a press conference（記者會）。",
+    "ext": "a conference call／video conference＝電話/視訊會議。",
+    "phr": [["attend a conference","參加研討會"]]
+  },
+  "increasingly": {
+    "near": [["increase","vt. 增加","increasingly 副詞（愈來愈）；increase 動詞/名詞"]],
+    "gram": "副詞修飾形容詞/動詞：increasingly popular（愈來愈受歡迎）。",
+    "ext": "= more and more。",
+    "phr": [["increasingly popular","愈來愈受歡迎"]]
+  },
+  "increase": {
+    "near": [["decrease","vi. 減少","相反詞"]],
+    "gram": "動詞 /ɪnˈkriːs/（increase by/to）；名詞 /ˈɪnkriːs/（an increase in），重音不同。",
+    "ext": "on the increase＝不斷增加中。",
+    "phr": [["an increase in sth","……的增加"]]
+  },
+  "organizer": {
+    "near": [["organize","vt. 籌辦","organizer＝籌辦者/收納工具；organize 動詞"]],
+    "gram": "可數：the event organizer。英式拼 organiser。",
+    "ext": "也指『（文具）記事本/收納盒』。",
+    "phr": [["the event organizer","活動籌辦者"]]
+  },
+  "organize": {
+    "near": [["organization","n. 組織","organize 動詞；organization 名詞"]],
+    "gram": "及物：organize an event／one's thoughts。英式拼 organise。",
+    "ext": "形容詞 organized＝有條理的。",
+    "phr": [["organize an event","籌辦活動"]]
+  },
+  "organization": {
+    "near": [["organize","vt. 組織","organization 名詞；organize 動詞"]],
+    "gram": "可不可數：a non-profit organization；good organization（條理）。英式拼 organisation。",
+    "ext": "the World Health Organization (WHO)。",
+    "phr": [["a non-profit organization","非營利組織"]]
+  },
+  "broad": {
+    "near": [["board","n. 板子","★ 字母順序像、發音不同：broad /brɔːd/ 寬廣的；board /bɔːrd/ 板子"],["broaden","vt. 拓寬","broad 形容詞；broaden 動詞"]],
+    "gram": "形容詞：a broad range（廣泛的範圍）；broad shoulders。",
+    "ext": "in broad daylight＝光天化日之下。",
+    "phr": [["a broad range of","廣泛的……"]]
+  },
+  "broaden": {
+    "near": [["broad","adj. 寬廣的","broaden 動詞；broad 形容詞。字尾 -en＝使……"]],
+    "gram": "及物：broaden one's horizons／knowledge（拓展視野）。",
+    "ext": "Travel broadens the mind.（旅行開拓心胸）。",
+    "phr": [["broaden one's horizons","拓展視野"]]
+  },
+  "range": {
+    "near": [["rank","n. 等級","拼法近，意思不同"]],
+    "gram": "可數名詞（a wide range of＝各種）；動詞 range from A to B（範圍從 A 到 B）。",
+    "ext": "a price range＝價格區間。",
+    "phr": [["a wide range of","各式各樣的"],["range from A to B","範圍從 A 到 B"]]
+  },
+  "field": {
+    "near": [["field","n. 領域；田野","多義：田野、（運動）場地、（學術/工作）領域"]],
+    "gram": "可數：a field of study（研究領域）；in the field of（在……領域）。",
+    "ext": "field trip＝校外教學。",
+    "phr": [["in the field of","在……領域"]]
+  },
+  "philosophy": {
+    "near": [["psychology","n. 心理學","都是學科，字首不同；philosophy 哲學"]],
+    "gram": "不可數（學科）：study philosophy；可數指『（個人）理念』：my philosophy of life。",
+    "ext": "形容詞 philosophical。",
+    "phr": [["a philosophy of life","人生哲學"]]
+  },
+  "launch": {
+    "near": [["lunch","n. 午餐","★ 拼法差一字母：launch 發射/推出；lunch 午餐"]],
+    "gram": "及物/名詞：launch a product／campaign／rocket（推出/發射）。",
+    "ext": "a product launch＝產品發表會。",
+    "phr": [["launch a product","推出產品"]]
+  },
+  "collection": {
+    "near": [["collect","vt. 收集","collection 名詞；collect 動詞"]],
+    "gram": "可數：a collection of sth（一批/收藏）。",
+    "ext": "a stamp collection＝集郵收藏。",
+    "phr": [["a collection of sth","一批／一系列……"]]
+  },
+  "collect": {
+    "near": [["correct","vt. 改正","拼法近，意思不同"]],
+    "gram": "及物：collect stamps／data；collect sb（去接某人）。",
+    "ext": "collect oneself＝使自己鎮定。",
+    "phr": [["collect data","收集資料"]]
+  },
+  "numerous": {
+    "near": [["numeral","n. 數字","字根 numer（數）相同；numerous＝許多的"]],
+    "gram": "形容詞，後接複數：numerous reasons（許多原因）。較正式。",
+    "ext": "= many／countless。",
+    "phr": [["numerous reasons","許多原因"]]
+  },
+  "celebrity": {
+    "near": [["celebrate","vt. 慶祝","字首像；celebrity 名人；celebrate 慶祝"]],
+    "gram": "可數：a famous celebrity；celebrity culture（名人文化）。",
+    "ext": "口語縮寫 celeb。",
+    "phr": [["a famous celebrity","知名人士"]]
+  },
+  "fascination": {
+    "near": [["fascinate","vt. 使著迷","fascination 名詞；fascinate 動詞"]],
+    "gram": "不可數/單數：a fascination with sth（對……的著迷）。",
+    "ext": "hold a fascination for sb＝深深吸引某人。",
+    "phr": [["a fascination with sth","對……的著迷"]]
+  },
+  "fascinate": {
+    "near": [["fascinated","adj. 著迷的","fascinate 動詞；fascinated（人）/fascinating（事物）形容詞"]],
+    "gram": "及物：sth fascinates sb；be fascinated by sth。",
+    "ext": "a fascinating topic＝引人入勝的主題。",
+    "phr": [["be fascinated by","被……深深吸引"]]
+  },
+  "fiction": {
+    "near": [["fact","n. 事實","相反：fiction 虛構 ↔ fact／non-fiction"],["friction","n. 摩擦","拼法近，意思不同"]],
+    "gram": "不可數：read fiction（讀小說）；science fiction（科幻）。",
+    "ext": "Truth is stranger than fiction.（事實比小說更離奇）。",
+    "phr": [["science fiction","科幻小說"]]
+  },
+  "discuss": {
+    "near": [["discussion","n. 討論","discuss 動詞；discussion 名詞"]],
+    "gram": "及物（後面不加 about）：discuss the problem（不說 discuss about）。",
+    "ext": "discuss sth with sb＝與某人討論某事。",
+    "phr": [["discuss a problem","討論問題"]]
+  },
+  "discussion": {
+    "near": [["discuss","vt. 討論","discussion 名詞；discuss 動詞"]],
+    "gram": "可不可數：have a discussion about sth；under discussion（討論中）。",
+    "ext": "a group discussion＝小組討論。",
+    "phr": [["have a discussion about sth","討論某事"]]
+  },
+  "method": {
+    "near": [["way","n. 方法","method 偏『（有系統的）方法』，較正式；way 一般"]],
+    "gram": "可數：a method of/for doing sth。",
+    "ext": "teaching methods＝教學方法。",
+    "phr": [["a method of doing sth","做某事的方法"]]
+  },
+  "as well as": {
+    "near": [["as well","片語 也","★ as well as 連接詞（除……之外還）；as well 放句尾（也）"]],
+    "gram": "A as well as B，動詞與 A 一致：Tom, as well as his friends, is going.",
+    "ext": "= in addition to。",
+    "phr": [["A as well as B","除了 B，A 也……"]]
+  },
+  "for free": {
+    "near": [["free of charge","片語 免費","同義；for free 較口語"]],
+    "gram": "片語放句尾：get it for free（免費取得）。",
+    "ext": "= at no cost。",
+    "phr": [["get sth for free","免費得到某物"]]
+  },
+  "at present": {
+    "near": [["at the present time","片語 目前","at present＝目前（＝currently，較正式）"]],
+    "gram": "時間片語，放句首/句尾：At present, we have no plans.",
+    "ext": "別和 present（禮物/出席）義混。",
+    "phr": [["at present","目前"]]
+  },
+  "give...a try": {
+    "near": [["give it a go","片語 試試看","同義口語；give sth a try＝試一試"]],
+    "gram": "give + 受詞 + a try：Give it a try!（試試看！）。",
+    "ext": "= try sth out。",
+    "phr": [["give sth a try","試試某事"]]
+  },
+  "broaden one’s horizons": {
+    "near": [["broaden the mind","片語 開拓心胸","近義；broaden one's horizons＝拓展（某人的）視野"]],
+    "gram": "固定片語（horizons 用複數）：Travel broadens your horizons.",
+    "ext": "常與旅行、閱讀、學習連用。",
+    "phr": [["broaden one's horizons","拓展視野"]]
+  }
+}

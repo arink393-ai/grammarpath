@@ -1,0 +1,218 @@
+{
+  "dare": {
+    "near": [["dare","vi./vt. 敢","可當一般動詞（dare to do）或情態動詞（How dare you!）"]],
+    "gram": "dare (to) do sth；否定/疑問常省 to：I don't dare (to) ask. How dare you!＝你好大膽！",
+    "ext": "I dare say＝我敢說/大概（英式）。",
+    "phr": [["dare to do sth","敢做某事"],["How dare you!","你竟敢！"]]
+  },
+  "entertain": {
+    "near": [["entertainment","n. 娛樂","entertain 動詞；entertainment 名詞"]],
+    "gram": "及物：entertain guests（招待）、entertain the audience（娛樂）。",
+    "ext": "形容詞 entertaining＝有趣的。",
+    "phr": [["entertain guests","招待客人"]]
+  },
+  "entertainment": {
+    "near": [["entertain","vt. 娛樂","entertainment 名詞；entertain 動詞"]],
+    "gram": "多為不可數：the entertainment industry（娛樂業）。",
+    "ext": "for entertainment＝為了消遣。",
+    "phr": [["the entertainment industry","娛樂產業"]]
+  },
+  "imaginative": {
+    "near": [["imaginary","adj. 虛構的","★ 超常考：imaginative＝有想像力的（人/作品）；imaginary＝想像中的（不存在的）"],["imaginable","adj. 想像得到的","三胞胎之一"]],
+    "gram": "形容詞：an imaginative child／story。",
+    "ext": "三兄弟：imaginative（有想像力）/imaginary（虛構）/imaginable（可想像）。",
+    "phr": [["an imaginative story","富想像力的故事"]]
+  },
+  "imagine": {
+    "near": [["imagination","n. 想像力","imagine 動詞；imagination 名詞"]],
+    "gram": "imagine + Ving／that 子句：Imagine living there.（不接不定詞）。",
+    "ext": "Imagine that!＝真難以想像！",
+    "phr": [["imagine doing sth","想像做某事"]]
+  },
+  "imagination": {
+    "near": [["imagine","vt. 想像","imagination 名詞；imagine 動詞"]],
+    "gram": "可不可數：use your imagination（發揮想像力）；a vivid imagination。",
+    "ext": "capture one's imagination＝激發某人的想像。",
+    "phr": [["use one's imagination","發揮想像力"]]
+  },
+  "imaginary": {
+    "near": [["imaginative","adj. 有想像力的","★ imaginary＝虛構的（物）；imaginative＝有想像力的（人）"]],
+    "gram": "形容詞：an imaginary friend（幻想的朋友）、an imaginary line。",
+    "ext": "相對 real（真實的）。",
+    "phr": [["an imaginary friend","幻想的朋友"]]
+  },
+  "consistently": {
+    "near": [["consistent","adj. 一致的","consistently 副詞；consistent 形容詞"]],
+    "gram": "副詞：perform consistently（表現穩定）。",
+    "ext": "= steadily／reliably。",
+    "phr": [["perform consistently","表現穩定"]]
+  },
+  "consistent": {
+    "near": [["constant","adj. 不斷的","consistent＝一致/始終如一；constant＝持續不變/一再"]],
+    "gram": "be consistent with sth（與……一致）；a consistent effort。",
+    "ext": "相反 inconsistent（前後不一的）。",
+    "phr": [["be consistent with","與……一致"]]
+  },
+  "convey": {
+    "near": [["convoy","n. 車隊","拼法近，意思不同"]],
+    "gram": "及物：convey a message／meaning／feeling（傳達）。",
+    "ext": "較正式的『傳達（想法/情感）』。",
+    "phr": [["convey a message","傳達訊息"]]
+  },
+  "parade": {
+    "near": [["paradise","n. 天堂","字首像，意思無關"]],
+    "gram": "可數：a victory parade；動詞 parade through the streets。",
+    "ext": "rain on sb's parade＝潑某人冷水。",
+    "phr": [["a victory parade","勝利遊行"]]
+  },
+  "request": {
+    "near": [["require","vt. 需要","request＝請求（提出要求）；require＝需要（必須）"],["req​uest（拼法）","正確 request","注意 re-quest"]],
+    "gram": "名詞 make a request；動詞 request sth／request that sb (should) do（正式）。",
+    "ext": "on request＝應要求。",
+    "phr": [["make a request","提出要求"],["on request","應要求"]]
+  },
+  "extreme": {
+    "near": [["extremely","adv. 極度地","extreme 形容詞；extremely 副詞"]],
+    "gram": "形容詞：extreme weather／sports；名詞 go to extremes（走極端）。",
+    "ext": "in the extreme＝極其。",
+    "phr": [["extreme weather","極端天氣"]]
+  },
+  "achieve": {
+    "near": [["achievement","n. 成就","achieve 動詞；achievement 名詞"]],
+    "gram": "及物：achieve a goal／success。",
+    "ext": "achieve one's dream＝實現夢想。",
+    "phr": [["achieve a goal","達成目標"]]
+  },
+  "achievement": {
+    "near": [["achieve","vt. 達成","achievement 名詞；achieve 動詞"]],
+    "gram": "可不可數：a great achievement；a sense of achievement（成就感）。",
+    "ext": "academic achievement＝學業成就。",
+    "phr": [["a great achievement","偉大的成就"]]
+  },
+  "passion": {
+    "near": [["passionate","adj. 熱情的","passion 名詞；passionate 形容詞"],["patience","n. 耐心","拼法有點像，意思不同"]],
+    "gram": "可不可數：a passion for sth（對……的熱愛）。",
+    "ext": "follow your passion＝追隨你的熱情。",
+    "phr": [["a passion for sth","對……的熱愛"]]
+  },
+  "passionate": {
+    "near": [["passion","n. 熱情","passionate 形容詞；passion 名詞"]],
+    "gram": "be passionate about sth（熱衷於）。",
+    "ext": "副詞 passionately。",
+    "phr": [["be passionate about sth","熱衷於某事"]]
+  },
+  "hardship": {
+    "near": [["hard","adj. 困難的","hardship＝艱難困苦（名詞）"]],
+    "gram": "可不可數：financial hardship（經濟困難）；endure hardships。",
+    "ext": "overcome hardship＝克服困境。",
+    "phr": [["financial hardship","經濟困難"]]
+  },
+  "poverty": {
+    "near": [["property","n. 財產","拼法近，意思相反概念"],["poor","adj. 貧窮的","poverty 名詞；poor 形容詞"]],
+    "gram": "不可數：live in poverty（生活貧困）；the poverty line（貧窮線）。",
+    "ext": "相反 wealth。",
+    "phr": [["live in poverty","生活貧困"]]
+  },
+  "rescue": {
+    "near": [["recue（拼錯）","正確 rescue","注意 res-cue"],["save","vt. 拯救","近義；rescue 偏『（從危險中）救出』"]],
+    "gram": "及物/名詞：rescue sb from sth；come to sb's rescue（來救某人）。",
+    "ext": "a rescue team＝救難隊。",
+    "phr": [["rescue sb from sth","從……救出某人"],["come to sb's rescue","出手相救"]]
+  },
+  "career": {
+    "near": [["carrier","n. 攜帶者；航空公司","★ 別混：career /kəˈrɪr/ 職涯；carrier 載體/業者"]],
+    "gram": "可數：a career in medicine；pursue a career（追求事業）。",
+    "ext": "career path＝職涯道路。",
+    "phr": [["pursue a career","追求事業"]]
+  },
+  "weave": {
+    "near": [["wave","vi. 揮手","拼法近，意思不同"]],
+    "gram": "及物/不及物，三態 weave-wove-woven：weave a basket；也比喻『編織（故事）』。",
+    "ext": "weave through traffic＝（車）穿梭於車陣。",
+    "phr": [["weave a story","編織故事"]]
+  },
+  "deliver": {
+    "near": [["delivery","n. 遞送","deliver 動詞；delivery 名詞"]],
+    "gram": "及物：deliver a package（遞送）、deliver a speech（發表演說）。",
+    "ext": "deliver on a promise＝兌現承諾。",
+    "phr": [["deliver a speech","發表演說"]]
+  },
+  "delivery": {
+    "near": [["deliver","vt. 遞送","delivery 名詞；deliver 動詞"]],
+    "gram": "可不可數：free delivery（免運）；a delivery。",
+    "ext": "delivery service＝外送服務。",
+    "phr": [["free delivery","免費遞送"]]
+  },
+  "disadvantage": {
+    "near": [["advantage","n. 優勢","相反詞：dis- 否定"]],
+    "gram": "可數：at a disadvantage（處於劣勢）；the disadvantages of sth。",
+    "ext": "pros and cons＝advantages and disadvantages。",
+    "phr": [["at a disadvantage","處於劣勢"]]
+  },
+  "overcome": {
+    "near": [["overwhelm","vt. 使招架不住","overcome＝克服（困難）；overwhelm＝淹沒/壓垮"]],
+    "gram": "及物，三態 overcome-overcame-overcome：overcome difficulties／fear。",
+    "ext": "被動 be overcome with emotion＝情緒激動難抑。",
+    "phr": [["overcome difficulties","克服困難"]]
+  },
+  "attitude": {
+    "near": [["altitude","n. 海拔","★ 別混：attitude 態度；altitude 高度；aptitude 性向"]],
+    "gram": "可數：a positive attitude；an attitude toward/to sth。",
+    "ext": "口語 have an attitude＝態度很差/很跩。",
+    "phr": [["a positive attitude","正面的態度"]]
+  },
+  "challenge": {
+    "near": [["challenging","adj. 有挑戰性的","challenge 名詞/動詞；challenging 形容詞"]],
+    "gram": "名詞 face a challenge；動詞 challenge sb to do（向某人下戰帖）/challenge sth（質疑）。",
+    "ext": "rise to the challenge＝迎接挑戰。",
+    "phr": [["face a challenge","面對挑戰"]]
+  },
+  "obstacle": {
+    "near": [["barrier","n. 障礙","近義；obstacle 偏『（前進路上的）阻礙』"]],
+    "gram": "可數：overcome an obstacle；an obstacle to sth（對……的阻礙）。",
+    "ext": "an obstacle course＝障礙賽。",
+    "phr": [["overcome an obstacle","克服障礙"]]
+  },
+  "fulfill": {
+    "near": [["fulfilling","adj. 有成就感的","fulfill 動詞；fulfilling 形容詞。英式拼 fulfil"]],
+    "gram": "及物：fulfill a dream／promise／requirement（實現/履行/符合）。",
+    "ext": "fulfill one's potential＝發揮潛能。",
+    "phr": [["fulfill a dream","實現夢想"]]
+  },
+  "in addition to": {
+    "near": [["in addition","片語 此外","★ in addition to + 名詞；in addition 單獨用（此外）"]],
+    "gram": "in addition to + N/Ving：In addition to English, she speaks French.",
+    "ext": "= as well as／besides。",
+    "phr": [["in addition to sth","除了……之外"]]
+  },
+  "for instance": {
+    "near": [["for example","片語 例如","同義，可互換"]],
+    "gram": "插入語，前後加逗號：…, for instance, …。",
+    "ext": "舉例用語，等同 e.g.。",
+    "phr": [["for instance","例如"]]
+  },
+  "ever since": {
+    "near": [["since","prep./conj. 自從","ever since 語氣更強調『從那之後一直』"]],
+    "gram": "連接詞/副詞，搭配完成式：I've loved it ever since.",
+    "ext": "ever since + 子句/時間點。",
+    "phr": [["ever since","自從那時一直"]]
+  },
+  "in other words": {
+    "near": [["that is (to say)","片語 也就是說","同義，用來換句話說/解釋"]],
+    "gram": "連接語放句首：In other words, …。",
+    "ext": "用來換個說法重述前句。",
+    "phr": [["In other words, …","換句話說，……"]]
+  },
+  "meet with": {
+    "near": [["meet","vt. 遇見","meet with＝遭遇（困難/反應）或（正式）會晤；meet 一般相遇"]],
+    "gram": "meet with success/resistance（獲得成功/遭遇抵抗）。",
+    "ext": "美式 meet with sb＝與某人開會。",
+    "phr": [["meet with success","獲得成功"]]
+  },
+  "spring into action": {
+    "near": [["take action","片語 採取行動","spring into action 強調『立刻迅速行動』"]],
+    "gram": "固定片語：The team sprang into action.（過去式 sprang）。",
+    "ext": "生動表達『馬上動起來』。",
+    "phr": [["spring into action","立即行動"]]
+  }
+}

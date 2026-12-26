@@ -1,0 +1,206 @@
+{
+  "awful": {
+    "near": [["awesome","adj. 很棒的","★ 都源自 awe（敬畏），但 awful＝糟透的；awesome＝很棒的"],["awfully","adv. 非常","awful 形容詞；awfully 副詞（非常）"]],
+    "gram": "形容詞：an awful day。口語 awfully＝非常（awfully kind）。",
+    "ext": "feel awful＝很不舒服/很愧疚。",
+    "phr": [["an awful day","糟糕的一天"]]
+  },
+  "stare": {
+    "near": [["stair","n. 樓梯","★ 同音 /ster/：stare 盯著看；stair 樓梯"],["glare","vi. 瞪","stare 偏『凝視（好奇/發呆）』；glare 偏『怒視』"]],
+    "gram": "不及物：stare at sb/sth（盯著看）。名詞 a blank stare。",
+    "ext": "It's rude to stare.＝盯著人看很沒禮貌。",
+    "phr": [["stare at sb","盯著某人看"]]
+  },
+  "whisper": {
+    "near": [["shout","vt. 大喊","相反概念：whisper 低語 ↔ shout 大喊"]],
+    "gram": "動詞/名詞：whisper (sth) to sb；in a whisper（低聲地）。",
+    "ext": "whisper 常帶『悄悄、私下』。",
+    "phr": [["whisper to sb","對某人耳語"]]
+  },
+  "rude": {
+    "near": [["polite","adj. 有禮貌的","相反詞"],["crude","adj. 粗糙的","拼法近，意思不同"]],
+    "gram": "be rude to sb（對某人無禮）；It's rude to do sth。",
+    "ext": "a rude awakening＝（美夢破滅的）當頭棒喝。",
+    "phr": [["be rude to sb","對某人無禮"]]
+  },
+  "tease": {
+    "near": [["please","vt. 取悅","韻腳像，意思不同"]],
+    "gram": "及物：tease sb (about sth)（取笑/逗弄）。",
+    "ext": "可善意逗弄或惡意嘲弄，看語境。名詞 teaser＝（預告）花絮。",
+    "phr": [["tease sb about sth","拿某事取笑某人"]]
+  },
+  "purposely": {
+    "near": [["purposefully","adv. 有決心地","★ purposely＝故意地（＝on purpose）；purposefully＝目標明確地"],["purpose","n. 目的","purposely 副詞；purpose 名詞"]],
+    "gram": "副詞：do sth purposely（故意做）。",
+    "ext": "= deliberately／on purpose。",
+    "phr": [["do sth purposely","故意做某事"]]
+  },
+  "purpose": {
+    "near": [["propose","vt. 提議","拼法近，意思不同"]],
+    "gram": "可數：the purpose of sth；on purpose（故意）；for the purpose of（為了）。",
+    "ext": "serve a purpose＝有用處。",
+    "phr": [["on purpose","故意地"],["the purpose of sth","……的目的"]]
+  },
+  "scary": {
+    "near": [["scared","adj. 害怕的","★ scary＝令人害怕的（事物）；scared＝（人）感到害怕"],["scare","vt. 嚇","scary 形容詞；scare 動詞"]],
+    "gram": "形容詞：a scary movie（恐怖片）。",
+    "ext": "口語 scary 泛指『嚇人、驚人』。",
+    "phr": [["a scary movie","恐怖電影"]]
+  },
+  "scare": {
+    "near": [["scar","n. 疤痕","★ 少一個 e：scare 驚嚇；scar 疤痕"]],
+    "gram": "及物：scare sb；名詞 a scare（驚嚇/虛驚）。scare sb off/away＝嚇跑。",
+    "ext": "被動 be scared of＝害怕。",
+    "phr": [["scare sb off","嚇跑某人"]]
+  },
+  "overhear": {
+    "near": [["overlook","vt. 忽視；俯瞰","over- 字族；overhear＝無意聽到；overlook＝忽略/俯瞰"]],
+    "gram": "及物，三態 overhear-overheard-overheard：overhear a conversation。",
+    "ext": "區分 overhear（無意聽到）vs eavesdrop（故意偷聽）。",
+    "phr": [["overhear a conversation","無意中聽到對話"]]
+  },
+  "incident": {
+    "near": [["accident","n. 意外","incident＝（通常非嚴重的）事件；accident＝意外事故"]],
+    "gram": "可數：a minor incident。without incident＝平安無事。",
+    "ext": "新聞常用『事件』委婉說法。",
+    "phr": [["a minor incident","小插曲"]]
+  },
+  "cruel": {
+    "near": [["cruelty","n. 殘忍","cruel 形容詞；cruelty 名詞"]],
+    "gram": "be cruel to sb/animals（對……殘忍）。比較級 crueller/crueler。",
+    "ext": "cruel but fair＝殘酷但公正。",
+    "phr": [["be cruel to","對……殘忍"]]
+  },
+  "cruelty": {
+    "near": [["cruel","adj. 殘忍的","cruelty 名詞；cruel 形容詞"]],
+    "gram": "可不可數：cruelty to animals（虐待動物）。",
+    "ext": "animal cruelty＝虐待動物。",
+    "phr": [["cruelty to animals","虐待動物"]]
+  },
+  "pretend": {
+    "near": [["intend","vt. 打算","字尾 -tend 相同，意思不同"]],
+    "gram": "pretend to do sth／pretend (that)…（假裝）。",
+    "ext": "pretend to be asleep＝裝睡。",
+    "phr": [["pretend to do sth","假裝做某事"]]
+  },
+  "genuinely": {
+    "near": [["genuine","adj. 真正的","genuinely 副詞；genuine 形容詞"]],
+    "gram": "副詞：genuinely care（真心在乎）。",
+    "ext": "= truly／sincerely。",
+    "phr": [["genuinely care","真心在乎"]]
+  },
+  "genuine": {
+    "near": [["fake","adj. 假的","相反詞"],["genius","n. 天才","字首像，意思不同"]],
+    "gram": "形容詞：a genuine smile／leather（真誠的/真皮的）。",
+    "ext": "the genuine article＝真品。",
+    "phr": [["a genuine smile","真誠的微笑"]]
+  },
+  "apologize": {
+    "near": [["apology","n. 道歉","apologize 動詞；apology 名詞。英式拼 apologise"]],
+    "gram": "不及物：apologize to sb for sth（為某事向某人道歉）。",
+    "ext": "I apologize.＝我道歉（正式）。",
+    "phr": [["apologize to sb for sth","為某事向某人道歉"]]
+  },
+  "apology": {
+    "near": [["apologize","vi. 道歉","apology 名詞；apologize 動詞"]],
+    "gram": "可不可數：make/offer an apology；owe sb an apology。",
+    "ext": "accept an apology＝接受道歉。",
+    "phr": [["owe sb an apology","欠某人一個道歉"]]
+  },
+  "gradually": {
+    "near": [["gradual","adj. 逐漸的","gradually 副詞；gradual 形容詞"]],
+    "gram": "副詞：gradually improve（逐漸改善）。",
+    "ext": "相反 suddenly。",
+    "phr": [["gradually improve","逐漸改善"]]
+  },
+  "gradual": {
+    "near": [["gradually","adv. 逐漸地","gradual 形容詞；gradually 副詞"]],
+    "gram": "形容詞：a gradual change（漸進的改變）。",
+    "ext": "相反 sudden／abrupt。",
+    "phr": [["a gradual change","漸進的改變"]]
+  },
+  "approach": {
+    "near": [["approach","n./v. 接近；方法","多義：動詞『接近』；名詞『方法/途徑』"]],
+    "gram": "及物（approach sb/sth＝接近，無介系詞）；名詞 an approach to sth（對……的方法）。",
+    "ext": "a new approach＝新做法。",
+    "phr": [["an approach to sth","處理……的方法"]]
+  },
+  "absolutely": {
+    "near": [["absolute","adj. 絕對的","absolutely 副詞；absolute 形容詞"]],
+    "gram": "副詞加強：absolutely right；回應 Absolutely!＝完全正確！",
+    "ext": "absolutely not＝絕對不行。",
+    "phr": [["Absolutely!","完全正確！"]]
+  },
+  "absolute": {
+    "near": [["obsolete","adj. 過時的","拼法有點像，意思不同"]],
+    "gram": "形容詞：absolute certainty（絕對的把握）；an absolute disaster（十足的災難）。",
+    "ext": "常加強名詞語氣。",
+    "phr": [["absolute certainty","絕對的把握"]]
+  },
+  "defend": {
+    "near": [["defense","n. 防禦","defend 動詞；defense 名詞。英式拼 defence"],["offend","vt. 冒犯","相反概念"]],
+    "gram": "及物：defend sb/sth (against/from)；defend oneself。",
+    "ext": "defend one's rights＝捍衛權利。",
+    "phr": [["defend sb against sth","保護某人免受……"]]
+  },
+  "defense": {
+    "near": [["defend","vt. 保護","defense 名詞；defend 動詞"],["offense","n. 攻擊；冒犯","相反/相關"]],
+    "gram": "可不可數：in defense of sb（為某人辯護）；self-defense（自衛）。英式拼 defence。",
+    "ext": "The best defense is a good offense.（最好的防守是進攻）。",
+    "phr": [["in defense of","為……辯護"],["self-defense","自衛"]]
+  },
+  "bully": {
+    "near": [["bully","n./vt. 霸凌","名詞『霸凌者』；動詞『霸凌』；bully sb into doing＝威逼"]],
+    "gram": "及物：bully sb；bully sb into doing sth。名詞 a bully。",
+    "ext": "cyberbullying＝網路霸凌。",
+    "phr": [["bully sb into doing sth","威逼某人做某事"]]
+  },
+  "ceremony": {
+    "near": [["ceremony","n. 典禮","an opening/graduation/award ceremony"]],
+    "gram": "可不可數：a graduation ceremony；without ceremony（不拘禮節）。",
+    "ext": "stand on ceremony＝拘泥於禮節。",
+    "phr": [["a graduation ceremony","畢業典禮"]]
+  },
+  "fit in": {
+    "near": [["fit into","片語 融入；放得進","fit in (with)＝融入（團體）；fit into＝（空間上）放得進/適合"]],
+    "gram": "不及物：fit in with the group（融入）；fit sb in＝（行程中）擠出時間見某人。",
+    "ext": "struggle to fit in＝難以融入。",
+    "phr": [["fit in with","融入……"]]
+  },
+  "around the corner": {
+    "near": [["just around the corner","片語 近在眼前","字面『轉角處』，引申『即將到來』"]],
+    "gram": "固定片語：Summer is just around the corner.（夏天快到了）。",
+    "ext": "可指時間（快到）或地點（就在附近）。",
+    "phr": [["just around the corner","即將到來；就在附近"]]
+  },
+  "sick to one’s stomach": {
+    "near": [["feel sick","片語 想吐／不舒服","sick to one's stomach 強調『噁心想吐/極度難受』"]],
+    "gram": "固定片語：feel sick to one's stomach。",
+    "ext": "可指生理噁心或心理極度難受。",
+    "phr": [["sick to one's stomach","噁心想吐；非常難受"]]
+  },
+  "make peace": {
+    "near": [["make up","片語 和好","make peace (with)＝（正式）和解/言和；make up 偏『（吵架後）和好』"]],
+    "gram": "make peace with sb；make peace with oneself（與自己和解）。",
+    "ext": "make peace with the past＝釋懷過去。",
+    "phr": [["make peace with sb","與某人和解"]]
+  },
+  "make fun of": {
+    "near": [["laugh at","片語 嘲笑","make fun of＝（刻意）取笑/揶揄；laugh at 偏『笑（某人出糗）』"]],
+    "gram": "固定片語後接名詞：make fun of sb/sth。",
+    "ext": "= tease／mock。",
+    "phr": [["make fun of sb","取笑某人"]]
+  },
+  "at least": {
+    "near": [["at most","片語 至多","相反：at least 至少 ↔ at most 至多"]],
+    "gram": "at least + 數字（至少）；也表『起碼、無論如何』：At least you tried.",
+    "ext": "常用來安慰或退一步說。",
+    "phr": [["at least","至少"]]
+  },
+  "apart from": {
+    "near": [["except for","片語 除了……之外","apart from 可表『除了（扣除）』或『除了……還有（附加）』，看語境"]],
+    "gram": "apart from + 名詞：Apart from Tom, everyone came.（扣除）；也可『除……之外還』。",
+    "ext": "= aside from（美式）。",
+    "phr": [["apart from sth","除了……之外"]]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "gain": {
+    "near": [["gain","vt. 獲得","gain＝（逐漸）獲得（好處/重量）；相反 lose"]],
+    "gram": "及物：gain experience／weight／confidence。gain from sth＝從……獲益。",
+    "ext": "No pain, no gain.（一分耕耘一分收穫）。",
+    "phr": [["gain experience","累積經驗"]]
+  },
+  "system": {
+    "near": [["systematic","adj. 有系統的","system 名詞；systematic 形容詞"]],
+    "gram": "可數：a filing system；the immune system（免疫系統）。",
+    "ext": "a system for doing sth＝做某事的方法/制度。",
+    "phr": [["a filing system","歸檔系統"]]
+  },
+  "technique": {
+    "near": [["technology","n. 科技","technique＝（具體）技巧/手法；technology＝科技（整體）"],["technical","adj. 技術的","形容詞形式"]],
+    "gram": "可數：a technique for doing sth；develop a technique。發音 /tekˈniːk/。",
+    "ext": "relaxation techniques＝放鬆技巧。",
+    "phr": [["a technique for doing sth","做某事的技巧"]]
+  },
+  "propose": {
+    "near": [["purpose","n. 目的","拼法近，意思不同"],["proposal","n. 提案","propose 動詞；proposal 名詞"]],
+    "gram": "propose sth／propose that sb (should) do／propose doing。also『求婚』：propose to sb。",
+    "ext": "propose a toast＝提議舉杯。",
+    "phr": [["propose a plan","提出計畫"]]
+  },
+  "professor": {
+    "near": [["profession","n. 職業","professor＝教授（人）；profession＝（專門）職業"]],
+    "gram": "可數：a professor of history；（稱呼）Professor Lin。注意拼字單 f 雙 s。",
+    "ext": "associate professor＝副教授。",
+    "phr": [["a professor of history","歷史學教授"]]
+  },
+  "require": {
+    "near": [["request","vt. 請求","require＝需要/要求（必須）；request＝（禮貌地）請求"],["acquire","vt. 取得","拼法尾段像，意思不同"]],
+    "gram": "require sth／require sb to do sth／require that sb (should) do。",
+    "ext": "名詞 requirement＝必要條件。",
+    "phr": [["require sb to do sth","要求某人做某事"]]
+  },
+  "summary": {
+    "near": [["summarize","vt. 總結","summary 名詞；summarize 動詞"]],
+    "gram": "可數：a summary of sth；in summary（總之）。",
+    "ext": "in summary 寫作結尾常用。",
+    "phr": [["a summary of sth","……的摘要"],["in summary","總而言之"]]
+  },
+  "column": {
+    "near": [["columnist","n. 專欄作家","column＝欄/專欄；columnist＝專欄作家"]],
+    "gram": "可數：two columns（兩欄）；a newspaper column（專欄）。字尾 -mn 的 n 不發音。",
+    "ext": "the spinal column＝脊柱。",
+    "phr": [["a newspaper column","報紙專欄"]]
+  },
+  "information": {
+    "near": [["information","n. 資訊（不可數）","★ 不可數！不說 an information／informations；一則資訊＝a piece of information"]],
+    "gram": "不可數：information about/on sth。動詞用單數：The information is…。",
+    "ext": "a piece of information＝一則資訊。",
+    "phr": [["a piece of information","一則資訊"],["information about sth","關於……的資訊"]]
+  },
+  "abbreviation": {
+    "near": [["abbreviate","vt. 縮寫","abbreviation 名詞；abbreviate 動詞"]],
+    "gram": "可數：an abbreviation for sth（……的縮寫）。",
+    "ext": "e.g. 是 exempli gratia 的 abbreviation。",
+    "phr": [["an abbreviation for sth","……的縮寫"]]
+  },
+  "blank": {
+    "near": [["black","adj. 黑色的","★ 拼法差一字母：blank 空白的；black 黑色的"]],
+    "gram": "形容詞（a blank page／look）或名詞（fill in the blanks＝填空）。",
+    "ext": "go blank＝（腦中）一片空白。",
+    "phr": [["fill in the blanks","填空"],["go blank","腦中一片空白"]]
+  },
+  "reserve": {
+    "near": [["reservation","n. 預約","reserve 動詞；reservation 名詞"],["preserve","vt. 保存","字尾 -serve 相同，意思不同"]],
+    "gram": "及物：reserve a table／the right to do（保留權利）。名詞『保護區/儲備』。",
+    "ext": "a nature reserve＝自然保護區。",
+    "phr": [["reserve a table","訂位"]]
+  },
+  "recite": {
+    "near": [["recital","n. 獨奏會；背誦","recite 動詞；recital 名詞"]],
+    "gram": "及物：recite a poem（背誦詩）。",
+    "ext": "recite from memory＝憑記憶背誦。",
+    "phr": [["recite a poem","背誦一首詩"]]
+  },
+  "guide": {
+    "near": [["guidance","n. 指導","guide＝嚮導/指南（具體）；guidance＝指引/輔導（抽象）"]],
+    "gram": "名詞（a tour guide／a study guide）或動詞（guide sb through sth）。",
+    "ext": "a guide to sth＝……的指南。",
+    "phr": [["a study guide","學習指南"]]
+  },
+  "involve": {
+    "near": [["evolve","vi. 演化","拼法近，意思不同"]],
+    "gram": "及物：involve sth／doing sth（包含/牽涉）；involve sb in sth（使某人參與）。",
+    "ext": "被動 be involved in＝參與/涉入。",
+    "phr": [["be involved in sth","參與／涉入某事"]]
+  },
+  "review": {
+    "near": [["revise","vt. 修訂；（英式）複習","review＝複習/評論；revise＝修改/（英式）複習"],["preview","n. 預覽","相對：re-（再）看 vs pre-（事先）看"]],
+    "gram": "及物/名詞：review one's notes（複習）；a book review（書評）。",
+    "ext": "under review＝審查中。",
+    "phr": [["review one's notes","複習筆記"]]
+  },
+  "frequent": {
+    "near": [["frequency","n. 頻率","frequent 形容詞；frequency 名詞；frequently 副詞"]],
+    "gram": "形容詞：frequent visits（頻繁的）。動詞 /frɪˈkwent/（常去某處）重音在後。",
+    "ext": "frequent flyer＝常客（航空）。",
+    "phr": [["frequent visits","頻繁的造訪"]]
+  },
+  "process": {
+    "near": [["procedure","n. 程序","process＝過程/處理；procedure＝（一套）步驟"]],
+    "gram": "名詞 /ˈprɒses/（the learning process）；動詞 process（處理資料/食品）。in the process＝在過程中。",
+    "ext": "processed food＝加工食品。",
+    "phr": [["the learning process","學習的過程"],["in the process","在過程中"]]
+  },
+  "break…up": {
+    "near": [["break down","片語 故障；崩潰","break up＝分手/分解/（學校）放假；break down＝故障/情緒崩潰"]],
+    "gram": "可分片語動詞：break sth up（分解/拆散）；break up with sb（和某人分手）。",
+    "ext": "break up a long text＝把長文分段。",
+    "phr": [["break up with sb","與某人分手"],["break sth up","把……分開"]]
+  },
+  "fill in": {
+    "near": [["fill out","片語 填寫（表格）","fill in（英式/填空格）；fill out（美式/填整份表）——意思相近"]],
+    "gram": "可分片語動詞：fill in a form／the blanks；fill sb in (on sth)＝向某人說明最新情況。",
+    "ext": "fill in for sb＝替某人代班。",
+    "phr": [["fill in a form","填寫表格"],["fill sb in","向某人說明情況"]]
+  },
+  "on a/an…basis": {
+    "near": [["regularly","adv. 定期地","on a daily/weekly/regular basis＝每日/每週/定期地"]],
+    "gram": "固定句型 on a + 形容詞 + basis：on a regular basis（定期）。",
+    "ext": "= regularly／periodically。",
+    "phr": [["on a regular basis","定期地"]]
+  },
+  "make use of": {
+    "near": [["take advantage of","片語 利用","make use of 中性（善用）；take advantage of 可褒可貶"]],
+    "gram": "固定片語後接名詞：make (good/full) use of sth。",
+    "ext": "make the most of sth＝充分利用。",
+    "phr": [["make use of sth","利用某物"]]
+  }
+}

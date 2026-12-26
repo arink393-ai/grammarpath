@@ -1,0 +1,194 @@
+{
+  "general": {
+    "near": [["specific","adj. 特定的","相反：general 概括的 ↔ specific 特定的"],["generally","adv. 通常","general 形容詞；generally 副詞"]],
+    "gram": "形容詞（a general idea）或名詞（a general＝將軍）。in general＝大體上。",
+    "ext": "the general public＝一般大眾。",
+    "phr": [["in general","大體上"],["the general public","一般大眾"]]
+  },
+  "derive": {
+    "near": [["derive","vt. 得到；源自","derive A from B（從 B 得到 A）；be derived from（源自）"]],
+    "gram": "derive sth from sth；be derived from（字詞/物質源自）。",
+    "ext": "derive pleasure from＝從……獲得樂趣。",
+    "phr": [["be derived from","源自於"]]
+  },
+  "feature": {
+    "near": [["feature","vt./n. 以……為特色；特色","動詞『由……主演/以……為特色』；名詞『特色』"]],
+    "gram": "動詞 The film features…；名詞 a key feature。also『五官』：facial features。",
+    "ext": "a feature film＝劇情長片。",
+    "phr": [["a key feature","主要特色"]]
+  },
+  "gossip": {
+    "near": [["rumor","n. 謠言","gossip＝八卦（閒聊私事）；rumor＝謠言（未證實消息）"]],
+    "gram": "不可數名詞/不及物動詞：gossip about sb。",
+    "ext": "office gossip＝辦公室八卦。",
+    "phr": [["gossip about sb","說某人的八卦"]]
+  },
+  "reveal": {
+    "near": [["conceal","vt. 隱藏","相反詞"],["real","adj. 真的","拼法尾段像，意思不同"]],
+    "gram": "及物：reveal a secret；reveal that…。",
+    "ext": "名詞 revelation＝揭露/驚人發現。",
+    "phr": [["reveal a secret","洩漏祕密"]]
+  },
+  "release": {
+    "near": [["relax","vi. 放鬆","字首像，意思不同"]],
+    "gram": "及物/名詞：release a film／prisoner（發行/釋放）；a press release（新聞稿）。",
+    "ext": "release stress＝釋放壓力。",
+    "phr": [["release a film","發行電影"]]
+  },
+  "chase": {
+    "near": [["chance","n. 機會","拼法近，意思不同"]],
+    "gram": "及物/名詞：chase a dream（追求）；chase after sb（追趕）；a car chase（追逐）。",
+    "ext": "cut to the chase＝直接講重點。",
+    "phr": [["chase a dream","追逐夢想"]]
+  },
+  "brand": {
+    "near": [["brand-new","adj. 全新的","brand＝品牌；brand-new＝全新的"]],
+    "gram": "可數：a famous brand；動詞 brand sb as…（給某人貼標籤）。",
+    "ext": "brand image／loyalty＝品牌形象/忠誠度。",
+    "phr": [["a famous brand","知名品牌"]]
+  },
+  "image": {
+    "near": [["imagine","vt. 想像","image 名詞（影像/形象）；imagine 動詞"]],
+    "gram": "可數：a public image（公眾形象）；a clear image。",
+    "ext": "body image＝身體形象。",
+    "phr": [["a public image","公眾形象"]]
+  },
+  "edit": {
+    "near": [["edition","n. 版本","edit 動詞（編輯）；edition 名詞（版本）；editor 編輯（人）"]],
+    "gram": "及物：edit a video／an article。",
+    "ext": "edit out＝剪掉/刪去。",
+    "phr": [["edit a video","剪輯影片"]]
+  },
+  "edition": {
+    "near": [["edit","vt. 編輯","edition 名詞；edit 動詞"],["addition","n. 增加","拼法近，意思不同"]],
+    "gram": "可數：a new edition；a limited edition（限量版）。",
+    "ext": "the first edition＝初版。",
+    "phr": [["a limited edition","限量版"]]
+  },
+  "modify": {
+    "near": [["modification","n. 修改","modify 動詞；modification 名詞"],["notify","vt. 通知","字尾 -ify 相同，意思不同"]],
+    "gram": "及物：modify a plan／behavior（修改/調整）。",
+    "ext": "genetically modified (GM)＝基因改造的。",
+    "phr": [["modify a plan","修改計畫"]]
+  },
+  "modification": {
+    "near": [["modify","vt. 修改","modification 名詞；modify 動詞"]],
+    "gram": "可不可數：make modifications to sth（對……做修改）。",
+    "ext": "minor modifications＝小幅修改。",
+    "phr": [["make modifications to sth","對……做修改"]]
+  },
+  "digitally": {
+    "near": [["digital","adj. 數位的","digitally 副詞；digital 形容詞"]],
+    "gram": "副詞：digitally edited／stored（以數位方式）。",
+    "ext": "相對 manually（手動地）。",
+    "phr": [["digitally edited","數位編輯的"]]
+  },
+  "digital": {
+    "near": [["digit","n. 數字/手指","digital 形容詞；digit 名詞"]],
+    "gram": "形容詞：digital media／technology；go digital（數位化）。",
+    "ext": "digital native＝數位原生世代。",
+    "phr": [["digital media","數位媒體"]]
+  },
+  "combine": {
+    "near": [["combination","n. 結合","combine 動詞；combination 名詞"]],
+    "gram": "combine A with/and B（結合）。",
+    "ext": "combined with＝再加上（放句首）。",
+    "phr": [["combine A with B","把 A 與 B 結合"]]
+  },
+  "combination": {
+    "near": [["combine","vt. 結合","combination 名詞；combine 動詞"]],
+    "gram": "可不可數：a combination of A and B；in combination with。",
+    "ext": "a lock combination＝鎖的密碼。",
+    "phr": [["a combination of","……的結合"]]
+  },
+  "standard": {
+    "near": [["standardize","vt. 標準化","standard 名詞/形容詞；standardize 動詞"]],
+    "gram": "名詞（high standards＝高標準）或形容詞（standard procedure＝標準程序）。",
+    "ext": "double standard＝雙重標準。",
+    "phr": [["high standards","高標準"]]
+  },
+  "widespread": {
+    "near": [["wide","adj. 寬的","widespread＝廣泛散布的（wide + spread）"]],
+    "gram": "形容詞：widespread use／damage（廣泛的）。",
+    "ext": "become widespread＝變得普遍。",
+    "phr": [["widespread use","廣泛使用"]]
+  },
+  "usage": {
+    "near": [["use","n. 使用","usage 偏『（語言的）用法/使用方式』；use 偏『使用、用途』"]],
+    "gram": "不可數：common usage（常見用法）；data usage（數據用量）。",
+    "ext": "English usage＝英語用法。",
+    "phr": [["common usage","常見用法"]]
+  },
+  "constantly": {
+    "near": [["constant","adj. 不斷的","constantly 副詞；constant 形容詞"]],
+    "gram": "副詞：constantly changing（不斷變化）。",
+    "ext": "= continually／all the time。",
+    "phr": [["constantly changing","不斷變化"]]
+  },
+  "constant": {
+    "near": [["consistent","adj. 一致的","★ constant＝持續/不斷的；consistent＝前後一致的"]],
+    "gram": "形容詞：constant noise／pressure（持續的）。",
+    "ext": "a constant reminder＝不斷的提醒。",
+    "phr": [["constant pressure","持續的壓力"]]
+  },
+  "alternative": {
+    "near": [["alternate","vi./adj. 交替（的）","★ alternative＝替代（方案）；alternate＝交替/每隔一個"]],
+    "gram": "名詞 an alternative to sth（……的替代方案）；形容詞 alternative energy。",
+    "ext": "have no alternative＝別無選擇。",
+    "phr": [["an alternative to sth","……的替代方案"]]
+  },
+  "existing": {
+    "near": [["exist","vi. 存在","existing 形容詞（現有的）；exist 動詞"]],
+    "gram": "形容詞 only before noun：existing rules／customers（現有的）。",
+    "ext": "= current。",
+    "phr": [["existing rules","現有的規則"]]
+  },
+  "exist": {
+    "near": [["existence","n. 存在","exist 動詞；existence 名詞"],["exit","n. 出口","拼法近，意思不同"]],
+    "gram": "不及物：exist（存在）；there exist…（存在著……，正式）。",
+    "ext": "exist on sth＝靠……勉強維生。",
+    "phr": [["exist on sth","靠……維生"]]
+  },
+  "existence": {
+    "near": [["exist","vi. 存在","existence 名詞；exist 動詞"]],
+    "gram": "不可數：come into existence（出現/成立）；in existence（現存）。",
+    "ext": "the struggle for existence＝生存競爭。",
+    "phr": [["come into existence","出現；成立"]]
+  },
+  "take on": {
+    "near": [["take over","片語 接管","take on＝承擔/呈現（特質）/雇用；take over＝接管"]],
+    "gram": "片語動詞：take on a new meaning（開始具有）；take on responsibility（承擔）。",
+    "ext": "take on staff＝雇用員工。",
+    "phr": [["take on a new meaning","開始有了新意義"]]
+  },
+  "later on": {
+    "near": [["earlier on","片語 稍早","later on＝之後（稍後）；放句首/句尾"]],
+    "gram": "時間副詞：Later on, we found out the truth.",
+    "ext": "= afterwards。",
+    "phr": [["Later on, …","之後，……"]]
+  },
+  "in the beginning": {
+    "near": [["at the beginning of","片語 在……的開頭","★ in the beginning＝起初（＝at first，時間）；at the beginning of＝在……的開端（位置）"]],
+    "gram": "in the beginning（單獨用，表起初）；at the beginning of + 名詞。",
+    "ext": "相對 in the end（最後）。",
+    "phr": [["In the beginning, …","起初，……"]]
+  },
+  "too...to...": {
+    "near": [["so...that...","片語 如此……以致","too…to…＝太……而無法（否定意味）；so…that… 可肯定可否定"]],
+    "gram": "too + 形容詞/副詞 + to do：too tired to walk（累到走不動）。",
+    "ext": "= so…that…not。",
+    "phr": [["too … to …","太……而無法……"]]
+  },
+  "play a/an...role (in)": {
+    "near": [["play a part in","片語 起……作用","同義；play a role in＝在……中扮演……的角色"]],
+    "gram": "play a + 形容詞 + role in sth：play a key role in（扮演關鍵角色）。",
+    "ext": "= be important in。",
+    "phr": [["play a key role in","在……中扮演關鍵角色"]]
+  },
+  "think up": {
+    "near": [["come up with","片語 想出","think up＝（憑空）想出（點子/藉口）；近義 come up with"]],
+    "gram": "可分片語動詞：think up an excuse／a plan。",
+    "ext": "= invent／devise。",
+    "phr": [["think up an excuse","想出一個藉口"]]
+  }
+}

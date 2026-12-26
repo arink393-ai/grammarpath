@@ -1,0 +1,134 @@
+{
+  "disagree": {
+    "near": [["agree","vi. 同意","相反詞：dis- 否定"]],
+    "gram": "不及物：disagree with sb (about/on sth)（與某人意見不合）。",
+    "ext": "food disagrees with sb＝（食物）使某人不適。",
+    "phr": [["disagree with sb","不同意某人"]]
+  },
+  "delightful": {
+    "near": [["delighted","adj. 高興的","★ delightful＝令人愉快的（事物）；delighted＝（人）感到高興"]],
+    "gram": "形容詞：a delightful experience。",
+    "ext": "名詞 delight（愉悅）；take delight in＝以……為樂。",
+    "phr": [["a delightful experience","愉快的經驗"]]
+  },
+  "typically": {
+    "near": [["typical","adj. 典型的","typically 副詞；typical 形容詞"]],
+    "gram": "副詞：Typically, …（一般而言）；typically + 形容詞。",
+    "ext": "= usually／generally。",
+    "phr": [["Typically, …","一般而言，……"]]
+  },
+  "affair": {
+    "near": [["affair","n. 事務；外遇","affair 多義：（公共）事務、活動、（私人）緋聞外遇"]],
+    "gram": "可數：a grand affair（盛大活動）；current affairs（時事）；have an affair（外遇）。",
+    "ext": "state affairs＝國事。",
+    "phr": [["current affairs","時事"]]
+  },
+  "spread": {
+    "near": [["spread","vi./vt. 散播","三態同形 spread-spread-spread（不加 -ed）"]],
+    "gram": "不及物（蔓延）或及物（塗抹/散布）：spread butter；spread the news；spread out（展開）。",
+    "ext": "a spread＝（報紙）跨頁/一桌豐盛餐點。",
+    "phr": [["spread the news","散播消息"],["spread out","散開；展開"]]
+  },
+  "host": {
+    "near": [["guest","n. 客人","相反詞：host 主人 ↔ guest 客人"]],
+    "gram": "名詞（a party host）或動詞（host an event＝主辦）。a host of＝大量。",
+    "ext": "host family＝寄宿家庭。",
+    "phr": [["host an event","主辦活動"],["a host of","大量的"]]
+  },
+  "engagement": {
+    "near": [["engage","vt. 吸引；使忙於","engagement 名詞；engage 動詞"]],
+    "gram": "可數：a prior engagement（事先的約會）；an engagement ring（訂婚戒指）。",
+    "ext": "多義：約會/約定、訂婚、投入參與。",
+    "phr": [["a prior engagement","事先有約"]]
+  },
+  "quality": {
+    "near": [["quantity","n. 數量","★ 別混：quality 品質；quantity 數量"]],
+    "gram": "可不可數：high quality（高品質）；good qualities（好特質，可數）。",
+    "ext": "Quality over quantity.＝重質不重量。",
+    "phr": [["high quality","高品質"]]
+  },
+  "exquisite": {
+    "near": [["exquisite","adj. 精緻的","指做工/品味精美細緻；重音可 /ɪkˈskwɪzɪt/ 或 /ˈekskwɪzɪt/"]],
+    "gram": "形容詞：exquisite craftsmanship／taste（精緻的工藝/品味）。",
+    "ext": "較正式，褒義強。",
+    "phr": [["exquisite craftsmanship","精緻的工藝"]]
+  },
+  "luxurious": {
+    "near": [["luxury","n. 奢華","luxurious 形容詞；luxury 名詞/形容詞（a luxury hotel）"]],
+    "gram": "形容詞：a luxurious lifestyle／hotel。",
+    "ext": "區分 luxurious（奢華舒適的）與 luxuriant（茂盛的）。",
+    "phr": [["a luxurious lifestyle","奢華的生活方式"]]
+  },
+  "characteristic": {
+    "near": [["character","n. 性格；角色","characteristic＝特徵/獨特的；character＝性格/人物"]],
+    "gram": "名詞（a characteristic of sth＝特徵）或形容詞（be characteristic of＝為……所特有）。",
+    "ext": "key characteristics＝主要特徵。",
+    "phr": [["be characteristic of","為……所特有"]]
+  },
+  "agriculture": {
+    "near": [["culture","n. 文化","字根 cult（耕種）相同；agri-（田地）+ culture"]],
+    "gram": "不可數：modern agriculture（現代農業）。形容詞 agricultural。",
+    "ext": "agricultural products＝農產品。",
+    "phr": [["modern agriculture","現代農業"]]
+  },
+  "starving": {
+    "near": [["starved","adj. 挨餓的","starving 常作口語誇飾『餓死了』；starve 動詞（挨餓/餓死）"]],
+    "gram": "形容詞：I'm starving.（我快餓死了，誇飾）。動詞 starve to death。",
+    "ext": "starve 也指『極度渴求』：starved of attention。",
+    "phr": [["I'm starving.","我餓壞了"]]
+  },
+  "energy": {
+    "near": [["energetic","adj. 精力充沛的","energy 名詞；energetic 形容詞"]],
+    "gram": "多為不可數：full of energy（充滿活力）；save energy（節能）。",
+    "ext": "renewable energy＝再生能源。",
+    "phr": [["full of energy","充滿活力"],["save energy","節約能源"]]
+  },
+  "fundamental": {
+    "near": [["basic","adj. 基本的","近義；fundamental 更強調『根本的、最重要的』"]],
+    "gram": "形容詞：a fundamental difference／right（根本的）。名詞 the fundamentals＝基本原理。",
+    "ext": "副詞 fundamentally＝根本上。",
+    "phr": [["a fundamental difference","根本的差異"]]
+  },
+  "restricted": {
+    "near": [["restrict","vt. 限制","restricted 形容詞；restrict 動詞；restriction 名詞"]],
+    "gram": "形容詞：restricted access（受限的進入）；be restricted to（僅限於）。",
+    "ext": "a restricted area＝管制區。",
+    "phr": [["restricted access","進入受限"]]
+  },
+  "hear of": {
+    "near": [["hear from","片語 收到……的消息","★ hear of＝聽說過（存在）；hear from＝收到（某人）聯絡"]],
+    "gram": "片語動詞：I've never heard of it.（沒聽說過）。",
+    "ext": "won't hear of it＝（堅決）不答應。",
+    "phr": [["hear of sth","聽說過某事"]]
+  },
+  "make it to": {
+    "near": [["make it","片語 成功；趕到","make it to + 地點/階段＝成功抵達/晉級"]],
+    "gram": "make it to the top／the final（成功到達/晉級）。",
+    "ext": "make it 本身＝成功/趕上/出席。",
+    "phr": [["make it to the top","成功登頂"]]
+  },
+  "ask for": {
+    "near": [["ask after","片語 問候","ask for＝要求/請求；ask after sb＝問候某人近況"]],
+    "gram": "片語動詞＋受詞：ask for help／permission。",
+    "ext": "ask for trouble＝自找麻煩。",
+    "phr": [["ask for help","請求幫助"]]
+  },
+  "invite someone over": {
+    "near": [["invite sb out","片語 邀某人出去","invite sb over＝邀到家裡；invite sb out＝約某人外出"]],
+    "gram": "可分片語動詞：invite sb over (for dinner)。",
+    "ext": "come over＝（到某人家）過來。",
+    "phr": [["invite sb over","邀某人到家裡"]]
+  },
+  "refer to": {
+    "near": [["refer to","片語 提到；稱呼；查閱","多義：refer to sth（提及/查閱）；refer to A as B（把 A 稱為 B）"]],
+    "gram": "refer to sb/sth as…（稱……為）。過去式 referred（雙 r）。",
+    "ext": "refer to a dictionary＝查字典。",
+    "phr": [["refer to A as B","把 A 稱為 B"]]
+  },
+  "as…as possible": {
+    "near": [["as…as one can","片語 盡可能","同義：as soon as possible＝as soon as you can"]],
+    "gram": "as + 原級形容詞/副詞 + as possible：as quickly as possible。",
+    "ext": "ASAP＝as soon as possible。",
+    "phr": [["as … as possible","盡可能地……"]]
+  }
+}

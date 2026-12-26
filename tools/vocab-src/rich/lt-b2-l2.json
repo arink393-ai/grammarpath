@@ -1,0 +1,230 @@
+{
+  "warn": {
+    "near": [["warning","n. 警告","warn 動詞；warning 名詞"],["worn","adj. 磨損的","同音 /wɔːrn/，是 wear 的過去分詞"]],
+    "gram": "warn sb about/of sth；warn sb (not) to do sth。",
+    "ext": "warn sb against doing sth＝警告某人別做。",
+    "phr": [["warn sb to do sth","警告某人做某事"]]
+  },
+  "warning": {
+    "near": [["warn","vt. 警告","warning 名詞；warn 動詞"]],
+    "gram": "可數：a warning about sth；give sb a warning。without warning＝毫無預警。",
+    "ext": "a warning sign＝警示標誌/徵兆。",
+    "phr": [["without warning","毫無預警地"]]
+  },
+  "announcement": {
+    "near": [["announce","vt. 宣布","announcement 名詞；announce 動詞"]],
+    "gram": "可數：make an announcement（發布公告）。",
+    "ext": "a public announcement＝公告。",
+    "phr": [["make an announcement","發布公告"]]
+  },
+  "announce": {
+    "near": [["pronounce","vt. 發音","字尾 -nounce 相同，意思不同"]],
+    "gram": "及物：announce that…（宣布……）；announce sth。",
+    "ext": "不用 announce sb sth；要 announce sth to sb。",
+    "phr": [["announce that…","宣布……"]]
+  },
+  "research": {
+    "near": [["search","vt./n. 搜尋","re-search＝研究（反覆查）；search＝搜尋"]],
+    "gram": "多為不可數：do/conduct research on/into sth（不說 a research／researches）。動詞重音 /rɪˈsɜːrtʃ/。",
+    "ext": "a piece of research＝一項研究。researcher＝研究員。",
+    "phr": [["do research on sth","研究某事"]]
+  },
+  "flavor": {
+    "near": [["flavoring","n. 調味料","flavor＝味道；flavoring＝（加的）調味料"],["favor","n. 恩惠","★ 少一個 l：flavor 味道；favor 恩惠"]],
+    "gram": "可不可數：different flavors（口味）；add flavor（增添風味）。英式拼 flavour。",
+    "ext": "flavor of the month＝一時的熱門。",
+    "phr": [["different flavors","不同口味"]]
+  },
+  "flavoring": {
+    "near": [["flavor","n. 味道","flavoring 是加入的調味料/香料；flavor 是味道本身"]],
+    "gram": "可不可數：artificial flavoring（人工香料）。英式拼 flavouring。",
+    "ext": "常見於食品標示。",
+    "phr": [["artificial flavoring","人工調味料"]]
+  },
+  "pressure": {
+    "near": [["pressure","n. 壓力","under pressure＝在壓力下；put pressure on sb＝對某人施壓"]],
+    "gram": "多為不可數：peer pressure（同儕壓力）、blood pressure（血壓）。",
+    "ext": "動詞 pressure sb into doing sth＝逼迫。",
+    "phr": [["under pressure","在壓力之下"],["put pressure on sb","對某人施壓"]]
+  },
+  "normally": {
+    "near": [["normal","adj. 正常的","normally 副詞；normal 形容詞"]],
+    "gram": "副詞：I normally wake up at 7.（通常）。also『正常地』。",
+    "ext": "= usually。",
+    "phr": [["Normally, …","通常，……"]]
+  },
+  "normal": {
+    "near": [["normal","adj. 正常的","相反 abnormal（反常的）"]],
+    "gram": "形容詞/名詞：a normal day；back to normal（恢復正常）。",
+    "ext": "the new normal＝新常態。",
+    "phr": [["back to normal","恢復正常"]]
+  },
+  "distinguish": {
+    "near": [["extinguish","vt. 熄滅","字尾像，意思不同（滅火）"]],
+    "gram": "distinguish A from B／distinguish between A and B（區分）。",
+    "ext": "distinguish oneself＝使自己出眾。形容詞 distinguished＝傑出的。",
+    "phr": [["distinguish A from B","區分 A 與 B"]]
+  },
+  "accurately": {
+    "near": [["accurate","adj. 精確的","accurately 副詞；accurate 形容詞"]],
+    "gram": "副詞：measure accurately（準確測量）。",
+    "ext": "相反 inaccurately。",
+    "phr": [["measure accurately","準確地測量"]]
+  },
+  "accurate": {
+    "near": [["precise","adj. 精準的","近義；accurate 偏『正確無誤』；precise 偏『精確細緻』"]],
+    "gram": "形容詞：accurate information／data。",
+    "ext": "相反 inaccurate。",
+    "phr": [["accurate information","正確的資訊"]]
+  },
+  "function": {
+    "near": [["functional","adj. 實用的","function 名詞/動詞；functional 形容詞"]],
+    "gram": "名詞（a key function）或不及物動詞（function well＝運作良好）。function as＝充當。",
+    "ext": "out of function＝故障（亦說 not working）。",
+    "phr": [["function as","充當；起……作用"]]
+  },
+  "blame": {
+    "near": [["claim","vt. 聲稱","韻腳像，意思不同"]],
+    "gram": "blame sb for sth＝blame sth on sb（把……歸咎於某人）。名詞 take the blame＝承擔責任。",
+    "ext": "be to blame (for sth)＝該為……負責。",
+    "phr": [["blame sb for sth","為某事責怪某人"],["be to blame","該負責"]]
+  },
+  "affect": {
+    "near": [["effect","n. 影響","★ 超常考：affect 動詞『影響』；effect 名詞『影響/效果』"]],
+    "gram": "及物動詞：Smoking affects your health. 常用被動 be affected by。",
+    "ext": "記口訣：A(ffect)＝Action（動詞）；E(ffect)＝End result（名詞）。",
+    "phr": [["affect one's health","影響健康"],["be affected by","受……影響"]]
+  },
+  "passenger": {
+    "near": [["pedestrian","n. 行人","passenger 搭車的乘客；pedestrian 走路的行人"]],
+    "gram": "可數：a passenger on a plane／bus。",
+    "ext": "passenger seat＝副駕駛座。",
+    "phr": [["a passenger on a plane","飛機上的乘客"]]
+  },
+  "distract": {
+    "near": [["attract","vt. 吸引","字根 tract（拉）相同；distract 使分心（拉開）；attract 吸引（拉近）"],["distraction","n. 使分心之物","distract 動詞；distraction 名詞"]],
+    "gram": "distract sb (from sth)＝使某人從……分心。",
+    "ext": "distract oneself＝轉移自己的注意力。",
+    "phr": [["distract sb from sth","使某人從……分心"]]
+  },
+  "distraction": {
+    "near": [["distract","vt. 使分心","distraction 名詞；distract 動詞"]],
+    "gram": "可不可數：a distraction（分心之物，可數）；a driving distraction。",
+    "ext": "a welcome distraction＝（讓人暫時解脫的）消遣。",
+    "phr": [["a distraction","使人分心的事物"]]
+  },
+  "indicate": {
+    "near": [["indicate","vt. 指出","indicate that…（顯示……）；研究/數據常用主詞"]],
+    "gram": "及物，常接 that 子句：Studies indicate that…。",
+    "ext": "名詞 indication；indicator＝指標。",
+    "phr": [["indicate that…","顯示／指出……"]]
+  },
+  "indication": {
+    "near": [["indicate","vt. 指出","indication 名詞；indicate 動詞"]],
+    "gram": "可不可數：an indication of sth（……的跡象）；give an indication。",
+    "ext": "= a sign。",
+    "phr": [["an indication of sth","……的跡象"]]
+  },
+  "conditions": {
+    "near": [["condition","n. 狀況（單數）","★ 單數 condition＝狀況/條件；複數 conditions＝（外在）環境/情況"]],
+    "gram": "複數時指『環境』：living/working conditions（生活/工作環境）；weather conditions。",
+    "ext": "harsh conditions＝惡劣環境。",
+    "phr": [["living conditions","生活環境"],["weather conditions","天氣狀況"]]
+  },
+  "condition": {
+    "near": [["conditions","n. 環境（複數）","單數偏『狀況/條件』；複數偏『環境』"]],
+    "gram": "可不可數：in good condition（狀況良好）；on condition that…（條件是）。",
+    "ext": "a medical condition＝（慢性）疾病。",
+    "phr": [["in good condition","狀況良好"],["on condition that…","條件是……"]]
+  },
+  "solution": {
+    "near": [["solve","vt. 解決","solution 名詞；solve 動詞"]],
+    "gram": "可數：a solution to a problem（用 to，不用 of／for）。",
+    "ext": "also『溶液』（化學）。",
+    "phr": [["a solution to a problem","問題的解決之道"]]
+  },
+  "solve": {
+    "near": [["resolve","vt. 解決（爭端）","solve 偏『解開（問題/謎）』；resolve 偏『化解（衝突）』"]],
+    "gram": "及物：solve a problem／mystery。",
+    "ext": "problem-solving＝解決問題（能力）。",
+    "phr": [["solve a problem","解決問題"]]
+  },
+  "ingredient": {
+    "near": [["element","n. 要素","ingredient 偏『（食材）成分』，也比喻『要素』；element 偏『元素/要素』"]],
+    "gram": "可數：the ingredients for a cake（材料）。",
+    "ext": "the key ingredient＝關鍵要素。",
+    "phr": [["the ingredients for sth","……的材料"]]
+  },
+  "recipe": {
+    "near": [["receipt","n. 收據","★ 別混：recipe /ˈresəpi/ 食譜；receipt /rɪˈsiːt/ 收據（p 不發音）"]],
+    "gram": "可數：a recipe for sth（……的食譜/祕訣）。",
+    "ext": "a recipe for disaster＝註定出事的做法。",
+    "phr": [["a recipe for sth","……的食譜；……的祕訣"]]
+  },
+  "comparison": {
+    "near": [["compare","vt. 比較","comparison 名詞；compare 動詞"]],
+    "gram": "可不可數：in comparison with/to（與……相比）；make a comparison。",
+    "ext": "by comparison＝相較之下。",
+    "phr": [["in comparison with","和……相比"],["make a comparison","做比較"]]
+  },
+  "compare": {
+    "near": [["comparison","n. 比較","compare 動詞；comparison 名詞"]],
+    "gram": "compare A with/to B；compared to/with（與……相比，常放句首）。",
+    "ext": "compare notes＝交換意見。",
+    "phr": [["compare A with B","把 A 與 B 比較"],["compared to／with","與……相比"]]
+  },
+  "remain": {
+    "near": [["remind","vt. 提醒","拼法像，意思不同"],["stay","vi. 保持","近義；remain 較正式"]],
+    "gram": "連綴動詞＋形容詞：remain calm（保持冷靜）；也指『剩下』：Little remains.",
+    "ext": "名詞 remains＝遺跡/遺體。",
+    "phr": [["remain calm","保持冷靜"]]
+  },
+  "provide": {
+    "near": [["provider","n. 提供者","provide 動詞；provider 名詞"]],
+    "gram": "provide sb with sth＝provide sth for sb（提供）。",
+    "ext": "provided (that)＝假如（連接詞）。",
+    "phr": [["provide sb with sth","提供某人某物"]]
+  },
+  "pleasant": {
+    "near": [["pleasing","adj. 令人愉快的","近義；pleasant 偏『宜人的（天氣/人/地方）』"],["present","（拼法略近）","注意 pleasant 的 -eas-"]],
+    "gram": "形容詞：a pleasant surprise（驚喜）。相反 unpleasant。",
+    "ext": "發音 /ˈplezənt/（ea 讀短 e）。",
+    "phr": [["a pleasant surprise","令人開心的驚喜"]]
+  },
+  "be used to": {
+    "near": [["used to","片語 以前（曾經）","★ 超常考：be used to + Ving＝習慣於；used to + 原形＝以前常"]],
+    "gram": "be/get used to + 名詞/Ving：I'm used to getting up early.（to 是介系詞）。",
+    "ext": "別和 used to do（過去習慣）混。",
+    "phr": [["be used to + Ving／N","習慣於……"]]
+  },
+  "needless to say": {
+    "near": [["of course","片語 當然","needless to say＝不用說（顯而易見）"]],
+    "gram": "插入語，放句首加逗號：Needless to say, he was late again.",
+    "ext": "= obviously。",
+    "phr": [["Needless to say, …","不用說，……"]]
+  },
+  "believe it or not": {
+    "near": [["to be honest","片語 老實說","believe it or not＝信不信由你（引出意外事實）"]],
+    "gram": "插入語，放句首：Believe it or not, I passed!",
+    "ext": "口語用來強調事情出乎意料。",
+    "phr": [["Believe it or not, …","信不信由你，……"]]
+  },
+  "come up with": {
+    "near": [["come across","片語 偶然發現","come up with＝（主動）想出（點子）；come across＝（偶然）發現"]],
+    "gram": "片語動詞＋受詞：come up with an idea／a plan。",
+    "ext": "= think of／devise。",
+    "phr": [["come up with an idea","想出一個點子"]]
+  },
+  "in comparison with": {
+    "near": [["in contrast to","片語 相較之下（對比）","in comparison with＝（找相似/差異）相比；in contrast to＝（強調相反）對比"]],
+    "gram": "介系詞片語後接名詞，常放句首。",
+    "ext": "= compared with。",
+    "phr": [["in comparison with","和……相比"]]
+  },
+  "regardless of": {
+    "near": [["regarding","prep. 關於","★ 別混：regardless of＝不管/無論；regarding＝關於"]],
+    "gram": "後接名詞/wh- 子句：regardless of the result／regardless of what happens。",
+    "ext": "= no matter。",
+    "phr": [["regardless of sth","不管……"]]
+  }
+}

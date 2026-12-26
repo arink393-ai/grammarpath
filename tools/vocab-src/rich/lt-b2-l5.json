@@ -1,0 +1,218 @@
+{
+  "female": {
+    "near": [["male","adj. 男性的","相反詞"],["feminine","adj. 女性化的","female＝（生理）女性的；feminine＝女性特質的"]],
+    "gram": "形容詞或名詞：female students；a female（女性，較中性/生物學用）。",
+    "ext": "指人時口語多用 woman/girl，female 偏正式/統計。",
+    "phr": [["female students","女學生"]]
+  },
+  "region": {
+    "near": [["regional","adj. 地區的","region 名詞；regional 形容詞"],["religion","n. 宗教","拼法像，意思不同"]],
+    "gram": "可數：a mountainous region（山區）。",
+    "ext": "in the region of＝大約（數量）。",
+    "phr": [["a mountainous region","山區"]]
+  },
+  "regional": {
+    "near": [["region","n. 地區","regional 形容詞；region 名詞"]],
+    "gram": "形容詞：regional differences／dialects。",
+    "ext": "相對 national（全國的）/local（當地的）。",
+    "phr": [["regional differences","地區差異"]]
+  },
+  "forbid": {
+    "near": [["ban","vt. 禁止","近義；forbid 較正式，forbid sb to do/from doing"],["afford","（無關）","避免混淆"]],
+    "gram": "forbid sb to do sth／forbid sb from doing sth。三態 forbid-forbade-forbidden。",
+    "ext": "God forbid!＝但願不會！",
+    "phr": [["forbid sb to do sth","禁止某人做某事"]]
+  },
+  "continue": {
+    "near": [["continuous","adj. 持續的","continue 動詞；continuous 形容詞"]],
+    "gram": "continue to do／continue doing（兩者皆可，意思相近）；continue with sth。",
+    "ext": "to be continued＝待續。",
+    "phr": [["continue to do sth","繼續做某事"]]
+  },
+  "continuous": {
+    "near": [["continual","adj. 一再的","★ continuous＝連續不斷的（無中斷）；continual＝一再反覆的（有間斷）"]],
+    "gram": "形容詞：continuous improvement（持續改善）。",
+    "ext": "副詞 continuously＝不間斷地。",
+    "phr": [["continuous improvement","持續改善"]]
+  },
+  "education": {
+    "near": [["educational","adj. 教育的","education 名詞；educational 形容詞；educate 動詞"]],
+    "gram": "多為不可數：higher education（高等教育）；a good education。",
+    "ext": "compulsory education＝義務教育。",
+    "phr": [["higher education","高等教育"]]
+  },
+  "educational": {
+    "near": [["education","n. 教育","educational 形容詞；education 名詞"]],
+    "gram": "形容詞：educational programs／value。",
+    "ext": "也指『有教育意義的』：an educational experience。",
+    "phr": [["educational programs","教育節目／計畫"]]
+  },
+  "educate": {
+    "near": [["education","n. 教育","educate 動詞；education 名詞"]],
+    "gram": "及物：educate sb (about sth)；be educated at（在……受教育）。",
+    "ext": "educate the public＝教育大眾。",
+    "phr": [["educate the public","教育大眾"]]
+  },
+  "principal": {
+    "near": [["principle","n. 原則","★ 超常考！principal＝校長/主要的；principle＝原則。口訣：校長是你的 pal（朋友）"]],
+    "gram": "名詞（a school principal）或形容詞（the principal reason＝主要原因）。",
+    "ext": "principal 當形容詞 only before noun。",
+    "phr": [["a school principal","校長"],["the principal reason","主要原因"]]
+  },
+  "equal": {
+    "near": [["equality","n. 平等","equal 形容詞/動詞；equality 名詞"]],
+    "gram": "形容詞（equal rights）或動詞（2+2 equals 4）。be equal to sth（等於/勝任）。動詞變化 equal(l)ed。",
+    "ext": "on equal terms＝平等地。",
+    "phr": [["equal rights","平等權利"],["be equal to","等於；勝任"]]
+  },
+  "equality": {
+    "near": [["equal","adj. 相等的","equality 名詞；equal 形容詞"],["inequality","n. 不平等","相反詞"]],
+    "gram": "不可數：gender equality（性別平等）；equality between A and B。",
+    "ext": "racial equality＝種族平等。",
+    "phr": [["gender equality","性別平等"]]
+  },
+  "control": {
+    "near": [["controller","n. 控制器","control 動詞/名詞；controller 名詞"]],
+    "gram": "及物動詞/名詞：be in control of（掌控）；out of control（失控）。動詞變化 controlled。",
+    "ext": "self-control＝自制力。under control＝在掌控中。",
+    "phr": [["be in control of","掌控……"],["out of control","失控"]]
+  },
+  "annoy": {
+    "near": [["annoyed","adj. 惱怒的","annoy 動詞；annoyed（人）/annoying（事物）形容詞"]],
+    "gram": "及物：It annoys me when…；常被動 be annoyed at/with。",
+    "ext": "an annoying habit＝惱人的習慣。",
+    "phr": [["be annoyed with sb","對某人生氣"]]
+  },
+  "threaten": {
+    "near": [["threat","n. 威脅","threaten 動詞；threat 名詞"]],
+    "gram": "threaten sb (with sth)；threaten to do sth（揚言要）。",
+    "ext": "被動 be threatened with extinction＝瀕臨滅絕。",
+    "phr": [["threaten to do sth","揚言要做某事"]]
+  },
+  "threat": {
+    "near": [["threaten","vt. 威脅","threat 名詞；threaten 動詞"],["treat","vt. 對待","★ 少一個 h：threat 威脅；treat 對待/請客"]],
+    "gram": "可數：a threat to sth（對……的威脅）；pose a threat。",
+    "ext": "under threat＝受到威脅。",
+    "phr": [["a threat to sth","對……的威脅"],["pose a threat","構成威脅"]]
+  },
+  "surgery": {
+    "near": [["surgeon","n. 外科醫生","surgery＝手術；surgeon＝外科醫生（人）"]],
+    "gram": "不可數：have/undergo surgery（動手術，不加 a）。英式也指『診所』。",
+    "ext": "plastic surgery＝整形手術。",
+    "phr": [["undergo surgery","接受手術"]]
+  },
+  "recover": {
+    "near": [["recovery","n. 康復","recover 動詞；recovery 名詞"],["cover","vt. 覆蓋","re-cover 可指『重新覆蓋』，但 recover 主要是『康復/尋回』"]],
+    "gram": "不及物：recover from an illness（康復）；及物：recover stolen goods（尋回）。",
+    "ext": "make a full recovery＝完全康復。",
+    "phr": [["recover from an illness","從疾病中康復"]]
+  },
+  "recovery": {
+    "near": [["recover","vi. 康復","recovery 名詞；recover 動詞"]],
+    "gram": "可不可數：a quick recovery；economic recovery（經濟復甦）。",
+    "ext": "on the road to recovery＝邁向康復。",
+    "phr": [["a quick recovery","迅速康復"]]
+  },
+  "sign": {
+    "near": [["signal","n. 訊號","sign 偏『標誌/徵兆/簽名』；signal 偏『訊號』"],["signature","n. 簽名","sign 動詞（簽）；signature 名詞（簽名）"]],
+    "gram": "動詞（sign a contract）或名詞（a sign of sth＝跡象）。sign up (for)＝報名。",
+    "ext": "sign language＝手語。",
+    "phr": [["sign a contract","簽合約"],["sign up for","報名參加"]]
+  },
+  "persuade": {
+    "near": [["convince","vt. 使信服","persuade 偏『說服（去做）』；convince 偏『使相信』"],["persuasion","n. 說服","persuade 動詞；persuasion 名詞"]],
+    "gram": "persuade sb to do sth／persuade sb that…。",
+    "ext": "相反 dissuade（勸阻）。",
+    "phr": [["persuade sb to do sth","說服某人做某事"]]
+  },
+  "persuasion": {
+    "near": [["persuasive","adj. 有說服力的","persuasion 名詞；persuasive 形容詞"]],
+    "gram": "不可數：the power of persuasion（說服力）。",
+    "ext": "take some persuasion＝需要費點口舌。",
+    "phr": [["the power of persuasion","說服力"]]
+  },
+  "persuasive": {
+    "near": [["persuade","vt. 說服","persuasive 形容詞；persuade 動詞"]],
+    "gram": "形容詞：a persuasive argument（有說服力的論點）。",
+    "ext": "相對 convincing（令人信服的）。",
+    "phr": [["a persuasive argument","有說服力的論點"]]
+  },
+  "adopt": {
+    "near": [["adapt","vt. 適應；改編","★ 超常考：adopt＝採用/收養；adapt＝適應/改編"],["adept","adj. 熟練的","拼法也近，意思不同"]],
+    "gram": "及物：adopt a policy（採用）、adopt a child（收養）。",
+    "ext": "adopt an approach＝採取某種做法。",
+    "phr": [["adopt a policy","採用政策"],["adopt a child","收養小孩"]]
+  },
+  "policy": {
+    "near": [["politics","n. 政治","policy＝政策；politics＝政治（活動）"]],
+    "gram": "可數：a government policy；a policy on sth。also『保單』：an insurance policy。",
+    "ext": "Honesty is the best policy.（誠實為上策）。",
+    "phr": [["a government policy","政府政策"]]
+  },
+  "ensure": {
+    "near": [["insure","vt. 投保","★ ensure＝確保；insure＝投保（買保險）"],["assure","vt. 向……保證","assure sb（使某人放心）"]],
+    "gram": "及物：ensure (that)…；ensure sth。較正式（＝make sure）。",
+    "ext": "三兄弟：ensure（確保）/insure（保險）/assure（使放心）。",
+    "phr": [["ensure that…","確保……"]]
+  },
+  "establish": {
+    "near": [["establishment","n. 建立","establish 動詞；establishment 名詞"]],
+    "gram": "及物：establish a company／a rule；establish oneself as（確立地位）。",
+    "ext": "well-established＝歷史悠久的、公認的。",
+    "phr": [["establish a company","創立公司"]]
+  },
+  "establishment": {
+    "near": [["establish","vt. 建立","establishment 名詞；establish 動詞"]],
+    "gram": "不可數（建立）：the establishment of sth；可數指『機構/場所』。",
+    "ext": "the Establishment＝（大寫）當權派/既得利益階層。",
+    "phr": [["the establishment of sth","……的建立"]]
+  },
+  "honor": {
+    "near": [["honorable","adj. 可敬的","honor 名詞/動詞；honorable 形容詞。英式拼 honour"]],
+    "gram": "名詞（in honor of＝為紀念/向……致敬）或動詞（honor a promise＝信守承諾）。",
+    "ext": "It's an honor.＝這是我的榮幸。",
+    "phr": [["in honor of","為紀念／向……致敬"]]
+  },
+  "honorable": {
+    "near": [["honor","n. 榮譽","honorable 形容詞；honor 名詞"]],
+    "gram": "形容詞：an honorable man／act（可敬的）。英式拼 honourable。",
+    "ext": "the Honorable＝（頭銜）閣下。",
+    "phr": [["an honorable act","可敬的行為"]]
+  },
+  "weapon": {
+    "near": [["weapon","n. 武器","比喻『手段』：a weapon against sth"]],
+    "gram": "可數：a deadly weapon；weapons of mass destruction（大規模毀滅性武器）。",
+    "ext": "Education is a powerful weapon.（教育是強大的武器，Mandela 名言）。",
+    "phr": [["a deadly weapon","致命武器"]]
+  },
+  "take notice (of...)": {
+    "near": [["pay attention to","片語 注意","take notice of＝注意到/在意；程度上＝pay attention to"]],
+    "gram": "take notice of sth／take no notice of sth（不理會）。",
+    "ext": "常用否定：Take no notice of him.（別理他）。",
+    "phr": [["take notice of","注意；在意"]]
+  },
+  "blow up": {
+    "near": [["blow out","片語 吹熄","blow up＝炸毀/充氣/發飆；blow out＝吹熄（蠟燭）"]],
+    "gram": "可分片語動詞：blow up a building（炸毀）、blow up a balloon（充氣）。不及物『爆炸/發飆』。",
+    "ext": "blow up at sb＝對某人發飆。",
+    "phr": [["blow up a balloon","給氣球充氣"]]
+  },
+  "take away": {
+    "near": [["take off","片語 脫下；起飛","take away＝拿走/帶走；take off 另義"]],
+    "gram": "可分片語動詞：take sth away (from sb)。英式 takeaway＝外帶。",
+    "ext": "take away from sth＝削弱（價值）。",
+    "phr": [["take sth away","拿走某物"]]
+  },
+  "speak out": {
+    "near": [["speak up","片語 大聲說","speak out＝（公開）發聲表態；speak up＝說大聲點/發言"]],
+    "gram": "不及物：speak out against sth（公開反對）。",
+    "ext": "強調『勇於公開表達立場』。",
+    "phr": [["speak out against sth","公開反對某事"]]
+  },
+  "call for": {
+    "near": [["call off","片語 取消","call for＝呼籲/需要；call off＝取消"]],
+    "gram": "片語動詞＋受詞：call for action／change（呼籲）；the situation calls for…（需要）。",
+    "ext": "also『去接（某人）』：I'll call for you at 7.",
+    "phr": [["call for action","呼籲採取行動"]]
+  }
+}

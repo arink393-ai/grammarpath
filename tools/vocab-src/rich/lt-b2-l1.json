@@ -1,0 +1,200 @@
+{
+  "champion": {
+    "near": [["champ","n. 冠軍（口語）","champ 是 champion 的口語縮寫"],["championship","n. 錦標賽；冠軍頭銜","champion 是人；championship 是賽事/頭銜"]],
+    "gram": "可數：a world champion。動詞義『擁護』：champion a cause。",
+    "ext": "defending champion＝衛冕者。",
+    "phr": [["a world champion","世界冠軍"]]
+  },
+  "dedication": {
+    "near": [["dedicate","vt. 奉獻","dedication 名詞；dedicate 動詞"]],
+    "gram": "不可數：dedication to sth（對……的投入）。",
+    "ext": "hard work and dedication＝努力與投入（常一起出現）。",
+    "phr": [["dedication to sth","對……的奉獻"]]
+  },
+  "dedicate": {
+    "near": [["devote","vt. 投入","近義；dedicate/devote oneself to sth 皆可"]],
+    "gram": "dedicate sth to sb/sth；dedicate oneself to sth（致力於）。to 後接名詞/Ving。",
+    "ext": "形容詞 dedicated＝盡心盡力的、專用的。",
+    "phr": [["dedicate oneself to sth","致力於某事"]]
+  },
+  "medal": {
+    "near": [["metal","n. 金屬","★ 拼法/發音極近：medal 獎牌；metal 金屬"],["meddle","vi. 干涉","同音近，意思『多管閒事』"]],
+    "gram": "可數：win a gold medal（奪金牌）。",
+    "ext": "medalist＝獎牌得主。",
+    "phr": [["win a gold medal","奪得金牌"]]
+  },
+  "injury": {
+    "near": [["injure","vt. 使受傷","injury 名詞；injure 動詞"],["damage","n. 損害","injury 多指『人/動物受傷』；damage 多指『物品損壞』"]],
+    "gram": "可不可數：a head injury；avoid injury。",
+    "ext": "add insult to injury＝雪上加霜。",
+    "phr": [["a serious injury","重傷"]]
+  },
+  "injure": {
+    "near": [["hurt","vt. 弄傷","injure 較正式（常用於事故/運動）；hurt 較口語"]],
+    "gram": "及物，常被動 be injured（受傷）；injure oneself。",
+    "ext": "the injured＝傷者（the+形容詞）。",
+    "phr": [["be injured","受傷"]]
+  },
+  "success": {
+    "near": [["succeed","vi. 成功","success 名詞；succeed 動詞；successful 形容詞"]],
+    "gram": "不可數（成功）或可數（成功的人/事）：achieve success；a huge success。",
+    "ext": "the key to success＝成功的關鍵。",
+    "phr": [["achieve success","獲得成功"],["the key to success","成功的關鍵"]]
+  },
+  "succeed": {
+    "near": [["success","n. 成功","succeed 動詞；success 名詞"],["proceed","vi. 繼續進行","字尾 -ceed 相同，意思不同"]],
+    "gram": "不及物：succeed in doing sth（成功做到）——注意 in + Ving。也指『繼任』。",
+    "ext": "succeed to the throne＝繼承王位。",
+    "phr": [["succeed in doing sth","成功做到某事"]]
+  },
+  "successful": {
+    "near": [["success","n. 成功","successful 形容詞；success 名詞"]],
+    "gram": "形容詞：a successful career；be successful in sth。",
+    "ext": "副詞 successfully＝成功地。",
+    "phr": [["a successful career","成功的事業"]]
+  },
+  "pain": {
+    "near": [["painful","adj. 疼痛的","pain 名詞；painful 形容詞"],["pane","n. 窗玻璃","同音不同義"]],
+    "gram": "可不可數：in pain（痛苦中）；a sharp pain（劇痛）。",
+    "ext": "No pain, no gain.（一分耕耘一分收穫）。a pain in the neck＝討厭的人事。",
+    "phr": [["in pain","痛苦中"],["No pain, no gain.","沒有付出就沒有收穫"]]
+  },
+  "painfully": {
+    "near": [["painful","adj. 痛苦的","painfully 副詞；painful 形容詞"]],
+    "gram": "副詞修飾動詞/形容詞：painfully slow（慢得令人難受）、painfully aware（痛苦地意識到）。",
+    "ext": "常加強負面形容詞。",
+    "phr": [["painfully aware","痛苦地意識到"]]
+  },
+  "painful": {
+    "near": [["painless","adj. 無痛的","相反詞：-ful ↔ -less"]],
+    "gram": "形容詞：a painful experience。也指『（情感上）痛苦的』。",
+    "ext": "a painful decision＝艱難痛苦的決定。",
+    "phr": [["a painful experience","痛苦的經歷"]]
+  },
+  "immediately": {
+    "near": [["immediate","adj. 立即的","immediately 副詞；immediate 形容詞"]],
+    "gram": "副詞：leave immediately（立刻離開）。also 連接詞（英式）：一……就。",
+    "ext": "= right away／at once。",
+    "phr": [["leave immediately","立刻離開"]]
+  },
+  "immediate": {
+    "near": [["immediately","adv. 立即地","immediate 形容詞；immediately 副詞"]],
+    "gram": "形容詞：an immediate response；the immediate family（直系親屬）。",
+    "ext": "in the immediate future＝在不久的將來。",
+    "phr": [["an immediate response","立即的回應"]]
+  },
+  "collapse": {
+    "near": [["corrupt","（無關）","避免混淆；collapse＝倒塌/崩潰"]],
+    "gram": "不及物（倒下/崩潰）：The building collapsed.；也當名詞：the collapse of sth。",
+    "ext": "collapse 可指身體、建築、經濟、計畫的『崩垮』。",
+    "phr": [["the collapse of sth","……的崩潰"]]
+  },
+  "medical": {
+    "near": [["medicine","n. 藥；醫學","medical 形容詞（醫療的）；medicine 名詞（藥/醫學）"]],
+    "gram": "形容詞：medical treatment／care／staff。",
+    "ext": "medical school＝醫學院。",
+    "phr": [["medical treatment","醫療"],["medical staff","醫護人員"]]
+  },
+  "staff": {
+    "near": [["stuff","n. 東西（口語）","★ 拼法/發音近：staff 員工；stuff 東西"]],
+    "gram": "集合名詞，多為不可數，視為複數：The staff are helpful.（不說 a staff；一名員工是 a staff member）。",
+    "ext": "medical/teaching staff＝醫護/教職員。",
+    "phr": [["a staff member","一名員工"]]
+  },
+  "courage": {
+    "near": [["encourage","vt. 鼓勵","courage 名詞（勇氣）；encourage 動詞"],["courageous","adj. 勇敢的","形容詞形式"]],
+    "gram": "不可數：have the courage to do sth（有勇氣做）。",
+    "ext": "pluck up/gather courage＝鼓起勇氣。",
+    "phr": [["the courage to do sth","做……的勇氣"]]
+  },
+  "strength": {
+    "near": [["strengthen","vt. 強化","strength 名詞；strengthen 動詞"],["strong","adj. 強壯的","strength 是 strong 的名詞"]],
+    "gram": "可不可數：physical strength（體力，不可數）；strengths and weaknesses（優缺點，可數）。",
+    "ext": "inner strength＝內在力量。注意拼字 streng-th。",
+    "phr": [["inner strength","內在力量"],["strengths and weaknesses","優點與缺點"]]
+  },
+  "strengthen": {
+    "near": [["weaken","vt. 削弱","相反詞"],["strength","n. 力量","strengthen 動詞；strength 名詞"]],
+    "gram": "及物：strengthen muscles／ties（強化關係）。字尾 -en＝使……。",
+    "ext": "strengthen a relationship＝鞏固關係。",
+    "phr": [["strengthen ties","加強聯繫"]]
+  },
+  "support": {
+    "near": [["supporter","n. 支持者","support 動詞/名詞；supporter 名詞（人）"]],
+    "gram": "及物動詞/不可數名詞：support sb；give/show support (for)。",
+    "ext": "in support of＝支持（正式）。",
+    "phr": [["give support","給予支持"],["in support of","支持……"]]
+  },
+  "struggle": {
+    "near": [["struggle（拼錯）","正確 struggle","注意雙 g"]],
+    "gram": "不及物：struggle to do sth（努力/掙扎做）；struggle with sth（為……苦苦掙扎）。名詞 a struggle。",
+    "ext": "a power struggle＝權力鬥爭。",
+    "phr": [["struggle to do sth","努力/掙扎做某事"],["struggle with sth","為……苦苦掙扎"]]
+  },
+  "pride": {
+    "near": [["proud","adj. 驕傲的","pride 名詞；proud 形容詞"]],
+    "gram": "不可數：take pride in sth（以……為榮）。動詞 pride oneself on sth。",
+    "ext": "Pride comes before a fall.（驕者必敗）。",
+    "phr": [["take pride in sth","以……為榮"]]
+  },
+  "proud": {
+    "near": [["pride","n. 驕傲","proud 形容詞；pride 名詞"]],
+    "gram": "be proud of sb/sth；be proud to do sth。",
+    "ext": "副詞 proudly＝自豪地。",
+    "phr": [["be proud of sth","以……為傲"]]
+  },
+  "emotional": {
+    "near": [["emotion","n. 情緒","emotional 形容詞；emotion 名詞"]],
+    "gram": "形容詞：an emotional moment（感人的時刻）；emotional support。",
+    "ext": "get emotional＝情緒激動。",
+    "phr": [["emotional support","情感支持"]]
+  },
+  "emotion": {
+    "near": [["motion","n. 動作","拼法尾段像；emotion 情緒；motion 動作"]],
+    "gram": "可不可數：mixed emotions（複雜情緒）；show emotion。",
+    "ext": "emotional intelligence (EQ)＝情緒智商。",
+    "phr": [["mixed emotions","複雜的情緒"]]
+  },
+  "admiration": {
+    "near": [["admire","vt. 欽佩","admiration 名詞；admire 動詞"]],
+    "gram": "不可數：admiration for sb（對某人的欽佩）。",
+    "ext": "in admiration＝欽佩地。",
+    "phr": [["admiration for sb","對某人的欽佩"]]
+  },
+  "admire": {
+    "near": [["admit","vt. 承認","字首像，意思不同"]],
+    "gram": "及物：admire sb for sth（因某事欽佩某人）。",
+    "ext": "also『欣賞（景色）』：admire the view。",
+    "phr": [["admire sb for sth","因某事欽佩某人"]]
+  },
+  "respect": {
+    "near": [["aspect","n. 方面","拼法尾段像，意思不同"]],
+    "gram": "不可數名詞/及物動詞：respect for sb；respect sb。片語 in many respects＝在許多方面。",
+    "ext": "with respect to＝關於（正式）。",
+    "phr": [["respect for sb","對某人的尊敬"],["in many respects","在許多方面"]]
+  },
+  "have one’s heart set on": {
+    "near": [["be determined to","片語 決心","have one's heart set on sth＝一心想要（某物/做某事）"]],
+    "gram": "固定句型 have one's heart set on sth／doing sth。",
+    "ext": "強烈的渴望與執著。",
+    "phr": [["have one's heart set on sth","一心想要某物"]]
+  },
+  "speed (...) up": {
+    "near": [["slow down","片語 減速","相反詞"]],
+    "gram": "可分片語動詞：speed up（加快）；speed sth up（使某事加快）。",
+    "ext": "相反 slow down。",
+    "phr": [["speed up","加速"]]
+  },
+  "rise to one’s feet": {
+    "near": [["stand up","片語 起立","rise to one's feet 較正式/文學，強調『（慢慢）站起身』"]],
+    "gram": "固定片語：The crowd rose to their feet.（全場起立）。",
+    "ext": "常形容觀眾起立鼓掌。",
+    "phr": [["rise to one's feet","起身站立"]]
+  },
+  "carry...through": {
+    "near": [["carry out","片語 執行","carry sb through＝幫某人渡過難關；carry out＝執行（任務）"]],
+    "gram": "carry sb through (sth)＝支撐某人度過；carry sth through＝把……貫徹到底。",
+    "ext": "Her faith carried her through.＝信念支撐她撐了過來。",
+    "phr": [["carry sb through","幫某人渡過難關"]]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "grace": {
+    "near": [["graceful","adj. 優雅的","grace 名詞；graceful 形容詞"]],
+    "gram": "不可數：move with grace（優雅地）。also『恩典、寬限』：a grace period（寬限期）。",
+    "ext": "say grace＝（飯前）禱告。",
+    "phr": [["with grace","優雅地"]]
+  },
+  "graceful": {
+    "near": [["grateful","adj. 感激的","★ 別混：graceful 優雅的；grateful 感激的"]],
+    "gram": "形容詞：a graceful dancer／movement。",
+    "ext": "副詞 gracefully＝優雅地。",
+    "phr": [["a graceful movement","優雅的動作"]]
+  },
+  "desperately": {
+    "near": [["desperate","adj. 絕望的/渴望的","desperately 副詞；desperate 形容詞"]],
+    "gram": "副詞：desperately need／want（極度需要）、try desperately（拚命嘗試）。",
+    "ext": "加強語氣，表『不顧一切地』。",
+    "phr": [["desperately need","極度需要"]]
+  },
+  "desperate": {
+    "near": [["separate","adj. 分開的","拼法尾段像，意思不同"]],
+    "gram": "be desperate for sth／be desperate to do sth（極度渴望）；a desperate situation（絕境）。",
+    "ext": "Desperate times call for desperate measures.（非常時期需用非常手段）。",
+    "phr": [["be desperate for sth","極度渴望某物"]]
+  },
+  "reluctantly": {
+    "near": [["reluctant","adj. 不情願的","reluctantly 副詞；reluctant 形容詞"],["willingly","adv. 樂意地","相反詞"]],
+    "gram": "副詞：agree reluctantly（勉強同意）。",
+    "ext": "表『心不甘情不願地』。",
+    "phr": [["agree reluctantly","勉強同意"]]
+  },
+  "reluctant": {
+    "near": [["willing","adj. 樂意的","相反詞"]],
+    "gram": "be reluctant to do sth（不願做……）。",
+    "ext": "名詞 reluctance＝不情願。",
+    "phr": [["be reluctant to do sth","不願做某事"]]
+  },
+  "describe": {
+    "near": [["description","n. 描述","describe 動詞；description 名詞"]],
+    "gram": "describe sth (to sb)；describe sb/sth as…（把……形容為）。不說 describe me the place（要 describe the place to me）。",
+    "ext": "beyond description＝難以形容。",
+    "phr": [["describe sth as…","把……形容為……"]]
+  },
+  "description": {
+    "near": [["describe","vt. 描述","description 名詞；describe 動詞"]],
+    "gram": "可不可數：a detailed description；beyond description（無法形容）。",
+    "ext": "job description＝職務說明。",
+    "phr": [["a detailed description","詳細的描述"]]
+  },
+  "shiver": {
+    "near": [["shiver","vi. 顫抖","shiver 多因『冷/恐懼』發抖；shake 泛指搖晃"],["shimmer","vi. 微微閃爍","拼法像，意思不同"]],
+    "gram": "不及物：shiver with cold/fear。名詞 send shivers down one's spine（令人毛骨悚然）。",
+    "ext": "shiver ≈ tremble（因情緒/寒冷顫抖）。",
+    "phr": [["shiver with cold","冷得發抖"]]
+  },
+  "faint": {
+    "near": [["feint","n. 佯攻","同音 /feɪnt/，意思不同"]],
+    "gram": "動詞（昏倒）：faint from hunger；形容詞（微弱的）：a faint sound／smell。",
+    "ext": "feel faint＝覺得快暈了。",
+    "phr": [["faint from hunger","餓昏"],["a faint sound","微弱的聲音"]]
+  },
+  "scientific": {
+    "near": [["science","n. 科學","scientific 形容詞；science 名詞；scientist 科學家"]],
+    "gram": "形容詞：scientific research／evidence／method。",
+    "ext": "副詞 scientifically＝科學地。",
+    "phr": [["scientific evidence","科學證據"]]
+  },
+  "frustration": {
+    "near": [["frustrate","vt. 使沮喪","frustration 名詞；frustrate 動詞"]],
+    "gram": "可不可數：in frustration（懊惱地）；the frustrations of sth。",
+    "ext": "out of frustration＝出於懊惱。",
+    "phr": [["in frustration","懊惱地"]]
+  },
+  "frustrate": {
+    "near": [["frustrated","adj. 感到沮喪的","frustrate 動詞；frustrated（人）/frustrating（事物）形容詞"]],
+    "gram": "及物，常被動 be frustrated by/with。-ed 用於人、-ing 用於事物。",
+    "ext": "a frustrating experience＝令人氣餒的經驗。",
+    "phr": [["be frustrated with","對……感到沮喪"]]
+  },
+  "stubborn": {
+    "near": [["determined","adj. 堅決的","stubborn 偏貶（固執/不聽勸）；determined 偏褒（有決心）"]],
+    "gram": "形容詞：be stubborn；as stubborn as a mule（像騾子一樣倔）。",
+    "ext": "a stubborn stain＝頑固的汙漬。",
+    "phr": [["as stubborn as a mule","非常固執"]]
+  },
+  "rage": {
+    "near": [["anger","n. 憤怒","rage 程度更強（暴怒、失控）；anger 一般生氣"]],
+    "gram": "可不可數：in a rage（盛怒中）；fly into a rage（勃然大怒）。動詞指『（風暴/戰爭）肆虐』。",
+    "ext": "road rage＝路怒症。all the rage＝正流行。",
+    "phr": [["in a rage","盛怒中"],["fly into a rage","勃然大怒"]]
+  },
+  "concentration": {
+    "near": [["concentrate","vi. 專注","concentration 名詞；concentrate 動詞"]],
+    "gram": "不可數：lose concentration（失去專注）；concentration on sth。",
+    "ext": "也指『濃度』（化學）。",
+    "phr": [["lose concentration","失去專注"]]
+  },
+  "concentrate": {
+    "near": [["concentration","n. 專注","concentrate 動詞；concentration 名詞"],["focus","vi. 專注","近義；concentrate on＝focus on"]],
+    "gram": "不及物：concentrate on sth（專注於）。",
+    "ext": "concentrate 也可指『濃縮』：orange concentrate。",
+    "phr": [["concentrate on sth","專注於某事"]]
+  },
+  "explain": {
+    "near": [["explanation","n. 解釋","explain 動詞；explanation 名詞"]],
+    "gram": "explain sth (to sb)；explain that/how…。不說 explain me（要 explain to me）。",
+    "ext": "explain oneself＝說明自己的理由。",
+    "phr": [["explain sth to sb","向某人解釋某事"]]
+  },
+  "explanation": {
+    "near": [["explain","vt. 解釋","explanation 名詞；explain 動詞"]],
+    "gram": "可不可數：an explanation for/of sth。",
+    "ext": "a reasonable explanation＝合理的解釋。",
+    "phr": [["an explanation for sth","對……的解釋"]]
+  },
+  "sincerity": {
+    "near": [["sincere","adj. 真誠的","sincerity 名詞；sincere 形容詞"]],
+    "gram": "不可數：with sincerity（真誠地）。",
+    "ext": "書信結尾 Sincerely（此致敬意）即由此而來。",
+    "phr": [["with sincerity","真誠地"]]
+  },
+  "sincere": {
+    "near": [["serious","adj. 嚴肅的","拼法有點像，意思不同"]],
+    "gram": "形容詞：a sincere apology（誠摯的道歉）。副詞 sincerely。",
+    "ext": "Yours sincerely＝（書信結尾）敬上。",
+    "phr": [["a sincere apology","誠摯的道歉"]]
+  },
+  "confess": {
+    "near": [["confess","vt. 坦白","confess to (doing) sth＝承認（做了）；confess that…"],["profess","vt. 聲稱","字尾 -fess 相同，意思不同"]],
+    "gram": "confess (to) sth；confess to doing sth。",
+    "ext": "I must confess…＝我得承認……。",
+    "phr": [["confess to doing sth","坦承做過某事"]]
+  },
+  "confession": {
+    "near": [["confess","vt. 坦白","confession 名詞；confess 動詞"]],
+    "gram": "可數：make a confession（坦白）。宗教『告解』也用此字。",
+    "ext": "a full confession＝完整的自白。",
+    "phr": [["make a confession","坦白"]]
+  },
+  "restore": {
+    "near": [["store","vt. 儲存","re-store＝使恢復/修復；store＝儲存"]],
+    "gram": "及物：restore order／confidence／a building（恢復、修復）。",
+    "ext": "restore sth to sb＝把……歸還某人。",
+    "phr": [["restore order","恢復秩序"]]
+  },
+  "fade": {
+    "near": [["fail","vi. 失敗","拼法近，意思不同"]],
+    "gram": "不及物：fade away（逐漸消失）；colors fade（褪色）。",
+    "ext": "fade in/out＝（影音）淡入/淡出。",
+    "phr": [["fade away","逐漸消失"]]
+  },
+  "hardly": {
+    "near": [["hard","adv. 努力地","★ 超常考：hardly＝幾乎不（否定）；hard＝努力地"],["barely","adv. 幾乎不","近義"]],
+    "gram": "否定副詞（本身即否定，不加 not）：I can hardly believe it. hardly ever＝幾乎從不。",
+    "ext": "hardly…when＝一……就（倒裝）。",
+    "phr": [["can hardly do sth","幾乎無法做某事"],["hardly ever","幾乎從不"]]
+  },
+  "trace": {
+    "near": [["track","n. 軌跡","trace 偏『痕跡/微量』；track 偏『足跡/軌道』"]],
+    "gram": "名詞 without a trace（不留痕跡）；動詞 trace sth back to（追溯至）。",
+    "ext": "a trace of sth＝一絲……。",
+    "phr": [["without a trace","不留痕跡地"],["trace back to","追溯到"]]
+  },
+  "depart": {
+    "near": [["departure","n. 離開","depart 動詞；departure 名詞"],["apart","adv. 分開","拼法尾段像"]],
+    "gram": "不及物 depart (from)（出發/離開）；委婉指『去世』。",
+    "ext": "depart from＝偏離（慣例）。",
+    "phr": [["depart from","離開；偏離"]]
+  },
+  "departure": {
+    "near": [["depart","vi. 離開","departure 名詞；depart 動詞"],["arrival","n. 抵達","相反詞"]],
+    "gram": "可不可數：departure time（出發時間）；a departure from（背離）。",
+    "ext": "the departure lounge＝候機室。",
+    "phr": [["departure time","出發時間"]]
+  },
+  "regret": {
+    "near": [["regret","vt. 後悔","★ regret doing＝後悔做過；regret to do＝遺憾要（通知壞消息）"]],
+    "gram": "regret doing sth（後悔已做）；regret to say/inform（遺憾地說）。名詞 have no regrets。",
+    "ext": "I regret to inform you…＝很遺憾通知您……。",
+    "phr": [["regret doing sth","後悔做過某事"],["have no regrets","不後悔"]]
+  },
+  "put aside": {
+    "near": [["set aside","片語 擱置；留出","近義；put/set aside sth（擱置或預留）"]],
+    "gram": "可分片語動詞：put aside one's differences（擱置分歧）；put money aside（存錢）。",
+    "ext": "put aside time for sth＝撥時間做某事。",
+    "phr": [["put aside one's differences","擱置分歧"]]
+  },
+  "from then on": {
+    "near": [["from now on","片語 從今以後","from then on＝從那時起（過去）；from now on＝從現在起"]],
+    "gram": "時間片語放句首：From then on, things changed.",
+    "ext": "搭配過去時態。",
+    "phr": [["From then on, …","從那時起，……"]]
+  },
+  "all the more": {
+    "near": [["even more","片語 更加","all the more＝（因某原因）更加，常接 because"]],
+    "gram": "all the more + 形容詞/副詞 (because…)：all the more impressive because…。",
+    "ext": "強調『正因如此而更……』。",
+    "phr": [["all the more","更加；格外"]]
+  },
+  "fly into a rage": {
+    "near": [["lose one's temper","片語 發脾氣","fly into a rage 程度更強（勃然大怒）"]],
+    "gram": "固定片語：He flew into a rage.（過去式 flew）。",
+    "ext": "= blow up／explode（口語發火）。",
+    "phr": [["fly into a rage","勃然大怒"]]
+  },
+  "for one thing": {
+    "near": [["for a start","片語 首先","近義，列舉第一個理由；常接 for another（其次）"]],
+    "gram": "連接語放句首：For one thing, …; for another, …。",
+    "ext": "口語列舉理由常用。",
+    "phr": [["For one thing, …","一方面／首先，……"]]
+  },
+  "be/become filled with": {
+    "near": [["be full of","片語 充滿","be filled with 強調『被裝滿』（過程）；be full of 強調『滿的狀態』"]],
+    "gram": "be filled with + 名詞：Her eyes were filled with tears.",
+    "ext": "可填具體物或抽象情緒。",
+    "phr": [["be filled with","充滿……"]]
+  },
+  "slip away": {
+    "near": [["slip up","片語 出錯","slip away＝（悄悄）溜走/消逝/過世；slip up＝犯小錯"]],
+    "gram": "不及物：The chance slipped away.（機會溜走）；委婉指『去世』。",
+    "ext": "time slips away＝時光流逝。",
+    "phr": [["slip away","悄悄溜走；消逝"]]
+  }
+}

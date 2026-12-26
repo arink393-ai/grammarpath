@@ -1,0 +1,224 @@
+{
+  "exchange": {
+    "near": [["change","n./vt. 改變","exchange＝交換（互換）；change＝改變"]],
+    "gram": "動詞 exchange A for B；名詞 in exchange for（以交換）。an exchange student（交換學生）。",
+    "ext": "exchange rate＝匯率。",
+    "phr": [["exchange A for B","用 A 換 B"],["in exchange for","以交換……"]]
+  },
+  "expect": {
+    "near": [["expectation","n. 期望","expect 動詞；expectation 名詞"]],
+    "gram": "expect to do／expect sb to do／expect that…。",
+    "ext": "be expecting＝懷孕。as expected＝不出所料。",
+    "phr": [["expect sb to do sth","期望某人做某事"],["as expected","不出所料"]]
+  },
+  "expectation": {
+    "near": [["expect","vt. 預期","expectation 名詞；expect 動詞"]],
+    "gram": "可不可數：meet/exceed expectations（達到/超出期望）；beyond expectation。",
+    "ext": "high expectations＝高度期望。",
+    "phr": [["meet expectations","達到期望"]]
+  },
+  "shelter": {
+    "near": [["shell","n. 殼","字首像，意思不同"]],
+    "gram": "名詞（take shelter 避難）或動詞（shelter sb from sth＝庇護）。",
+    "ext": "food and shelter＝食物與住所。",
+    "phr": [["take shelter","避難"]]
+  },
+  "fierce": {
+    "near": [["fierce","adj. 激烈的","形容競爭/天氣/動物『兇猛、猛烈』"]],
+    "gram": "形容詞：fierce competition／a fierce storm。",
+    "ext": "副詞 fiercely＝猛烈地。",
+    "phr": [["fierce competition","激烈的競爭"]]
+  },
+  "occupy": {
+    "near": [["occupation","n. 職業；占領","occupy 動詞；occupation 名詞"]],
+    "gram": "及物：occupy space／time（占據）；be occupied（有人使用中）。occupy oneself with（忙於）。",
+    "ext": "occupied ↔ vacant（廁所顯示）。",
+    "phr": [["occupy space","占據空間"]]
+  },
+  "occupation": {
+    "near": [["occupy","vt. 占據","occupation 名詞；occupy 動詞"]],
+    "gram": "可數：name/occupation（姓名/職業，表格常見）。also『占領』。",
+    "ext": "較正式的『職業』（＝job）。",
+    "phr": [["name and occupation","姓名與職業"]]
+  },
+  "vehicle": {
+    "near": [["vehicle","n. 車輛","發音 /ˈviːəkl/（h 不發音）；也比喻『傳播媒介』"]],
+    "gram": "可數：a motor vehicle。a vehicle for sth＝……的媒介/工具。",
+    "ext": "Art can be a vehicle for change.",
+    "phr": [["a motor vehicle","機動車輛"]]
+  },
+  "temporary": {
+    "near": [["permanent","adj. 永久的","相反詞"],["contemporary","adj. 當代的","字尾像，意思不同"]],
+    "gram": "形容詞：a temporary job／solution。",
+    "ext": "副詞 temporarily＝暫時地。",
+    "phr": [["a temporary solution","暫時的解決辦法"]]
+  },
+  "assistant": {
+    "near": [["assist","vt. 幫助","assistant＝助理（人）；assist 動詞；assistance 名詞"]],
+    "gram": "可數：a shop assistant（店員）；a teaching assistant (TA)。",
+    "ext": "a personal assistant (PA)＝私人助理。",
+    "phr": [["a shop assistant","店員"]]
+  },
+  "assist": {
+    "near": [["assistance","n. 幫助","assist 動詞；assistance 名詞"],["insist","vi. 堅持","拼法尾段像，意思不同"]],
+    "gram": "assist sb (with/in sth)；assist in doing sth。較正式（＝help）。",
+    "ext": "運動『助攻』也是 assist。",
+    "phr": [["assist sb with sth","協助某人做某事"]]
+  },
+  "assistance": {
+    "near": [["assist","vt. 協助","assistance 名詞；assist 動詞"]],
+    "gram": "不可數：with the assistance of（在……協助下）。較正式（＝help）。",
+    "ext": "financial assistance＝財務援助。",
+    "phr": [["with the assistance of","在……的協助下"]]
+  },
+  "curious": {
+    "near": [["curiosity","n. 好奇心","curious 形容詞；curiosity 名詞"]],
+    "gram": "be curious about sth；curious to do sth。also『奇特的』。",
+    "ext": "I'm curious.＝我很好奇。",
+    "phr": [["be curious about sth","對某事好奇"]]
+  },
+  "curiosity": {
+    "near": [["curious","adj. 好奇的","curiosity 名詞；curious 形容詞"]],
+    "gram": "不可數：out of curiosity（出於好奇）。",
+    "ext": "Curiosity killed the cat.（好奇心殺死貓）。",
+    "phr": [["out of curiosity","出於好奇"]]
+  },
+  "originate": {
+    "near": [["origin","n. 起源","originate 動詞；origin 名詞；original 形容詞"]],
+    "gram": "不及物：originate from/in（源自）。",
+    "ext": "= come from／stem from。",
+    "phr": [["originate from","源自於"]]
+  },
+  "origin": {
+    "near": [["original","adj. 原本的","origin 名詞（起源）；original 形容詞（原本的）"]],
+    "gram": "可不可數：the origin of sth；country of origin（原產國）。",
+    "ext": "origins（複數）＝（人的）出身。",
+    "phr": [["the origin of sth","……的起源"]]
+  },
+  "original": {
+    "near": [["origin","n. 起源","original 形容詞；origin 名詞"]],
+    "gram": "形容詞（the original plan＝最初的）或名詞（the original＝原作）。",
+    "ext": "副詞 originally＝最初、原本。",
+    "phr": [["the original plan","原本的計畫"]]
+  },
+  "event": {
+    "near": [["eventful","adj. 多事的","event 名詞；eventful 形容詞"]],
+    "gram": "可數：a sporting event；in the event of（萬一，正式）。",
+    "ext": "in any event＝無論如何。",
+    "phr": [["a sporting event","體育賽事"]]
+  },
+  "elder": {
+    "near": [["older","adj. 較年長的","★ elder 只用於家族成員且放名詞前（my elder brother）；older 可比較一般年齡（older than me）"]],
+    "gram": "形容詞 only before noun（elder sister）；名詞 elders（長輩）。",
+    "ext": "不說 elder than（要 older than）。",
+    "phr": [["one's elders","長輩們"]]
+  },
+  "elderly": {
+    "near": [["elder","n./adj. 長輩（的）","elderly＝年長的（委婉說 old）；the elderly＝老年人"]],
+    "gram": "形容詞：an elderly man；the elderly（老年人，the+形容詞）。",
+    "ext": "較 old 禮貌委婉。",
+    "phr": [["the elderly","老年人"]]
+  },
+  "neighborhood": {
+    "near": [["neighbor","n. 鄰居","neighborhood＝鄰里/社區；neighbor＝鄰居（人）。英式拼 neighbourhood"]],
+    "gram": "可數：a quiet neighborhood；in the neighborhood（附近）。",
+    "ext": "in the neighborhood of＝大約（數量）。",
+    "phr": [["a quiet neighborhood","安靜的社區"]]
+  },
+  "cooperate": {
+    "near": [["cooperation","n. 合作","cooperate 動詞；cooperation 名詞"],["operate","vi. 運作","co-（共同）+ operate"]],
+    "gram": "不及物：cooperate with sb (on sth)（合作）。",
+    "ext": "亦拼 co-operate（英式）。",
+    "phr": [["cooperate with sb","與某人合作"]]
+  },
+  "cooperation": {
+    "near": [["cooperate","vi. 合作","cooperation 名詞；cooperate 動詞"]],
+    "gram": "不可數：in cooperation with（與……合作）。",
+    "ext": "Thank you for your cooperation.＝謝謝配合。",
+    "phr": [["in cooperation with","與……合作"]]
+  },
+  "arrange": {
+    "near": [["arrangement","n. 安排","arrange 動詞；arrangement 名詞"],["arrive","vi. 到達","字首像，意思不同"]],
+    "gram": "arrange sth；arrange to do sth；arrange for sb to do。",
+    "ext": "arrange flowers＝插花。",
+    "phr": [["arrange to do sth","安排做某事"]]
+  },
+  "arrangement": {
+    "near": [["arrange","vt. 安排","arrangement 名詞；arrange 動詞"]],
+    "gram": "可數：make arrangements (for sth)（做安排）。",
+    "ext": "a seating arrangement＝座位安排。",
+    "phr": [["make arrangements","做安排"]]
+  },
+  "relax": {
+    "near": [["relaxed","adj. 放鬆的","relax 動詞；relaxed（人）/relaxing（事物）形容詞"]],
+    "gram": "不及物（relax）或及物（relax the rules＝放寬）。",
+    "ext": "a relaxing holiday＝放鬆的假期。",
+    "phr": [["relax the rules","放寬規定"]]
+  },
+  "container": {
+    "near": [["contain","vt. 包含","container＝容器；contain 動詞"]],
+    "gram": "可數：a plastic container（塑膠容器）。",
+    "ext": "a container ship＝貨櫃船。",
+    "phr": [["a plastic container","塑膠容器"]]
+  },
+  "contain": {
+    "near": [["container","n. 容器","contain 動詞；container 名詞"],["obtain","vt. 獲得","字尾 -tain 相同，意思不同"]],
+    "gram": "及物（無進行式）：The box contains books.（內含）。also『抑制』：contain one's anger。",
+    "ext": "contain 強調『內含全部內容』（比較 include＝包含其中幾項）。",
+    "phr": [["contain one's anger","抑制怒氣"]]
+  },
+  "stroll": {
+    "near": [["scroll","vi. 捲動（畫面）","★ 拼法近：stroll 散步；scroll 捲動"],["walk","vi. 走","stroll 偏『悠閒漫步』"]],
+    "gram": "不及物/名詞：stroll through the park；go for a stroll。",
+    "ext": "a leisurely stroll＝悠閒的散步。",
+    "phr": [["go for a stroll","去散步"]]
+  },
+  "aspect": {
+    "near": [["respect","n. 方面；尊敬","aspect＝（事情的）方面；respect 也有『方面』義但另指尊敬"]],
+    "gram": "可數：an aspect of sth；every aspect（各方面）。",
+    "ext": "a positive aspect＝正面的一面。",
+    "phr": [["an aspect of sth","……的一個面向"]]
+  },
+  "spirit": {
+    "near": [["spiritual","adj. 精神的","spirit 名詞；spiritual 形容詞"]],
+    "gram": "可不可數：team spirit（團隊精神）；in high spirits（心情很好）。",
+    "ext": "the spirit of sth＝……的精神/本質。",
+    "phr": [["team spirit","團隊精神"],["in high spirits","興高采烈"]]
+  },
+  "spiritual": {
+    "near": [["spirit","n. 精神","spiritual 形容詞；spirit 名詞"]],
+    "gram": "形容詞：spiritual beliefs／growth（精神/心靈的）。",
+    "ext": "相對 physical／material。",
+    "phr": [["spiritual growth","心靈成長"]]
+  },
+  "take part in": {
+    "near": [["participate in","片語 參與","同義；take part in 較口語；participate in 較正式"]],
+    "gram": "固定片語後接名詞：take part in an activity。",
+    "ext": "= join in／be involved in。",
+    "phr": [["take part in","參加"]]
+  },
+  "take place": {
+    "near": [["take the place of","片語 取代","★ take place＝舉行/發生（無被動）；take the place of＝取代"]],
+    "gram": "take place（事件發生/舉行）：The event took place yesterday.",
+    "ext": "別把 take place（發生）與 happen 的被動混（都不用被動）。",
+    "phr": [["take place","舉行；發生"]]
+  },
+  "come about": {
+    "near": [["come across","片語 偶然發現","come about＝（事情）發生/產生；come across＝偶然遇到"]],
+    "gram": "不及物：How did it come about?（事情怎麼發生的？）。",
+    "ext": "= happen（偏『演變而來』）。",
+    "phr": [["come about","發生；產生"]]
+  },
+  "help (...) out": {
+    "near": [["help","vt. 幫助","help sb out＝（在困難時）幫某人一把，比 help 更強調解圍"]],
+    "gram": "可分片語動詞：help sb out (with sth)。",
+    "ext": "Thanks for helping me out.＝謝謝你幫我解圍。",
+    "phr": [["help sb out","幫某人一把"]]
+  },
+  "hand out": {
+    "near": [["hand in","片語 繳交","hand out＝發放/分發；hand in＝繳交"]],
+    "gram": "可分片語動詞：hand out flyers（發傳單）。名詞 a handout＝講義/傳單。",
+    "ext": "別和 hand over（移交）混。",
+    "phr": [["hand out flyers","發傳單"]]
+  }
+}

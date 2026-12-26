@@ -1,0 +1,134 @@
+{
+  "astronaut": {
+    "near": [["astronomer","n. 天文學家","★ astronaut＝太空人（上太空）；astronomer＝天文學家（研究）"]],
+    "gram": "可數：become an astronaut。字根 astro（星）+ naut（航行者）。",
+    "ext": "cosmonaut＝（俄國）太空人。",
+    "phr": [["become an astronaut","成為太空人"]]
+  },
+  "gravity": {
+    "near": [["grave","adj. 嚴重的；n. 墳墓","字根 grav（重）相同；gravity 重力/嚴重性"]],
+    "gram": "不可數：the force of gravity；zero gravity（無重力）。",
+    "ext": "also『嚴重性』：the gravity of the situation。",
+    "phr": [["the force of gravity","重力"]]
+  },
+  "powdered": {
+    "near": [["powder","n. 粉末","powdered 形容詞（粉狀的）；powder 名詞/動詞"]],
+    "gram": "形容詞：powdered milk／sugar（奶粉/糖粉）。",
+    "ext": "由 powder + -ed（製成粉的）。",
+    "phr": [["powdered milk","奶粉"]]
+  },
+  "liquid": {
+    "near": [["solid","adj. 固體的","三態：solid 固體／liquid 液體／gas 氣體"]],
+    "gram": "形容詞/名詞：liquid soap；a clear liquid。",
+    "ext": "liquid assets＝流動資產。",
+    "phr": [["liquid soap","液態肥皂"]]
+  },
+  "regularly": {
+    "near": [["regular","adj. 規律的","regularly 副詞；regular 形容詞"]],
+    "gram": "副詞：exercise regularly（規律運動）。",
+    "ext": "相反 irregularly。",
+    "phr": [["exercise regularly","規律運動"]]
+  },
+  "tend": {
+    "near": [["tendency","n. 傾向","tend 動詞；tendency 名詞"]],
+    "gram": "tend to do sth（往往會/傾向）。also『照料』：tend a garden。",
+    "ext": "tend to＝have a tendency to。",
+    "phr": [["tend to do sth","往往會做某事"]]
+  },
+  "gather": {
+    "near": [["gather","vi./vt. 聚集；推測","多義：聚集、收集、（I gather＝我猜想）"]],
+    "gram": "不及物（人群聚集）或及物（gather information）。gather speed＝加速。",
+    "ext": "I gather (that)…＝我推測……。",
+    "phr": [["gather information","收集資訊"]]
+  },
+  "vision": {
+    "near": [["version","n. 版本","★ 拼法近：vision 視力/願景；version 版本"]],
+    "gram": "不可數（視力）：good vision；可數（願景/幻象）：a vision of the future。",
+    "ext": "a visionary＝有遠見的人。",
+    "phr": [["good vision","良好的視力"]]
+  },
+  "decrease": {
+    "near": [["increase","vi. 增加","相反詞"]],
+    "gram": "動詞 /dɪˈkriːs/（decrease by/to）；名詞 /ˈdiːkriːs/（a decrease in），重音不同。",
+    "ext": "on the decrease＝減少中。",
+    "phr": [["a decrease in sth","……的減少"]]
+  },
+  "limit": {
+    "near": [["limited","adj. 有限的","limit 名詞/動詞；limited 形容詞"]],
+    "gram": "名詞 a time limit；動詞 limit sth to…（把……限制在）。",
+    "ext": "off limits＝禁止進入。",
+    "phr": [["a time limit","時間限制"],["limit sth to","把……限制在"]]
+  },
+  "physical": {
+    "near": [["physician","n. 內科醫生","physical 形容詞（身體的/物理的）；physician 名詞（醫生）"]],
+    "gram": "形容詞：physical activity／health（身體的）；physical world（物質世界）。",
+    "ext": "a physical＝體檢。副詞 physically。",
+    "phr": [["physical activity","身體活動"]]
+  },
+  "circulation": {
+    "near": [["circle","n. 圓圈","字根 circ（圓）相同；circulation 循環/流通"]],
+    "gram": "不可數：blood circulation（血液循環）；in circulation（流通中）。",
+    "ext": "（報紙）發行量也用 circulation。",
+    "phr": [["blood circulation","血液循環"]]
+  },
+  "maintain": {
+    "near": [["maintenance","n. 維護","maintain 動詞；maintenance 名詞"],["obtain","vt. 取得","字尾 -tain 相同，意思不同"]],
+    "gram": "及物：maintain balance／health；maintain that…（堅稱）。",
+    "ext": "maintain a relationship＝維繫關係。",
+    "phr": [["maintain balance","維持平衡"]]
+  },
+  "sweat": {
+    "near": [["sweet","adj. 甜的","★ 拼法/發音近：sweat /swet/ 汗；sweet /swiːt/ 甜的"]],
+    "gram": "不可數名詞/動詞：break out in a sweat（冒汗）；sweat a lot。",
+    "ext": "No sweat!＝小事一樁！a sweatshirt＝運動衫。",
+    "phr": [["break out in a sweat","冒汗"]]
+  },
+  "otherwise": {
+    "near": [["however","adv. 然而","otherwise＝否則/在其他方面；用法多元"]],
+    "gram": "連接副詞『否則』：Hurry, otherwise we'll be late. also『除此之外；用別的方式』。",
+    "ext": "unless otherwise stated＝除非另有說明。",
+    "phr": [["Hurry up, otherwise …","快點，否則……"]]
+  },
+  "bump": {
+    "near": [["bump into","片語 偶遇；撞上","bump＝碰撞；bump into sb＝巧遇某人"]],
+    "gram": "不及物 bump into／against sth（撞上）；名詞 a bump（腫包/顛簸）。",
+    "ext": "bump into sb＝偶然遇到某人。",
+    "phr": [["bump into sb","偶然遇到某人"]]
+  },
+  "furthermore": {
+    "near": [["moreover","adv. 此外","同義，較正式；用於補充論點"]],
+    "gram": "連接副詞放句首：Furthermore, …（此外）。",
+    "ext": "寫作加分連接詞。",
+    "phr": [["Furthermore, …","此外，……"]]
+  },
+  "sacrifice": {
+    "near": [["sacred","adj. 神聖的","字源相關（使神聖）；sacrifice＝犧牲/祭品"]],
+    "gram": "名詞/動詞：make sacrifices（做出犧牲）；sacrifice A for B（為 B 犧牲 A）。",
+    "ext": "self-sacrifice＝自我犧牲。",
+    "phr": [["make sacrifices","做出犧牲"],["sacrifice A for B","為 B 犧牲 A"]]
+  },
+  "out of this world": {
+    "near": [["amazing","adj. 極好的","out of this world＝（誇飾）棒極了/人間美味；也可字面『不屬於這世界』"]],
+    "gram": "固定片語當形容詞：The food was out of this world.",
+    "ext": "口語誇讚用語。",
+    "phr": [["out of this world","好得不得了"]]
+  },
+  "work out": {
+    "near": [["work on","片語 致力於","work out＝運動健身/解決/結果順利；work on＝努力做某事"]],
+    "gram": "多義：work out（健身）；work out a problem（算出/解決）；things work out（事情順利）。",
+    "ext": "名詞 a workout＝一次健身。",
+    "phr": [["work out a problem","解決問題"],["work out","健身；順利解決"]]
+  },
+  "work up a sweat": {
+    "near": [["break a sweat","片語 流汗","work up a sweat＝（運動到）流汗、使出力氣"]],
+    "gram": "固定片語：work up a sweat (doing sth)。",
+    "ext": "not break a sweat＝毫不費力。",
+    "phr": [["work up a sweat","運動流汗"]]
+  },
+  "have a lie-down": {
+    "near": [["lie down","片語 躺下","have a lie-down＝躺下休息一下（英式名詞用法）"]],
+    "gram": "have a lie-down（名詞片語，英式）＝lie down for a rest。注意 lie（躺）vs lay（放）。",
+    "ext": "lie-down 用連字號當名詞。",
+    "phr": [["have a lie-down","躺下休息一下"]]
+  }
+}
