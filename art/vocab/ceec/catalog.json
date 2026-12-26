@@ -27313,6 +27313,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "magician": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "魔術師",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overseas": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "在海外",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "decade": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "十年",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unity": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "團結",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "charm": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "魅力",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "variety": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "多樣；種類",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vision": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "視力；願景",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drip": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "滴下",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "meadow": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "草地",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discount": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "折扣",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "benefit": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "好處；受益",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "apart": {
+      "file": "art/vocab/ceec/sheet-55ecff22f0ce.webp",
+      "status": "reviewed",
+      "alt": "分開；相距",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "keyboard": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "鍵盤",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nun": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "修女",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "housekeeper": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "管家",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nap": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "小睡",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "widen": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "加寬",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "colony": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "殖民地；群落",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pump": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "抽水機；打氣筒",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mathematical": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "數學的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pineapple": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "鳳梨",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pure": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "純的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gasoline": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "汽油",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pad": {
+      "file": "art/vocab/ceec/sheet-afda85fe60a1.webp",
+      "status": "reviewed",
+      "alt": "墊子；便條本",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gamble": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "賭博",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cabin": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "小木屋；船艙",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flood": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "洪水；淹沒",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gum": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "口香糖；牙齦",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rag": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "破布",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "someday": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "將來有一天",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "restrict": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "限制",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "awake": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "醒著的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "steam": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "蒸氣；蒸",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cocktail": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "雞尾酒",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fade": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "褪色；逐漸消失",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "considerable": {
+      "file": "art/vocab/ceec/sheet-f9af151d31a5.webp",
+      "status": "reviewed",
+      "alt": "相當大的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "collar": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "衣領；項圈",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "humorous": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "幽默的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crawl": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "爬行",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "attract": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "吸引",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pine": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "松樹",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dock": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "碼頭",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motor": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "馬達",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dinosaur": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "恐龍",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "silk": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "絲",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wealthy": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "富有的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cigarette": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "香菸",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "raw": {
+      "file": "art/vocab/ceec/sheet-725ee6aa8d3a.webp",
+      "status": "reviewed",
+      "alt": "生的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

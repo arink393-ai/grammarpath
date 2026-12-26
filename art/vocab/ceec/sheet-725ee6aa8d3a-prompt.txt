@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: collar (n.); meaning: 衣領；項圈; example: The dog has a red collar.; 那隻狗戴著紅色項圈。
+Cell 2: humorous (adj.); meaning: 幽默的; example: He told a humorous story.; 他說了一個幽默的故事。
+Cell 3: crawl (v.); meaning: 爬行; example: The baby is learning to crawl.; 寶寶正在學爬。
+Cell 4: attract (v.); meaning: 吸引; example: The festival attracts many tourists.; 這個節慶吸引許多觀光客。
+Cell 5: pine (n.); meaning: 松樹; example: There are many pine trees on the mountain.; 山上有很多松樹。
+Cell 6: dock (n.); meaning: 碼頭; example: The ship is at the dock.; 船停在碼頭。
+Cell 7: motor (n.); meaning: 馬達; example: The boat has a small motor.; 這艘船有一個小馬達。
+Cell 8: dinosaur (n.); meaning: 恐龍; example: Dinosaurs died out millions of years ago.; 恐龍在數百萬年前滅絕。
+Cell 9: silk (n.); meaning: 絲; example: This scarf is made of silk.; 這條圍巾是絲做的。
+Cell 10: wealthy (adj.); meaning: 富有的; example: He comes from a wealthy family.; 他出身富裕家庭。
+Cell 11: cigarette (n.); meaning: 香菸; example: Smoking cigarettes is bad for your health.; 抽菸對你的健康有害。
+Cell 12: raw (adj.); meaning: 生的; example: Do you eat raw fish?; 你吃生魚片嗎？

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gamble (v./n.); meaning: 賭博; example: He lost all his money gambling.; 他賭博輸光了所有的錢。
+Cell 2: cabin (n.); meaning: 小木屋；船艙; example: We stayed in a cabin in the mountains.; 我們住在山上的小木屋。
+Cell 3: flood (n./v.); meaning: 洪水；淹沒; example: The heavy rain caused a flood.; 大雨造成了水災。
+Cell 4: gum (n.); meaning: 口香糖；牙齦; example: Chewing gum is not allowed in class.; 上課禁止嚼口香糖。
+Cell 5: rag (n.); meaning: 破布; example: Clean the table with a rag.; 用抹布擦桌子。
+Cell 6: someday (adv.); meaning: 將來有一天; example: I want to visit Paris someday.; 我希望有一天能去巴黎。
+Cell 7: restrict (v.); meaning: 限制; example: The school restricts phone use.; 學校限制手機使用。
+Cell 8: awake (adj./v.); meaning: 醒著的; example: I was awake all night.; 我整晚沒睡。
+Cell 9: steam (n./v.); meaning: 蒸氣；蒸; example: Steam rose from the pot.; 蒸氣從鍋子升起。
+Cell 10: cocktail (n.); meaning: 雞尾酒; example: They served cocktails at the party.; 派對上供應雞尾酒。
+Cell 11: fade (v.); meaning: 褪色；逐漸消失; example: The color of the shirt has faded.; 這件襯衫褪色了。
+Cell 12: considerable (adj.); meaning: 相當大的; example: It cost a considerable amount of money.; 那花了相當大的一筆錢。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: keyboard (n.); meaning: 鍵盤; example: I spilled coffee on my keyboard.; 我把咖啡灑在鍵盤上。
+Cell 2: nun (n.); meaning: 修女; example: The nun works at the hospital.; 那位修女在醫院工作。
+Cell 3: housekeeper (n.); meaning: 管家; example: The housekeeper cleans the house every day.; 管家每天打掃房子。
+Cell 4: nap (n./v.); meaning: 小睡; example: I take a nap after lunch.; 我午餐後小睡一下。
+Cell 5: widen (v.); meaning: 加寬; example: They are widening the road.; 他們正在拓寬道路。
+Cell 6: colony (n.); meaning: 殖民地；群落; example: Hong Kong was once a British colony.; 香港曾是英國的殖民地。
+Cell 7: pump (n./v.); meaning: 抽水機；打氣筒; example: Use the pump to fill the tire.; 用打氣筒幫輪胎打氣。
+Cell 8: mathematical (adj.); meaning: 數學的; example: She has great mathematical skills.; 她數學能力很強。
+Cell 9: pineapple (n.); meaning: 鳳梨; example: Pineapple cakes are a popular gift.; 鳳梨酥是受歡迎的伴手禮。
+Cell 10: pure (adj.); meaning: 純的; example: This is pure gold.; 這是純金。
+Cell 11: gasoline (n.); meaning: 汽油; example: The price of gasoline has gone up.; 汽油價格上漲了。
+Cell 12: pad (n.); meaning: 墊子；便條本; example: Write it down on the note pad.; 把它寫在便條本上。
