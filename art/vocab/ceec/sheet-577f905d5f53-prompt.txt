@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: support (v./n.); meaning: 支持; example: My parents support my dream.; 我的父母支持我的夢想。
+Cell 2: personal (adj.); meaning: 個人的; example: This is my personal opinion.; 這是我個人的意見。
+Cell 3: accept (v.); meaning: 接受; example: She accepted my invitation.; 她接受了我的邀請。
+Cell 4: obey (v.); meaning: 服從；遵守; example: You must obey the rules.; 你必須遵守規則。
+Cell 5: flag (n.); meaning: 旗子; example: The flag is red, blue and white.; 旗子是紅、藍、白色的。
+Cell 6: feeling (n.); meaning: 感覺；感情; example: I know how you feel. I have the same feeling.; 我懂你的感受，我也有同感。
+Cell 7: motorcycle (n.); meaning: 摩托車; example: My dad rides a motorcycle to work.; 我爸爸騎摩托車上班。
+Cell 8: chief (adj./n.); meaning: 主要的；首長; example: Rice is the chief food in Asia.; 米是亞洲的主食。
+Cell 9: importance (n.); meaning: 重要性; example: Don't forget the importance of sleep.; 別忘了睡眠的重要性。
+Cell 10: cash (n.); meaning: 現金; example: Do you pay in cash or by card?; 你付現還是刷卡？
+Cell 11: pudding (n.); meaning: 布丁; example: We had chocolate pudding for dessert.; 我們甜點吃巧克力布丁。
+Cell 12: southern (adj.); meaning: 南方的; example: Pingtung is in southern Taiwan.; 屏東在台灣南部。

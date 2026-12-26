@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: used (adj.); meaning: 用過的；習慣的; example: I'm used to getting up early.; 我習慣早起。
+Cell 2: target (n./v.); meaning: 目標; example: Our target is to sell 1,000 units.; 我們的目標是賣出 1,000 件。
+Cell 3: discussion (n.); meaning: 討論; example: We had a discussion about the trip.; 我們討論了這次旅行。
+Cell 4: mention (v./n.); meaning: 提到; example: He didn't mention the price.; 他沒有提到價錢。
+Cell 5: nation (n.); meaning: 國家; example: The whole nation celebrated.; 全國都在慶祝。
+Cell 6: seafood (n.); meaning: 海鮮; example: I love seafood.; 我愛海鮮。
+Cell 7: burst (v.); meaning: 爆裂；突然; example: The balloon burst.; 氣球破了。
+Cell 8: position (n.); meaning: 位置；職位; example: What position do you play?; 你打什麼位置？
+Cell 9: environment (n.); meaning: 環境; example: We should protect the environment.; 我們應該保護環境。
+Cell 10: waste (v./n.); meaning: 浪費; example: Don't waste food.; 不要浪費食物。
+Cell 11: climate (n.); meaning: 氣候; example: Taiwan has a warm climate.; 台灣氣候溫暖。
+Cell 12: nor (conj.); meaning: 也不; example: Neither he nor I am going.; 他和我都不去。
