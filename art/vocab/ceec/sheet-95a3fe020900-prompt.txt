@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dairy (n./adj.); meaning: 乳製品；乳品的; example: Milk and cheese are dairy products.; 牛奶和起司是乳製品。
+Cell 2: bold (adj.); meaning: 大膽的；粗體的; example: It was a bold decision.; 那是一個大膽的決定。
+Cell 3: decorate (v.); meaning: 裝飾; example: We decorated the tree with lights.; 我們用燈裝飾樹。
+Cell 4: lifetime (n.); meaning: 一生; example: This is a chance of a lifetime.; 這是千載難逢的機會。
+Cell 5: scientist (n.); meaning: 科學家; example: She wants to be a scientist.; 她想成為科學家。
+Cell 6: shiny (adj.); meaning: 閃亮的; example: She has shiny black hair.; 她有一頭亮麗的黑髮。
+Cell 7: fence (n.); meaning: 籬笆; example: The dog jumped over the fence.; 狗跳過了籬笆。
+Cell 8: cable (n.); meaning: 電纜; example: The cable is broken.; 電纜斷了。
+Cell 9: kidney (n.); meaning: 腎臟; example: Drinking enough water is good for your kidneys.; 喝足夠的水對腎臟有益。
+Cell 10: icy (adj.); meaning: 結冰的; example: The road is icy. Drive carefully.; 路面結冰了，小心開車。
+Cell 11: adviser (n.); meaning: 顧問; example: She is my academic adviser.; 她是我的學業導師。
+Cell 12: tow (v.); meaning: 拖；拉; example: The car was towed away.; 那輛車被拖走了。

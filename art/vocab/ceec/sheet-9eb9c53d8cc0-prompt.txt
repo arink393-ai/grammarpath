@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: communicate (v.); meaning: 溝通; example: We communicate by e-mail.; 我們用電子郵件溝通。
+Cell 2: multiply (v.); meaning: 乘；增加; example: Multiply 3 by 4.; 三乘以四。
+Cell 3: relax (v.); meaning: 放鬆; example: Relax and take a deep breath.; 放輕鬆，深呼吸。
+Cell 4: steep (adj.); meaning: 陡峭的; example: The mountain path is steep.; 山路很陡。
+Cell 5: anyhow (adv.); meaning: 無論如何; example: It was raining, but we went out anyhow.; 下著雨，但我們無論如何還是出去了。
+Cell 6: database (n.); meaning: 資料庫; example: The information is stored in a database.; 資訊儲存在資料庫裡。
+Cell 7: buffet (n.); meaning: 自助餐; example: The hotel offers a breakfast buffet.; 飯店提供自助早餐。
+Cell 8: devil (n.); meaning: 魔鬼; example: Speak of the devil!; 說曹操，曹操到！
+Cell 9: twist (v./n.); meaning: 扭轉；扭傷; example: I twisted my ankle.; 我扭傷了腳踝。
+Cell 10: religious (adj.); meaning: 宗教的; example: She is very religious.; 她很虔誠。
+Cell 11: bookcase (n.); meaning: 書櫃; example: The bookcase is full of novels.; 書櫃裡擺滿了小說。
+Cell 12: elderly (adj.); meaning: 年長的; example: We should help the elderly.; 我們應該幫助年長者。

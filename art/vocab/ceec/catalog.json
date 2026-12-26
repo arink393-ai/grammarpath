@@ -25585,6 +25585,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "web": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "網；網路",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "zone": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "區域",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "underlying": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "潛在的；根本的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "apologize": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "道歉",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "precious": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "珍貴的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "faucet": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "水龍頭",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "monster": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "怪物",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "headquarters": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "總部",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "theory": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "理論",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "historian": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "歷史學家",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bubble": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "泡泡",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hometown": {
+      "file": "art/vocab/ceec/sheet-4ae7c407a03c.webp",
+      "status": "reviewed",
+      "alt": "家鄉",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guidance": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "指導",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "republic": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "共和國",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "queer": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "古怪的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "feather": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "羽毛",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pole": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "竿；極",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stale": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "不新鮮的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "traveler": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "旅行者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brick": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "磚塊",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stitch": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "縫線；針",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "superior": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "較優的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bacteria": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "細菌",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suburb": {
+      "file": "art/vocab/ceec/sheet-091d705447a4.webp",
+      "status": "reviewed",
+      "alt": "郊區",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dairy": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "乳製品；乳品的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bold": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "大膽的；粗體的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "decorate": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "裝飾",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lifetime": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "一生",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scientist": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "科學家",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shiny": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "閃亮的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fence": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "籬笆",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cable": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "電纜",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kidney": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "腎臟",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "icy": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "結冰的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "adviser": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "顧問",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tow": {
+      "file": "art/vocab/ceec/sheet-95a3fe020900.webp",
+      "status": "reviewed",
+      "alt": "拖；拉",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "communicate": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "溝通",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "multiply": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "乘；增加",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relax": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "放鬆",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "steep": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "陡峭的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "anyhow": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "無論如何",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "database": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "資料庫",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "buffet": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "自助餐",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "devil": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "魔鬼",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "twist": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "扭轉；扭傷",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "religious": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "宗教的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bookcase": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "書櫃",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elderly": {
+      "file": "art/vocab/ceec/sheet-9eb9c53d8cc0.webp",
+      "status": "reviewed",
+      "alt": "年長的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

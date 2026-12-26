@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: web (n.); meaning: 網；網路; example: The spider spun a web.; 蜘蛛織了一張網。
+Cell 2: zone (n.); meaning: 區域; example: This is a no-parking zone.; 這是禁止停車區。
+Cell 3: underlying (adj.); meaning: 潛在的；根本的; example: We need to find the underlying cause.; 我們需要找出根本原因。
+Cell 4: apologize (v.); meaning: 道歉; example: You should apologize to her.; 你應該向她道歉。
+Cell 5: precious (adj.); meaning: 珍貴的; example: Time is precious.; 時間是寶貴的。
+Cell 6: faucet (n.); meaning: 水龍頭; example: Turn off the faucet.; 關上水龍頭。
+Cell 7: monster (n.); meaning: 怪物; example: The kids are afraid of monsters.; 孩子們怕怪物。
+Cell 8: headquarters (n.); meaning: 總部; example: The company's headquarters is in Taipei.; 這家公司的總部在台北。
+Cell 9: theory (n.); meaning: 理論; example: Einstein's theory changed science.; 愛因斯坦的理論改變了科學。
+Cell 10: historian (n.); meaning: 歷史學家; example: The historian wrote a book about Taiwan.; 那位歷史學家寫了一本關於台灣的書。
+Cell 11: bubble (n./v.); meaning: 泡泡; example: The kids are blowing bubbles.; 孩子們在吹泡泡。
+Cell 12: hometown (n.); meaning: 家鄉; example: My hometown is Tainan.; 我的家鄉是台南。
