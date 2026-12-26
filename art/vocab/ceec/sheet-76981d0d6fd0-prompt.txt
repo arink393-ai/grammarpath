@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: champion (n.); meaning: 冠軍; example: She is the world champion.; 她是世界冠軍。
+Cell 2: sincere (adj.); meaning: 真誠的; example: Please accept my sincere apology.; 請接受我誠摯的歉意。
+Cell 3: experiment (n./v.); meaning: 實驗; example: We did an experiment in science class.; 我們在自然課做了一個實驗。
+Cell 4: darling (n.); meaning: 親愛的; example: Good night, darling.; 晚安，親愛的。
+Cell 5: dim (adj./v.); meaning: 昏暗的; example: The light is too dim to read by.; 燈光太暗，沒辦法看書。
+Cell 6: grab (v.); meaning: 抓取; example: He grabbed my arm.; 他抓住我的手臂。
+Cell 7: palm (n.); meaning: 手掌；棕櫚; example: She read my palm.; 她幫我看手相。
+Cell 8: dash (v./n.); meaning: 衝；破折號; example: He dashed out of the room.; 他衝出房間。
+Cell 9: sexual (adj.); meaning: 性的; example: Sexual harassment is a crime.; 性騷擾是犯罪。
+Cell 10: energetic (adj.); meaning: 精力充沛的; example: The kids are energetic.; 孩子們精力充沛。
+Cell 11: situation (n.); meaning: 情況; example: The situation is getting worse.; 情況越來越糟。
+Cell 12: fairy (n.); meaning: 仙子; example: Cinderella's fairy godmother helped her.; 灰姑娘的仙女教母幫助了她。

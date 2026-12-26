@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: wander (v.); meaning: 漫步；閒逛; example: We wandered around the old town.; 我們在老城區閒逛。
+Cell 2: reserve (v./n.); meaning: 預訂；保留; example: I reserved a table for two.; 我訂了一張兩人桌。
+Cell 3: clothe (v.); meaning: 給…穿衣; example: The charity clothes and feeds poor children.; 這個慈善團體供貧童吃穿。
+Cell 4: presence (n.); meaning: 出席；存在; example: Thank you for your presence.; 謝謝你的蒞臨。
+Cell 5: sexy (adj.); meaning: 性感的; example: She wore a sexy dress.; 她穿了一件性感的洋裝。
+Cell 6: loose (adj.); meaning: 鬆的; example: These pants are too loose.; 這條褲子太鬆了。
+Cell 7: arrest (v./n.); meaning: 逮捕; example: The police arrested the thief.; 警方逮捕了小偷。
+Cell 8: honor (n./v.); meaning: 榮譽；尊敬; example: It's an honor to meet you.; 能見到您是我的榮幸。
+Cell 9: cradle (n.); meaning: 搖籃; example: The baby is sleeping in the cradle.; 寶寶在搖籃裡睡覺。
+Cell 10: racial (adj.); meaning: 種族的; example: Racial discrimination is wrong.; 種族歧視是錯的。
+Cell 11: remain (v.); meaning: 保持；剩下; example: Please remain seated.; 請保持坐著。
+Cell 12: slave (n.); meaning: 奴隸; example: Don't be a slave to your phone.; 別當手機的奴隸。
