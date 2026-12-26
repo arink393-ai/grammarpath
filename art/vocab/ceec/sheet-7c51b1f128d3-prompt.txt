@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: restroom (n.); meaning: 洗手間; example: Where is the restroom?; 洗手間在哪裡？
+Cell 2: valley (n.); meaning: 山谷; example: There is a river in the valley.; 山谷裡有一條河。
+Cell 3: lower (adj./v.); meaning: 較低的；降低; example: Please lower your voice.; 請放低音量。
+Cell 4: scared (adj.); meaning: 害怕的; example: I'm scared of the dark.; 我怕黑。
+Cell 5: domestic (adj.); meaning: 國內的；家庭的; example: Domestic flights leave from Terminal 1.; 國內航班從第一航廈出發。
+Cell 6: female (adj./n.); meaning: 女性（的）; example: Most of the nurses are female.; 大部分的護理師是女性。
+Cell 7: contract (n.); meaning: 合約; example: He signed a contract with the team.; 他和球隊簽了約。
+Cell 8: paste (v./n.); meaning: 貼上；糊; example: Copy and paste the text.; 複製並貼上文字。
+Cell 9: speech (n.); meaning: 演講; example: She gave a speech in English.; 她用英文發表了演講。
+Cell 10: bit (n.); meaning: 一點點; example: I'm a bit tired.; 我有點累。
+Cell 11: especially (adv.); meaning: 特別地; example: I love fruit, especially mangoes.; 我愛水果，尤其是芒果。
+Cell 12: govern (v.); meaning: 治理；統治; example: The king governed the country for 40 years.; 國王統治這個國家 40 年。

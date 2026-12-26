@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gun (n.); meaning: 槍; example: The police officer has a gun.; 那位警察有一把槍。
+Cell 2: article (n.); meaning: 文章；物品; example: I read an interesting article about sleep.; 我讀了一篇關於睡眠的有趣文章。
+Cell 3: basic (adj.); meaning: 基本的; example: These are basic English words.; 這些是基本的英文單字。
+Cell 4: password (n.); meaning: 密碼; example: Don't tell anyone your password.; 不要告訴任何人你的密碼。
+Cell 5: range (n.); meaning: 範圍；系列; example: The store sells a wide range of products.; 這家店販售各式各樣的產品。
+Cell 6: discuss (v.); meaning: 討論; example: Let's discuss the plan.; 我們來討論這個計畫吧。
+Cell 7: reject (v.); meaning: 拒絕; example: My idea was rejected.; 我的想法被否決了。
+Cell 8: truth (n.); meaning: 真相；事實; example: Tell me the truth.; 告訴我實話。
+Cell 9: function (n./v.); meaning: 功能；運作; example: What is the function of this button?; 這個按鈕的功能是什麼？
+Cell 10: stress (n./v.); meaning: 壓力；強調; example: Exams cause a lot of stress.; 考試造成很大的壓力。
+Cell 11: jog (v.); meaning: 慢跑; example: My dad jogs every morning.; 我爸爸每天早上慢跑。
+Cell 12: eve (n.); meaning: 前夕; example: We have a big dinner on New Year's Eve.; 我們在除夕吃大餐。

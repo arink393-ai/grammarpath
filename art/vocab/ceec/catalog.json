@@ -14065,6 +14065,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "restroom": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "洗手間",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "valley": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "山谷",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lower": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "較低的；降低",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scared": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "害怕的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "domestic": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "國內的；家庭的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "female": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "女性（的）",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contract": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "合約",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "paste": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "貼上；糊",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "speech": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "演講",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bit": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "一點點",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "especially": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "特別地",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "govern": {
+      "file": "art/vocab/ceec/sheet-7c51b1f128d3.webp",
+      "status": "reviewed",
+      "alt": "治理；統治",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gun": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "槍",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "article": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "文章；物品",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "basic": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "基本的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "password": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "密碼",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "range": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "範圍；系列",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discuss": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "討論",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reject": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "拒絕",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "truth": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "真相；事實",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "function": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "功能；運作",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stress": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "壓力；強調",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jog": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "慢跑",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eve": {
+      "file": "art/vocab/ceec/sheet-31a84b5d6643.webp",
+      "status": "reviewed",
+      "alt": "前夕",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "war": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "戰爭",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terrorist": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "恐怖分子",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "link": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "連結",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "notebook": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "筆記本",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crime": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "犯罪",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aircraft": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "飛機；飛行器",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "general": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "一般的；普遍的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "huge": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "巨大的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "asleep": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "睡著的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "effective": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "有效的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "double": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "雙倍的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rapid": {
+      "file": "art/vocab/ceec/sheet-1b8cd2ec0c0b.webp",
+      "status": "reviewed",
+      "alt": "迅速的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aim": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "目標；瞄準",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "appreciate": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "感激；欣賞",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "minority": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "少數；少數民族",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crow": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "烏鴉；（公雞）啼叫",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gradual": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "逐漸的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alarm": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "警報；鬧鐘",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blackboard": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "黑板",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cabbage": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "高麗菜",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "society": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "社會",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gram": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "公克",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prove": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "證明；結果是",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chess": {
+      "file": "art/vocab/ceec/sheet-45dcd81c134f.webp",
+      "status": "reviewed",
+      "alt": "西洋棋",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

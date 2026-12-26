@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: war (n.); meaning: 戰爭; example: Nobody wants war.; 沒有人想要戰爭。
+Cell 2: terrorist (n.); meaning: 恐怖分子; example: The terrorist was caught by the police.; 恐怖分子被警方逮捕。
+Cell 3: link (n./v.); meaning: 連結; example: Click the link to see more.; 點擊連結看更多。
+Cell 4: notebook (n.); meaning: 筆記本; example: Write the words in your notebook.; 把單字寫在筆記本上。
+Cell 5: crime (n.); meaning: 犯罪; example: Stealing is a crime.; 偷竊是犯罪。
+Cell 6: aircraft (n.); meaning: 飛機；飛行器; example: The aircraft landed safely.; 飛機安全降落了。
+Cell 7: general (adj.); meaning: 一般的；普遍的; example: In general, I like my school.; 大致上我喜歡我的學校。
+Cell 8: huge (adj.); meaning: 巨大的; example: They live in a huge house.; 他們住在一棟很大的房子裡。
+Cell 9: asleep (adj.); meaning: 睡著的; example: The baby is asleep.; 寶寶睡著了。
+Cell 10: effective (adj.); meaning: 有效的; example: Exercise is an effective way to relax.; 運動是放鬆的有效方法。
+Cell 11: double (adj./v.); meaning: 雙倍的; example: I'd like a double room.; 我要一間雙人房。
+Cell 12: rapid (adj.); meaning: 迅速的; example: The city has seen rapid growth.; 這座城市快速成長。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: aim (n./v.); meaning: 目標；瞄準; example: My aim is to become a doctor.; 我的目標是成為醫生。
+Cell 2: appreciate (v.); meaning: 感激；欣賞; example: I really appreciate your help.; 我真的很感激你的幫忙。
+Cell 3: minority (n.); meaning: 少數；少數民族; example: Only a minority of students agreed.; 只有少數學生同意。
+Cell 4: crow (n./v.); meaning: 烏鴉；（公雞）啼叫; example: A crow sat on the roof.; 一隻烏鴉停在屋頂上。
+Cell 5: gradual (adj.); meaning: 逐漸的; example: There was a gradual change in the weather.; 天氣逐漸變化。
+Cell 6: alarm (n.); meaning: 警報；鬧鐘; example: The fire alarm went off.; 火災警報響了。
+Cell 7: blackboard (n.); meaning: 黑板; example: The teacher is writing on the blackboard.; 老師正在黑板上寫字。
+Cell 8: cabbage (n.); meaning: 高麗菜; example: Mom made cabbage soup.; 媽媽煮了高麗菜湯。
+Cell 9: society (n.); meaning: 社會; example: We live in a modern society.; 我們生活在現代社會。
+Cell 10: gram (n.); meaning: 公克; example: This apple is 200 grams.; 這顆蘋果兩百公克。
+Cell 11: prove (v.); meaning: 證明；結果是; example: Can you prove that you were at home?; 你能證明你當時在家嗎？
+Cell 12: chess (n.); meaning: 西洋棋; example: Do you know how to play chess?; 你會下西洋棋嗎？
