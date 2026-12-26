@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: repair (v.); meaning: 修理; example: My bike needs to be repaired.; 我的腳踏車需要修理。
+Cell 2: priest (n.); meaning: 牧師；神父; example: The priest is kind.; 那位神父很親切。
+Cell 3: northern (adj.); meaning: 北方的; example: Keelung is in northern Taiwan.; 基隆在台灣北部。
+Cell 4: behave (v.); meaning: 表現；守規矩; example: Please behave yourself.; 請守規矩。
+Cell 5: cycle (n./v.); meaning: 循環；騎腳踏車; example: Water moves in a cycle.; 水會循環流動。
+Cell 6: windy (adj.); meaning: 風大的; example: It's windy in Hsinchu.; 新竹風很大。
+Cell 7: manager (n.); meaning: 經理; example: The manager is in a meeting.; 經理在開會。
+Cell 8: fault (n.); meaning: 過錯; example: It's not your fault.; 那不是你的錯。
+Cell 9: ape (n./v.); meaning: 猿；模仿; example: Apes are very smart animals.; 猿是非常聰明的動物。
+Cell 10: cause (v./n.); meaning: 導致；原因; example: Smoking can cause cancer.; 抽菸會導致癌症。
+Cell 11: ahead (adv.); meaning: 在前面；提前; example: Go ahead and eat.; 你先吃吧。
+Cell 12: crisis (n.); meaning: 危機; example: The country faced an economic crisis.; 那個國家面臨經濟危機。

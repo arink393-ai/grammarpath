@@ -15793,6 +15793,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "repair": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "修理",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "priest": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "牧師；神父",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "northern": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "北方的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "behave": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "表現；守規矩",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cycle": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "循環；騎腳踏車",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "windy": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "風大的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "manager": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "經理",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fault": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "過錯",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ape": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "猿；模仿",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cause": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "導致；原因",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ahead": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "在前面；提前",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crisis": {
+      "file": "art/vocab/ceec/sheet-07e339b990a3.webp",
+      "status": "reviewed",
+      "alt": "危機",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "emphasize": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "強調",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "perfect": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "完美的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "require": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "需要；要求",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eastern": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "東方的；東部的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "separate": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "分開的；分開",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "quiz": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "小考",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "universe": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "宇宙",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "regard": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "認為；關心",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "snowy": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "下雪的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "western": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "西方的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "arrange": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "安排；整理",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "private": {
+      "file": "art/vocab/ceec/sheet-280c732cfaa3.webp",
+      "status": "reviewed",
+      "alt": "私人的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "partner": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "夥伴",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "saw": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "鋸子；鋸",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "weigh": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "秤重；重…",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "population": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "人口",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "independence": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "獨立",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pop": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "流行的；流行音樂",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "review": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "複習；評論",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exam": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "考試",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spread": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "散布；傳播",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relate": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "有關；講述",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rare": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "稀有的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "desert": {
+      "file": "art/vocab/ceec/sheet-6c96538bacb9.webp",
+      "status": "reviewed",
+      "alt": "沙漠",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soap": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "肥皂",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bill": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "帳單；鈔票",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "affect": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "影響",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "altogether": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "總共；完全",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "toothache": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "牙痛",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "claim": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "聲稱；索取",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mop": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "拖地；拖把",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "condition": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "狀況；條件",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beyond": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "超出；在…的另一邊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lantern": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "燈籠",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "medical": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "醫學的；醫療的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hippo": {
+      "file": "art/vocab/ceec/sheet-8f4dc587aa69.webp",
+      "status": "reviewed",
+      "alt": "河馬",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

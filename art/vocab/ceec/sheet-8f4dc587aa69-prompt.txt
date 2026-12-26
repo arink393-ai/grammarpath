@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: soap (n.); meaning: 肥皂; example: Wash your hands with soap.; 用肥皂洗手。
+Cell 2: bill (n.); meaning: 帳單；鈔票; example: Can I have the bill, please?; 可以給我帳單嗎？
+Cell 3: affect (v.); meaning: 影響; example: The weather affects my mood.; 天氣會影響我的心情。
+Cell 4: altogether (adv.); meaning: 總共；完全; example: There are fifty students altogether.; 總共有五十個學生。
+Cell 5: toothache (n.); meaning: 牙痛; example: I have a toothache.; 我牙痛。
+Cell 6: claim (v./n.); meaning: 聲稱；索取; example: He claims that he saw a ghost.; 他聲稱看到了鬼。
+Cell 7: mop (v./n.); meaning: 拖地；拖把; example: I mop the floor every Saturday.; 我每個星期六拖地。
+Cell 8: condition (n.); meaning: 狀況；條件; example: The car is in good condition.; 這輛車狀況很好。
+Cell 9: beyond (prep.); meaning: 超出；在…的另一邊; example: The village is beyond the mountain.; 那個村莊在山的另一邊。
+Cell 10: lantern (n.); meaning: 燈籠; example: We carry lanterns at the Lantern Festival.; 我們在元宵節提燈籠。
+Cell 11: medical (adj.); meaning: 醫學的；醫療的; example: He needs medical help right away.; 他需要立即的醫療協助。
+Cell 12: hippo (n.); meaning: 河馬; example: Hippos spend a lot of time in water.; 河馬花很多時間待在水裡。

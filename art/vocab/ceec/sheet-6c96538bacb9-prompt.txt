@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: partner (n.); meaning: 夥伴; example: Work with your partner.; 和你的夥伴一起做。
+Cell 2: saw (n./v.); meaning: 鋸子；鋸; example: He cut the wood with a saw.; 他用鋸子鋸木頭。
+Cell 3: weigh (v.); meaning: 秤重；重…; example: How much do you weigh?; 你多重？
+Cell 4: population (n.); meaning: 人口; example: Taiwan has a population of 23 million.; 台灣有兩千三百萬人口。
+Cell 5: independence (n.); meaning: 獨立; example: The country won its independence in 1947.; 那個國家在 1947 年獨立。
+Cell 6: pop (adj./n.); meaning: 流行的；流行音樂; example: I like K-pop music.; 我喜歡韓國流行音樂。
+Cell 7: review (v./n.); meaning: 複習；評論; example: Let's review the lesson.; 我們來複習這一課。
+Cell 8: exam (n.); meaning: 考試; example: I have an exam tomorrow.; 我明天有考試。
+Cell 9: spread (v.); meaning: 散布；傳播; example: The news spread quickly.; 消息傳得很快。
+Cell 10: relate (v.); meaning: 有關；講述; example: How does this relate to me?; 這跟我有什麼關係？
+Cell 11: rare (adj.); meaning: 稀有的; example: This bird is very rare.; 這種鳥非常稀有。
+Cell 12: desert (n.); meaning: 沙漠; example: Camels live in the desert.; 駱駝住在沙漠裡。

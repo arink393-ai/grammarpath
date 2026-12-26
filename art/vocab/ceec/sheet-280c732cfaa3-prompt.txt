@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: emphasize (v.); meaning: 強調; example: The teacher emphasized the importance of reading.; 老師強調閱讀的重要性。
+Cell 2: perfect (adj.); meaning: 完美的; example: Nobody is perfect.; 沒有人是完美的。
+Cell 3: require (v.); meaning: 需要；要求; example: This job requires good English.; 這份工作需要良好的英文能力。
+Cell 4: eastern (adj.); meaning: 東方的；東部的; example: Taitung is in eastern Taiwan.; 台東在台灣東部。
+Cell 5: separate (adj./v.); meaning: 分開的；分開; example: Keep the raw meat separate from vegetables.; 生肉要和蔬菜分開放。
+Cell 6: quiz (n.); meaning: 小考; example: We have a quiz every Friday.; 我們每週五有小考。
+Cell 7: universe (n.); meaning: 宇宙; example: The universe is very big.; 宇宙非常大。
+Cell 8: regard (v./n.); meaning: 認為；關心; example: I regard him as my brother.; 我把他當作我的兄弟。
+Cell 9: snowy (adj.); meaning: 下雪的; example: It was snowy in Japan.; 日本那時在下雪。
+Cell 10: western (adj.); meaning: 西方的; example: I like Western food.; 我喜歡西式料理。
+Cell 11: arrange (v.); meaning: 安排；整理; example: Can you arrange a meeting for us?; 你可以幫我們安排會議嗎？
+Cell 12: private (adj.); meaning: 私人的; example: This is a private room.; 這是私人房間。
