@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: seldom (adv.); meaning: 很少; example: He seldom eats breakfast.; 他很少吃早餐。
+Cell 2: equal (adj.); meaning: 相等的；平等的; example: All people are equal.; 人人平等。
+Cell 3: firm (adj./n.); meaning: 堅定的；公司; example: She works for a law firm.; 她在律師事務所工作。
+Cell 4: latter (adj./n.); meaning: 後者; example: I prefer the latter.; 我比較喜歡後者。
+Cell 5: whisper (v./n.); meaning: 低語；耳語; example: She whispered the secret to me.; 她小聲告訴我那個祕密。
+Cell 6: anywhere (adv.); meaning: 任何地方; example: I can't find my key anywhere.; 我到處都找不到我的鑰匙。
+Cell 7: sidewalk (n.); meaning: 人行道; example: Walk on the sidewalk.; 走人行道。
+Cell 8: expression (n.); meaning: 表情；表達; example: His expression showed that he was angry.; 他的表情顯示他在生氣。
+Cell 9: engine (n.); meaning: 引擎; example: The car's engine is broken.; 這台車的引擎壞了。
+Cell 10: formal (adj.); meaning: 正式的; example: Wear formal clothes to the party.; 穿正式服裝去參加派對。
+Cell 11: drawing (n.); meaning: 素描；圖畫; example: She made a drawing of her cat.; 她畫了一張她的貓。
+Cell 12: biscuit (n.); meaning: 餅乾; example: She had tea with a biscuit.; 她喝茶配一片餅乾。

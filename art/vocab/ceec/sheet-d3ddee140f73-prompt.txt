@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sour (adj.); meaning: 酸的; example: The lemon tastes sour.; 檸檬嚐起來很酸。
+Cell 2: guest (n.); meaning: 客人; example: We have guests tonight.; 我們今晚有客人。
+Cell 3: address (n.); meaning: 地址; example: What's your address?; 你的地址是什麼？
+Cell 4: toward (prep.); meaning: 朝向; example: He walked toward the door.; 他朝門走去。
+Cell 5: classmate (n.); meaning: 同學; example: Amy is my classmate.; 艾咪是我的同學。
+Cell 6: suppose (v.); meaning: 認為；假設; example: I suppose you're right.; 我想你是對的。
+Cell 7: brand (n.); meaning: 品牌; example: What brand is your phone?; 你的手機是什麼牌子？
+Cell 8: upper (adj.); meaning: 上面的; example: Put it on the upper shelf.; 把它放在上層的架子上。
+Cell 9: necklace (n.); meaning: 項鍊; example: She is wearing a gold necklace.; 她戴著一條金項鍊。
+Cell 10: ignore (v.); meaning: 忽視; example: Don't ignore me.; 不要不理我。
+Cell 11: factor (n.); meaning: 因素; example: Cost is an important factor in our decision.; 費用是我們決定時的重要因素。
+Cell 12: marriage (n.); meaning: 婚姻; example: They have a happy marriage.; 他們的婚姻很幸福。

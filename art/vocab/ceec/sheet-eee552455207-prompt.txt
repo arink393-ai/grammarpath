@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: channel (n.); meaning: 頻道; example: What channel is the game on?; 比賽在哪一台播？
+Cell 2: provide (v.); meaning: 提供; example: The school provides lunch.; 學校提供午餐。
+Cell 3: deliver (v.); meaning: 遞送; example: The mailman delivers letters every day.; 郵差每天送信。
+Cell 4: operator (n.); meaning: 操作員；接線生; example: The operator helped me make the call.; 接線生幫我撥了電話。
+Cell 5: lone (adj.); meaning: 單獨的; example: A lone tree stood on the hill.; 山丘上孤零零地立著一棵樹。
+Cell 6: continue (v.); meaning: 繼續; example: Please continue reading.; 請繼續讀。
+Cell 7: somewhat (adv.); meaning: 有點; example: I was somewhat surprised.; 我有點驚訝。
+Cell 8: extra (adj.); meaning: 額外的; example: Do you have an extra pen?; 你有多的筆嗎？
+Cell 9: safety (n.); meaning: 安全; example: Safety comes first.; 安全第一。
+Cell 10: regular (adj.); meaning: 規律的；普通的; example: Regular exercise is good for you.; 規律運動對你有益。
+Cell 11: design (v./n.); meaning: 設計; example: She designed this dress.; 這件洋裝是她設計的。
+Cell 12: depth (n.); meaning: 深度; example: The lake has a depth of 20 meters.; 這座湖深 20 公尺。

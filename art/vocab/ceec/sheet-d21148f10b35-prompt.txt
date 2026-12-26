@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gather (v.); meaning: 聚集; example: People gathered in the park.; 人們聚集在公園裡。
+Cell 2: sport (n.); meaning: 運動; example: Basketball is my favorite sport.; 籃球是我最喜歡的運動。
+Cell 3: lend (v.); meaning: 借出; example: Can you lend me your pen?; 你可以借我你的筆嗎？
+Cell 4: anyway (adv.); meaning: 無論如何；反正; example: It was raining, but we went anyway.; 雖然在下雨，我們還是去了。
+Cell 5: gain (v.); meaning: 獲得；增加; example: He gained weight during the holiday.; 他假期間變胖了。
+Cell 6: major (adj./n.); meaning: 主要的；主修; example: Traffic is a major problem in big cities.; 交通是大城市的主要問題。
+Cell 7: origin (n.); meaning: 起源; example: What is the origin of this word?; 這個字的起源是什麼？
+Cell 8: disagree (v.); meaning: 不同意; example: I disagree with you on this point.; 這一點我不同意你。
+Cell 9: border (n./v.); meaning: 邊界；接壤; example: We crossed the border into Canada.; 我們越過邊界進入加拿大。
+Cell 10: fate (n.); meaning: 命運; example: It was fate that we met.; 我們相遇是命運的安排。
+Cell 11: port (n.); meaning: 港口; example: Kaohsiung is a busy port.; 高雄是個繁忙的港口。
+Cell 12: pleasant (adj.); meaning: 令人愉快的; example: We had a pleasant trip.; 我們有一趟愉快的旅程。
