@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: twin (n.); meaning: 雙胞胎; example: She has a twin sister.; 她有一個雙胞胎姊妹。
+Cell 2: signal (n./v.); meaning: 信號; example: There is no signal here.; 這裡沒有訊號。
+Cell 3: angel (n.); meaning: 天使; example: She is an angel to the poor children.; 她是那些貧童的天使。
+Cell 4: geography (n.); meaning: 地理; example: I'm interested in geography.; 我對地理有興趣。
+Cell 5: reasonable (adj.); meaning: 合理的; example: The price is reasonable.; 價格很合理。
+Cell 6: civil (adj.); meaning: 公民的；民間的; example: They fought for civil rights.; 他們為民權而奮鬥。
+Cell 7: cone (n.); meaning: 圓錐；甜筒; example: I'd like an ice cream cone.; 我要一支甜筒冰淇淋。
+Cell 8: emotional (adj.); meaning: 情緒的；激動的; example: She became emotional at the wedding.; 她在婚禮上情緒激動。
+Cell 9: resist (v.); meaning: 抵抗；忍住; example: I can't resist chocolate.; 我無法抗拒巧克力。
+Cell 10: trader (n.); meaning: 商人; example: He is a stock trader.; 他是股票交易員。
+Cell 11: inspect (v.); meaning: 檢查; example: The officer inspected our bags.; 官員檢查了我們的包包。
+Cell 12: pat (v./n.); meaning: 輕拍; example: He patted me on the back.; 他拍拍我的背。

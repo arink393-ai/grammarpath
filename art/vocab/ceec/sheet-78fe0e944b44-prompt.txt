@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: harmful (adj.); meaning: 有害的; example: Smoking is harmful to your health.; 抽菸有害健康。
+Cell 2: violet (n./adj.); meaning: 紫羅蘭；紫色; example: She wore a violet dress.; 她穿了一件紫色洋裝。
+Cell 3: missile (n.); meaning: 飛彈; example: The missile hit the target.; 飛彈擊中了目標。
+Cell 4: pollute (v.); meaning: 污染; example: Factories pollute the air.; 工廠污染空氣。
+Cell 5: democratic (adj.); meaning: 民主的; example: Taiwan has a democratic government.; 台灣有民主政府。
+Cell 6: appeal (n./v.); meaning: 吸引；呼籲; example: The idea appeals to young people.; 這個點子吸引年輕人。
+Cell 7: murder (n./v.); meaning: 謀殺; example: He was arrested for murder.; 他因謀殺被捕。
+Cell 8: information (n.); meaning: 資訊; example: I need more information.; 我需要更多資訊。
+Cell 9: compete (v.); meaning: 競爭；參賽; example: Ten teams will compete in the contest.; 十支隊伍將參加比賽。
+Cell 10: crop (n.); meaning: 農作物; example: Rice is the main crop here.; 稻米是這裡的主要作物。
+Cell 11: carriage (n.); meaning: 馬車；車廂; example: The princess rode in a carriage.; 公主坐在馬車裡。
+Cell 12: spice (n.); meaning: 香料; example: Indian food uses a lot of spices.; 印度料理使用很多香料。

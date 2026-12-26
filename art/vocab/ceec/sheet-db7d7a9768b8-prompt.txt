@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: professor (n.); meaning: 教授; example: She is a professor of history.; 她是歷史教授。
+Cell 2: sip (v./n.); meaning: 啜飲; example: She sipped her tea slowly.; 她慢慢地啜飲著茶。
+Cell 3: ambulance (n.); meaning: 救護車; example: Call an ambulance right away!; 馬上叫救護車！
+Cell 4: dime (n.); meaning: 一角硬幣; example: A dime is worth ten cents.; 一角硬幣值十分錢。
+Cell 5: label (n./v.); meaning: 標籤; example: Read the label before you buy it.; 購買前先看標籤。
+Cell 6: spoil (v.); meaning: 寵壞；破壞; example: Don't spoil your children.; 不要寵壞你的孩子。
+Cell 7: van (n.); meaning: 廂型車; example: They moved the furniture in a van.; 他們用廂型車搬家具。
+Cell 8: odd (adj.); meaning: 奇怪的；奇數的; example: That's an odd question.; 那是個奇怪的問題。
+Cell 9: tobacco (n.); meaning: 菸草; example: Tobacco is harmful to your health.; 菸草有害健康。
+Cell 10: steady (adj.); meaning: 穩定的; example: He walked at a steady pace.; 他以穩定的步伐行走。
+Cell 11: stadium (n.); meaning: 體育場; example: The game was held in a big stadium.; 比賽在一座大型體育場舉行。
+Cell 12: gossip (n./v.); meaning: 八卦；閒聊; example: Don't believe the gossip.; 別相信那些八卦。
