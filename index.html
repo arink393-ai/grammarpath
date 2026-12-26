@@ -81,6 +81,11 @@ body.nav-open{overflow:hidden}
 .wrap{max-width:1120px;margin:0 auto;padding:34px 26px 80px}
 .view{animation:fadeup .28s ease}
 @keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* 全站優雅過場：各區塊分段漸顯 + 捲動揭示（由 armReveals() 掛在路由上啟用） */
+.rv-host{animation:none}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .6s cubic-bezier(.22,.61,.36,1)}
+.rv.rv-show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv,.rv.rv-show{opacity:1!important;transform:none!important;transition:none!important}}
 .eyebrow{font:600 11.5px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
 h1.display{font:600 36px/1.15 var(--serif);color:var(--navy);margin:0 0 10px}
 h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
@@ -185,6 +190,24 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   .isl-sun,.isl-cloud,.isl-boat,.isl-rock,.isl-wave,.isl-cat,.island-story .story-zh,.island-story .eyebrow,.island-story .hero-cta{animation:none}
   .isl-boat{transform:translate(452px,188px)}
   .isl-meow{opacity:1;animation:none}
+}
+/* 夜景 night scene */
+.isl-star{transform-box:fill-box;transform-origin:center;animation:starTwinkle 3.4s ease-in-out infinite}
+@keyframes starTwinkle{0%,100%{opacity:.35;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+.isl-moonglow{transform-box:fill-box;transform-origin:center;animation:moonBreathe 7s ease-in-out infinite}
+@keyframes moonBreathe{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+.isl-lamp{transform-box:fill-box;transform-origin:center;animation:lampPulse 3.6s ease-in-out infinite}
+@keyframes lampPulse{0%,100%{opacity:.8;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+.isl-beam{transform-origin:858px 123px;animation:beamSweep 9s ease-in-out infinite}
+@keyframes beamSweep{0%,100%{transform:rotate(-7deg);opacity:.45}50%{transform:rotate(7deg);opacity:.7}}
+.isl-sleep{transform-box:fill-box;transform-origin:center bottom;animation:catBreathe 4.2s ease-in-out infinite}
+@keyframes catBreathe{0%,100%{transform:scaleY(1) translateY(0)}50%{transform:scaleY(1.035) translateY(-1px)}}
+.isl-zzz{animation:zzzFloat 4s ease-in-out infinite}
+@keyframes zzzFloat{0%{opacity:0;transform:translateY(6px)}30%,70%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){
+  .isl-star,.isl-moonglow,.isl-lamp,.isl-sleep{animation:none}
+  .isl-beam{animation:none;transform:rotate(0deg);opacity:.6}
+  .isl-zzz{animation:none;opacity:.9}
 }
 /* ---- My Cat Island ---- */
 
@@ -2895,7 +2918,7 @@ const $ = sel => document.querySelector(sel);
 const app = $("#app");
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 /* ---- englishcat.island mascot ---- */
-function catParts(kind){
+function catParts(kind, sleeping){
   kind = kind || "black";
   const P = {
     black:  {body:"#1c1c1c", tail:"#1c1c1c", face:"#fff",    wh:"#1c1c1c", stroke:"none"},
@@ -2932,8 +2955,11 @@ function catParts(kind){
     <path d="M80 34 L85 8 L62 21z" fill="${P.body}" ${strokeAttr}/>
     <circle cx="58" cy="47" r="27" fill="${P.body}" ${strokeAttr}/>
     ${extras}
-    <path d="M45 45 q4 -5 8 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-    <path d="M63 45 q4 -5 8 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    ${sleeping
+      ? `<path d="M44 46 q5 5 10 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M62 46 q5 5 10 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`
+      : `<path d="M45 45 q4 -5 8 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M63 45 q4 -5 8 0" stroke="${P.face}" stroke-width="2.6" fill="none" stroke-linecap="round"/>`}
     <path d="M51 55 q3.5 3.5 7 0 q3.5 3.5 7 0" stroke="${P.face}" stroke-width="2.2" fill="none" stroke-linecap="round"/>
     <path d="M30 50 h-12 M31 56 l-11 3 M86 50 h12 M85 56 l11 3" stroke="${P.wh}" stroke-width="2" stroke-linecap="round"/>`;
 }
@@ -2941,6 +2967,8 @@ function catSVG(size, kind){
   return `<svg width="${size}" height="${size}" viewBox="0 0 120 120" aria-hidden="true">${catParts(kind)}</svg>`;
 }
 function islandScene(){
+  const hr = new Date().getHours();
+  if(hr>=18 || hr<6) return islandSceneNight();
   const wave = "M-240 12 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V80 H-240 Z";
   const mini = (x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".55"><path d="M14 30 q16 -6 15 -20 l-6 2 q2 10 -9 14z" fill="${c}"/><ellipse cx="9" cy="26" rx="10" ry="8" fill="${c}"/><circle cx="9" cy="13" r="8" fill="${c}"/><path d="M3 8 L1 0 L9 5z" fill="${c}"/><path d="M15 8 L17 0 L9 5z" fill="${c}"/></g>`;
   return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A little boat sailing to an island full of cats">
@@ -2972,6 +3000,54 @@ function islandScene(){
   <path class="isl-wave w1" d="${wave}" transform="translate(0 216)" fill="#AFCFC0" opacity=".8"/>
   <path class="isl-wave w2" d="${wave}" transform="translate(0 236)" fill="#9EC4B3" opacity=".7"/>
   <g class="isl-meow"><rect x="560" y="86" width="118" height="34" rx="17" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><path d="M596 118 l8 12 l4 -12z" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><rect x="597" y="115" width="12" height="4" fill="#fff"/><text x="619" y="108" text-anchor="middle" font-size="15" font-weight="600" fill="#7A5B49" font-family="'IBM Plex Sans',sans-serif">Meow~ 喵！</text></g>
+</svg>`;
+}
+/* 夜晚進站：月亮、明亮的燈塔、睡著的貓咪們 */
+function islandSceneNight(){
+  const wave = "M-240 12 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V80 H-240 Z";
+  const bush = (x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".7"><path d="M14 30 q16 -6 15 -20 l-6 2 q2 10 -9 14z" fill="${c}"/><ellipse cx="9" cy="26" rx="10" ry="8" fill="${c}"/><circle cx="9" cy="13" r="8" fill="${c}"/><path d="M3 8 L1 0 L9 5z" fill="${c}"/><path d="M15 8 L17 0 L9 5z" fill="${c}"/></g>`;
+  const starPos = [[230,40,1.4],[300,80,1],[360,38,2],[420,96,1.2],[480,52,1.6],[540,102,1],[600,40,1.8],[660,88,1.2],[720,48,1.5],[780,96,1],[844,44,1.7],[270,132,1],[330,152,1.3],[452,142,1.1],[560,150,1.6],[642,132,1],[760,146,1.2],[500,24,2.1],[386,116,1],[704,118,1.4]];
+  const stars = starPos.map((p,i)=>`<circle class="isl-star" style="animation-delay:${(i*0.41).toFixed(2)}s" cx="${p[0]}" cy="${p[1]}" r="${p[2]}" fill="#FDFCF2"/>`).join("");
+  const sleepCat = (x,y,kind,d)=>`<g transform="translate(${x} ${y}) scale(.5)"><g class="isl-sleep" style="animation-delay:${d}s">${catParts(kind, true)}</g></g>`;
+  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A quiet night on the island — a moon, a bright lighthouse, and sleeping cats">
+  <defs>
+    <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141E38"/><stop offset=".55" stop-color="#243356"/><stop offset="1" stop-color="#3A4C72"/></linearGradient>
+    <linearGradient id="seaN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28395B"/><stop offset="1" stop-color="#1B2844"/></linearGradient>
+    <radialGradient id="moonGlowN" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F3F0DF" stop-opacity=".5"/><stop offset="1" stop-color="#F3F0DF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lampGlowN" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF2AE" stop-opacity=".95"/><stop offset=".6" stop-color="#FFE9A0" stop-opacity=".35"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beamN" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF4C0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF4C0" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="920" height="340" fill="url(#skyN)"/>
+  ${stars}
+  <circle class="isl-moonglow" cx="132" cy="74" r="72" fill="url(#moonGlowN)"/>
+  <circle cx="132" cy="74" r="30" fill="#F4F1E0"/>
+  <circle cx="122" cy="66" r="5.5" fill="#E3DEC8" opacity=".65"/>
+  <circle cx="142" cy="82" r="4" fill="#E3DEC8" opacity=".55"/>
+  <circle cx="134" cy="60" r="3" fill="#E3DEC8" opacity=".45"/>
+  <g class="isl-cloud c1"><ellipse cx="300" cy="66" rx="46" ry="15" fill="#43527A" opacity=".55"/><ellipse cx="336" cy="58" rx="30" ry="12" fill="#43527A" opacity=".5"/></g>
+  <g class="isl-cloud c2"><ellipse cx="620" cy="46" rx="40" ry="13" fill="#3C4A70" opacity=".5"/><ellipse cx="652" cy="40" rx="26" ry="10" fill="#3C4A70" opacity=".45"/></g>
+  <path d="M540 232 Q560 168 640 158 Q740 146 830 156 Q900 164 920 200 L920 340 L540 340 Z" fill="#2C3A58"/>
+  <path d="M560 210 Q600 168 668 162 Q760 154 826 162 Q878 168 900 196 Q800 178 700 182 Q620 186 560 210 Z" fill="#35506B"/>
+  <path class="isl-beam" d="M858 122 L548 18 L672 6 Z" fill="url(#beamN)"/>
+  <circle class="isl-lamp" cx="858" cy="123" r="44" fill="url(#lampGlowN)"/>
+  <g transform="translate(838 108)"><path d="M6 84 L10 24 H30 L34 84 Z" fill="#E9E2D2" stroke="#BCB49F" stroke-width="1.5"/><rect x="9" y="38" width="23" height="9" fill="#C76C4E"/><rect x="7" y="58" width="27" height="9" fill="#C76C4E"/><rect x="12" y="10" width="17" height="14" rx="2" fill="#FFF4B8"/><path d="M9 10 L20.5 0 L32 10 Z" fill="#5E4A3B"/></g>
+  ${bush(600,176,.9,"#223049")}${bush(760,168,.75,"#223049")}${bush(820,186,.8,"#2A3A54")}${bush(700,158,.65,"#2A3A54")}
+  ${sleepCat(596,140,"black",.2)}${sleepCat(662,150,"cow",.9)}${sleepCat(728,140,"orange",1.6)}
+  <g class="isl-zzz"><text x="758" y="118" font-size="13" font-weight="700" fill="#DDE6F4" font-family="'IBM Plex Sans',sans-serif" opacity=".55">z</text><text x="770" y="104" font-size="17" font-weight="700" fill="#E6EDF8" font-family="'IBM Plex Sans',sans-serif" opacity=".75">Z</text><text x="786" y="88" font-size="22" font-weight="700" fill="#F1F5FC" font-family="'IBM Plex Sans',sans-serif">Z</text></g>
+  <rect y="208" width="920" height="132" fill="url(#seaN)"/>
+  <ellipse cx="132" cy="286" rx="24" ry="72" fill="#EDEAD7" opacity=".09"/>
+  <ellipse cx="132" cy="236" rx="40" ry="5" fill="#EDEAD7" opacity=".12"/>
+  <g class="isl-boat"><g class="isl-rock">
+    <path d="M0 26 h84 l-16 24 h-52 Z" fill="#6F4D39"/>
+    <path d="M0 26 h84 l-4 6 h-76 Z" fill="#5A3B2C"/>
+    <rect x="40" y="-38" width="3.5" height="64" rx="1.5" fill="#5E4A3B"/>
+    <path d="M46 -34 L88 20 L46 20 Z" fill="#D9D2C2" stroke="#B6AE98" stroke-width="1.5"/>
+    <path d="M37 -32 L8 16 L37 16 Z" fill="#C7BFAC" stroke="#AAA088" stroke-width="1.5"/>
+    <circle class="isl-lamp" cx="41.7" cy="-40" r="9" fill="url(#lampGlowN)"/>
+    <circle cx="41.7" cy="-39" r="2.6" fill="#FFE9A0"/>
+  </g></g>
+  <path class="isl-wave w1" d="${wave}" transform="translate(0 216)" fill="#3A4E72" opacity=".75"/>
+  <path class="isl-wave w2" d="${wave}" transform="translate(0 236)" fill="#2F4162" opacity=".7"/>
 </svg>`;
 }
 const CAT_OF = {basic:"black", intermediate:"cow", advanced:"orange"};
@@ -3177,8 +3253,35 @@ async function route(){
   else renderHome();
   paintHeader();
   if(typeof hwMarkVisit==="function") hwMarkVisit();   // 記錄打開過的閱讀／故事（作業範圍用）
+  armReveals();   // 全站優雅過場：每次切換頁面後，分段漸顯新頁面的區塊
 }
 window.addEventListener("hashchange", route);
+/* 全站過場：把新頁面 .view 的頂層區塊分段漸顯，並在捲動進畫面時揭示。不改各 render 函式，只掛在 route() 末端，每次導覽執行一次（不會在計時器/答題等 DOM 更新時觸發）。尊重「減少動態」設定；JS 未跑時內容預設完全可見。 */
+let _rvIO = null;
+function armReveals(){
+  try{
+    if(window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+    if(!("IntersectionObserver" in window)) return;
+    const view = app.querySelector(".view");
+    if(!view) return;
+    view.classList.add("rv-host");
+    const kids = Array.from(view.children).filter(el=> el instanceof HTMLElement && el.nodeName!=="SCRIPT");
+    if(!kids.length) return;
+    if(_rvIO) _rvIO.disconnect();
+    kids.forEach((el,i)=>{ el.classList.add("rv"); el._rvIdx = i; });
+    const reveal = els=>{
+      els.sort((a,b)=>a._rvIdx-b._rvIdx);
+      els.forEach((el,i)=>{ el.style.transitionDelay = (Math.min(i,8)*70)+"ms"; el.classList.add("rv-show"); });
+    };
+    _rvIO = new IntersectionObserver((entries,obs)=>{
+      const shown = [];
+      entries.forEach(e=>{ if(e.isIntersecting){ shown.push(e.target); obs.unobserve(e.target); } });
+      if(shown.length) reveal(shown);
+    }, {threshold:.06, rootMargin:"0px 0px -6% 0px"});
+    kids.forEach(el=> _rvIO.observe(el));
+    setTimeout(()=>{ kids.forEach(el=>{ if(!el.classList.contains("rv-show")) el.classList.add("rv-show"); }); }, 1200);
+  }catch(e){}
+}
 function setNav(open){
   const nav = $("#mainNav"), bd = $("#navBackdrop"), ham = $("#hamBtn");
   if(!nav) return;
