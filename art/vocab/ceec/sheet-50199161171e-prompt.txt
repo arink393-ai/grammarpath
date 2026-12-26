@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tend (v.); meaning: 傾向; example: People tend to eat more in winter.; 人們在冬天往往吃得比較多。
+Cell 2: collection (n.); meaning: 收藏; example: He has a large collection of stamps.; 他有大量的郵票收藏。
+Cell 3: hunger (n.); meaning: 飢餓; example: Many people in the world suffer from hunger.; 世界上很多人受飢餓之苦。
+Cell 4: element (n.); meaning: 元素；要素; example: Water is an important element of life.; 水是生命的重要元素。
+Cell 5: vase (n.); meaning: 花瓶; example: Put the flowers in the vase.; 把花插進花瓶裡。
+Cell 6: melon (n.); meaning: 甜瓜; example: This melon is very sweet.; 這顆甜瓜很甜。
+Cell 7: represent (v.); meaning: 代表; example: She represented our school in the contest.; 她代表我們學校參加比賽。
+Cell 8: bless (v.); meaning: 保佑；祝福; example: God bless you.; 上帝保佑你。
+Cell 9: fold (v./n.); meaning: 摺疊; example: Fold the paper in half.; 把紙對折。
+Cell 10: exhibition (n.); meaning: 展覽; example: We went to an art exhibition.; 我們去看了一場藝術展覽。
+Cell 11: owe (v.); meaning: 欠; example: I owe you 100 dollars.; 我欠你一百元。
+Cell 12: electricity (n.); meaning: 電; example: The storm cut off the electricity.; 暴風雨讓電力中斷了。

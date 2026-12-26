@@ -30769,6 +30769,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "tend": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "傾向",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "collection": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "收藏",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hunger": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "飢餓",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "element": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "元素；要素",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vase": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "花瓶",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "melon": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "甜瓜",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "represent": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "代表",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bless": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "保佑；祝福",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fold": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "摺疊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exhibition": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "展覽",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "owe": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "欠",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "electricity": {
+      "file": "art/vocab/ceec/sheet-50199161171e.webp",
+      "status": "reviewed",
+      "alt": "電",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tourist": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "觀光客",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hum": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "哼歌",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fearful": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "害怕的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "almond": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "杏仁",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strategy": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "策略",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barely": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "幾乎不；勉強",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "berry": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "莓果",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "location": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "位置",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ambassador": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "大使",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ownership": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "所有權",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "luggage": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "行李",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dumpling": {
+      "file": "art/vocab/ceec/sheet-130057e4ee1f.webp",
+      "status": "reviewed",
+      "alt": "水餃",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dumb": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "啞的；愚蠢的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shallow": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "淺的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slippery": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "滑的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "column": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "專欄；柱子",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "agriculture": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "農業",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expressive": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "富表現力的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "circus": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "馬戲團",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "promote": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "促進；升職",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chill": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "寒意；冷卻",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "edit": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "編輯",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "harbor": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "港口",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dive": {
+      "file": "art/vocab/ceec/sheet-fda7676ddd04.webp",
+      "status": "reviewed",
+      "alt": "潛水；跳水",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "organize": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "組織；籌劃",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lover": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "愛好者；情人",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beneath": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "在…之下",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "client": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "客戶",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "awful": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "可怕的；糟糕的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "global": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "全球的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spaghetti": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "義大利麵",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wagon": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "馬車；貨車",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cricket": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "蟋蟀；板球",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suspicion": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "懷疑",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "casual": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "休閒的；隨意的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "citizen": {
+      "file": "art/vocab/ceec/sheet-b8b590325be9.webp",
+      "status": "reviewed",
+      "alt": "公民；市民",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

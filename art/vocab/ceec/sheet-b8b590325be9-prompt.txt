@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: organize (v.); meaning: 組織；籌劃; example: She organized a party for her friend.; 她為朋友籌辦了一場派對。
+Cell 2: lover (n.); meaning: 愛好者；情人; example: He is a music lover.; 他是個音樂愛好者。
+Cell 3: beneath (prep.); meaning: 在…之下; example: The cat is sleeping beneath the table.; 貓在桌子底下睡覺。
+Cell 4: client (n.); meaning: 客戶; example: The lawyer met her client.; 律師和她的客戶見面。
+Cell 5: awful (adj.); meaning: 可怕的；糟糕的; example: The food tasted awful.; 這食物難吃極了。
+Cell 6: global (adj.); meaning: 全球的; example: Global warming is a serious problem.; 全球暖化是個嚴重的問題。
+Cell 7: spaghetti (n.); meaning: 義大利麵; example: I had spaghetti for lunch.; 我午餐吃義大利麵。
+Cell 8: wagon (n.); meaning: 馬車；貨車; example: The farmer loaded the wagon with hay.; 農夫把乾草裝上貨車。
+Cell 9: cricket (n.); meaning: 蟋蟀；板球; example: I can hear crickets at night.; 我晚上聽得到蟋蟀叫。
+Cell 10: suspicion (n.); meaning: 懷疑; example: He was arrested on suspicion of murder.; 他因涉嫌謀殺被捕。
+Cell 11: casual (adj.); meaning: 休閒的；隨意的; example: We wear casual clothes on Fridays.; 我們星期五穿便服。
+Cell 12: citizen (n.); meaning: 公民；市民; example: Every citizen has the right to vote.; 每個公民都有投票權。

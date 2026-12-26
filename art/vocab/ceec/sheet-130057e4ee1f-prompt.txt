@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tourist (n.); meaning: 觀光客; example: Many tourists visit Taipei 101.; 很多觀光客參觀台北 101。
+Cell 2: hum (v.); meaning: 哼歌; example: She hummed a song while cooking.; 她邊煮飯邊哼歌。
+Cell 3: fearful (adj.); meaning: 害怕的; example: The child was fearful of the dark.; 那個孩子怕黑。
+Cell 4: almond (n.); meaning: 杏仁; example: Almonds are good for your health.; 杏仁對健康有益。
+Cell 5: strategy (n.); meaning: 策略; example: We need a new strategy.; 我們需要新的策略。
+Cell 6: barely (adv.); meaning: 幾乎不；勉強; example: I could barely hear him.; 我幾乎聽不到他說話。
+Cell 7: berry (n.); meaning: 莓果; example: Berries are rich in vitamins.; 莓果富含維他命。
+Cell 8: location (n.); meaning: 位置; example: The hotel has a great location.; 這間飯店的位置很好。
+Cell 9: ambassador (n.); meaning: 大使; example: He was the ambassador to Japan.; 他曾任駐日大使。
+Cell 10: ownership (n.); meaning: 所有權; example: The ownership of the land is unclear.; 這塊地的所有權不明。
+Cell 11: luggage (n.); meaning: 行李; example: How much luggage do you have?; 你有多少行李？
+Cell 12: dumpling (n.); meaning: 水餃; example: We made dumplings together.; 我們一起包水餃。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dumb (adj.); meaning: 啞的；愚蠢的; example: That was a dumb idea.; 那是個蠢主意。
+Cell 2: shallow (adj.); meaning: 淺的; example: The river is shallow here.; 這裡的河很淺。
+Cell 3: slippery (adj.); meaning: 滑的; example: The floor is slippery.; 地板很滑。
+Cell 4: column (n.); meaning: 專欄；柱子; example: She writes a column for the newspaper.; 她為報紙寫專欄。
+Cell 5: agriculture (n.); meaning: 農業; example: Agriculture is important to the country.; 農業對這個國家很重要。
+Cell 6: expressive (adj.); meaning: 富表現力的; example: She has expressive eyes.; 她有一雙會說話的眼睛。
+Cell 7: circus (n.); meaning: 馬戲團; example: We went to the circus last weekend.; 我們上週末去看馬戲團表演。
+Cell 8: promote (v.); meaning: 促進；升職; example: She was promoted to manager.; 她升為經理。
+Cell 9: chill (n./v.); meaning: 寒意；冷卻; example: There is a chill in the air.; 空氣中有股寒意。
+Cell 10: edit (v.); meaning: 編輯; example: She edits the school newspaper.; 她編輯校刊。
+Cell 11: harbor (n.); meaning: 港口; example: The ship sailed into the harbor.; 船駛進了港口。
+Cell 12: dive (v./n.); meaning: 潛水；跳水; example: He dived into the pool.; 他跳進泳池。
