@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: bakery (n.); meaning: 麵包店; example: There is a bakery near my house.; 我家附近有一家麵包店。
+Cell 2: brief (adj.); meaning: 簡短的; example: He gave a brief speech at the party.; 他在派對上做了簡短的致詞。
+Cell 3: simply (adv.); meaning: 簡單地；只是; example: Simply press this button.; 只要按這個按鈕就好。
+Cell 4: playground (n.); meaning: 操場；遊樂場; example: The kids are on the playground.; 孩子們在操場上。
+Cell 5: selection (n.); meaning: 選擇；精選; example: The shop has a wide selection of books.; 這家店有很多書可以選。
+Cell 6: skill (n.); meaning: 技能; example: Reading is an important skill.; 閱讀是一項重要的技能。
+Cell 7: thief (n.); meaning: 小偷; example: The police caught the thief.; 警察抓到了小偷。
+Cell 8: source (n.); meaning: 來源; example: Fruit is a good source of vitamins.; 水果是維生素的好來源。
+Cell 9: cheat (v.); meaning: 作弊；欺騙; example: Don't cheat on the test.; 考試不要作弊。
+Cell 10: impressive (adj.); meaning: 令人印象深刻的; example: Her speech was very impressive.; 她的演講令人印象深刻。
+Cell 11: therefore (adv.); meaning: 因此; example: It rained. Therefore, the game was canceled.; 下雨了，因此比賽取消了。
+Cell 12: ending (n.); meaning: 結局；結尾; example: The movie has a happy ending.; 這部電影有個快樂的結局。

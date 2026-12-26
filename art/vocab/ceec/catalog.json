@@ -21553,6 +21553,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "cage": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "籠子",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "attention": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "注意",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "upstairs": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "在樓上",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tiny": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "極小的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "depend": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "依靠；視…而定",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comic": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "漫畫",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shell": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "貝殼；外殼",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drawer": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "抽屜",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trust": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "信任",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fix": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "修理",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "search": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "搜尋",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "board": {
+      "file": "art/vocab/ceec/sheet-11b52e8c9de2.webp",
+      "status": "reviewed",
+      "alt": "板子；登上（車、船、機）",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "toothbrush": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "牙刷",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "account": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "帳戶；說明",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "luck": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "運氣",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "admit": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "承認；准許進入",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "switch": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "開關；轉換",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "receive": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "收到",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "data": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "資料；數據",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expert": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "專家",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "satisfy": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "使滿意",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "billion": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "十億",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "download": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "下載",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "memory": {
+      "file": "art/vocab/ceec/sheet-9532604ac79f.webp",
+      "status": "reviewed",
+      "alt": "記憶；回憶",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bakery": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "麵包店",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brief": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "簡短的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "simply": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "簡單地；只是",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "playground": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "操場；遊樂場",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "selection": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "選擇；精選",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skill": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "技能",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thief": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "小偷",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "source": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "來源",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cheat": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "作弊；欺騙",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "impressive": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "令人印象深刻的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "therefore": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "因此",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ending": {
+      "file": "art/vocab/ceec/sheet-3ab6631e27e5.webp",
+      "status": "reviewed",
+      "alt": "結局；結尾",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "being": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "存在；生物",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "meaning": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "意義",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "meter": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "公尺",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "progress": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "進步",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lane": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "小巷；車道",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "international": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "國際的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rat": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "老鼠",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "examine": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "檢查；審查",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "degree": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "度；學位",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "screen": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "螢幕",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "current": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "目前的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "poetry": {
+      "file": "art/vocab/ceec/sheet-c13adac799cb.webp",
+      "status": "reviewed",
+      "alt": "詩（總稱）",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

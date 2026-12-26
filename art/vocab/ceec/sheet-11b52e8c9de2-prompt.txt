@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cage (n.); meaning: 籠子; example: The bird is in the cage.; 鳥在籠子裡。
+Cell 2: attention (n.); meaning: 注意; example: Pay attention to the teacher.; 注意聽老師說。
+Cell 3: upstairs (adv.); meaning: 在樓上; example: My room is upstairs.; 我的房間在樓上。
+Cell 4: tiny (adj.); meaning: 極小的; example: The kitten is tiny.; 那隻小貓好小。
+Cell 5: depend (v.); meaning: 依靠；視…而定; example: It depends on the weather.; 那要看天氣而定。
+Cell 6: comic (n.); meaning: 漫畫; example: He likes to read comics.; 他喜歡看漫畫。
+Cell 7: shell (n.); meaning: 貝殼；外殼; example: We collected shells on the beach.; 我們在海灘撿貝殼。
+Cell 8: drawer (n.); meaning: 抽屜; example: The keys are in the drawer.; 鑰匙在抽屜裡。
+Cell 9: trust (v./n.); meaning: 信任; example: I trust you.; 我信任你。
+Cell 10: fix (v.); meaning: 修理; example: Can you fix my bike?; 你可以修我的腳踏車嗎？
+Cell 11: search (v./n.); meaning: 搜尋; example: I searched the Internet for information.; 我上網搜尋資料。
+Cell 12: board (n./v.); meaning: 板子；登上（車、船、機）; example: Please board the plane now.; 請現在登機。

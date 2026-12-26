@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: being (n.); meaning: 存在；生物; example: Humans are social beings.; 人類是社會性的生物。
+Cell 2: meaning (n.); meaning: 意義; example: What's the meaning of this word?; 這個字是什麼意思？
+Cell 3: meter (n.); meaning: 公尺; example: The pool is 50 meters long.; 這座泳池五十公尺長。
+Cell 4: progress (n.); meaning: 進步; example: You have made great progress.; 你進步很多。
+Cell 5: lane (n.); meaning: 小巷；車道; example: Stay in the right lane.; 請靠右側車道行駛。
+Cell 6: international (adj.); meaning: 國際的; example: English is an international language.; 英文是一種國際語言。
+Cell 7: rat (n.); meaning: 老鼠; example: There is a rat in the kitchen!; 廚房裡有一隻老鼠！
+Cell 8: examine (v.); meaning: 檢查；審查; example: The doctor examined my eyes.; 醫生檢查了我的眼睛。
+Cell 9: degree (n.); meaning: 度；學位; example: It's 30 degrees today.; 今天三十度。
+Cell 10: screen (n.); meaning: 螢幕; example: Don't look at the screen for too long.; 不要盯著螢幕太久。
+Cell 11: current (adj.); meaning: 目前的; example: What is your current address?; 你目前的地址是什麼？
+Cell 12: poetry (n.); meaning: 詩（總稱）; example: She loves reading poetry.; 她喜歡讀詩。
