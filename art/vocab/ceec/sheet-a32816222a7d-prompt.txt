@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: blend (v./n.); meaning: 混合; example: Blend the fruit and milk.; 把水果和牛奶打在一起。
+Cell 2: interfere (v.); meaning: 干涉；妨礙; example: Don't interfere in my business.; 別干涉我的事。
+Cell 3: humanity (n.); meaning: 人類；人性; example: War is a crime against humanity.; 戰爭是違反人道的罪行。
+Cell 4: distinguish (v.); meaning: 區別; example: Can you distinguish between the twins?; 你分得出那對雙胞胎嗎？
+Cell 5: mere (adj.); meaning: 僅僅的; example: She was a mere child at the time.; 她當時只不過是個孩子。
+Cell 6: economic (adj.); meaning: 經濟的; example: The country has economic problems.; 這個國家有經濟問題。
+Cell 7: estimate (v./n.); meaning: 估計; example: It's estimated that 1,000 people came.; 據估計有一千人到場。
+Cell 8: freshman (n.); meaning: 新生；大一生; example: She is a freshman in college.; 她是大一新生。
+Cell 9: hawk (n.); meaning: 鷹; example: A hawk flew over the field.; 一隻老鷹飛過田野。
+Cell 10: tribal (adj.); meaning: 部落的; example: The tribal people have their own language.; 部落的人們有自己的語言。
+Cell 11: recycle (v.); meaning: 回收; example: We should recycle paper.; 我們應該回收紙張。
+Cell 12: acknowledge (v.); meaning: 承認；致謝; example: He acknowledged his mistake.; 他承認了自己的錯誤。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: proceed (v.); meaning: 繼續進行; example: Please proceed to Gate 5.; 請前往五號登機門。
+Cell 2: stingy (adj.); meaning: 小氣的; example: Don't be so stingy.; 別那麼小氣。
+Cell 3: preserve (v.); meaning: 保存; example: We must preserve our traditions.; 我們必須保存傳統。
+Cell 4: registration (n.); meaning: 註冊；登記; example: Registration starts next week.; 註冊從下週開始。
+Cell 5: proposal (n.); meaning: 提議；求婚; example: The committee accepted my proposal.; 委員會接受了我的提案。
+Cell 6: psychology (n.); meaning: 心理學; example: She is studying psychology.; 她在讀心理學。
+Cell 7: settler (n.); meaning: 移居者; example: The first settlers arrived in the 17th century.; 第一批移民在十七世紀抵達。
+Cell 8: cooperation (n.); meaning: 合作; example: Thank you for your cooperation.; 謝謝你的合作。
+Cell 9: battery (n.); meaning: 電池; example: My phone battery is dead.; 我的手機沒電了。
+Cell 10: hurricane (n.); meaning: 颶風; example: The hurricane destroyed many houses.; 颶風摧毀了許多房屋。
+Cell 11: physical (adj.); meaning: 身體的；物理的; example: Physical exercise is good for you.; 身體運動對你有益。
+Cell 12: tolerate (v.); meaning: 容忍; example: I can't tolerate the noise.; 我無法忍受噪音。

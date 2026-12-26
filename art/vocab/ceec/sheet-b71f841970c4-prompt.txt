@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: hasten (v.); meaning: 加快; example: We need to hasten the process.; 我們需要加快進度。
+Cell 2: psychological (adj.); meaning: 心理的; example: Stress can cause psychological problems.; 壓力會造成心理問題。
+Cell 3: possess (v.); meaning: 擁有; example: He possesses great talent.; 他擁有過人的天分。
+Cell 4: district (n.); meaning: 區; example: Da'an is a district in Taipei.; 大安是台北的一個區。
+Cell 5: embassy (n.); meaning: 大使館; example: She works at the embassy.; 她在大使館工作。
+Cell 6: conference (n.); meaning: 會議; example: She attended a conference in Tokyo.; 她參加了在東京舉行的會議。
+Cell 7: moderate (adj.); meaning: 適度的; example: Moderate exercise is good for you.; 適度的運動對你有益。
+Cell 8: creep (v.); meaning: 爬行；躡手躡腳; example: Cats creep quietly toward birds.; 貓會悄悄地接近鳥。
+Cell 9: guilt (n.); meaning: 罪惡感; example: He felt a lot of guilt.; 他感到非常內疚。
+Cell 10: agency (n.); meaning: 代理機構; example: She works for a travel agency.; 她在一家旅行社工作。
+Cell 11: logical (adj.); meaning: 合乎邏輯的; example: That's a logical answer.; 那是個合乎邏輯的答案。
+Cell 12: oppose (v.); meaning: 反對; example: Many people oppose the new law.; 許多人反對新法律。

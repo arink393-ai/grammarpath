@@ -45745,6 +45745,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "hasten": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "加快",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "psychological": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "心理的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "possess": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "擁有",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "district": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "區",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "embassy": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "大使館",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conference": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "會議",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "moderate": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "適度的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "creep": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "爬行；躡手躡腳",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "guilt": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "罪惡感",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "agency": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "代理機構",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "logical": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "合乎邏輯的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oppose": {
+      "file": "art/vocab/ceec/sheet-b71f841970c4.webp",
+      "status": "reviewed",
+      "alt": "反對",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blend": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "混合",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "interfere": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "干涉；妨礙",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "humanity": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "人類；人性",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distinguish": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "區別",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mere": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "僅僅的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "economic": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "經濟的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "estimate": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "估計",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "freshman": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "新生；大一生",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hawk": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "鷹",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tribal": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "部落的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recycle": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "回收",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "acknowledge": {
+      "file": "art/vocab/ceec/sheet-a32816222a7d.webp",
+      "status": "reviewed",
+      "alt": "承認；致謝",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refusal": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "拒絕",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "constitution": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "憲法",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "horizon": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "地平線",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carve": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "雕刻",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reflection": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "倒影；反省",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "atmosphere": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "氣氛；大氣",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "faithful": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "忠實的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "apology": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "道歉",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motivate": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "激勵",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "modesty": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "謙虛",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contest": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "比賽",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "immigration": {
+      "file": "art/vocab/ceec/sheet-baa206b632e5.webp",
+      "status": "reviewed",
+      "alt": "移民；入境",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proceed": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "繼續進行",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stingy": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "小氣的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "preserve": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "保存",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "registration": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "註冊；登記",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proposal": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "提議；求婚",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "psychology": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "心理學",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "settler": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "移居者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cooperation": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "合作",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "battery": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "電池",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hurricane": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "颶風",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "physical": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "身體的；物理的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tolerate": {
+      "file": "art/vocab/ceec/sheet-6d77e7a525d7.webp",
+      "status": "reviewed",
+      "alt": "容忍",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
