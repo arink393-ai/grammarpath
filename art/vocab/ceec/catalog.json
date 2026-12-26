@@ -22705,6 +22705,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "shame": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "羞恥；可惜的事",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stretch": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "伸展",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "success": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "成功",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strike": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "打擊；罷工",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "midnight": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "午夜",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "select": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "挑選",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lid": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "蓋子",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "match": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "比賽；火柴；搭配",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "textbook": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "教科書",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "character": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "角色；性格",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shot": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "射擊；投籃；照片",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "introduction": {
+      "file": "art/vocab/ceec/sheet-24d9875c9b6f.webp",
+      "status": "reviewed",
+      "alt": "介紹",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "giraffe": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "長頸鹿",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "avoid": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "避免",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "royal": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "皇家的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "department": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "部門；系",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dial": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "撥（號）",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "employee": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "員工",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "final": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "最後的；決賽",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "courage": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "勇氣",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "quality": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "品質；特質",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blood": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "血",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "identity": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "身分；認同",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clever": {
+      "file": "art/vocab/ceec/sheet-cc69501d4758.webp",
+      "status": "reviewed",
+      "alt": "聰明的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "detail": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "細節",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sweep": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "掃",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stone": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "石頭",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surf": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "衝浪；瀏覽（網路）",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "self": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "自己；自我",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fog": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "霧",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "delivery": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "遞送；交貨",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "influence": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "影響",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "classical": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "古典的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "debt": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "債務",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "congratulation": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "恭喜",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nut": {
+      "file": "art/vocab/ceec/sheet-b4c93c584c1b.webp",
+      "status": "reviewed",
+      "alt": "堅果",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goat": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "山羊",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "willing": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "願意的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "direct": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "直接的；指導",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rocky": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "多岩石的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "powerful": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "強大的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nail": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "指甲；釘子",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "freedom": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "自由",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "value": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "價值",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "musician": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "音樂家",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "highway": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "公路",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fox": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "狐狸",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tire": {
+      "file": "art/vocab/ceec/sheet-88fc4fb0c997.webp",
+      "status": "reviewed",
+      "alt": "輪胎；使疲倦",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: giraffe (n.); meaning: 長頸鹿; example: A giraffe has a very long neck.; 長頸鹿有很長的脖子。
+Cell 2: avoid (v.); meaning: 避免; example: Avoid eating too much sugar.; 避免吃太多糖。
+Cell 3: royal (adj.); meaning: 皇家的; example: We visited the royal palace.; 我們參觀了皇宮。
+Cell 4: department (n.); meaning: 部門；系; example: She works in the sales department.; 她在業務部工作。
+Cell 5: dial (v.); meaning: 撥（號）; example: Dial 119 in an emergency.; 緊急時撥 119。
+Cell 6: employee (n.); meaning: 員工; example: The company has 500 employees.; 這家公司有 500 名員工。
+Cell 7: final (adj./n.); meaning: 最後的；決賽; example: This is the final question.; 這是最後一題。
+Cell 8: courage (n.); meaning: 勇氣; example: It takes courage to say sorry.; 說抱歉需要勇氣。
+Cell 9: quality (n.); meaning: 品質；特質; example: This shop sells high-quality clothes.; 這家店賣高品質的衣服。
+Cell 10: blood (n.); meaning: 血; example: He lost a lot of blood in the accident.; 他在意外中失血很多。
+Cell 11: identity (n.); meaning: 身分；認同; example: Please show your identity card.; 請出示你的身分證。
+Cell 12: clever (adj.); meaning: 聰明的; example: The fox is very clever.; 狐狸很聰明。

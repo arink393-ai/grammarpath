@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: shame (n.); meaning: 羞恥；可惜的事; example: It's a shame you can't come.; 你不能來真可惜。
+Cell 2: stretch (v./n.); meaning: 伸展; example: Stretch your arms before you run.; 跑步前先伸展手臂。
+Cell 3: success (n.); meaning: 成功; example: Hard work is the key to success.; 努力是成功的關鍵。
+Cell 4: strike (v./n.); meaning: 打擊；罷工; example: The workers are on strike.; 工人們在罷工。
+Cell 5: midnight (n.); meaning: 午夜; example: He studied until midnight.; 他讀書讀到半夜。
+Cell 6: select (v.); meaning: 挑選; example: Select the correct answer.; 選出正確答案。
+Cell 7: lid (n.); meaning: 蓋子; example: Put the lid on the pot.; 把蓋子蓋在鍋子上。
+Cell 8: match (n./v.); meaning: 比賽；火柴；搭配; example: The shirt matches your pants.; 這件襯衫和你的褲子很搭。
+Cell 9: textbook (n.); meaning: 教科書; example: Open your textbook to page 20.; 把課本翻到第二十頁。
+Cell 10: character (n.); meaning: 角色；性格; example: Who is your favorite character in the story?; 故事中你最喜歡的角色是誰？
+Cell 11: shot (n.); meaning: 射擊；投籃；照片; example: That was a great shot!; 那一球投得真好！
+Cell 12: introduction (n.); meaning: 介紹; example: The book has a short introduction.; 這本書有一段簡短的介紹。

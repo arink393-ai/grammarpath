@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: goat (n.); meaning: 山羊; example: The goat is eating grass.; 山羊正在吃草。
+Cell 2: willing (adj.); meaning: 願意的; example: I'm willing to help you.; 我願意幫你。
+Cell 3: direct (adj./v.); meaning: 直接的；指導; example: Is there a direct flight to Paris?; 有直飛巴黎的班機嗎？
+Cell 4: rocky (adj.); meaning: 多岩石的; example: We walked along a rocky beach.; 我們沿著多岩石的海灘走。
+Cell 5: powerful (adj.); meaning: 強大的; example: He is a powerful leader.; 他是個有權勢的領導者。
+Cell 6: nail (n.); meaning: 指甲；釘子; example: Don't bite your nails.; 不要咬指甲。
+Cell 7: freedom (n.); meaning: 自由; example: Everyone wants freedom.; 每個人都想要自由。
+Cell 8: value (n.); meaning: 價值; example: The value of friendship is great.; 友誼的價值很大。
+Cell 9: musician (n.); meaning: 音樂家; example: Mozart was a great musician.; 莫札特是一位偉大的音樂家。
+Cell 10: highway (n.); meaning: 公路; example: We drove on the highway.; 我們開上高速公路。
+Cell 11: fox (n.); meaning: 狐狸; example: The fox is very clever.; 狐狸很聰明。
+Cell 12: tire (n./v.); meaning: 輪胎；使疲倦; example: My bike has a flat tire.; 我的腳踏車爆胎了。
