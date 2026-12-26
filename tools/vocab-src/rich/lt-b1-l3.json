@@ -1,0 +1,200 @@
+{
+  "wonder": {
+    "near": [["wander","vi. 閒逛","★ 拼法超像、發音不同：wonder /ˈwʌn-/ 想知道；wander /ˈwɑːn-/ 漫步"]],
+    "gram": "及物接疑問子句：I wonder if／whether／wh-：I wonder why he left. 名詞指『奇觀』。",
+    "ext": "No wonder…＝難怪……（句首超好用）。",
+    "phr": [["I wonder if／why…","我想知道是否／為何……"],["No wonder…","難怪……"]]
+  },
+  "amazing": {
+    "near": [["amazed","adj. 感到驚奇的","★ -ing 用於令人驚奇的事物；-ed 用於感到驚奇的人"]],
+    "gram": "-ing 情緒形容詞：an amazing view。口語加強用 absolutely amazing。",
+    "ext": "近義 incredible／astonishing。",
+    "phr": [["an amazing view","驚人的景色"]]
+  },
+  "amaze": {
+    "near": [["surprise","vt. 使驚訝","amaze 程度更強（驚嘆）；surprise 一般的驚訝"]],
+    "gram": "及物：It amazes me that…（令我驚嘆的是……）。常被動 be amazed at/by。",
+    "ext": "口語 You amaze me.＝你真讓我驚嘆。",
+    "phr": [["be amazed at／by","對……感到驚奇"]]
+  },
+  "amazement": {
+    "near": [["surprise","n. 驚訝","amazement 程度更強，帶讚嘆"]],
+    "gram": "不可數：in amazement（驚訝地）、to one's amazement（令某人驚訝的是）。",
+    "ext": "to sb's amazement 放句首，寫作好用。",
+    "phr": [["in amazement","驚訝地"],["to one's amazement","令某人驚訝的是"]]
+  },
+  "average": {
+    "near": [["ordinary","adj. 普通的","average 偏『一般水準、平均的』；ordinary 偏『平凡無特別』"]],
+    "gram": "一字多詞性：n. 平均（on average 平均而言）；adj. 平均的/一般的；v. 平均為。",
+    "ext": "above/below average＝高於/低於平均。",
+    "phr": [["on average","平均而言"],["above average","高於平均"]]
+  },
+  "therefore": {
+    "near": [["however","adv. 然而","therefore 表『因此（結果）』；however 表『然而（轉折）』——意思相反"]],
+    "gram": "連接副詞（非連接詞），不能連接兩個句子用逗號，前面用分號或句點：…; therefore, …",
+    "ext": "較正式，常見於論說文。口語多用 so。",
+    "phr": [["…; therefore, …","……；因此，……"]]
+  },
+  "nap": {
+    "near": [["sleep","n./v. 睡覺","nap 是『小睡、打盹』（短時間）；sleep 是一般睡眠"]],
+    "gram": "可當名詞/動詞：take a nap（小睡）。動詞變化 napped。",
+    "ext": "a power nap＝提神小睡（10-20 分鐘）。",
+    "phr": [["take a nap","小睡片刻"]]
+  },
+  "float": {
+    "near": [["sink","vi. 下沉","相反詞：float 浮；sink 沉——一起記"],["flow","vi. 流動","flow 是『（液體）流動』；float 是『漂浮』"]],
+    "gram": "不及物：float on water／in the air。",
+    "ext": "比喻用法：an idea floated into my mind（念頭浮現）。",
+    "phr": [["float on the water","漂在水面上"]]
+  },
+  "avoid": {
+    "near": [["prevent","vt. 預防","avoid 是『（自己）避開』；prevent 是『阻止（某事發生）』"]],
+    "gram": "及物，後接名詞或動名詞：avoid doing sth（避免做……），不接不定詞。",
+    "ext": "avoid sb like the plague＝極力躲著某人。",
+    "phr": [["avoid doing sth","避免做某事"]]
+  },
+  "surface": {
+    "near": [["surf","vi. 衝浪；上網","字首相近，意思不同"]],
+    "gram": "可數名詞：the surface of the water。片語 on the surface＝表面上（看起來）。動詞指『浮上來、浮現』。",
+    "ext": "scratch the surface＝只觸及皮毛。",
+    "phr": [["the surface of sth","……的表面"],["on the surface","表面上"]]
+  },
+  "breathe": {
+    "near": [["breath","n. 氣息","★ 常混！breathe /briːð/ 動詞（有 e、濁音）；breath /breθ/ 名詞（無 e、清音）"]],
+    "gram": "動詞：breathe in／out（吸/吐氣）、breathe deeply。",
+    "ext": "breathe a sigh of relief＝鬆一口氣。",
+    "phr": [["breathe in／out","吸氣／吐氣"],["breathe deeply","深呼吸"]]
+  },
+  "breath": {
+    "near": [["breathe","vi./vt. 呼吸","★ breath 是名詞（氣息）；breathe 是動詞（呼吸）——拼法、發音都不同"]],
+    "gram": "名詞：take a deep breath（深吸一口氣）、out of breath（喘不過氣）、hold one's breath（憋氣）。",
+    "ext": "catch one's breath＝喘口氣、回神。",
+    "phr": [["take a deep breath","深吸一口氣"],["out of breath","上氣不接下氣"]]
+  },
+  "awake": {
+    "near": [["wake","vi./vt. 醒來；叫醒","awake 多當形容詞（醒著的）；wake (up) 當動詞較常用"],["asleep","adj. 睡著的","相反詞，都放 be 動詞後，不放名詞前"]],
+    "gram": "形容詞放 be 動詞後：be/stay awake（不說 an awake person）。動詞三態 awake-awoke-awoken。",
+    "ext": "wide awake＝完全清醒。",
+    "phr": [["stay awake","保持清醒"],["wide awake","睡意全無"]]
+  },
+  "impressive": {
+    "near": [["impressed","adj. 印象深刻的（人）","★ -ive 指『令人印象深刻的事物』；-ed 指『（人）感到佩服』"]],
+    "gram": "形容詞修飾事物：an impressive performance。",
+    "ext": "口語 That's impressive!＝真厲害！",
+    "phr": [["an impressive performance","令人印象深刻的表演"]]
+  },
+  "impress": {
+    "near": [["express","vt. 表達","★ 拼法像：impress 使印象深刻；express 表達"]],
+    "gram": "及物：impress sb（使某人佩服）；impress sth on sb（使某人牢記）。被動 be impressed by/with。",
+    "ext": "常用被動 I'm impressed.＝我很佩服。",
+    "phr": [["be impressed by／with","對……印象深刻"]]
+  },
+  "impression": {
+    "near": [["expression","n. 表達；表情","拼法像，意思不同：impression 印象；expression 表達"]],
+    "gram": "可數：a good/first impression。make an impression on sb（給某人留下印象）。",
+    "ext": "be under the impression that…＝（誤）以為……。",
+    "phr": [["make a good impression","留下好印象"],["first impression","第一印象"]]
+  },
+  "distance": {
+    "near": [["distant","adj. 遙遠的","distance 是名詞；distant 是形容詞"]],
+    "gram": "可不可數：a safe distance（一段距離，可數）；in the distance（在遠方，不可數）。",
+    "ext": "keep one's distance＝保持距離。long-distance＝長途的。",
+    "phr": [["in the distance","在遠方"],["keep a distance","保持距離"]]
+  },
+  "distant": {
+    "near": [["distance","n. 距離","distant 形容詞；distance 名詞"],["far","adj./adv. 遠的","distant 較正式、也可指『疏遠的、久遠的』"]],
+    "gram": "形容詞：a distant country／relative（遠房親戚）／memory（久遠的記憶）。",
+    "ext": "also『冷淡、疏離』：He seemed distant.",
+    "phr": [["a distant relative","遠房親戚"]]
+  },
+  "journey": {
+    "near": [["trip","n. 旅行","journey 偏『（較長的）旅程、過程』；trip 偏『來回的一趟』（常含目的）"],["travel","n./v. 旅行","travel 是不可數、泛指旅行行為"]],
+    "gram": "可數：go on a journey。也比喻『人生歷程』：life's journey。",
+    "ext": "英式口語指『通勤』：my journey to work。",
+    "phr": [["go on a journey","去旅行"],["a long journey","漫長的旅程"]]
+  },
+  "flight": {
+    "near": [["flee","vi. 逃跑","flight 也有『逃離』之意，是 flee 的名詞（fight-or-flight 戰或逃）"]],
+    "gram": "可數（航班）：a direct flight；不可數（飛行）：the flight of birds。",
+    "ext": "a flight of stairs＝一段樓梯。catch/miss a flight。",
+    "phr": [["a direct flight","直飛班機"],["catch a flight","趕上班機"]]
+  },
+  "variety": {
+    "near": [["various","adj. 各式各樣的","variety 名詞；various 形容詞"]],
+    "gram": "a variety of + 複數名詞＝各種（視為複數）。for a variety of reasons（基於各種原因）。",
+    "ext": "諺語 Variety is the spice of life.（變化是生活的調味料）。",
+    "phr": [["a variety of","各式各樣的"]]
+  },
+  "vary": {
+    "near": [["very","adv. 非常","★ 拼法像、意思完全不同：vary 變化（動詞）；very 非常（副詞）"],["differ","vi. 不同","vary 強調『（在範圍內）變動』；differ 強調『彼此不同』"]],
+    "gram": "不及物：vary from A to B（從 A 到 B 不等）；vary in size（大小不一）。",
+    "ext": "Prices vary.＝價格各異。",
+    "phr": [["vary from A to B","從 A 到 B 不等"]]
+  },
+  "various": {
+    "near": [["variety","n. 多樣","various 形容詞；variety 名詞"]],
+    "gram": "形容詞，後接複數名詞：for various reasons（基於種種原因）。",
+    "ext": "近義 a variety of／diverse。",
+    "phr": [["for various reasons","基於種種原因"]]
+  },
+  "creature": {
+    "near": [["create","vt. 創造","字源相同（被造之物），但 creature 是名詞『生物』"]],
+    "gram": "可數：a living creature（生物）、sea creatures（海洋生物）。",
+    "ext": "a creature of habit＝習慣的動物（墨守習慣的人）。",
+    "phr": [["living creatures","生物"],["a creature of habit","習慣成自然的人"]]
+  },
+  "expert": {
+    "near": [["expect","vt. 預期","★ 拼法像：expert 專家（名詞）；expect 預期（動詞）"]],
+    "gram": "可數名詞/形容詞：an expert on/in sth（某領域專家）。",
+    "ext": "形容詞 expert advice＝專業意見。",
+    "phr": [["an expert on／in sth","……方面的專家"]]
+  },
+  "survive": {
+    "near": [["survival","n. 生存","survive 動詞；survival 名詞"]],
+    "gram": "及物或不及物：survive the accident（在事故中倖存）；survive on sth（靠……活下來）。",
+    "ext": "also『比……活得久』：She survived her husband.",
+    "phr": [["survive on sth","靠……維生"],["survive an accident","在事故中倖存"]]
+  },
+  "survival": {
+    "near": [["survive","vi./vt. 生存","survival 名詞；survive 動詞"]],
+    "gram": "不可數：the survival of a species。survival of the fittest＝適者生存。",
+    "ext": "survival skills／kit＝求生技能／工具包。",
+    "phr": [["the survival of the fittest","適者生存"],["survival skills","求生技能"]]
+  },
+  "hold on to": {
+    "near": [["hold on","片語 稍等；抓緊","hold on to sth＝緊抓住某物（有受詞）；hold on＝稍等（無受詞）"]],
+    "gram": "片語動詞＋受詞：hold on to the rail（抓緊欄杆）。也比喻『保有』：hold on to hope。",
+    "ext": "hold on to your dreams＝堅守夢想。",
+    "phr": [["hold on to sth","緊緊抓住某物"],["hold on to hope","保有希望"]]
+  },
+  "look out for": {
+    "near": [["look for","片語 尋找","look out for＝留意、提防；look for＝尋找——差一個 out 意思不同"]],
+    "gram": "片語動詞＋受詞：look out for danger（當心危險）。也指『照看』：look out for each other。",
+    "ext": "口語 Look out!＝小心！",
+    "phr": [["look out for danger","當心危險"]]
+  },
+  "be on the lookout for": {
+    "near": [["look out for","片語 留意","意思相近；be on the lookout for 更強調『持續警戒、主動尋找』"]],
+    "gram": "固定句型 be on the lookout for sth（隨時留意……）。",
+    "ext": "常用於找機會/找嫌犯：on the lookout for a bargain。",
+    "phr": [["be on the lookout for sth","隨時留意某物"]]
+  },
+  "for example": {
+    "near": [["such as","片語 例如","for example 後可接完整句子（常縮寫 e.g.）；such as 後接名詞"]],
+    "gram": "連接用語，放句首或句中，前後加逗號：…, for example, …。縮寫 e.g.。",
+    "ext": "舉例是論說文必備，和 for instance 同義。",
+    "phr": [["for example (e.g.)","舉例來說"]]
+  },
+  "according to": {
+    "near": [["depending on","片語 視……而定","according to＝根據（來源/說法）；別和 depend on 混"]],
+    "gram": "介系詞片語後接名詞：according to the report。不說 according to me（用 in my opinion）。",
+    "ext": "引用資料來源的標準用語。",
+    "phr": [["according to sb／sth","根據……"]]
+  },
+  "up to": {
+    "near": [["up to now","片語 到目前為止","up to 有多義：高達／取決於／正在做（壞事）"]],
+    "gram": "① up to + 數字＝高達；② be up to sb＝由某人決定；③ be up to sth＝在搞（某事）。",
+    "ext": "It's up to you.＝由你決定。What are you up to?＝你在幹嘛？",
+    "phr": [["up to + 數字","高達……"],["It's up to you.","由你決定"]]
+  }
+}

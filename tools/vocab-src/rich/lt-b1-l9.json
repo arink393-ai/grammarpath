@@ -1,0 +1,188 @@
+{
+  "triumph": {
+    "near": [["victory","n. 勝利","triumph 偏『（重大、來之不易的）勝利/成就』，語氣更強；victory 一般勝利"]],
+    "gram": "可不可數：a great triumph；in triumph（得意洋洋地）。",
+    "ext": "triumph over sth＝戰勝（困難）。",
+    "phr": [["a great triumph","重大的勝利"],["triumph over","戰勝"]]
+  },
+  "apply": {
+    "near": [["apply","vi./vt. 申請；塗抹；適用","多義：apply for（申請）、apply to（適用於）、apply sth（塗/施用）"]],
+    "gram": "apply for a job（申請）；apply to sb/sth（適用於）；apply sunscreen（塗抹）。",
+    "ext": "apply oneself (to sth)＝專心致力。",
+    "phr": [["apply for a job","應徵工作"],["apply to sb","適用於某人"]]
+  },
+  "application": {
+    "near": [["applicant","n. 申請人","application＝申請（書）/應用程式；applicant＝申請人"]],
+    "gram": "可不可數：an application form（申請表）；the application of sth（應用）。",
+    "ext": "口語 app 是 application 的縮寫（應用程式）。",
+    "phr": [["an application form","申請表"]]
+  },
+  "applicant": {
+    "near": [["application","n. 申請","applicant＝人；application＝申請（書）"]],
+    "gram": "可數：a job applicant（求職者）。",
+    "ext": "successful applicant＝錄取者。",
+    "phr": [["a job applicant","求職者"]]
+  },
+  "instrument": {
+    "near": [["instructor","n. 教練","字首像；instrument 樂器/器具；instructor 指導者"]],
+    "gram": "可數：a musical instrument（樂器）；surgical instruments（手術器械）。",
+    "ext": "play an instrument＝演奏樂器（加 the：play the piano）。",
+    "phr": [["a musical instrument","樂器"]]
+  },
+  "somehow": {
+    "near": [["somewhat","adv. 有點","★ somehow＝不知怎地/設法；somewhat＝有幾分——別混"]],
+    "gram": "副詞，放句首或句尾：Somehow, we survived.（不知怎地）。",
+    "ext": "somehow or other＝想方設法、總之。",
+    "phr": [["Somehow, …","不知怎地，……"]]
+  },
+  "barely": {
+    "near": [["hardly","adv. 幾乎不","近義；barely 強調『剛好勉強（達到）』；hardly 偏『幾乎沒有』"],["bare","adj. 赤裸的","barely 副詞；bare 形容詞"]],
+    "gram": "否定副詞：can barely see（幾乎看不到）。barely…when＝一……就。",
+    "ext": "本身即否定，別再加 not。",
+    "phr": [["can barely do sth","幾乎無法做某事"]]
+  },
+  "bare": {
+    "near": [["bear","n. 熊；vt. 忍受","★ 同音：bare 赤裸的；bear 熊/忍受"]],
+    "gram": "形容詞：bare feet（光腳）、bare walls（空牆）。",
+    "ext": "the bare minimum＝最低限度。",
+    "phr": [["bare feet","光腳"],["the bare minimum","最低限度"]]
+  },
+  "invaluable": {
+    "near": [["valuable","adj. 有價值的","★ invaluable 不是『沒價值』！是『極寶貴的（貴到無法估價）』，比 valuable 更強"],["valueless","adj. 毫無價值的","這才是『沒價值』"]],
+    "gram": "形容詞：invaluable advice／help。",
+    "ext": "記口訣：in-valuable＝價值高到『算不出來』。",
+    "phr": [["invaluable advice","極寶貴的建議"]]
+  },
+  "encouragement": {
+    "near": [["encourage","vt. 鼓勵","encouragement 名詞；encourage 動詞"]],
+    "gram": "多為不可數：words of encouragement（鼓勵的話）。",
+    "ext": "give sb encouragement＝給某人鼓勵。",
+    "phr": [["words of encouragement","鼓勵的話"]]
+  },
+  "encourage": {
+    "near": [["discourage","vt. 勸阻","相反詞：en-（使）↔ dis-（相反）"]],
+    "gram": "及物：encourage sb to do sth（鼓勵某人做）。",
+    "ext": "被動 be encouraged to do。",
+    "phr": [["encourage sb to do sth","鼓勵某人做某事"]]
+  },
+  "discourage": {
+    "near": [["encourage","vt. 鼓勵","相反詞"]],
+    "gram": "discourage sb from doing sth（勸阻某人別做）——注意 from + Ving。",
+    "ext": "被動 be discouraged＝感到氣餒。",
+    "phr": [["discourage sb from doing sth","勸阻某人做某事"]]
+  },
+  "concert": {
+    "near": [["concern","n. 擔憂","★ 拼法尾端像：concert 音樂會；concern 擔憂"]],
+    "gram": "可數：go to a concert；a concert hall。片語 in concert＝合作/一致。",
+    "ext": "live concert＝現場演唱會。",
+    "phr": [["go to a concert","去聽音樂會"]]
+  },
+  "receive": {
+    "near": [["accept","vt. 接受","★ receive＝收到（被動拿到）；accept＝接受（主動同意收下）"]],
+    "gram": "及物：receive a gift／letter。拼字口訣 i before e except after c（receive）。",
+    "ext": "名詞 receipt /rɪˈsiːt/（收據，p 不發音）；receiver（聽筒/收件人）。",
+    "phr": [["receive a gift","收到禮物"]]
+  },
+  "dazzle": {
+    "near": [["amaze","vt. 使驚嘆","dazzle 偏『（才華/強光）使目眩神迷』；amaze 一般驚嘆"]],
+    "gram": "及物：be dazzled by（被……弄得眼花/傾倒）。形容詞 dazzling（耀眼的）。",
+    "ext": "a dazzling performance＝令人目眩的表演。",
+    "phr": [["be dazzled by","被……迷得目眩"]]
+  },
+  "potential": {
+    "near": [["potent","adj. 強效的","字首像；potential 潛在的/潛力；potent 強效的"]],
+    "gram": "名詞（have great potential＝很有潛力，不可數）或形容詞（a potential problem＝潛在問題）。",
+    "ext": "reach one's full potential＝發揮全部潛能。",
+    "phr": [["have great potential","很有潛力"],["a potential problem","潛在的問題"]]
+  },
+  "scream": {
+    "near": [["screen","n. 螢幕","★ 拼法差一字母：scream 尖叫；screen 螢幕"],["yell","vi. 大吼","scream 偏『尖銳高叫（恐懼/興奮）』；yell 偏『大聲喊（常帶怒）』"]],
+    "gram": "動詞/名詞：scream for help；let out a scream（發出尖叫）。",
+    "ext": "scream at sb＝對某人尖聲喊叫。",
+    "phr": [["scream for help","尖叫求救"]]
+  },
+  "dizzy": {
+    "near": [["busy","adj. 忙碌的","韻腳像，意思不同"]],
+    "gram": "形容詞：feel dizzy（頭暈）。",
+    "ext": "dizzy heights＝令人眩暈的高處/高位。",
+    "phr": [["feel dizzy","感到頭暈"]]
+  },
+  "overseas": {
+    "near": [["abroad","adv. 在國外","近義；overseas 也可當形容詞（overseas students）；abroad 只當副詞"]],
+    "gram": "副詞（study overseas）或形容詞（overseas markets）。本身含介系詞意，不加 to。",
+    "ext": "go overseas＝出國（不說 go to overseas）。",
+    "phr": [["study overseas","出國留學"]]
+  },
+  "determination": {
+    "near": [["determine","vt. 決定","determination 名詞；determine 動詞"]],
+    "gram": "不可數：with determination（有決心地）。",
+    "ext": "sheer determination＝純粹靠毅力。",
+    "phr": [["with determination","堅定地"]]
+  },
+  "determine": {
+    "near": [["determined","adj. 堅決的","determine 動詞（決定/影響）；determined 形容詞（下定決心的）"]],
+    "gram": "及物：determine the outcome（決定結果）；be determined to do sth（決心做）。",
+    "ext": "determined 很常考：be determined to do。",
+    "phr": [["be determined to do sth","決心做某事"]]
+  },
+  "faith": {
+    "near": [["faithful","adj. 忠實的","faith 名詞；faithful 形容詞"],["fate","n. 命運","拼法/發音有點像，意思不同"]],
+    "gram": "不可數：have faith in sb（信任某人）；lose faith。",
+    "ext": "in good faith＝出於善意。",
+    "phr": [["have faith in sb","信任某人"]]
+  },
+  "faithful": {
+    "near": [["faith","n. 信心","faithful 形容詞；faith 名詞"],["loyal","adj. 忠誠的","近義詞"]],
+    "gram": "形容詞：be faithful to sb（對某人忠誠）。副詞 faithfully（書信結尾 Yours faithfully）。",
+    "ext": "a faithful friend＝忠實的朋友。",
+    "phr": [["be faithful to sb","對某人忠誠"]]
+  },
+  "pursue": {
+    "near": [["pursuit","n. 追求","pursue 動詞；pursuit 名詞"],["persue","（拼錯）","正確是 pursue"]],
+    "gram": "及物：pursue a dream／career（追求、從事）。",
+    "ext": "pursue happiness＝追求幸福（美國獨立宣言）。",
+    "phr": [["pursue a dream","追求夢想"]]
+  },
+  "pursuit": {
+    "near": [["pursue","vt. 追求","pursuit 名詞；pursue 動詞"]],
+    "gram": "不可數：in pursuit of（追求……）。also『（消遣）活動』：leisure pursuits。",
+    "ext": "the pursuit of happiness＝對幸福的追求。",
+    "phr": [["in pursuit of","追求……"]]
+  },
+  "tons of": {
+    "near": [["a lot of","片語 很多","同義口語；tons of 更誇張『一大堆』"]],
+    "gram": "口語量詞：tons of work／friends（可數不可數皆可）。",
+    "ext": "= loads of／plenty of。",
+    "phr": [["tons of work","一大堆工作"]]
+  },
+  "look for": {
+    "near": [["find","vt. 找到","★ look for＝尋找（過程）；find＝找到（結果）"]],
+    "gram": "片語動詞＋受詞：look for a job（找工作）。",
+    "ext": "別和 look after（照顧）、look up（查詢）混。",
+    "phr": [["look for a job","找工作"]]
+  },
+  "make a living": {
+    "near": [["earn a living","片語 謀生","同義；make/earn a living（靠……維生）"]],
+    "gram": "固定搭配：make a living (as／by／from)：make a living as a writer。",
+    "ext": "make a living from art＝靠藝術維生。",
+    "phr": [["make a living","謀生"]]
+  },
+  "look forward to": {
+    "near": [["expect","vt. 預期","look forward to 帶『期待、興奮』；expect 偏『預期（中性）』"]],
+    "gram": "★ to 是介系詞，後接名詞或 Ving：look forward to seeing you（不是 to see）。",
+    "ext": "商業書信結尾常用：I look forward to hearing from you.",
+    "phr": [["look forward to + Ving／N","期待……"]]
+  },
+  "come out of": {
+    "near": [["come from","片語 來自","come out of＝（結果/好處）從……產生；come from＝來自（出處）"]],
+    "gram": "片語動詞：Good can come out of a bad situation.（壞事中也能生出好結果）。",
+    "ext": "也指實體『從……出來』。",
+    "phr": [["come out of sth","由……產生"]]
+  },
+  "as soon as": {
+    "near": [["as long as","片語 只要","as soon as＝一……就（時間）；as long as＝只要（條件）"]],
+    "gram": "引導時間子句，未來用現在式：I'll call as soon as I arrive.（不用 will arrive）。",
+    "ext": "as soon as possible (ASAP)＝盡快。",
+    "phr": [["as soon as + 子句","一……就……"],["as soon as possible","盡快"]]
+  }
+}

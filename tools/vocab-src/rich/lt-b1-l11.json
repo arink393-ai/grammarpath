@@ -1,0 +1,206 @@
+{
+  "detailed": {
+    "near": [["detail","n. 細節","detailed 形容詞；detail 名詞"]],
+    "gram": "形容詞：a detailed description／plan（詳細的）。",
+    "ext": "highly detailed＝極為詳盡的。",
+    "phr": [["a detailed description","詳細的描述"]]
+  },
+  "detail": {
+    "near": [["retail","n. 零售","拼法尾段像，意思不同"]],
+    "gram": "可不可數：go into detail（詳述，不可數）；every detail（每個細節，可數）。in detail＝詳細地。",
+    "ext": "pay attention to detail＝注重細節。",
+    "phr": [["in detail","詳細地"],["go into detail","詳述"]]
+  },
+  "mess": {
+    "near": [["messy","adj. 凌亂的","mess 名詞/動詞；messy 形容詞"],["miss","vt. 錯過","拼法/發音近，意思不同"]],
+    "gram": "名詞 in a mess（一團亂）；動詞 mess up（搞砸）、mess with sb（招惹）。",
+    "ext": "make a mess＝弄得一團亂。",
+    "phr": [["make a mess","弄得一團亂"],["mess up","搞砸"]]
+  },
+  "messy": {
+    "near": [["mess","n. 髒亂","messy 形容詞；mess 名詞"],["tidy","adj. 整齊的","相反詞"]],
+    "gram": "形容詞：a messy room。也比喻『複雜棘手的』：a messy situation。",
+    "ext": "a messy breakup＝不歡而散的分手。",
+    "phr": [["a messy room","凌亂的房間"]]
+  },
+  "express": {
+    "near": [["express","adj. 快遞的","多義：動詞『表達』；形容詞/名詞『快遞、特快（車）』"],["impress","vt. 使印象深刻","字尾 -press 相同，意思不同"]],
+    "gram": "及物：express one's opinion／feelings（表達）。express oneself＝表達自我。",
+    "ext": "express delivery＝快遞；an express train＝快車。",
+    "phr": [["express one's opinion","表達意見"]]
+  },
+  "expression": {
+    "near": [["impression","n. 印象","拼法像；expression 表達/表情；impression 印象"]],
+    "gram": "可不可數：a facial expression（表情，可數）；freedom of expression（表達自由，不可數）。",
+    "ext": "也指『慣用語/說法』：a common expression。",
+    "phr": [["a facial expression","臉部表情"]]
+  },
+  "opinion": {
+    "near": [["suggestion","n. 建議","opinion＝看法；suggestion＝建議"]],
+    "gram": "可數：in my opinion（依我看）；an opinion on/about sth。",
+    "ext": "public opinion＝輿論。",
+    "phr": [["in my opinion","依我看"]]
+  },
+  "contrast": {
+    "near": [["compare","vt. 比較","contrast 強調『找出不同（對比）』；compare 找出異同（比較）"]],
+    "gram": "名詞 /ˈkɒntrɑːst/（in contrast 相比之下）；動詞 /kənˈtrɑːst/（contrast A with B），重音不同。",
+    "ext": "in contrast (to/with)＝相較之下，寫作對比好用。",
+    "phr": [["in contrast","相較之下"],["contrast A with B","把 A 與 B 對比"]]
+  },
+  "horror": {
+    "near": [["horrible","adj. 可怕的","horror 名詞；horrible 形容詞"],["error","n. 錯誤","韻腳像，意思不同"]],
+    "gram": "可不可數：a horror film（恐怖片）；in horror（驚恐地）。",
+    "ext": "to one's horror＝令某人驚恐的是（句首好用）。",
+    "phr": [["a horror film","恐怖片"],["to one's horror","令某人驚恐的是"]]
+  },
+  "horrible": {
+    "near": [["horrify","vt. 使恐懼","horrible 形容詞；horrify 動詞；horror 名詞"],["terrible","adj. 糟透的","近義"]],
+    "gram": "形容詞：a horrible experience（可怕/糟糕的經驗）。",
+    "ext": "口語泛指『很糟』，不一定『恐怖』。",
+    "phr": [["a horrible experience","可怕的經歷"]]
+  },
+  "horrify": {
+    "near": [["horror","n. 恐怖","horrify 動詞；horror 名詞"]],
+    "gram": "及物，常被動 be horrified by/at（對……感到驚駭）。形容詞 horrifying（駭人的）/horrified（驚駭的）。",
+    "ext": "-ing 用於事物、-ed 用於人（同 embarrassing/ed）。",
+    "phr": [["be horrified by","對……感到驚駭"]]
+  },
+  "innocence": {
+    "near": [["innocent","adj. 無辜的","innocence 名詞；innocent 形容詞"]],
+    "gram": "不可數：prove one's innocence（證明清白）；childlike innocence（天真）。",
+    "ext": "相反 guilt（罪惡）。",
+    "phr": [["prove one's innocence","證明清白"]]
+  },
+  "innocent": {
+    "near": [["guilty","adj. 有罪的","相反詞：法庭上 innocent ↔ guilty"]],
+    "gram": "形容詞：be innocent of a crime（無罪）；an innocent child（天真的）。",
+    "ext": "innocent until proven guilty＝無罪推定。",
+    "phr": [["be innocent of a crime","無罪"]]
+  },
+  "violence": {
+    "near": [["violent","adj. 暴力的","violence 名詞；violent 形容詞"],["violin","n. 小提琴","字首像，意思無關"]],
+    "gram": "不可數：domestic violence（家暴）、an act of violence。",
+    "ext": "non-violence＝非暴力（甘地主張）。",
+    "phr": [["domestic violence","家庭暴力"]]
+  },
+  "violent": {
+    "near": [["violence","n. 暴力","violent 形容詞；violence 名詞"]],
+    "gram": "形容詞：a violent crime／storm（猛烈的）。",
+    "ext": "also『（天氣/情緒）猛烈的』：a violent storm。",
+    "phr": [["a violent crime","暴力犯罪"]]
+  },
+  "visual": {
+    "near": [["visible","adj. 看得見的","visual＝與視覺有關的；visible＝（實際）看得見的"]],
+    "gram": "形容詞：visual effects（視覺效果）；visual arts（視覺藝術）。名詞 visuals＝影像資料。",
+    "ext": "a visual learner＝視覺型學習者。",
+    "phr": [["visual effects","視覺效果"]]
+  },
+  "pollution": {
+    "near": [["pollute","vt. 汙染","pollution 名詞；pollute 動詞"]],
+    "gram": "不可數：air/water pollution。",
+    "ext": "noise/light pollution＝噪音/光害。",
+    "phr": [["air pollution","空氣汙染"]]
+  },
+  "pollute": {
+    "near": [["pollutant","n. 汙染物","pollute 動詞；pollutant 名詞（汙染源）"]],
+    "gram": "及物：pollute the river。常被動 be polluted。",
+    "ext": "形容詞 polluted（受汙染的）。",
+    "phr": [["pollute the environment","汙染環境"]]
+  },
+  "permission": {
+    "near": [["permit","vt. 允許；n. 許可證","permission＝許可（不可數）；permit＝動詞『允許』或名詞『許可證』"]],
+    "gram": "不可數：ask for/get permission to do sth（請求/獲得許可）。",
+    "ext": "with/without permission＝（未）經許可。",
+    "phr": [["ask for permission","請求許可"],["get permission to do sth","獲准做某事"]]
+  },
+  "permit": {
+    "near": [["permission","n. 許可","permit 動詞/名詞；permission 名詞（抽象許可）"]],
+    "gram": "動詞 /pərˈmɪt/（permit sb to do）；名詞 /ˈpɜːrmɪt/（a parking permit），重音不同。",
+    "ext": "weather permitting＝天氣允許的話。",
+    "phr": [["permit sb to do sth","允許某人做某事"],["a parking permit","停車許可證"]]
+  },
+  "effort": {
+    "near": [["effect","n. 影響","★ 拼法像：effort 努力；effect 影響/效果"]],
+    "gram": "可不可數：make an effort (to do sth)（努力）；put effort into sth。",
+    "ext": "worth the effort＝值得費這番工夫。",
+    "phr": [["make an effort","努力；盡力"],["put effort into sth","對某事投入心力"]]
+  },
+  "community": {
+    "near": [["communicate","vi. 溝通","字首 commun- 相同（共同）；community 社區/社群"]],
+    "gram": "可數：the local community；a sense of community（歸屬感）。",
+    "ext": "community service＝社區服務。",
+    "phr": [["the local community","當地社區"]]
+  },
+  "associate": {
+    "near": [["association","n. 聯想；協會","associate 動詞（聯想）；association 名詞"]],
+    "gram": "及物：associate A with B（把 A 與 B 聯想在一起）。也當名詞/形容詞（同事/副的）。",
+    "ext": "被動 be associated with（與……有關）。",
+    "phr": [["associate A with B","把 A 和 B 聯想在一起"]]
+  },
+  "association": {
+    "near": [["associate","vt. 聯想","association 名詞；associate 動詞"]],
+    "gram": "可數：an association with sth（聯想/關聯）；也指『協會』：a trade association。",
+    "ext": "in association with＝與……合作。",
+    "phr": [["in association with","與……合作"]]
+  },
+  "criminal": {
+    "near": [["crime","n. 犯罪","criminal＝罪犯（人）/犯罪的（形容詞）；crime＝犯罪（行為）"]],
+    "gram": "形容詞（a criminal act）或名詞（a convicted criminal）。",
+    "ext": "criminal record＝犯罪前科。",
+    "phr": [["a criminal record","犯罪前科"]]
+  },
+  "crime": {
+    "near": [["criminal","n. 罪犯","crime＝行為；criminal＝人"]],
+    "gram": "可不可數：commit a crime（犯罪）；fight crime（打擊犯罪）。",
+    "ext": "crime rate＝犯罪率。",
+    "phr": [["commit a crime","犯罪"]]
+  },
+  "destructive": {
+    "near": [["destroy","vt. 破壞","destructive 形容詞；destroy 動詞；destruction 名詞"],["constructive","adj. 建設性的","相反詞"]],
+    "gram": "形容詞：a destructive force／habit（破壞性的）。",
+    "ext": "self-destructive＝自我毀滅的。",
+    "phr": [["a destructive force","破壞力"]]
+  },
+  "destroy": {
+    "near": [["destruction","n. 破壞","destroy 動詞；destruction 名詞"],["ruin","vt. 毀壞","destroy 程度最徹底；ruin 偏『毀了（使無法用/泡湯）』"]],
+    "gram": "及物：destroy a building／evidence。常被動 be destroyed。",
+    "ext": "completely destroyed＝徹底摧毀。",
+    "phr": [["destroy evidence","銷毀證據"]]
+  },
+  "destruction": {
+    "near": [["destructive","adj. 破壞性的","destruction 名詞；destructive 形容詞"]],
+    "gram": "不可數：cause destruction（造成破壞）；the destruction of sth。",
+    "ext": "mass destruction＝大規模毀滅（weapons of mass destruction）。",
+    "phr": [["cause destruction","造成破壞"]]
+  },
+  "come in": {
+    "near": [["come out","片語 出來；問世","本課義 come in＝有（尺寸/顏色等）：come in different sizes"]],
+    "gram": "片語動詞：These shoes come in black and white.（有黑白兩色）。",
+    "ext": "也指『進來』『（潮水）上漲』『（名次）得第幾』。",
+    "phr": [["come in different sizes","有不同尺寸"]]
+  },
+  "stand for": {
+    "near": [["stand up for","片語 挺身維護","stand for＝代表（縮寫/象徵）；stand up for＝為……挺身而出"]],
+    "gram": "片語動詞＋受詞：UN stands for the United Nations.（代表）。",
+    "ext": "also『容忍』（否定）：I won't stand for it.",
+    "phr": [["stand for sth","代表……"]]
+  },
+  "nothing but": {
+    "near": [["anything but","片語 絕非","★ 相反！nothing but＝只不過是（＝only）；anything but＝一點也不"]],
+    "gram": "nothing but + 名詞/原形動詞：nothing but trouble（只有麻煩）。",
+    "ext": "= only／merely。",
+    "phr": [["nothing but","只不過是"]]
+  },
+  "get rid of": {
+    "near": [["throw away","片語 丟棄","get rid of＝除掉/擺脫（範圍更廣，含抽象）；throw away＝丟掉（實物）"]],
+    "gram": "固定片語後接名詞：get rid of the trash／a bad habit。",
+    "ext": "可除掉實物或抽象（習慣、念頭）。",
+    "phr": [["get rid of sth","除掉／擺脫某物"]]
+  },
+  "when it comes to...": {
+    "near": [["as for","片語 至於","when it comes to…＝談到……（引入主題）；後接名詞或 Ving"]],
+    "gram": "★ to 是介系詞，後接名詞或 Ving：When it comes to cooking, …（不是 to cook）。",
+    "ext": "寫作引入話題好用。",
+    "phr": [["when it comes to + N／Ving","談到……時"]]
+  }
+}

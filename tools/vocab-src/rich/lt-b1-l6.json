@@ -1,0 +1,200 @@
+{
+  "plastic": {
+    "near": [["elastic","adj. 有彈性的","拼法尾段像；plastic 塑膠的；elastic 有彈性的"]],
+    "gram": "形容詞（plastic bag）或不可數名詞（made of plastic）。",
+    "ext": "口語 plastic 也指『信用卡』：pay by plastic。",
+    "phr": [["a plastic bag","塑膠袋"],["made of plastic","塑膠做的"]]
+  },
+  "convenience": {
+    "near": [["convenient","adj. 方便的","convenience 名詞；convenient 形容詞"]],
+    "gram": "不可數：for convenience（為了方便）。a convenience store＝便利商店。",
+    "ext": "at your convenience＝在您方便時（正式）。",
+    "phr": [["a convenience store","便利商店"],["for convenience","為了方便"]]
+  },
+  "eagerly": {
+    "near": [["eager","adj. 渴望的","eagerly 副詞；eager 形容詞"]],
+    "gram": "副詞修飾動詞：wait eagerly（熱切地等待）。",
+    "ext": "eagerly await＝殷切期盼（常見搭配）。",
+    "phr": [["eagerly await","殷切期盼"]]
+  },
+  "eager": {
+    "near": [["keen","adj. 熱衷的","近義；eager to do 強調『迫不及待』"],["anxious","adj. 急切的/焦慮的","anxious 帶擔心；eager 帶期待"]],
+    "gram": "be eager to do sth／eager for sth（渴望）。",
+    "ext": "eager beaver＝做事積極的人。",
+    "phr": [["be eager to do sth","渴望做某事"]]
+  },
+  "surround": {
+    "near": [["surroundings","n. 環境","surround 動詞；surroundings 名詞（複數）"]],
+    "gram": "及物，常被動 be surrounded by（被……圍繞）。",
+    "ext": "surround sound＝環繞音效。",
+    "phr": [["be surrounded by","被……圍繞"]]
+  },
+  "surroundings": {
+    "near": [["environment","n. 環境","surroundings 偏『周遭（具體）環境』；environment 偏『（自然/整體）環境』"]],
+    "gram": "恆用複數 + 常加 one's：one's surroundings（周遭環境）。",
+    "ext": "take in one's surroundings＝打量四周。",
+    "phr": [["one's surroundings","某人的周遭環境"]]
+  },
+  "drift": {
+    "near": [["float","vi. 漂浮","float 偏『浮在表面』；drift 偏『（隨水/風）漂移』"]],
+    "gram": "不及物：drift along／away（漂走）。也比喻『（注意力）渙散』：drift off（漸漸睡著）。",
+    "ext": "drift apart＝（感情）漸行漸遠。",
+    "phr": [["drift away","漂走；疏遠"],["drift off","漸漸睡著"]]
+  },
+  "envy": {
+    "near": [["jealous","adj. 嫉妒的","envy 偏『羨慕（想要對方擁有的）』；jealous 偏『吃醋、怕被搶』"]],
+    "gram": "動詞 envy sb (sth)＝羨慕某人（擁有某物）；名詞 green with envy（羨慕/嫉妒）。",
+    "ext": "I envy you.＝我好羨慕你。",
+    "phr": [["envy sb","羨慕某人"],["green with envy","羨慕得要命"]]
+  },
+  "crowded": {
+    "near": [["crowd","n. 人群","crowded 形容詞（擁擠的）；crowd 名詞（人群）"]],
+    "gram": "形容詞：a crowded train；be crowded with（擠滿）。",
+    "ext": "overcrowded＝過度擁擠。",
+    "phr": [["be crowded with","擠滿了……"]]
+  },
+  "crowd": {
+    "near": [["crowded","adj. 擁擠的","crowd 名詞/動詞；crowded 形容詞"]],
+    "gram": "可數名詞（a crowd of people）；動詞 crowd around（圍過來）。集合名詞可視單/複數。",
+    "ext": "stand out from the crowd＝出眾。",
+    "phr": [["a crowd of people","一群人"],["stand out from the crowd","出類拔萃"]]
+  },
+  "obviously": {
+    "near": [["obvious","adj. 明顯的","obviously 副詞；obvious 形容詞"]],
+    "gram": "句子副詞：Obviously, …（顯然）。",
+    "ext": "口語回應 Obviously!＝那當然！",
+    "phr": [["Obviously, …","顯然，……"]]
+  },
+  "obvious": {
+    "near": [["oblivious","adj. 渾然不覺的","★ 拼法超像、意思相反：obvious 明顯的；oblivious 沒察覺的"]],
+    "gram": "形容詞：It's obvious that…（很明顯……）。",
+    "ext": "state the obvious＝說廢話（講顯而易見的事）。",
+    "phr": [["It's obvious that…","很明顯……"]]
+  },
+  "product": {
+    "near": [["produce","vt. 生產；n. 農產品","product 名詞（產品）；produce 動詞（生產）或名詞（蔬果，重音在前）"]],
+    "gram": "可數：a new product；a product of sth（……的產物）。",
+    "ext": "by-product＝副產品；end product＝成品。",
+    "phr": [["a new product","新產品"],["a product of sth","……的產物"]]
+  },
+  "produce": {
+    "near": [["product","n. 產品","produce 動詞；product 名詞"],["reduce","vt. 減少","拼法像，意思不同"]],
+    "gram": "動詞 /prəˈdjuːs/（生產）；名詞 /ˈprɒdjuːs/（農產品），重音不同。",
+    "ext": "produce results＝產生結果。",
+    "phr": [["produce goods","生產商品"],["produce results","產生成果"]]
+  },
+  "production": {
+    "near": [["productive","adj. 有生產力的","production 名詞；productive 形容詞"]],
+    "gram": "不可數（生產）：mass production（大量生產）；可數指『（戲劇）製作』。",
+    "ext": "in production＝生產中；production line＝生產線。",
+    "phr": [["mass production","大量生產"],["production line","生產線"]]
+  },
+  "consume": {
+    "near": [["consumer","n. 消費者","consume 動詞；consumer 名詞"],["assume","vt. 假定","字尾 -sume 相同但意思不同"]],
+    "gram": "及物：consume energy／food（消耗、吃喝）。",
+    "ext": "be consumed with／by＝被（情緒）吞噬。名詞 consumption。",
+    "phr": [["consume energy","消耗能量"]]
+  },
+  "consumer": {
+    "near": [["customer","n. 顧客","consumer 偏『（整體）消費者』；customer 偏『（特定商家的）客人』"]],
+    "gram": "可數：consumer goods（消費品）、consumer rights（消費者權益）。",
+    "ext": "consumer behavior＝消費行為。",
+    "phr": [["consumer goods","消費性商品"],["consumer rights","消費者權益"]]
+  },
+  "poisonous": {
+    "near": [["poison","n./vt. 毒；毒害","poisonous 形容詞（有毒的）；poison 名詞/動詞"],["venomous","adj. 有毒液的","venomous 指『（蛇等）以毒牙注毒』；poisonous 指『碰/吃到會中毒』"]],
+    "gram": "形容詞：a poisonous snake／plant。",
+    "ext": "比喻 poisonous＝惡毒的：a poisonous rumor。",
+    "phr": [["a poisonous plant","有毒植物"]]
+  },
+  "poison": {
+    "near": [["poisonous","adj. 有毒的","poison 名詞/動詞；poisonous 形容詞"]],
+    "gram": "名詞（a deadly poison）或動詞（poison the water）。food poisoning＝食物中毒。",
+    "ext": "One man's meat is another man's poison.（甲之蜜糖，乙之砒霜）。",
+    "phr": [["food poisoning","食物中毒"]]
+  },
+  "substance": {
+    "near": [["substitute","n. 替代品","字首 sub- 相同；substance＝物質；substitute＝替代品"]],
+    "gram": "可數（a chemical substance）；不可數指『實質內容』：lack substance。",
+    "ext": "substance abuse＝藥物濫用。",
+    "phr": [["a chemical substance","化學物質"]]
+  },
+  "recycling": {
+    "near": [["recycle","vt. 回收","recycling 名詞/動名詞；recycle 動詞"]],
+    "gram": "不可數：a recycling bin（回收桶）、recycling program。",
+    "ext": "reduce, reuse, recycle＝減量、重用、回收（3R）。",
+    "phr": [["a recycling bin","回收桶"]]
+  },
+  "recycle": {
+    "near": [["reuse","vt. 重複使用","recycle 偏『回收再製』；reuse 偏『直接再用』"]],
+    "gram": "及物：recycle paper／bottles。形容詞 recycled（回收再製的）。",
+    "ext": "recycled paper＝再生紙。",
+    "phr": [["recycle bottles","回收瓶罐"]]
+  },
+  "harm": {
+    "near": [["harmful","adj. 有害的","harm 名詞/動詞；harmful 形容詞"],["harmless","adj. 無害的","相反詞"]],
+    "gram": "不可數名詞/及物動詞：do harm to sb＝harm sb（傷害）。",
+    "ext": "There's no harm in doing sth＝做……無妨。",
+    "phr": [["do harm to sb","對某人有害"],["no harm done","沒造成傷害"]]
+  },
+  "harmful": {
+    "near": [["harmless","adj. 無害的","相反詞：-ful 有害 ↔ -less 無害"]],
+    "gram": "形容詞：be harmful to sth（對……有害）。",
+    "ext": "harmful effects＝有害影響。",
+    "phr": [["be harmful to sth","對……有害"]]
+  },
+  "environment": {
+    "near": [["environmental","adj. 環境的","environment 名詞；environmental 形容詞"],["surroundings","n. 周遭環境","environment 偏自然/整體；surroundings 偏身邊具體環境"]],
+    "gram": "the environment＝（自然）環境（加 the）；a working environment＝工作環境。",
+    "ext": "protect the environment＝保護環境。",
+    "phr": [["protect the environment","保護環境"]]
+  },
+  "environmental": {
+    "near": [["environment","n. 環境","environmental 形容詞；environment 名詞"]],
+    "gram": "形容詞：environmental protection／problems。副詞 environmentally friendly（環保的）。",
+    "ext": "environmentally friendly＝對環境友善的。",
+    "phr": [["environmental protection","環境保護"]]
+  },
+  "properly": {
+    "near": [["proper","adj. 適當的","properly 副詞；proper 形容詞"]],
+    "gram": "副詞修飾動詞：work properly（正常運作）、do it properly（好好做）。",
+    "ext": "not properly＝沒做好/不正常。",
+    "phr": [["work properly","正常運作"]]
+  },
+  "proper": {
+    "near": [["property","n. 財產；特性","拼法像，意思不同"]],
+    "gram": "形容詞（適當的）放名詞前：the proper way。英式口語也表『真正的、十足的』。",
+    "ext": "proper nouns＝專有名詞。",
+    "phr": [["the proper way","正確的方式"]]
+  },
+  "come along": {
+    "near": [["come across","片語 偶然發現","come along＝一起來/（機會）出現/進展；come across＝偶然遇到"]],
+    "gram": "片語動詞（不及物）：A chance came along.（機會出現）。也指『一起來』『進展如何』。",
+    "ext": "How's it coming along?＝進展如何？",
+    "phr": [["come along","一起來；出現；進展"]]
+  },
+  "pack...up": {
+    "near": [["pack","vt. 打包","pack up＝（全部）收拾好；單用 pack 是『裝箱打包』"]],
+    "gram": "可分片語動詞：pack up one's things（把東西收一收）。",
+    "ext": "口語 pack up 也指（機器）故障停擺（英式）。",
+    "phr": [["pack up one's things","把東西收拾好"]]
+  },
+  "on one’s own": {
+    "near": [["by oneself","片語 獨自","同義；on one's own＝獨自/靠自己"],["alone","adv. 獨自","alone 偏『單獨一人』；on one's own 也強調『自力』"]],
+    "gram": "片語當副詞：do it on one's own（獨力完成）。",
+    "ext": "= by oneself／alone。",
+    "phr": [["on one's own","獨自；靠自己"]]
+  },
+  "for a while": {
+    "near": [["for a moment","片語 一下子","for a while＝一陣子（較久）；for a moment＝片刻（很短）"]],
+    "gram": "時間片語放句尾：Let's rest for a while.",
+    "ext": "once in a while＝偶爾。",
+    "phr": [["for a while","一陣子"],["once in a while","偶爾"]]
+  },
+  "end up": {
+    "near": [["end","vi./vt. 結束","end up＝（最後）落得、結果變成（強調非預期的結果）"]],
+    "gram": "end up + Ving／形容詞／介系詞片語：end up doing sth；end up in jail。",
+    "ext": "常帶『沒料到會這樣』的語氣。",
+    "phr": [["end up doing sth","最後落得做某事"],["end up + 地點","最後落到（某處）"]]
+  }
+}

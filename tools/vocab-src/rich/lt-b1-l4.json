@@ -1,0 +1,116 @@
+{
+  "custom": {
+    "near": [["costume","n. 服裝、戲服","★ 拼法超像：custom 習俗；costume 服裝"],["tradition","n. 傳統","custom 偏『特定風俗習慣』；tradition 偏『代代相傳』"]],
+    "gram": "可數（習俗）；不可數/複數 customs 另指『海關』：go through customs。",
+    "ext": "It's the custom to do sth＝做某事是習俗。",
+    "phr": [["a local custom","當地習俗"],["go through customs","過海關"]]
+  },
+  "astonish": {
+    "near": [["surprise","vt. 使驚訝","astonish 程度更強（使大為震驚）"],["amaze","vt. 使驚嘆","astonish 偏『震驚』；amaze 偏『讚嘆』"]],
+    "gram": "及物，常被動 be astonished at/by。形容詞 astonishing（驚人的）/astonished（震驚的）。",
+    "ext": "較正式、語氣強。",
+    "phr": [["be astonished at／by","對……大為震驚"]]
+  },
+  "culture": {
+    "near": [["agriculture","n. 農業","字根 cult（耕種）相同；culture 文化，agriculture 農業"]],
+    "gram": "可不可數：pop culture（流行文化，不可數）；a culture（一種文化，可數）。",
+    "ext": "形容詞 cultural（文化的）：cultural differences。",
+    "phr": [["pop culture","流行文化"],["cultural differences","文化差異"]]
+  },
+  "greeting": {
+    "near": [["greet","vt. 問候","greeting 名詞；greet 動詞"]],
+    "gram": "可數：exchange greetings（互相問候）。複數 Season's Greetings＝佳節問候。",
+    "ext": "a greeting card＝賀卡。",
+    "phr": [["exchange greetings","互相問候"],["a greeting card","賀卡"]]
+  },
+  "grab": {
+    "near": [["grasp","vt. 抓牢；領會","grab 偏『突然抓取』；grasp 偏『緊握、理解』"]],
+    "gram": "及物：grab sth（一把抓住）。動詞變化 grabbed。口語 grab a bite＝隨便吃點。",
+    "ext": "grab the chance＝把握機會。",
+    "phr": [["grab a chance","把握機會"],["grab a bite","隨便吃點東西"]]
+  },
+  "valuable": {
+    "near": [["valueless","adj. 無價值的","★ 注意：valuable＝有價值的；valueless＝沒價值（但 invaluable 反而是『極寶貴的』）"],["priceless","adj. 無價的","priceless 比 valuable 更強（貴到無法估價）"]],
+    "gram": "形容詞：valuable advice／experience。複數 valuables＝貴重物品。",
+    "ext": "invaluable＝無價的（易誤為反義，其實是『極有價值』）。",
+    "phr": [["valuable experience","寶貴的經驗"]]
+  },
+  "disappear": {
+    "near": [["appear","vi. 出現","相反詞：dis- 使相反。disappear 消失；appear 出現"]],
+    "gram": "不及物（無被動）：disappear into the crowd。拼字 dis + appear（雙 p）。",
+    "ext": "名詞 disappearance（消失）。",
+    "phr": [["disappear into","消失在……之中"]]
+  },
+  "afterward": {
+    "near": [["afterwards","adv. 之後","同義，afterwards 為英式常見拼法（加 s）"]],
+    "gram": "時間副詞，放句首或句尾：Afterward, we went home.",
+    "ext": "近義 later／then。",
+    "phr": [["shortly afterward","不久之後"]]
+  },
+  "sacred": {
+    "near": [["scared","adj. 害怕的","★ 字母順序超像！sacred /ˈseɪkrɪd/ 神聖的；scared /skerd/ 害怕的"],["holy","adj. 神聖的","近義，holy 較常用於宗教"]],
+    "gram": "形容詞：a sacred place／ritual。",
+    "ext": "sacred 常與宗教、傳統相關。",
+    "phr": [["a sacred place","聖地"]]
+  },
+  "daily": {
+    "near": [["day","n. 日","daily 是形容詞/副詞（每日的/每天）"],["weekly","adj./adv. 每週","同系列：daily/weekly/monthly/yearly"]],
+    "gram": "形容詞（daily routine）或副詞（taken daily＝每日服用）。也當名詞指『日報』。",
+    "ext": "daily life＝日常生活。",
+    "phr": [["daily life","日常生活"],["daily routine","每日作息"]]
+  },
+  "schedule": {
+    "near": [["timetable","n. 時刻表","schedule 美式常用（行程/時刻表）；timetable 英式常用"]],
+    "gram": "名詞 a busy schedule；動詞 be scheduled to do（預定做）。on schedule＝準時；behind schedule＝落後。",
+    "ext": "美式 /ˈskedʒ-/、英式 /ˈʃedj-/ 發音不同。",
+    "phr": [["on schedule","按進度；準時"],["be scheduled to do","預定做……"]]
+  },
+  "forever": {
+    "near": [["for ever","片語 永遠","同義；forever 一字為主流拼法"]],
+    "gram": "副詞，放句尾：last forever（永遠持續）。口語也表『老是』：He's forever complaining.",
+    "ext": "take forever＝花超久時間（誇飾）。",
+    "phr": [["last forever","永遠持續"],["take forever","花很久時間"]]
+  },
+  "include": {
+    "near": [["contain","vt. 包含（內容物）","include 偏『（整體中）包含其中幾項』；contain 偏『內含（全部內容）』"],["exclude","vt. 排除","相反詞"]],
+    "gram": "及物：The price includes tax. 常用 including（介系詞，包括）。",
+    "ext": "including 放句中舉例：everyone, including me。",
+    "phr": [["including sb／sth","包括……"]]
+  },
+  "difference": {
+    "near": [["different","adj. 不同的","difference 名詞；different 形容詞"]],
+    "gram": "可數：the difference between A and B。片語 make a difference＝有影響、帶來改變。",
+    "ext": "It makes no difference.＝沒差。",
+    "phr": [["the difference between","……之間的差異"],["make a difference","帶來改變"]]
+  },
+  "embrace": {
+    "near": [["accept","vt. 接受","embrace 偏『欣然擁抱（新事物/變化）』，語氣更積極；也指『擁抱』"]],
+    "gram": "及物：embrace change／new ideas（欣然接受）。也指具體『擁抱』。",
+    "ext": "較文雅，寫作常用 embrace diversity。",
+    "phr": [["embrace change","欣然接受改變"]]
+  },
+  "except for": {
+    "near": [["except","prep. 除了","except for 多放句首/用於整體加例外；except 多接在 all/every 等之後"],["besides","prep. 除……之外（還有）","★ except 是『扣除』；besides 是『額外加上』——意思相反"]],
+    "gram": "except for + 名詞：The essay is good except for a few typos.",
+    "ext": "記住：except＝減；besides／in addition to＝加。",
+    "phr": [["except for sth","除了……之外（都）"]]
+  },
+  "hand...over (...)": {
+    "near": [["hand in","片語 繳交","hand over＝交出（移交）；hand in＝繳交（作業）——別混"]],
+    "gram": "可分片語動詞：hand sth over (to sb)＝把某物交給某人。",
+    "ext": "名詞 handover＝交接。",
+    "phr": [["hand sth over to sb","把某物交給某人"]]
+  },
+  "for a start": {
+    "near": [["to begin with","片語 首先","同義，用來列舉第一個理由"]],
+    "gram": "口語連接語，放句首：For a start, it's too expensive.",
+    "ext": "後面常接 and／besides 補充更多理由。",
+    "phr": [["For a start, …","首先，……"]]
+  },
+  "on the other hand": {
+    "near": [["on the one hand","片語 一方面","常成對出現：on the one hand… on the other hand…"]],
+    "gram": "連接副詞，放句首加逗號，表另一面/對比。",
+    "ext": "寫作比較兩面觀點的好用句型。",
+    "phr": [["on the one hand… on the other hand…","一方面……另一方面……"]]
+  }
+}

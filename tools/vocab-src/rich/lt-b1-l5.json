@@ -1,0 +1,224 @@
+{
+  "sensitive": {
+    "near": [["sensible","adj. 明智的","★ 超常考：sensitive＝敏感的；sensible＝明智的、合理的"]],
+    "gram": "形容詞：be sensitive to sth（對……敏感）。也指『體貼的』或『敏感（議題）』。",
+    "ext": "sensitive information＝機密資訊。",
+    "phr": [["be sensitive to sth","對……敏感"]]
+  },
+  "keen": {
+    "near": [["eager","adj. 渴望的","近義；keen 英式常用，keen on sth＝熱衷"]],
+    "gram": "be keen on sth／be keen to do sth（渴望）；a keen sense of smell（敏銳的嗅覺）。",
+    "ext": "英式口語 I'm not keen.＝我不太想/不太喜歡。",
+    "phr": [["be keen on sth","熱衷於某事"],["a keen sense of","敏銳的……"]]
+  },
+  "detect": {
+    "near": [["detective","n. 偵探","同字根 detect；detective 是名詞『偵探』"]],
+    "gram": "及物：detect a problem／smell（偵測、察覺）。名詞 detection；detector（偵測器）。",
+    "ext": "smoke detector＝煙霧偵測器。",
+    "phr": [["detect a problem","察覺問題"]]
+  },
+  "item": {
+    "near": [["thing","n. 東西","item 偏『清單/項目中的一項』，較正式"]],
+    "gram": "可數：an item on the list。a news item＝一則新聞。",
+    "ext": "口語 They're an item.＝他們在交往（是一對）。",
+    "phr": [["an item on the list","清單上的一項"]]
+  },
+  "accomplish": {
+    "near": [["achieve","vt. 達成","近義；accomplish 偏『完成（任務、目標）』"]],
+    "gram": "及物：accomplish a goal／task。名詞 accomplishment。",
+    "ext": "較正式，寫作加分。",
+    "phr": [["accomplish a goal","達成目標"]]
+  },
+  "accomplishment": {
+    "near": [["achievement","n. 成就","近義詞，可互換"]],
+    "gram": "可數：a great accomplishment。也不可數指『完成』。",
+    "ext": "a sense of accomplishment＝成就感。",
+    "phr": [["a sense of accomplishment","成就感"]]
+  },
+  "disease": {
+    "near": [["illness","n. 疾病","disease 偏『（有名稱的、具體的）疾病』；illness 偏『生病的狀態』"],["decease","n. 死亡","拼法像，意思是『過世』（法律用語）"]],
+    "gram": "可不可數：a heart disease；catch/cure a disease。",
+    "ext": "prevent disease＝預防疾病。",
+    "phr": [["heart disease","心臟病"],["prevent disease","預防疾病"]]
+  },
+  "infected": {
+    "near": [["infectious","adj. 傳染性的","infected＝已被感染的；infectious＝會傳染的"]],
+    "gram": "形容詞（過去分詞）：an infected wound（受感染的傷口）；get infected。",
+    "ext": "電腦病毒也用 infected。",
+    "phr": [["an infected wound","受感染的傷口"]]
+  },
+  "infect": {
+    "near": [["affect","vt. 影響","拼法像；infect＝使感染；affect＝影響"]],
+    "gram": "及物，常被動 be infected with（感染）。",
+    "ext": "比喻『（情緒）感染』：Her laughter infected everyone.",
+    "phr": [["be infected with","感染（某病）"]]
+  },
+  "infection": {
+    "near": [["infraction","n. 違規","拼法有點像，意思不同（違規）"]],
+    "gram": "可不可數：an ear infection（一次感染，可數）；risk of infection（感染風險，不可數）。",
+    "ext": "a bacterial/viral infection＝細菌/病毒感染。",
+    "phr": [["an ear infection","耳朵發炎"],["risk of infection","感染風險"]]
+  },
+  "locate": {
+    "near": [["location","n. 地點","locate 動詞；location 名詞"],["allocate","vt. 分配","拼法像，意思是『分配（資源）』"]],
+    "gram": "及物：locate sth（找出位置）；be located in/on（位於）。",
+    "ext": "常用被動 be located（坐落於）。",
+    "phr": [["be located in","位於……"]]
+  },
+  "location": {
+    "near": [["place","n. 地方","location 較正式，強調『確切位置』"]],
+    "gram": "可數：a central location。on location＝（電影）外景拍攝。",
+    "ext": "房地產名言：Location, location, location.",
+    "phr": [["a central location","市中心地段"]]
+  },
+  "reward": {
+    "near": [["award","n./vt. 獎（頒發的）","★ reward＝報酬/獎勵（因努力或行為）；award＝獎項（正式頒發）"],["prize","n. 獎品","prize 偏『競賽贏得的獎品』"]],
+    "gram": "名詞/動詞：a reward for sth；reward sb for sth（因……獎賞某人）。",
+    "ext": "形容詞 rewarding＝有成就感的。",
+    "phr": [["a reward for sth","……的獎賞"],["reward sb for sth","因某事獎賞某人"]]
+  },
+  "ability": {
+    "near": [["disability","n. 障礙","相反概念：dis- 加前綴；disability＝（身心）障礙"]],
+    "gram": "可數：the ability to do sth（做……的能力）。相反 inability。",
+    "ext": "to the best of one's ability＝盡某人所能。",
+    "phr": [["the ability to do sth","做……的能力"]]
+  },
+  "predict": {
+    "near": [["forecast","vt. 預報","predict 泛指預測；forecast 多用於天氣、經濟（有數據）"]],
+    "gram": "及物，常接 that 子句：predict that…。名詞 prediction；形容詞 predictable。",
+    "ext": "字根 pre-（事先）+ dict（說）→ 事先說。",
+    "phr": [["predict that…","預測……"]]
+  },
+  "manage": {
+    "near": [["manege","（少用）馬術場","注意 manage（管理/設法）別多打字母"]],
+    "gram": "manage to do sth＝設法做到（強調克服困難）；manage sth＝管理。",
+    "ext": "口語 I can manage.＝我可以應付。名詞 management。",
+    "phr": [["manage to do sth","設法做到……"]]
+  },
+  "management": {
+    "near": [["manager","n. 經理","management＝管理（行為）或『管理階層』；manager＝經理（人）"]],
+    "gram": "不可數（管理）：time management；也可指『管理層』（視為單/複數）。",
+    "ext": "under new management＝（店家）換新東家經營。",
+    "phr": [["time management","時間管理"]]
+  },
+  "create": {
+    "near": [["creative","adj. 有創意的","create 動詞；creative 形容詞；creation 名詞；creature 生物"]],
+    "gram": "及物：create jobs／a problem（創造、產生）。",
+    "ext": "字族龐大：creation／creative／creativity／creature。",
+    "phr": [["create jobs","創造就業機會"]]
+  },
+  "creation": {
+    "near": [["creature","n. 生物","同字根；creation＝創造（行為/作品）；creature＝被造物（生物）"]],
+    "gram": "可不可數：the creation of sth（……的創造，不可數）；a creation（一件作品，可數）。",
+    "ext": "job creation＝創造就業。",
+    "phr": [["the creation of sth","……的創造"]]
+  },
+  "creative": {
+    "near": [["creation","n. 創造","creative 形容詞；creation 名詞"]],
+    "gram": "形容詞：a creative idea；creative thinking（創意思考）。",
+    "ext": "名詞 creativity（創造力）。",
+    "phr": [["creative thinking","創意思考"]]
+  },
+  "creativity": {
+    "near": [["creative","adj. 有創意的","creativity 名詞；creative 形容詞"]],
+    "gram": "不可數：encourage creativity（鼓勵創意）。",
+    "ext": "常與 imagination 並列。",
+    "phr": [["encourage creativity","鼓勵創意"]]
+  },
+  "expose": {
+    "near": [["exposure","n. 暴露","expose 動詞；exposure 名詞"]],
+    "gram": "及物：expose sb to sth（使接觸/暴露於）；expose a secret（揭發）。",
+    "ext": "常用被動 be exposed to（接觸到、暴露於）。",
+    "phr": [["expose sb to sth","使某人接觸某事"]]
+  },
+  "exposure": {
+    "near": [["exposed","adj. 暴露的","exposure 名詞；exposed 形容詞"]],
+    "gram": "不可數：exposure to sunlight／risk（接觸、暴露）。攝影指『曝光』。",
+    "ext": "media exposure＝媒體曝光度。",
+    "phr": [["exposure to sth","接觸／暴露於某物"]]
+  },
+  "perform": {
+    "near": [["preform","vt. 預先形成","★ 拼法差一個字母！perform 執行/表演；preform（罕用）預先成形"]],
+    "gram": "及物（perform a task／surgery＝執行）或不及物（perform on stage＝表演）。",
+    "ext": "perform well／badly＝表現好/差。",
+    "phr": [["perform a task","執行任務"],["perform well","表現良好"]]
+  },
+  "performance": {
+    "near": [["performer","n. 表演者","performance＝表演/表現；performer＝表演者（人）"]],
+    "gram": "可不可數：a live performance（一場表演，可數）；job performance（工作表現，不可數）。",
+    "ext": "put on a performance＝演出一場。",
+    "phr": [["a live performance","現場演出"],["job performance","工作表現"]]
+  },
+  "behavior": {
+    "near": [["behave","vi. 表現","behavior 名詞；behave 動詞。英式拼 behaviour"]],
+    "gram": "不可數：good/bad behavior。英式拼法 behaviour。",
+    "ext": "behavior toward sb＝對某人的態度行為。",
+    "phr": [["good behavior","良好行為"]]
+  },
+  "behave": {
+    "near": [["behavior","n. 行為","behave 動詞；behavior 名詞"]],
+    "gram": "不及物：behave well/badly；behave oneself＝守規矩。祈使 Behave!＝規矩點！",
+    "ext": "反義 misbehave（行為不當）。",
+    "phr": [["behave oneself","守規矩"]]
+  },
+  "alert": {
+    "near": [["alarm","n. 警報（裝置/情緒）","alert 偏『警示通知/警覺的』；alarm 偏『警報器/驚慌』"]],
+    "gram": "名詞 a flood alert；形容詞 stay alert（保持警覺）；動詞 alert sb to sth（提醒注意）。",
+    "ext": "on (high) alert＝（高度）戒備中。",
+    "phr": [["stay alert","保持警覺"],["on alert","戒備中"]]
+  },
+  "complete": {
+    "near": [["compete","vi. 競爭","★ 拼法差一字母：complete 完成/完整的；compete 競爭"]],
+    "gram": "形容詞（完整的）或及物動詞（完成）：complete the form。",
+    "ext": "副詞 completely＝完全地。a complete stranger＝完全陌生的人。",
+    "phr": [["complete a task","完成任務"],["a complete stranger","素昧平生的人"]]
+  },
+  "assign": {
+    "near": [["assignment","n. 作業","assign 動詞；assignment 名詞"],["design","vt. 設計","字尾 -sign 相同但意思不同"]],
+    "gram": "及物：assign sth to sb＝assign sb sth（指派）。字尾 -gn 的 g 不發音。",
+    "ext": "be assigned to do sth＝被指派做某事。",
+    "phr": [["assign sb a task","指派某人一項任務"]]
+  },
+  "assignment": {
+    "near": [["homework","n. 作業（不可數）","★ assignment 可數（an assignment）；homework 不可數（不說 a homework）"]],
+    "gram": "可數：hand in an assignment（繳交作業）。",
+    "ext": "也指『（被派的）任務』：an overseas assignment。",
+    "phr": [["hand in an assignment","繳交作業"]]
+  },
+  "specific": {
+    "near": [["pacific","adj. 太平的；(Pacific) 太平洋","拼法尾段像；specific＝特定的"],["general","adj. 一般的","相反概念：specific 特定 ↔ general 概括"]],
+    "gram": "形容詞：a specific example（具體例子）。副詞 specifically（具體地、特地）。",
+    "ext": "be specific about sth＝把……講清楚具體。",
+    "phr": [["a specific example","具體的例子"],["be specific","講明確一點"]]
+  },
+  "due to": {
+    "near": [["because of","片語 因為","due to 與 because of 近義；due to 較正式"]],
+    "gram": "後接名詞：due to the rain。另 be due to do＝預定；due＝到期的。",
+    "ext": "The flight was delayed due to fog.",
+    "phr": [["due to sth","因為……"]]
+  },
+  "all of a sudden": {
+    "near": [["suddenly","adv. 突然","同義；all of a sudden 是片語，較口語生動"]],
+    "gram": "片語當副詞，多放句首：All of a sudden, the lights went out.",
+    "ext": "= suddenly／out of the blue。",
+    "phr": [["All of a sudden, …","突然間，……"]]
+  },
+  "turn out": {
+    "near": [["turn up","片語 出現；調大聲","turn out＝結果是；turn up＝（人）出現/把音量調大"]],
+    "gram": "turn out (to be)＋形容詞/名詞；turn out that 子句：It turned out that…（結果是）。",
+    "ext": "也指『生產』與『關（燈）』：turn out the lights。",
+    "phr": [["turn out (to be)","結果（是）"],["It turned out that…","結果是……"]]
+  },
+  "come across": {
+    "near": [["run into","片語 偶然遇到","近義；come across＝偶然發現（人或物）"]],
+    "gram": "片語動詞＋受詞：come across an old photo（無意間發現）。",
+    "ext": "也指『給人……的印象』：come across as friendly。",
+    "phr": [["come across sth","偶然發現某物"],["come across as","給人……的印象"]]
+  },
+  "carry out": {
+    "near": [["carry on","片語 繼續","carry out＝執行（計畫）；carry on＝繼續（做）"]],
+    "gram": "可分片語動詞：carry out a plan／an experiment（執行、進行）。",
+    "ext": "正式用語，常見於報告。",
+    "phr": [["carry out a plan","執行計畫"],["carry out research","進行研究"]]
+  }
+}

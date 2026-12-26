@@ -1,0 +1,200 @@
+{
+  "freedom": {
+    "near": [["liberty","n. 自由","近義；liberty 較正式/抽象（the Statue of Liberty）；freedom 較常用"]],
+    "gram": "多為不可數：freedom of speech（言論自由）；the freedom to do sth。",
+    "ext": "freedom from fear＝免於恐懼的自由。",
+    "phr": [["freedom of speech","言論自由"]]
+  },
+  "statue": {
+    "near": [["status","n. 地位","★ 拼法超像：statue 雕像；status 地位"],["statute","n. 法規","三個一起記：statue/status/statute"]],
+    "gram": "可數：a statue of sb（某人的雕像）。",
+    "ext": "the Statue of Liberty＝自由女神像。",
+    "phr": [["a statue of sb","某人的雕像"]]
+  },
+  "remove": {
+    "near": [["move","vt. 移動","remove＝移除/拿走；move＝移動"]],
+    "gram": "及物：remove sth from sth（從……移除）。名詞 removal。",
+    "ext": "remove doubts／obstacles＝消除疑慮/障礙。",
+    "phr": [["remove sth from","從……移除某物"]]
+  },
+  "celebration": {
+    "near": [["celebrity","n. 名人","★ 字首像：celebration 慶祝；celebrity 名人"]],
+    "gram": "可不可數：a birthday celebration（慶祝活動，可數）；in celebration of（慶祝，不可數）。",
+    "ext": "in celebration of＝為慶祝……。",
+    "phr": [["in celebration of","為慶祝……"]]
+  },
+  "celebrate": {
+    "near": [["congratulate","vt. 恭喜","celebrate 慶祝（事件）；congratulate sb on sth 恭喜（某人）"]],
+    "gram": "及物或不及物：celebrate a victory；let's celebrate。",
+    "ext": "形容詞 celebrated＝著名的。",
+    "phr": [["celebrate a victory","慶祝勝利"]]
+  },
+  "independence": {
+    "near": [["independent","adj. 獨立的","independence 名詞；independent 形容詞"],["dependence","n. 依賴","相反詞"]],
+    "gram": "不可數：Independence Day（國慶日）、gain independence（獲得獨立）。",
+    "ext": "financial independence＝經濟獨立。",
+    "phr": [["Independence Day","獨立紀念日"],["gain independence","獲得獨立"]]
+  },
+  "independent": {
+    "near": [["dependent","adj. 依賴的","相反詞：in- 表否定"]],
+    "gram": "be independent of sb（不依賴某人）；an independent country。",
+    "ext": "名詞 independent 也指『無黨籍人士』。",
+    "phr": [["be independent of","不依賴……"]]
+  },
+  "monument": {
+    "near": [["memorial","n. 紀念碑/館","monument 偏『紀念建築/碑』；memorial 偏『為紀念某人事的』"]],
+    "gram": "可數：a monument to sb（紀念某人的碑）。",
+    "ext": "a national monument＝國家古蹟。",
+    "phr": [["a monument to sb","紀念某人的碑"]]
+  },
+  "symbolize": {
+    "near": [["symbol","n. 象徵","symbolize 動詞；symbol 名詞"]],
+    "gram": "及物：The dove symbolizes peace.（鴿子象徵和平）。英式拼 symbolise。",
+    "ext": "= represent／stand for。",
+    "phr": [["symbolize peace","象徵和平"]]
+  },
+  "symbol": {
+    "near": [["cymbal","n. 鈸（打擊樂器）","★ 同音不同義：symbol 象徵；cymbal 樂器"]],
+    "gram": "可數：a symbol of sth（……的象徵）。也指『符號』：a chemical symbol。",
+    "ext": "status symbol＝身分地位的象徵。",
+    "phr": [["a symbol of sth","……的象徵"]]
+  },
+  "symbolic": {
+    "near": [["symbol","n. 象徵","symbolic 形容詞；symbol 名詞"]],
+    "gram": "形容詞：a symbolic gesture（象徵性的舉動）；be symbolic of sth。",
+    "ext": "symbolic meaning＝象徵意義。",
+    "phr": [["a symbolic gesture","象徵性的舉動"]]
+  },
+  "firmly": {
+    "near": [["firm","adj. 堅定的","firmly 副詞；firm 形容詞"]],
+    "gram": "副詞：hold firmly（牢牢握住）、firmly believe（堅信）。",
+    "ext": "stand firm＝堅持立場。",
+    "phr": [["firmly believe","堅信"]]
+  },
+  "firm": {
+    "near": [["firm","n. 公司","firm 另有名詞『公司（通常指律師/會計事務所）』"]],
+    "gram": "形容詞（堅硬/堅定）或名詞（公司）：a law firm。",
+    "ext": "a firm handshake＝有力的握手。",
+    "phr": [["a law firm","法律事務所"],["stand firm","堅定立場"]]
+  },
+  "represent": {
+    "near": [["represent","vt. 代表","多義：代表（團體）、象徵、呈現"],["present","vt. 呈現","字根相同；re- 再次"]],
+    "gram": "及物：represent the school（代表學校）；represent progress（象徵進步）。",
+    "ext": "名詞 representative＝代表（人）。",
+    "phr": [["represent the school","代表學校"]]
+  },
+  "representation": {
+    "near": [["representative","n. 代表（人）","representation＝（抽象）表現/代表權；representative＝代表者"]],
+    "gram": "可不可數：a representation of sth（某物的呈現）；fair representation（公平的代表權）。",
+    "ext": "No taxation without representation.（無代表不納稅，歷史名句）。",
+    "phr": [["a representation of sth","對某物的呈現"]]
+  },
+  "ancient": {
+    "near": [["antique","adj./n. 古董（的）","ancient 偏『古代的（年代久遠）』；antique 偏『（可收藏的）古董』"]],
+    "gram": "形容詞：ancient Greece／history／ruins。",
+    "ext": "相反 modern。",
+    "phr": [["ancient civilization","古文明"]]
+  },
+  "slavery": {
+    "near": [["slave","n. 奴隸","slavery＝奴隸制度（抽象）；slave＝奴隸（人）"]],
+    "gram": "不可數：abolish slavery（廢除奴隸制）。",
+    "ext": "modern slavery＝現代奴役（人口販運等）。",
+    "phr": [["abolish slavery","廢除奴隸制"]]
+  },
+  "slave": {
+    "near": [["slavery","n. 奴隸制","slave＝人；slavery＝制度"]],
+    "gram": "可數名詞；動詞 slave away＝做牛做馬。",
+    "ext": "a slave to sth＝……的奴隸（受制於）。",
+    "phr": [["a slave to sth","受制於……的人"]]
+  },
+  "unfair": {
+    "near": [["fair","adj. 公平的","相反詞：un- 否定"]],
+    "gram": "形容詞：It's unfair to do sth；unfair to sb（對某人不公）。",
+    "ext": "口語 That's so unfair!＝太不公平了！",
+    "phr": [["unfair to sb","對某人不公平"]]
+  },
+  "treatment": {
+    "near": [["treat","vt. 對待；治療","treatment 名詞；treat 動詞"]],
+    "gram": "可不可數：medical treatment（治療）；fair treatment（待遇）。treatment of/for。",
+    "ext": "the silent treatment＝冷戰（故意不理）。",
+    "phr": [["medical treatment","醫療"],["fair treatment","公平的待遇"]]
+  },
+  "tourist": {
+    "near": [["tourism","n. 旅遊業","tourist＝遊客（人）；tourism＝觀光業（產業）"]],
+    "gram": "可數：a tourist attraction（觀光景點）、tourist spot。",
+    "ext": "tourist trap＝（專坑觀光客的）地方。",
+    "phr": [["a tourist attraction","觀光景點"]]
+  },
+  "tourism": {
+    "near": [["tourist","n. 遊客","tourism＝產業；tourist＝人"]],
+    "gram": "不可數：boost tourism（促進觀光）。",
+    "ext": "eco-tourism＝生態旅遊。",
+    "phr": [["boost tourism","促進觀光"]]
+  },
+  "attraction": {
+    "near": [["attract","vt. 吸引","attraction 名詞；attract 動詞；attractive 形容詞"]],
+    "gram": "可數（景點/吸引物）或不可數（吸引力）：a tourist attraction；the attraction between。",
+    "ext": "main attraction＝主打、重頭戲。",
+    "phr": [["a tourist attraction","觀光景點"]]
+  },
+  "attract": {
+    "near": [["distract","vt. 使分心","字根 tract（拉）相同；attract 吸引（拉向）；distract 使分心（拉開）"]],
+    "gram": "及物：attract attention／tourists（吸引）。被動 be attracted to。",
+    "ext": "opposites attract＝異性/相反者相吸。",
+    "phr": [["attract attention","吸引注意"],["be attracted to","被……吸引"]]
+  },
+  "attractive": {
+    "near": [["attract","vt. 吸引","attractive 形容詞；attract 動詞"]],
+    "gram": "形容詞：an attractive offer（誘人的提議）／person。",
+    "ext": "也指『有魅力的（人）』。",
+    "phr": [["an attractive offer","誘人的提議"]]
+  },
+  "landmark": {
+    "near": [["milestone","n. 里程碑","landmark 偏『（地理）地標』，也指『（歷史）里程碑』；milestone 偏抽象里程碑"]],
+    "gram": "可數：a famous landmark（著名地標）。形容詞用法 a landmark decision（劃時代的決定）。",
+    "ext": "landmark 兼具具體（地標）與抽象（劃時代）兩義。",
+    "phr": [["a famous landmark","著名地標"]]
+  },
+  "globe": {
+    "near": [["global","adj. 全球的","globe 名詞（地球/地球儀）；global 形容詞"]],
+    "gram": "the globe＝全球（加 the）；a globe＝地球儀。",
+    "ext": "around the globe＝全球各地。",
+    "phr": [["around the globe","全球各地"]]
+  },
+  "global": {
+    "near": [["globe","n. 地球","global 形容詞；globe 名詞"]],
+    "gram": "形容詞：global warming（全球暖化）、a global issue。",
+    "ext": "globalization＝全球化。",
+    "phr": [["global warming","全球暖化"]]
+  },
+  "even though": {
+    "near": [["even if","片語 即使（假設）","even though＝儘管（事實如此）；even if＝即使（假設可能）"]],
+    "gram": "連接詞引導讓步子句：Even though it rained, we went.",
+    "ext": "= although（但語氣更強）。",
+    "phr": [["even though + 子句","儘管……"]]
+  },
+  "close to": {
+    "near": [["close","adj./adv. 接近","close to＝接近/將近（數量、地點、關係）"]],
+    "gram": "介系詞片語：close to 100 people（將近一百人）；be close to sb（和某人親近）。",
+    "ext": "注意 close /kloʊs/（近的，形容詞）vs close /kloʊz/（關，動詞）發音不同。",
+    "phr": [["close to + 數字","將近……"],["be close to sb","與某人親近"]]
+  },
+  "over time": {
+    "near": [["overtime","n. 加班","★ 分寫 over time＝隨時間過去；連寫 overtime＝加班"]],
+    "gram": "時間片語，多放句首/句尾：Over time, things improved.",
+    "ext": "= gradually／as time goes by。",
+    "phr": [["Over time, …","隨著時間過去，……"]]
+  },
+  "pay a visit to": {
+    "near": [["visit","vt. 拜訪","pay a visit to 較正式/慎重；visit 一般用"]],
+    "gram": "固定句型 pay a visit to sb/somewhere（前往拜訪/參觀）。",
+    "ext": "= pay sb a visit。",
+    "phr": [["pay a visit to","拜訪；參觀"]]
+  },
+  "as always": {
+    "near": [["as usual","片語 像往常一樣","近義；as always 語氣略帶讚許/感慨『一如既往』"]],
+    "gram": "插入語，放句首或句尾：As always, she was right.",
+    "ext": "常帶情感：一如往常地（好/糟）。",
+    "phr": [["As always, …","一如既往地，……"]]
+  }
+}

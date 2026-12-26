@@ -1,0 +1,140 @@
+{
+  "positive": {
+    "near": [["negative","adj. 負面的","相反詞，一起記：positive ↔ negative"]],
+    "gram": "形容詞：a positive attitude／effect。檢測結果 test positive（陽性）。",
+    "ext": "I'm positive.＝我很確定。",
+    "phr": [["a positive attitude","正面的態度"]]
+  },
+  "signal": {
+    "near": [["sign","n. 標誌；跡象","signal 偏『訊號/燈號（傳遞訊息）』；sign 偏『標誌/徵兆』"]],
+    "gram": "名詞（a traffic signal）或動詞（signal sb to do＝示意某人）。動詞變化 signal(l)ed。",
+    "ext": "mixed signals＝（感情上）模稜兩可的訊號。",
+    "phr": [["a traffic signal","交通號誌"]]
+  },
+  "improve": {
+    "near": [["improvement","n. 改善","improve 動詞；improvement 名詞"]],
+    "gram": "及物或不及物：improve one's English；Things improved.",
+    "ext": "improve on sth＝（在既有基礎上）做得更好。",
+    "phr": [["improve one's English","增進英文"]]
+  },
+  "intersection": {
+    "near": [["crossroads","n. 十字路口","近義；intersection 美式用語，也指抽象『交會點』"]],
+    "gram": "可數：at the intersection（在十字路口）。",
+    "ext": "動詞 intersect＝交叉。",
+    "phr": [["at the intersection","在十字路口"]]
+  },
+  "actually": {
+    "near": [["currently","adv. 目前","★ 常混！actually＝其實/事實上（≠現在）；currently＝目前"]],
+    "gram": "副詞，常用來補充或糾正：Actually, I disagree.",
+    "ext": "= in fact。注意別誤用為『現在』（那是 now/currently）。",
+    "phr": [["Actually, …","其實，……"]]
+  },
+  "booth": {
+    "near": [["booth","n. 攤位；包廂","多義：投票亭、電話亭、（餐廳）卡座、展場攤位"]],
+    "gram": "可數：a phone booth（電話亭）、a ticket booth（售票亭）。",
+    "ext": "a photo booth＝拍貼機/拍照亭。",
+    "phr": [["a phone booth","電話亭"]]
+  },
+  "pedestrian": {
+    "near": [["passenger","n. 乘客","pedestrian＝行人（走路的）；passenger＝乘客（搭車的）"]],
+    "gram": "可數：a pedestrian crossing（行人穿越道）。形容詞指『平庸的』。",
+    "ext": "pedestrian zone＝行人徒步區。",
+    "phr": [["a pedestrian crossing","行人穿越道"]]
+  },
+  "routine": {
+    "near": [["rotten","（無關，避免）","routine＝例行公事；注意發音 /ruːˈtiːn/ 重音在後"]],
+    "gram": "可數名詞（a daily routine）或形容詞（a routine check＝例行檢查）。",
+    "ext": "break the routine＝打破常規。",
+    "phr": [["a daily routine","每日例行作息"]]
+  },
+  "experiment": {
+    "near": [["experience","n. 經驗","★ 字首像：experiment 實驗；experience 經驗"]],
+    "gram": "名詞 do/conduct an experiment；動詞 experiment with sth（嘗試、試驗）。",
+    "ext": "名詞重音 /ɪkˈsperɪmənt/。",
+    "phr": [["conduct an experiment","進行實驗"]]
+  },
+  "twist": {
+    "near": [["turn","n. 轉彎","twist 偏『扭轉/意外轉折』；turn 偏『轉向』"]],
+    "gram": "名詞（a twist in the story＝劇情轉折）或動詞（twist one's ankle＝扭傷腳踝）。",
+    "ext": "a plot twist＝劇情大逆轉。",
+    "phr": [["a plot twist","劇情轉折"],["twist one's ankle","扭到腳踝"]]
+  },
+  "conduct": {
+    "near": [["conductor","n. 指揮；車掌","conduct＝進行/行為；conductor＝指揮家/列車長"]],
+    "gram": "動詞 /kənˈdʌkt/（進行）；名詞 /ˈkɒndʌkt/（行為），重音不同。conduct research。",
+    "ext": "code of conduct＝行為準則。",
+    "phr": [["conduct research","進行研究"]]
+  },
+  "goal": {
+    "near": [["aim","n. 目標","近義；goal 偏『最終目標』；aim 偏『意圖、瞄準』"]],
+    "gram": "可數：set/achieve a goal。足球『進球』也是 goal。",
+    "ext": "short-term/long-term goals＝短期/長期目標。",
+    "phr": [["set a goal","設定目標"],["achieve a goal","達成目標"]]
+  },
+  "escalator": {
+    "near": [["elevator","n. 電梯","escalator＝電扶梯；elevator＝電梯（英式 lift）"]],
+    "gram": "可數：take the escalator（搭電扶梯）。",
+    "ext": "動詞 escalate＝（情勢）升級、惡化。",
+    "phr": [["take the escalator","搭電扶梯"]]
+  },
+  "ordinary": {
+    "near": [["extraordinary","adj. 非凡的","相反詞：extra- 加前綴，意思變『不平凡』"]],
+    "gram": "形容詞：an ordinary day。out of the ordinary＝不尋常。",
+    "ext": "= normal／average。",
+    "phr": [["out of the ordinary","不尋常的"]]
+  },
+  "motivate": {
+    "near": [["motivation","n. 動機","motivate 動詞；motivation 名詞"],["inspire","vt. 激勵","motivate 偏『給動力去做』；inspire 偏『給靈感/感召』"]],
+    "gram": "及物：motivate sb to do sth。被動 be motivated。",
+    "ext": "self-motivated＝自我驅動的。",
+    "phr": [["motivate sb to do sth","激勵某人做某事"]]
+  },
+  "spark": {
+    "near": [["sparkle","vi. 閃耀","spark＝火花/引發；sparkle＝閃閃發光"]],
+    "gram": "名詞（a spark）或動詞（spark interest＝激起興趣、引發）。",
+    "ext": "spark off＝引爆（爭議、事件）。",
+    "phr": [["spark interest","激起興趣"]]
+  },
+  "activity": {
+    "near": [["active","adj. 活躍的","activity 名詞；active 形容詞"]],
+    "gram": "可數（outdoor activities）或不可數（physical activity＝身體活動）。",
+    "ext": "extracurricular activities＝課外活動。",
+    "phr": [["outdoor activities","戶外活動"]]
+  },
+  "promote": {
+    "near": [["promotion","n. 升遷；促銷","promote 動詞（促進/升職/推廣）；promotion 名詞"]],
+    "gram": "及物：promote health（促進）、promote sb（升職）、promote a product（推廣）。",
+    "ext": "be promoted to manager＝升為經理。",
+    "phr": [["promote health","促進健康"]]
+  },
+  "for the better": {
+    "near": [["for the worse","片語 變糟","相反詞：change for the better/worse"]],
+    "gram": "片語放句尾：Things changed for the better.（情況好轉）。",
+    "ext": "a change for the better＝好的轉變。",
+    "phr": [["change for the better","好轉"]]
+  },
+  "take action": {
+    "near": [["take steps","片語 採取措施","近義；take action 較概括『行動起來』"]],
+    "gram": "固定搭配：take action (to do sth／against sth / on sth)。action 不加冠詞。",
+    "ext": "put sth into action＝付諸行動。",
+    "phr": [["take action","採取行動"]]
+  },
+  "put up": {
+    "near": [["put up with","片語 忍受","★ put up＝設立/張貼/舉起；put up with＝忍受——差 with 意思全變"]],
+    "gram": "可分片語動詞：put up a sign／poster／tent（張貼、搭起）。",
+    "ext": "put sb up＝留某人過夜。",
+    "phr": [["put up a sign","張貼告示"],["put sb up","留某人過夜"]]
+  },
+  "thanks to": {
+    "near": [["because of","片語 因為","thanks to 多用於『好的結果』（多虧）；也可反諷"]],
+    "gram": "介系詞片語後接名詞：Thanks to your help, we made it.",
+    "ext": "反諷用法：Thanks to you, we're late.（都怪你）。",
+    "phr": [["thanks to sb／sth","多虧……"]]
+  },
+  "rather than": {
+    "near": [["instead of","片語 而不是","近義；rather than 前後詞性須對等；instead of 後接名詞/動名詞"]],
+    "gram": "連接對等的詞：walk rather than drive（用原形）；rather than + Ving。",
+    "ext": "would rather A than B＝寧願 A 而不要 B。",
+    "phr": [["A rather than B","是 A 而不是 B"]]
+  }
+}

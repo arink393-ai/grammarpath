@@ -1,0 +1,230 @@
+{
+  "relationship": {
+    "near": [["relation","n. 關係（多指國家、團體間或親屬）","relationship 偏『人與人的關係、戀愛關係』；relation 偏『抽象或正式的關係』"]],
+    "gram": "可數名詞：have a good relationship with sb。戀愛關係常說 be in a relationship。",
+    "ext": "relationship between A and B＝A 與 B 之間的關係。",
+    "phr": [["a close relationship","親密的關係"],["be in a relationship","穩定交往中"]]
+  },
+  "relation": {
+    "near": [["relationship","n. 關係；戀愛關係","relationship 較常指個人、情感；relation 較正式、抽象"]],
+    "gram": "複數 relations 指『（國家、團體間的）往來關係』：international relations。單數 in relation to＝關於。",
+    "ext": "relative（親戚）與 relation 都可指親屬，relative 較常用。",
+    "phr": [["in relation to","關於；與……相比"],["public relations","公關（PR）"]]
+  },
+  "relate": {
+    "near": [["relate","vt. 使有關聯；vi. 有同感","relate to sb＝能理解、有共鳴"]],
+    "gram": "及物 relate A to B（把 A 與 B 連結）；不及物 relate to sth（與……有關、有共鳴）。",
+    "ext": "口語 I can relate.＝我懂那種感覺。形容詞 related（相關的）：be related to。",
+    "phr": [["relate to sb／sth","與……有關；對……有共鳴"],["be related to","和……有關聯"]]
+  },
+  "satisfying": {
+    "near": [["satisfied","adj. 感到滿意的","★ -ing 修飾『令人滿意的事物』；-ed 用於『感到滿意的人』：I'm satisfied with it."]],
+    "gram": "情緒形容詞 -ing 用於事物：a satisfying meal／result。",
+    "ext": "近義 rewarding（有成就感的）。",
+    "phr": [["a satisfying result","令人滿意的結果"]]
+  },
+  "satisfy": {
+    "near": [["satisfied","adj. 滿意的","satisfy 是動詞；satisfied 是形容詞（人）"],["please","vt. 取悅","please 偏『討好、使高興』"]],
+    "gram": "及物動詞：satisfy sb／a need／a condition（滿足需求、符合條件）。",
+    "ext": "常用被動 be satisfied with（對……滿意）。",
+    "phr": [["satisfy a need","滿足需求"],["be satisfied with","對……滿意"]]
+  },
+  "satisfaction": {
+    "near": [["satisfied","adj. 滿意的","satisfaction 是名詞；satisfied 是形容詞"]],
+    "gram": "多為不可數：a sense of satisfaction（成就感、滿足感）。相反 dissatisfaction。",
+    "ext": "customer satisfaction＝顧客滿意度（商用常見）。",
+    "phr": [["a sense of satisfaction","滿足感"],["to one's satisfaction","令某人滿意地"]]
+  },
+  "inspire": {
+    "near": [["encourage","vt. 鼓勵","encourage 偏『給勇氣去做』；inspire 偏『激發靈感、使想做』"]],
+    "gram": "及物：inspire sb to do sth（激勵某人去做）。被動 be inspired by（受……啟發）。",
+    "ext": "形容詞 inspiring（鼓舞人心的，事物）vs inspired（受啟發的，人）。",
+    "phr": [["inspire sb to do sth","激勵某人去做"],["be inspired by","受……啟發"]]
+  },
+  "inspiration": {
+    "near": [["motivation","n. 動機","motivation 偏『驅動力』；inspiration 偏『靈感、啟發』"]],
+    "gram": "可不可數：draw inspiration from（從……汲取靈感，不可數）；an inspiration（給人啟發的人事物，可數）。",
+    "ext": "a source of inspiration＝靈感來源。",
+    "phr": [["draw inspiration from","從……汲取靈感"],["a source of inspiration","靈感來源"]]
+  },
+  "connect": {
+    "near": [["link","vt. 連結","link 與 connect 近義；connect 也指『人與人建立情感連結』"],["join","vt. 接合","join 偏『把兩物接在一起』"]],
+    "gram": "connect A to／with B。不及物指『情感上有連結』：We really connected.",
+    "ext": "被動 be connected to（與……相連、有關聯）。",
+    "phr": [["connect A to B","把 A 連到 B"],["connect with sb","與某人心靈相通"]]
+  },
+  "connection": {
+    "near": [["relationship","n. 關係","connection 偏『關聯、連結點』；relationship 偏『長期關係』"]],
+    "gram": "可數：a connection between A and B。網路/交通連線也用 connection。",
+    "ext": "in connection with＝與……有關（正式）。",
+    "phr": [["a connection between","……之間的關聯"],["in connection with","與……有關"]]
+  },
+  "communicate": {
+    "near": [["contact","vt. 聯絡","contact 偏『取得聯繫』；communicate 偏『交流、傳達想法』"]],
+    "gram": "不及物 communicate with sb（與某人溝通）；及物 communicate sth to sb（把某事傳達給某人）。",
+    "ext": "強調雙向交流。形容詞 communicative（善於溝通的）。",
+    "phr": [["communicate with sb","與某人溝通"],["communicate ideas","傳達想法"]]
+  },
+  "communication": {
+    "near": [["conversation","n. 對話","conversation 是具體的『談話』；communication 是抽象的『溝通』"]],
+    "gram": "不可數（溝通）：good communication；複數 communications 指『通訊（技術、系統）』。",
+    "ext": "a means of communication＝溝通方式。",
+    "phr": [["good communication","良好的溝通"],["a means of communication","溝通方式"]]
+  },
+  "introduce": {
+    "near": [["present","vt. 正式介紹、呈現","introduce 偏『介紹認識、引進』；present 偏『正式提出、頒給』"]],
+    "gram": "introduce A to B（把 A 介紹給 B）；introduce sb to sth（讓某人初次接觸某事）。",
+    "ext": "也指『引進、推出』：introduce a new product。",
+    "phr": [["introduce A to B","把 A 介紹給 B"],["introduce sb to sth","讓某人初次體驗某事"]]
+  },
+  "introduction": {
+    "near": [["preface","n. 序言","introduction 是文章/書的『引言』，也指『介紹、引進』"]],
+    "gram": "可數：an introduction to（……的入門／引言）。a letter of introduction＝介紹信。",
+    "ext": "an introduction to linguistics＝語言學入門（書名常見）。",
+    "phr": [["an introduction to sth","……的入門／引言"]]
+  },
+  "throughout": {
+    "near": [["through","prep. 穿過；在……期間","throughout 強調『自始至終、遍及整個』，語氣更完整"]],
+    "gram": "介系詞也可當副詞：throughout the year（整年）；throughout the world（全世界）。",
+    "ext": "放句尾當副詞：He stayed calm throughout.（他自始至終都很鎮定）。",
+    "phr": [["throughout the year","一整年"],["throughout the world","全世界"]]
+  },
+  "message": {
+    "near": [["massage","n. 按摩","★ 拼法超像！message 是『訊息』，massage 是『按摩』"]],
+    "gram": "可數：send／leave／get a message。片語 get the message＝聽懂言外之意。",
+    "ext": "text message＝簡訊；the message of a story＝故事寓意。",
+    "phr": [["leave a message","留言"],["get the message","會意；懂了"]]
+  },
+  "refresh": {
+    "near": [["renew","vt. 更新（延續）","renew 偏『續約、使恢復』；refresh 偏『提神、刷新畫面』"]],
+    "gram": "及物：refresh the page（刷新頁面）；refresh oneself（使自己恢復精神）。",
+    "ext": "形容詞 refreshing（令人神清氣爽的）：a refreshing drink。",
+    "phr": [["refresh the page","重新整理頁面"],["refresh one's memory","喚起記憶"]]
+  },
+  "romantic": {
+    "near": [["romance","n. 浪漫愛情（故事）","romantic 是形容詞；romance 是名詞"]],
+    "gram": "形容詞：a romantic dinner／movie。也指『浪漫主義的』（Romantic，大寫）。",
+    "ext": "a hopeless romantic＝不可救藥的浪漫主義者。",
+    "phr": [["a romantic dinner","浪漫的晚餐"]]
+  },
+  "romance": {
+    "near": [["relationship","n. 關係","romance 偏『浪漫情愫、愛情故事』；relationship 偏『關係本身』"]],
+    "gram": "可數可不可數：a holiday romance（一段戀情，可數）；full of romance（充滿浪漫，不可數）。",
+    "ext": "也指『愛情小說/片』類型：romance novels。",
+    "phr": [["a holiday romance","假期戀情"]]
+  },
+  "focus": {
+    "near": [["concentrate","vi. 專心","concentrate on 與 focus on 近義；focus 另有名詞『焦點』"]],
+    "gram": "focus on sth（專注於）。名詞 the focus（焦點）：be the focus of attention。動詞變化 focus(s)ed 皆可。",
+    "ext": "in focus（清晰、對焦）↔ out of focus（失焦）。",
+    "phr": [["focus on sth","專注於某事"],["the focus of attention","注目的焦點"]]
+  },
+  "ignore": {
+    "near": [["neglect","vt. 疏忽","ignore 是『刻意不理會』；neglect 是『疏於照顧、忽略責任』"],["ignorant","adj. 無知的","拼法相近，詞性不同"]],
+    "gram": "及物：ignore sb／sth／advice（故意忽視）。",
+    "ext": "強調『明知卻不理會』，帶主觀。",
+    "phr": [["ignore the warning","忽視警告"]]
+  },
+  "ignorance": {
+    "near": [["ignore","vt. 忽視","ignorance 是『無知』（不知道）；ignore 是『刻意不理』（知道卻不管）——意思差很多"]],
+    "gram": "不可數：ignorance of the law（對法律的無知）。諺語 Ignorance is bliss.（無知是福）。",
+    "ext": "形容詞 ignorant（無知的）：be ignorant of sth。",
+    "phr": [["ignorance of sth","對……的無知"],["Ignorance is bliss.","無知是福"]]
+  },
+  "attention": {
+    "near": [["intention","n. 意圖","★ 拼法像：attention 是『注意力』，intention 是『意圖』"]],
+    "gram": "不可數：pay attention to（注意）、attract/draw attention（吸引注意）。",
+    "ext": "軍事口令 Attention!＝立正。",
+    "phr": [["pay attention to","注意……"],["attract attention","吸引注意"]]
+  },
+  "deny": {
+    "near": [["refuse","vt. 拒絕","deny 是『否認（事實）』；refuse 是『拒絕（要求）』"]],
+    "gram": "及物：deny sth／deny doing sth（否認做過某事）。注意後接動名詞，不接不定詞。",
+    "ext": "deny sb sth＝拒絕給某人某物。名詞 denial。",
+    "phr": [["deny doing sth","否認做過某事"],["There's no denying (that)…","不可否認……"]]
+  },
+  "respond": {
+    "near": [["reply","vi. 回覆","respond 較正式、範圍廣（也指反應）；reply 偏『回答』"],["react","vi. 反應","react 偏『本能反應』"]],
+    "gram": "不及物：respond to sb／sth（回應）。較正式。",
+    "ext": "醫療 respond to treatment＝對治療有反應。",
+    "phr": [["respond to sth","回應某事"]]
+  },
+  "response": {
+    "near": [["reply","n. 回覆","response 範圍廣（回應、反應）；reply 偏『答覆』"]],
+    "gram": "可數可不可數：in response to（回應……，不可數）；a quick response（一個回應，可數）。",
+    "ext": "in response to 常放句首，寫作好用。",
+    "phr": [["in response to","回應……"],["a positive response","正面回應"]]
+  },
+  "disappointed": {
+    "near": [["disappointing","adj. 令人失望的","★ -ed 用於『感到失望的人』；-ing 用於『令人失望的事物』"]],
+    "gram": "-ed 情緒形容詞：be disappointed with/in sb；disappointed at/about sth。",
+    "ext": "disappointed to do sth（做某事而失望）。",
+    "phr": [["be disappointed with","對……失望"]]
+  },
+  "disappoint": {
+    "near": [["let down","片語 使失望","disappoint 是單字、較正式；let sb down 較口語"]],
+    "gram": "及物：disappoint sb。常用被動 be disappointed。拼字：dis + appoint（雙 p）。",
+    "ext": "I don't want to disappoint you, but…（不想讓你失望，但是…）。",
+    "phr": [["disappoint sb","使某人失望"]]
+  },
+  "disappointment": {
+    "near": [["frustration","n. 挫折感","disappointment 偏『期望落空』；frustration 偏『受阻的煩躁』"]],
+    "gram": "可不可數：to one's disappointment（令某人失望的是，不可數）；a disappointment（令人失望的人事物，可數）。",
+    "ext": "to sb's disappointment 放句首，寫作轉折好用。",
+    "phr": [["to one's disappointment","令某人失望的是"]]
+  },
+  "personally": {
+    "near": [["in person","片語 親自","personally 可指『就個人而言』或『親自』；in person 只指『本人到場』"]],
+    "gram": "句子副詞：Personally, I think…（就我個人而言）。也指『親自』：I'll handle it personally.",
+    "ext": "Don't take it personally.＝別往心裡去（別當成針對你）。",
+    "phr": [["Personally, …","就我個人而言，……"],["take sth personally","把……當成針對自己"]]
+  },
+  "personal": {
+    "near": [["personnel","n. 全體員工","★ 拼法像、重音不同：personal 個人的（重音在前）；personnel 人員（重音在後）"]],
+    "gram": "形容詞：personal information／opinion。相反概念 public／professional。",
+    "ext": "It's nothing personal.＝不是針對你。",
+    "phr": [["personal information","個人資料"],["a personal opinion","個人意見"]]
+  },
+  "in fact": {
+    "near": [["actually","adv. 其實","in fact 與 actually 近義，常用來補充或糾正"]],
+    "gram": "連接副詞，放句首加逗號：In fact, …。用來加強或修正前句。",
+    "ext": "進一步強調可用 as a matter of fact（事實上）。",
+    "phr": [["In fact, …","事實上，……"]]
+  },
+  "go through": {
+    "near": [["go over","片語 複習、仔細檢查","go through 偏『從頭到尾經歷/讀過』；go over 偏『複習、再看一遍』"]],
+    "gram": "片語動詞：go through sth（徹底讀過、經歷、搜查）。受詞可放後。",
+    "ext": "也指『經歷（困難）』：go through a hard time。",
+    "phr": [["go through the details","逐一檢視細節"],["go through a hard time","經歷難關"]]
+  },
+  "in case": {
+    "near": [["in case of","片語 萬一發生……","in case 後接子句；in case of 後接名詞：in case of fire"]],
+    "gram": "in case + 子句（以防……），子句用現在式表未來：Take an umbrella in case it rains.",
+    "ext": "(just) in case＝以防萬一（可單獨放句尾）。",
+    "phr": [["in case + 子句","以防……"],["(just) in case","以防萬一"]]
+  },
+  "in addition": {
+    "near": [["in addition to","片語 除了……之外（還）","in addition 單獨用（此外）；in addition to 後接名詞"]],
+    "gram": "連接副詞放句首：In addition, …（此外）。in addition to + N/Ving。",
+    "ext": "寫作加分連接詞，用來補充論點。",
+    "phr": [["In addition, …","此外，……"],["in addition to sth","除了……之外"]]
+  },
+  "hang out": {
+    "near": [["hang on","片語 稍等；抓緊","hang out 是『閒晃、相處』；hang on 是『稍等/抓緊』——別搞混"]],
+    "gram": "片語動詞（不及物）：hang out with sb（和某人出去玩）。",
+    "ext": "名詞 hangout＝常去的地方。",
+    "phr": [["hang out with sb","和某人出去玩"]]
+  },
+  "turn to": {
+    "near": [["turn into","片語 變成","turn to sb＝求助於某人；turn into＝變成——介系詞不同意思差很多"]],
+    "gram": "turn to sb (for help)＝向某人求助；turn to sth＝翻到（某頁）、訴諸於。",
+    "ext": "turn to drugs／alcohol＝（遇到困難時）染上……。",
+    "phr": [["turn to sb for help","向某人求助"]]
+  },
+  "take…personally": {
+    "near": [["take sth seriously","片語 認真看待","take sth personally＝把……當成針對自己（往心裡去）"]],
+    "gram": "固定搭配 take sth personally，受詞放中間：Don't take it personally.",
+    "ext": "常用否定提醒對方別介意。",
+    "phr": [["Don't take it personally.","別往心裡去"]]
+  }
+}

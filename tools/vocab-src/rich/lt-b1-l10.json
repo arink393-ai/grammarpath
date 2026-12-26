@@ -1,0 +1,170 @@
+{
+  "familiar": {
+    "near": [["familiar","adj. 熟悉的","注意兩種方向：A be familiar to B（A 對 B 來說熟悉）vs B be familiar with A（B 熟悉 A）"]],
+    "gram": "be familiar with sth（熟悉某物）；sth be familiar to sb（某物為某人所熟悉）。",
+    "ext": "look familiar＝看起來眼熟。",
+    "phr": [["be familiar with sth","熟悉某物"],["look familiar","看起來眼熟"]]
+  },
+  "urge": {
+    "near": [["urgent","adj. 緊急的","urge 動詞/名詞（催促/衝動）；urgent 形容詞"]],
+    "gram": "動詞 urge sb to do sth（力勸）；名詞 an urge to do sth（衝動）。",
+    "ext": "resist the urge＝忍住衝動。",
+    "phr": [["urge sb to do sth","力勸某人做某事"],["an urge to do sth","做……的衝動"]]
+  },
+  "strategy": {
+    "near": [["strategic","adj. 戰略的","strategy 名詞；strategic 形容詞"],["tactic","n. 戰術","strategy 偏『整體策略』；tactic 偏『具體戰術』"]],
+    "gram": "可數：a marketing strategy；a strategy for doing sth。",
+    "ext": "動詞 strategize＝制定策略。",
+    "phr": [["a marketing strategy","行銷策略"]]
+  },
+  "visible": {
+    "near": [["invisible","adj. 隱形的","相反詞：in- 否定"],["visual","adj. 視覺的","visible＝看得見的；visual＝與視覺有關的"]],
+    "gram": "形容詞：be visible to the eye（肉眼可見）。",
+    "ext": "clearly visible＝清晰可見。",
+    "phr": [["clearly visible","清晰可見"]]
+  },
+  "purchase": {
+    "near": [["buy","vt. 購買","purchase 較正式（書面/商務）；buy 一般口語"]],
+    "gram": "動詞/名詞：purchase sth；make a purchase（購買一次）。",
+    "ext": "proof of purchase＝購買證明。",
+    "phr": [["make a purchase","購物"]]
+  },
+  "profitable": {
+    "near": [["profit","n. 利潤","profitable 形容詞；profit 名詞/動詞"]],
+    "gram": "形容詞：a profitable business（有利可圖的生意）。",
+    "ext": "相反 unprofitable。",
+    "phr": [["a profitable business","賺錢的生意"]]
+  },
+  "profit": {
+    "near": [["benefit","n. 好處","profit 偏『（金錢）利潤』；benefit 偏『（廣義）好處/福利』"]],
+    "gram": "可數名詞（make a profit）或動詞（profit from sth＝從……獲益）。",
+    "ext": "non-profit＝非營利的。",
+    "phr": [["make a profit","獲利"],["profit from sth","從……獲益"]]
+  },
+  "similarly": {
+    "near": [["similar","adj. 相似的","similarly 副詞；similar 形容詞"]],
+    "gram": "連接副詞，放句首：Similarly, …（同樣地），用於類比。",
+    "ext": "寫作加分連接詞（表類比）。",
+    "phr": [["Similarly, …","同樣地，……"]]
+  },
+  "similar": {
+    "near": [["same","adj. 相同的","★ similar＝相似（不完全一樣）；same＝完全相同"]],
+    "gram": "be similar to sth（和……類似）——用 to，不用 as。",
+    "ext": "similar in size／style＝大小/風格相近。",
+    "phr": [["be similar to","和……相似"]]
+  },
+  "similarity": {
+    "near": [["difference","n. 差異","相反詞；similarity 相似處 ↔ difference 差異"]],
+    "gram": "可不可數：similarities between A and B；a similarity to sth。",
+    "ext": "bear a similarity to＝與……相似。",
+    "phr": [["similarities between","……之間的相似處"]]
+  },
+  "aim": {
+    "near": [["goal","n. 目標","aim 偏『意圖/瞄準』；goal 偏『最終目標』"]],
+    "gram": "動詞 aim to do sth／aim at sth；名詞 the aim of sth。",
+    "ext": "be aimed at＝（產品/活動）針對（某對象）。",
+    "phr": [["aim to do sth","目標是做……"],["be aimed at","針對……"]]
+  },
+  "impulse": {
+    "near": [["impulse","n. 衝動","impulse buy＝衝動購物；on impulse＝一時衝動"],["pulse","n. 脈搏","字根相同（推動）"]],
+    "gram": "可不可數：on (an) impulse（一時衝動）。形容詞 impulsive（衝動的）。",
+    "ext": "impulse buying＝衝動性消費（本課主題）。",
+    "phr": [["on impulse","一時衝動"],["an impulse buy","衝動購買的東西"]]
+  },
+  "display": {
+    "near": [["show","vt. 展示","display 偏『陳列、展出』，較正式"]],
+    "gram": "動詞/名詞：display goods；on display（展示中）。",
+    "ext": "a display of emotion＝情感的流露。",
+    "phr": [["on display","展示中"]]
+  },
+  "offer": {
+    "near": [["offer","n. 特價；vt. 提供","多義：名詞『（優惠）報價』；動詞『提供/提議』"]],
+    "gram": "offer sb sth＝offer sth to sb；offer to do sth（主動提議做）。名詞 on offer＝特價中。",
+    "ext": "a special offer＝特惠。",
+    "phr": [["offer to do sth","主動提議做……"],["a special offer","特惠"]]
+  },
+  "customer": {
+    "near": [["consumer","n. 消費者","customer＝（某商家的）顧客；consumer＝（整體）消費者"],["costumer","（罕）戲服師","注意別多打 o"]],
+    "gram": "可數：a regular customer（常客）。customer service＝客服。",
+    "ext": "The customer is always right.（顧客至上）。",
+    "phr": [["a regular customer","常客"],["customer service","客戶服務"]]
+  },
+  "advantage": {
+    "near": [["disadvantage","n. 缺點","相反詞：dis- 否定"]],
+    "gram": "可不可數：have an advantage over sb（勝過）；take advantage of（利用）。",
+    "ext": "take advantage of 有兩義：善用（機會）或佔便宜（人）。",
+    "phr": [["take advantage of","利用"],["an advantage over sb","勝過某人的優勢"]]
+  },
+  "eventually": {
+    "near": [["eventual","adj. 最終的","eventually 副詞；eventual 形容詞"],["finally","adv. 最後","近義；eventually 強調『歷經波折後終於』"]],
+    "gram": "副詞，放句首或句中：Eventually, she agreed.",
+    "ext": "≠ 字面『事件地』；意思是『最終』。",
+    "phr": [["Eventually, …","最終，……"]]
+  },
+  "eventual": {
+    "near": [["eventually","adv. 最終地","eventual 形容詞；eventually 副詞"]],
+    "gram": "形容詞修飾名詞：the eventual winner（最終的贏家）。",
+    "ext": "常搭 outcome／result／winner。",
+    "phr": [["the eventual outcome","最終結果"]]
+  },
+  "trap": {
+    "near": [["trip","n. 絆倒；旅行","字形近；trap 陷阱；trip 絆倒/旅程"]],
+    "gram": "名詞（fall into a trap）或動詞（be trapped＝被困住）。動詞變化 trapped。",
+    "ext": "a tourist trap＝坑觀光客的地方。",
+    "phr": [["fall into a trap","落入陷阱"],["be trapped","被困住"]]
+  },
+  "aware": {
+    "near": [["aware","adj. 意識到的","be aware of + 名詞；be aware that + 子句"],["beware","v. 當心","aware＝察覺到；beware＝小心（祈使）"]],
+    "gram": "be aware of sth／be aware that…（知道、意識到）。相反 unaware。",
+    "ext": "self-aware＝有自知之明的。",
+    "phr": [["be aware of sth","意識到某事"]]
+  },
+  "awareness": {
+    "near": [["aware","adj. 意識到的","awareness 名詞；aware 形容詞"]],
+    "gram": "不可數：raise awareness of sth（提高對……的意識）。",
+    "ext": "public awareness＝大眾意識。",
+    "phr": [["raise awareness of","提高對……的意識"]]
+  },
+  "clever": {
+    "near": [["smart","adj. 聰明的","近義；clever 偏『機靈、巧妙』，有時略帶『耍小聰明』"]],
+    "gram": "形容詞：a clever idea／trick。be clever at／with sth。",
+    "ext": "too clever by half＝自作聰明（英式）。",
+    "phr": [["a clever idea","巧妙的點子"]]
+  },
+  "be likely to": {
+    "near": [["be unlikely to","片語 不太可能","相反；likely ↔ unlikely"]],
+    "gram": "be likely to do sth＝可能會做……；It is likely that…（很可能……）。",
+    "ext": "程度副詞修飾：highly/most likely。",
+    "phr": [["be likely to do sth","可能會做某事"]]
+  },
+  "within (...) reach": {
+    "near": [["out of reach","片語 搆不到","相反：within reach（搆得到）↔ out of reach（搆不到）"]],
+    "gram": "within reach (of sth)＝在可及範圍內；也比喻『（目標）有望達成』。",
+    "ext": "within arm's reach＝伸手可及。",
+    "phr": [["within reach","在可及範圍內"],["out of reach","搆不到"]]
+  },
+  "line up": {
+    "near": [["line","n. 隊伍","line up＝排隊（動詞片語）；（英式常說 queue up）"]],
+    "gram": "不及物 line up（排隊）；及物 line sth up（把……排好/安排妥）。",
+    "ext": "have sth lined up＝已安排好某事。",
+    "phr": [["line up","排隊"]]
+  },
+  "take advantage of": {
+    "near": [["make use of","片語 利用","take advantage of 可褒（善用機會）可貶（佔便宜）；make use of 中性"]],
+    "gram": "固定片語後接名詞：take advantage of the opportunity。",
+    "ext": "take advantage of sb＝佔某人便宜/利用某人。",
+    "phr": [["take advantage of an opportunity","把握機會"]]
+  },
+  "set up": {
+    "near": [["set off","片語 出發；引發","set up＝設立/架設；set off＝出發/引爆——別混"]],
+    "gram": "可分片語動詞：set up a company／a tent（設立/架設）。名詞 setup＝設置/配置。",
+    "ext": "口語 set sb up＝陷害某人/幫某人牽線。",
+    "phr": [["set up a company","創立公司"]]
+  },
+  "start off": {
+    "near": [["start out","片語 起步","start off 與 start out 近義（一開始/出發）"]],
+    "gram": "片語動詞（不及物為主）：start off by doing sth（一開始先做）。",
+    "ext": "常用於敘述開頭。",
+    "phr": [["start off by doing sth","一開始先做……"]]
+  }
+}

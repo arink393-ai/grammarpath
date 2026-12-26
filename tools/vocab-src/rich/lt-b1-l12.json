@@ -1,0 +1,146 @@
+{
+  "director": {
+    "near": [["direct","vt. 導演；adj. 直接的","director 名詞（導演/主管）；direct 動詞/形容詞"]],
+    "gram": "可數：a film director；a company director（董事）。",
+    "ext": "board of directors＝董事會。",
+    "phr": [["a film director","電影導演"]]
+  },
+  "documentary": {
+    "near": [["document","n. 文件","documentary＝紀錄片；document＝文件"]],
+    "gram": "可數名詞/形容詞：a documentary about/on sth（關於……的紀錄片）。",
+    "ext": "a nature documentary＝自然生態紀錄片。",
+    "phr": [["a documentary about sth","關於……的紀錄片"]]
+  },
+  "industry": {
+    "near": [["industrial","adj. 工業的","industry 名詞；industrial 形容詞"],["industrious","adj. 勤勉的","★ 別混：industrial 工業的；industrious 勤勉的"]],
+    "gram": "可不可數：the film industry（電影業）；heavy industry（重工業）。",
+    "ext": "the tourism industry＝觀光業。",
+    "phr": [["the film industry","電影產業"]]
+  },
+  "photographer": {
+    "near": [["photograph","n. 照片","photographer＝攝影師（人，重音 /fəˈtɒɡrəfər/）；photograph＝照片（重音在前）"]],
+    "gram": "可數：a wildlife photographer。字族 photograph／photography／photographer 重音各不同。",
+    "ext": "photography＝攝影（這門技術/藝術）。",
+    "phr": [["a wildlife photographer","野生動物攝影師"]]
+  },
+  "capture": {
+    "near": [["catch","vt. 抓住","capture 偏『捕捉（畫面/瞬間）、擄獲』，較正式"]],
+    "gram": "及物：capture a moment（捕捉瞬間）、capture sb's attention（吸引注意）。",
+    "ext": "capture the beauty of sth＝捕捉……之美。",
+    "phr": [["capture a moment","捕捉瞬間"]]
+  },
+  "proof": {
+    "near": [["prove","vt. 證明","proof 名詞；prove 動詞"],["evidence","n. 證據","proof 偏『（確鑿的）證明』；evidence 偏『（支持的）證據』"]],
+    "gram": "多為不可數：proof of sth（……的證明）。形容詞字尾 -proof＝防……的（waterproof）。",
+    "ext": "proof of purchase＝購買證明。",
+    "phr": [["proof of sth","……的證明"]]
+  },
+  "damage": {
+    "near": [["damages","n. 賠償金","★ 單數 damage＝損害（不可數）；複數 damages＝（法律）損害賠償金"]],
+    "gram": "不可數名詞/及物動詞：cause damage to sth＝damage sth。",
+    "ext": "do (great) damage to＝對……造成（極大）傷害。",
+    "phr": [["cause damage to","對……造成損害"]]
+  },
+  "effect": {
+    "near": [["affect","vt. 影響","★ 超常考：effect 多為名詞『影響』；affect 多為動詞『影響』"]],
+    "gram": "可不可數：have an effect on sth（對……有影響）；take effect（生效）。",
+    "ext": "side effect＝副作用；in effect＝實際上/生效中。",
+    "phr": [["have an effect on","對……有影響"],["take effect","生效"]]
+  },
+  "conservation": {
+    "near": [["conversation","n. 對話","★ 字母順序超像：conservation 保育；conversation 對話"]],
+    "gram": "不可數：wildlife conservation（野生動物保育）；energy conservation（節能）。",
+    "ext": "動詞 conserve（保育/節省）。",
+    "phr": [["wildlife conservation","野生動物保育"]]
+  },
+  "record": {
+    "near": [["recorder","n. 錄音機；直笛","record＝記錄/紀錄；recorder＝錄音裝置/直笛"]],
+    "gram": "動詞 /rɪˈkɔːrd/（記錄）；名詞 /ˈrekɔːrd/（紀錄、唱片），重音不同。break a record＝破紀錄。",
+    "ext": "track record＝（過往）實績；on record＝有案可查。",
+    "phr": [["break a record","打破紀錄"],["set a record","創下紀錄"]]
+  },
+  "disaster": {
+    "near": [["disastrous","adj. 災難性的","disaster 名詞；disastrous 形容詞"]],
+    "gram": "可數：a natural disaster（天災）。口語也指『大災難、糟透的事』。",
+    "ext": "a recipe for disaster＝註定會出事的做法。",
+    "phr": [["a natural disaster","天災"]]
+  },
+  "bury": {
+    "near": [["berry","n. 莓果","★ 同音 /ˈberi/：bury 埋；berry 莓果"]],
+    "gram": "及物：bury sth（埋）。過去式 buried。be buried in work＝埋首工作。",
+    "ext": "bury one's head in the sand＝逃避現實（鴕鳥心態）。",
+    "phr": [["be buried in","埋在……之中"]]
+  },
+  "shed": {
+    "near": [["shred","vt. 撕碎","拼法差一字母；shed（流下/脫落）；shred（切碎）"]],
+    "gram": "及物，三態同形 shed-shed-shed：shed tears（流淚）、shed light on（使明朗）。",
+    "ext": "shed light on sth＝使某事更清楚（寫作好用）。",
+    "phr": [["shed tears","落淚"],["shed light on","使……明朗"]]
+  },
+  "prevent": {
+    "near": [["avoid","vt. 避免","★ prevent＝阻止（某事發生）；avoid＝（自己）避開"]],
+    "gram": "prevent sb/sth from doing sth（阻止……做）——注意 from + Ving。",
+    "ext": "Prevention is better than cure.（預防勝於治療）。",
+    "phr": [["prevent sb from doing sth","阻止某人做某事"]]
+  },
+  "tragedy": {
+    "near": [["comedy","n. 喜劇","相反類型：tragedy 悲劇 ↔ comedy 喜劇"]],
+    "gram": "可不可數：a terrible tragedy（一樁悲劇）。形容詞 tragic（悲慘的）。",
+    "ext": "戲劇類型，也指現實『慘劇』。",
+    "phr": [["a terrible tragedy","一場慘劇"]]
+  },
+  "masterpiece": {
+    "near": [["master","n. 大師；vt. 精通","masterpiece＝傑作；master＝大師/精通"]],
+    "gram": "可數：a masterpiece of art。",
+    "ext": "由 master（大師）+ piece（作品）組成。",
+    "phr": [["a masterpiece of art","藝術傑作"]]
+  },
+  "scenery": {
+    "near": [["scene","n. 場景","★ scenery＝風景（不可數，整體）；scene＝（單一）場景/現場"]],
+    "gram": "不可數：beautiful scenery（不說 a scenery／sceneries）。",
+    "ext": "enjoy the scenery＝欣賞風景。",
+    "phr": [["beautiful scenery","美麗的風景"]]
+  },
+  "impact": {
+    "near": [["effect","n. 影響","impact 偏『（強烈、重大的）衝擊/影響』；effect 一般影響"]],
+    "gram": "名詞 /ˈɪmpækt/（have an impact on）；動詞 /ɪmˈpækt/（impact on sth），重音不同。",
+    "ext": "make an impact＝產生重大影響。",
+    "phr": [["have an impact on","對……有重大影響"]]
+  },
+  "grateful": {
+    "near": [["thankful","adj. 感激的","近義；grateful 較正式，常 grateful to sb for sth"],["greatful","（拼錯）","正確是 grateful（grat- 而非 great-）"]],
+    "gram": "be grateful to sb for sth（為某事感激某人）。",
+    "ext": "I'd be grateful if you could…＝（客氣請求）若您能……我將感激。",
+    "phr": [["be grateful to sb for sth","為某事感激某人"]]
+  },
+  "start out": {
+    "near": [["start off","片語 開始","近義（起步/出發）"],["end up","片語 最後變成","對照：start out（一開始）… end up（最後）…"]],
+    "gram": "片語動詞：start out as sth（起初是……）；start out to do sth。",
+    "ext": "常與 end up 對照使用，描述轉變。",
+    "phr": [["start out as","起初是……"]]
+  },
+  "no longer": {
+    "near": [["not…any longer","片語 不再","no longer＝not…any longer；no longer 較正式，放動詞前"]],
+    "gram": "no longer 放一般動詞前、be 動詞後：He no longer works here.／is no longer here.",
+    "ext": "= not…anymore。",
+    "phr": [["no longer","不再"]]
+  },
+  "on the contrary": {
+    "near": [["on the other hand","片語 另一方面","★ on the contrary＝（反駁）正好相反；on the other hand＝（並列）另一方面"]],
+    "gram": "連接副詞，放句首，用來否定前句、提出相反事實。",
+    "ext": "It's not boring; on the contrary, it's fascinating.",
+    "phr": [["On the contrary, …","正好相反，……"]]
+  },
+  "tear at one’s heart": {
+    "near": [["break one's heart","片語 使心碎","近義；tear at one's heart＝揪心、使傷心欲絕"]],
+    "gram": "固定意象片語：The sad story tore at my heart.（過去式 tore）。",
+    "ext": "注意 tear 動詞 /ter/（撕）vs 名詞 /tɪr/（眼淚）發音不同。",
+    "phr": [["tear at one's heart","使某人揪心"]]
+  },
+  "pay off": {
+    "near": [["pay back","片語 償還；報復","pay off＝（努力）有回報/還清（債）；pay back＝還錢/報復"]],
+    "gram": "不及物『有回報』：Hard work pays off.；及物『還清』：pay off a loan。",
+    "ext": "Your efforts will pay off.＝你的努力會有回報。",
+    "phr": [["Hard work pays off.","努力終有回報"],["pay off a loan","還清貸款"]]
+  }
+}
