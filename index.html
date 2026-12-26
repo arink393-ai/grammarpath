@@ -15000,7 +15000,8 @@ async function renderNL321(dateKey){
   const card = it => `<article class="nl-card">
       <div class="nl-head"><span class="nl-date">📅 ${md(it.date)}（週四）</span>
         <h2>${esc(it.title)}</h2><div class="nl-zh">${esc(it.zh)}</div>
-        <a class="btn btn-primary nl-read" href="${it.url}" target="_blank" rel="noopener">閱讀英文全文 jamesclear.com ↗</a></div>
+        <a class="btn btn-primary nl-read" href="${it.url}" target="_blank" rel="noopener">閱讀英文全文 jamesclear.com ↗</a>
+        <button type="button" class="btn nl-read" onclick="nlPrintCopy('${it.date}')">🖨 列印抄寫單（橫式 A4）</button></div>
       <section class="nl-sec"><h3><span class="nl-num">3</span> Ideas 三個想法 <small>（導讀摘要，非原文）</small></h3>
         <ol>${it.ideas.map(x=>`<li><div class="nl-en">${esc(x.en)} <button class="nl-say" onclick="speak(${esc(JSON.stringify(x.en))}, .9)" aria-label="朗讀">🔊</button></div><div class="nl-zh2">${esc(x.zh)}</div></li>`).join("")}</ol></section>
       <section class="nl-sec"><h3><span class="nl-num">2</span> Quotes 兩句名言 <small>（誰說的・重點）</small></h3>
@@ -15024,6 +15025,55 @@ async function renderNL321(dateKey){
     <p class="nl-note">📰 本頁為教學導讀：重點摘要、單字與題目由本站以自己的話整理，不是電子報原文。3-2-1 電子報與原文著作權屬 James Clear 所有，請至 <a href="https://jamesclear.com/3-2-1" target="_blank" rel="noopener">jamesclear.com/3-2-1</a> 閱讀全文與訂閱。</p>
   </div>`;
   window.scrollTo(0,0);
+}
+
+/* 🖨 3-2-1 抄寫單: one A4-landscape page per issue — the issue on the left, handwriting lines on the right, row by row.
+   Works for every issue in newsletter/321.json: a row's share of the page is its number of lines (from the length of
+   the English), so the page is always full and all lines are equally high. */
+const NL_COPY_CSS = `
+#pv-print-preview .pv-doc .sheet.nlcp{width:297mm;max-width:none;height:210mm;padding:9mm 10mm 7mm;display:flex;flex-direction:column;overflow:hidden}
+#pv-print-preview .pv-doc .sheet.nlcp .name-row{margin:0 0 2.5mm;padding:1.6mm 3mm;gap:12mm}
+#pv-print-preview .pv-doc .sheet.nlcp h1{font-size:14pt;line-height:1.2;margin:0 0 .6mm}
+#pv-print-preview .pv-doc .sheet.nlcp>.sub{font-size:8.5pt;line-height:1.35;margin:0 0 2mm}
+.nlcp .nc-row{display:grid;grid-template-columns:1fr 1fr;min-height:0;border-top:1px solid #E6D6C4}
+.nlcp .nc-cols{flex:none;border:0;font:700 9pt system-ui,sans-serif;color:#7A5B49}
+.nlcp .nc-cols>*{background:#FBF3E8;padding:1mm 3mm}
+.nlcp .nc-l{padding:1.6mm 4mm 1mm 0;display:flex;gap:2.5mm;min-width:0}
+.nlcp .nc-r{padding:0 0 1.2mm 4mm;border-left:1.5px solid #D9B08F;display:flex;flex-direction:column;min-width:0}
+.nlcp .nc-n{flex:none;width:6mm;height:6mm;border-radius:50%;background:#B4623B;color:#fff;display:grid;place-items:center;font:700 9pt system-ui,sans-serif}
+.nlcp .nc-en{font:500 11pt/1.35 Georgia,'Times New Roman',serif;color:#111}
+.nlcp .nc-zh{font-size:8.5pt;line-height:1.45;color:#555;margin-top:.5mm}
+.nlcp .nc-line{flex:1;border-bottom:1px solid #9C9189}
+.nlcp .nc-tip{flex:.5;padding-top:1mm;font-size:7.5pt;line-height:1.2;color:#8A6A55}
+.nlcp .nc-words{display:grid;grid-template-columns:1fr 1fr;gap:.2mm 4mm;font-size:8pt;line-height:1.3;color:#444;flex:1}
+.nlcp .nc-words b{font:700 9pt/1.3 Georgia,serif;color:#111}
+.nlcp .nc-wl{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
+.nlcp .nc-wl span{border-bottom:1px solid #9C9189;display:flex;align-items:flex-end;font-size:7.5pt;color:#8A6A55}
+.nlcp .nc-src{flex:none;border-top:1px solid #E6D6C4;padding-top:1mm;font-size:7pt;line-height:1.3;color:#777}
+#pv-print-preview.ink-saving .sheet.nlcp *{background:transparent!important}
+@media print{#pv-print-preview .pv-doc .sheet.nlcp{width:297mm;height:209.5mm;margin:0;padding:9mm 10mm 7mm;zoom:1!important}}`;
+function nlPrintCopy(dateKey){
+  const it = (NL321||[]).find(x=>x.date===dateKey); if(!it) return;
+  const d = it.date.split("-").map(Number).join("/");
+  const lines = t => Math.max(3, Math.ceil(t.length / 42));            // about 42 handwritten letters fit one line
+  const row = (n, left, right) => `<div class="nc-row" style="flex:${n} 1 0">${left}<div class="nc-r">${right}</div></div>`;
+  const rule = n => '<div class="nc-line"></div>'.repeat(n);
+  const copy = (mark, x) => { const n = lines(x.en);
+    return row(n, `<div class="nc-l"><span class="nc-n">${mark}</span><div><div class="nc-en">${esc(x.en)}</div><div class="nc-zh">${esc(x.zh)}</div></div></div>`, rule(n)); };
+  const body = `<section class="sheet nlcp"><div class="dn">Name</div>
+    <h1>${esc(it.title)}</h1>
+    <div class="sub">James Clear 3-2-1 週報導讀 · ${d} · ${esc(it.zh)}</div>
+    <div class="nc-row nc-cols"><span>📬 週報內容 Read</span><span>✍️ 抄寫 Copy</span></div>
+    ${it.ideas.map((x,i)=>copy(i+1, x)).join("")}
+    ${row(3.5, `<div class="nc-l"><span class="nc-n">“</span><div>${it.quotes.map(q=>`<div class="nc-zh"><b>${esc(q.who)}</b>：${esc(q.zh)}</div>`).join("")}</div></div>`,
+      `<span class="nc-tip">到官網全文找出這兩句名言的英文原句，挑一句抄下來：</span>${rule(3)}`)}
+    ${copy("?", it.question)}
+    ${row(3, `<div class="nc-l"><span class="nc-n">Aa</span><div class="nc-words">${it.vocab.map((v,i)=>`<span>${i+1}. <b>${esc(v[0])}</b> ${esc(v[1])} ${esc(v[2])}</span>`).join("")}</div></div>`,
+      `<div class="nc-wl">${it.vocab.map((v,i)=>`<span>${i+1}.</span>`).join("")}</div>`)}
+    <div class="nc-src">全文 ${esc(it.url.replace(/^https?:\/\//,""))} ｜ 左欄為本站自寫的導讀摘要，不是電子報原文；3-2-1 電子報著作權屬 James Clear 所有。</div></section>`;
+  printPreview({title:`3-2-1 抄寫單 ${it.date}`, hint:"橫式 A4 一張；手機或平板若印成直式，請在列印視窗選「橫向」", body, css:NL_COPY_CSS, page:"0", size:"A4 landscape"});
+  const sh = document.querySelector("#pv-print-preview .nlcp");         // small screens: shrink the whole page to fit
+  sh.style.zoom = Math.min(1, (document.documentElement.clientWidth - 24) / 1123);
 }
 
 /* 📅 one week: ⭐ weekly highlight + Monday–Sunday, one reading per day */
