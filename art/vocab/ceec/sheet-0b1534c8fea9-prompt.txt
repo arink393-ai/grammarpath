@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: shark (n.); meaning: 鯊魚; example: Sharks live in the ocean.; 鯊魚住在海洋裡。
+Cell 2: contact (n./v.); meaning: 聯絡；接觸; example: Please contact me if you have any questions.; 有任何問題請跟我聯絡。
+Cell 3: leaf (n.); meaning: 葉子; example: A leaf fell from the tree.; 一片葉子從樹上掉下來。
+Cell 4: manage (v.); meaning: 管理；設法做到; example: She manages a team of ten people.; 她管理一個十人的團隊。
+Cell 5: lens (n.); meaning: 鏡片；鏡頭; example: I wear contact lenses.; 我戴隱形眼鏡。
+Cell 6: technology (n.); meaning: 科技; example: Technology changes how we learn.; 科技改變了我們學習的方式。
+Cell 7: anger (n.); meaning: 憤怒; example: He shouted in anger.; 他憤怒地大叫。
+Cell 8: effect (n.); meaning: 影響；效果; example: The medicine had a quick effect.; 這個藥很快就見效了。
+Cell 9: peach (n.); meaning: 桃子; example: Peaches are sweet and juicy.; 桃子又甜又多汁。
+Cell 10: sheet (n.); meaning: 床單；一張; example: Please give me a sheet of paper.; 請給我一張紙。
+Cell 11: purpose (n.); meaning: 目的; example: What is the purpose of your visit?; 你來訪的目的是什麼？
+Cell 12: upload (v.); meaning: 上傳; example: I uploaded the photos to the Internet.; 我把照片上傳到網路。

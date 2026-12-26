@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: message (n.); meaning: 訊息; example: I'll send you a message.; 我會傳訊息給你。
+Cell 2: flat (adj./n.); meaning: 平的；公寓; example: The road is long and flat.; 這條路又長又平。
+Cell 3: connection (n.); meaning: 連接；關係; example: The Wi-Fi connection is slow.; 無線網路連線很慢。
+Cell 4: confident (adj.); meaning: 有信心的; example: She is confident about the test.; 她對考試很有信心。
+Cell 5: instance (n.); meaning: 例子; example: For instance, cats and dogs are pets.; 例如，貓和狗都是寵物。
+Cell 6: beer (n.); meaning: 啤酒; example: My dad drinks beer sometimes.; 我爸爸有時喝啤酒。
+Cell 7: victory (n.); meaning: 勝利; example: Our team celebrated the victory.; 我們隊慶祝勝利。
+Cell 8: income (n.); meaning: 收入; example: His income is not high.; 他的收入不高。
+Cell 9: form (n./v.); meaning: 表格；形式；形成; example: Please fill out this form.; 請填寫這張表格。
+Cell 10: print (v.); meaning: 列印；印刷; example: Please print this page.; 請印出這一頁。
+Cell 11: cereal (n.); meaning: 穀片; example: I eat cereal with milk for breakfast.; 我早餐吃穀片配牛奶。
+Cell 12: likely (adj.); meaning: 可能的; example: It is likely to rain tomorrow.; 明天可能會下雨。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pajamas (n.); meaning: 睡衣; example: He is still in his pajamas.; 他還穿著睡衣。
+Cell 2: eagle (n.); meaning: 老鷹; example: The eagle flew high in the sky.; 老鷹在天空高飛。
+Cell 3: soft (adj.); meaning: 柔軟的；輕柔的; example: This pillow is very soft.; 這個枕頭很軟。
+Cell 4: elder (adj.); meaning: 年長的; example: My elder sister is a nurse.; 我姊姊是護理師。
+Cell 5: speed (n.); meaning: 速度; example: The car was going at high speed.; 那輛車以高速行駛。
+Cell 6: waiter (n.); meaning: 服務生; example: The waiter brought us the menu.; 服務生拿菜單給我們。
+Cell 7: supply (n./v.); meaning: 供應; example: The school supplies free lunch.; 學校提供免費午餐。
+Cell 8: former (adj.); meaning: 以前的；前者; example: He is a former teacher.; 他以前是老師。
+Cell 9: castle (n.); meaning: 城堡; example: The king lived in a castle.; 國王住在城堡裡。
+Cell 10: weight (n.); meaning: 重量；體重; example: What's your weight?; 你體重多少？
+Cell 11: balance (n./v.); meaning: 平衡；餘額; example: It is hard to balance work and family.; 很難兼顧工作和家庭。
+Cell 12: pan (n.); meaning: 平底鍋; example: Fry the eggs in a pan.; 用平底鍋煎蛋。
