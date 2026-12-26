@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: candidate (n.); meaning: 候選人；應徵者; example: There are three candidates for mayor.; 有三位市長候選人。
+Cell 2: profitable (adj.); meaning: 有利可圖的; example: The business is very profitable.; 這門生意很賺錢。
+Cell 3: appreciation (n.); meaning: 感激；欣賞; example: She showed her appreciation with a gift.; 她送禮表達感謝。
+Cell 4: functional (adj.); meaning: 功能性的; example: The kitchen is small but functional.; 廚房雖小但很實用。
+Cell 5: gallery (n.); meaning: 美術館；畫廊; example: We visited an art gallery.; 我們參觀了一間美術館。
+Cell 6: obstacle (n.); meaning: 障礙; example: Lack of money is the biggest obstacle.; 缺錢是最大的障礙。
+Cell 7: refund (n./v.); meaning: 退款; example: Can I get a refund?; 我可以退款嗎？
+Cell 8: drowsy (adj.); meaning: 昏昏欲睡的; example: This medicine may make you drowsy.; 這個藥可能會讓你想睡。
+Cell 9: impact (n./v.); meaning: 影響；衝擊; example: Technology has a big impact on our lives.; 科技對我們的生活影響很大。
+Cell 10: circular (adj.); meaning: 圓形的; example: The table is circular.; 這張桌子是圓的。
+Cell 11: pronunciation (n.); meaning: 發音; example: Her English pronunciation is good.; 她的英文發音很好。
+Cell 12: reception (n.); meaning: 接待處；歡迎會; example: Please ask at reception.; 請到櫃台詢問。

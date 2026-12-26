@@ -35953,6 +35953,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "gracious": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "親切的；有禮的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "interaction": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "互動",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "genuine": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "真正的；真誠的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pest": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "害蟲",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "remedy": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "治療法；補救",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sightseeing": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "觀光",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "margin": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "頁邊空白；差額",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prosperity": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "繁榮",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "messy": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "凌亂的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "concentration": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "專注力",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "loyal": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "忠誠的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "paw": {
+      "file": "art/vocab/ceec/sheet-a795a57461b1.webp",
+      "status": "reviewed",
+      "alt": "爪子",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "candidate": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "候選人；應徵者",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "profitable": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "有利可圖的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "appreciation": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "感激；欣賞",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "functional": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "功能性的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gallery": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "美術館；畫廊",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obstacle": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "障礙",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refund": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "退款",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "drowsy": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "昏昏欲睡的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "impact": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "影響；衝擊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "circular": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "圓形的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pronunciation": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "發音",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reception": {
+      "file": "art/vocab/ceec/sheet-ee5266f404e1.webp",
+      "status": "reviewed",
+      "alt": "接待處；歡迎會",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "habitual": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "習慣性的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recall": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "回想",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "severe": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "嚴重的；嚴厲的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tremendous": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "巨大的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pregnancy": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "懷孕",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "correspond": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "符合；通信",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "craft": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "工藝",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "manufacturer": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "製造商",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "maturity": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "成熟",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "composer": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "作曲家",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mild": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "溫和的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "otherwise": {
+      "file": "art/vocab/ceec/sheet-681391218ad1.webp",
+      "status": "reviewed",
+      "alt": "否則",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spare": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "空閒的；備用的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gratitude": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "感激",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dread": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "懼怕",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "demand": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "要求；需求",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "informative": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "資訊豐富的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "curse": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "詛咒",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "harsh": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "嚴厲的；惡劣的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gene": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "基因",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grief": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "悲傷",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "largely": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "主要地",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "percentage": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "百分比",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elastic": {
+      "file": "art/vocab/ceec/sheet-44147f43eb88.webp",
+      "status": "reviewed",
+      "alt": "有彈性的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: spare (adj./v.); meaning: 空閒的；備用的; example: What do you do in your spare time?; 你空閒時做什麼？
+Cell 2: gratitude (n.); meaning: 感激; example: She expressed her gratitude to the doctor.; 她向醫生表達了感激之意。
+Cell 3: dread (v./n.); meaning: 懼怕; example: I dread going to the dentist.; 我很怕看牙醫。
+Cell 4: demand (n./v.); meaning: 要求；需求; example: There is a high demand for this product.; 這項產品的需求很高。
+Cell 5: informative (adj.); meaning: 資訊豐富的; example: The lecture was very informative.; 這場演講資訊非常豐富。
+Cell 6: curse (n./v.); meaning: 詛咒; example: The witch put a curse on the princess.; 女巫對公主下了詛咒。
+Cell 7: harsh (adj.); meaning: 嚴厲的；惡劣的; example: The weather in winter is harsh.; 冬天的天氣很惡劣。
+Cell 8: gene (n.); meaning: 基因; example: Eye color is decided by genes.; 眼睛的顏色由基因決定。
+Cell 9: grief (n.); meaning: 悲傷; example: She was full of grief.; 她充滿悲傷。
+Cell 10: largely (adv.); meaning: 主要地; example: The success was largely due to her.; 成功主要歸功於她。
+Cell 11: percentage (n.); meaning: 百分比; example: A large percentage of students have phones.; 大部分學生都有手機。
+Cell 12: elastic (adj./n.); meaning: 有彈性的; example: This material is elastic.; 這種材料有彈性。

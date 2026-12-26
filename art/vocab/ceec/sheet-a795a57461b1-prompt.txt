@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gracious (adj.); meaning: 親切的；有禮的; example: She was a gracious host.; 她是一位親切的主人。
+Cell 2: interaction (n.); meaning: 互動; example: Social interaction is important for children.; 社交互動對孩子很重要。
+Cell 3: genuine (adj.); meaning: 真正的；真誠的; example: This bag is made of genuine leather.; 這個包包是真皮做的。
+Cell 4: pest (n.); meaning: 害蟲; example: Farmers use chemicals to kill pests.; 農夫用化學藥劑殺害蟲。
+Cell 5: remedy (n.); meaning: 治療法；補救; example: Ginger tea is a good remedy for colds.; 薑茶是治感冒的好方法。
+Cell 6: sightseeing (n.); meaning: 觀光; example: We went sightseeing in Tokyo.; 我們在東京觀光。
+Cell 7: margin (n.); meaning: 頁邊空白；差額; example: Write your notes in the margin.; 把筆記寫在頁邊空白處。
+Cell 8: prosperity (n.); meaning: 繁榮; example: The country enjoyed years of prosperity.; 這個國家享有多年的繁榮。
+Cell 9: messy (adj.); meaning: 凌亂的; example: Your room is messy.; 你的房間好亂。
+Cell 10: concentration (n.); meaning: 專注力; example: Reading requires concentration.; 閱讀需要專注力。
+Cell 11: loyal (adj.); meaning: 忠誠的; example: Dogs are loyal to their owners.; 狗對主人很忠誠。
+Cell 12: paw (n.); meaning: 爪子; example: The cat licked its paw.; 貓舔了舔牠的爪子。
