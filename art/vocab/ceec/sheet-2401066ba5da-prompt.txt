@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: control (v./n.); meaning: 控制; example: You need to control your anger.; 你需要控制你的怒氣。
+Cell 2: brain (n.); meaning: 腦；頭腦; example: Sleep is important for the brain.; 睡眠對大腦很重要。
+Cell 3: musical (adj./n.); meaning: 音樂的；音樂劇; example: We watched a musical last night.; 我們昨晚看了一齣音樂劇。
+Cell 4: failure (n.); meaning: 失敗; example: Failure is the mother of success.; 失敗為成功之母。
+Cell 5: custom (n.); meaning: 習俗; example: It's a custom to eat mooncakes on Moon Festival.; 中秋節吃月餅是一種習俗。
+Cell 6: lap (n.); meaning: 大腿上方；（跑道）一圈; example: The cat sat on my lap.; 貓坐在我腿上。
+Cell 7: vote (v./n.); meaning: 投票; example: Who did you vote for?; 你投給誰？
+Cell 8: stick (n./v.); meaning: 棍子；黏貼; example: Stick the stamp on the envelope.; 把郵票貼在信封上。
+Cell 9: expense (n.); meaning: 費用；開支; example: Travel expenses will be paid by the company.; 差旅費由公司支付。
+Cell 10: stream (n.); meaning: 小溪; example: Fish swim in the stream.; 魚在小溪裡游。
+Cell 11: increase (v./n.); meaning: 增加; example: The price has increased.; 價格上漲了。
+Cell 12: cockroach (n.); meaning: 蟑螂; example: I'm afraid of cockroaches.; 我怕蟑螂。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gym (n.); meaning: 體育館；健身房; example: We have PE in the gym.; 我們在體育館上體育課。
+Cell 2: century (n.); meaning: 世紀; example: We live in the 21st century.; 我們生活在二十一世紀。
+Cell 3: sex (n.); meaning: 性別；性; example: Please write your name and sex.; 請寫下你的姓名和性別。
+Cell 4: exist (v.); meaning: 存在; example: Do ghosts exist?; 鬼真的存在嗎？
+Cell 5: vacation (n.); meaning: 假期; example: We went to Japan during summer vacation.; 我們暑假去了日本。
+Cell 6: peace (n.); meaning: 和平; example: Everyone wants peace.; 每個人都想要和平。
+Cell 7: deny (v.); meaning: 否認；拒絕; example: He denied breaking the window.; 他否認打破窗戶。
+Cell 8: beard (n.); meaning: 鬍子; example: My grandpa has a white beard.; 我爺爺有白鬍子。
+Cell 9: fries (n.); meaning: 薯條; example: I'd like a burger and fries.; 我要一個漢堡和薯條。
+Cell 10: display (n./v.); meaning: 展示；顯示; example: The shop displays new shoes in the window.; 這家店在櫥窗展示新鞋。
+Cell 11: brilliant (adj.); meaning: 傑出的；很棒的; example: That's a brilliant idea!; 那真是個好主意！
+Cell 12: wool (n.); meaning: 羊毛; example: This sweater is made of wool.; 這件毛衣是羊毛做的。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: swing (n./v.); meaning: 鞦韆；搖擺; example: The kids are playing on the swings.; 孩子們在盪鞦韆。
+Cell 2: secret (n.); meaning: 祕密; example: Can you keep a secret?; 你能保守祕密嗎？
+Cell 3: pork (n.); meaning: 豬肉; example: I don't eat pork.; 我不吃豬肉。
+Cell 4: succeed (v.); meaning: 成功; example: If you work hard, you will succeed.; 如果你努力，你就會成功。
+Cell 5: naughty (adj.); meaning: 頑皮的; example: The naughty boy broke the window.; 那個頑皮的男孩打破了窗戶。
+Cell 6: appetite (n.); meaning: 食慾; example: I have no appetite today.; 我今天沒有食慾。
+Cell 7: independent (adj.); meaning: 獨立的; example: She is very independent.; 她很獨立。
+Cell 8: instant (adj.); meaning: 立即的；即溶的; example: I had instant noodles for lunch.; 我午餐吃泡麵。
+Cell 9: tear (n.); meaning: 眼淚; example: Tears ran down her face.; 眼淚從她的臉頰流下。
+Cell 10: employer (n.); meaning: 雇主; example: My employer gave me a day off.; 我的老闆讓我放一天假。
+Cell 11: network (n.); meaning: 網路；網絡; example: The city has a good bus network.; 這座城市的公車路網很完善。
+Cell 12: ceiling (n.); meaning: 天花板; example: There is a lamp on the ceiling.; 天花板上有一盞燈。
