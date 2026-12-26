@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: analysis (n.); meaning: 分析; example: The analysis shows interesting results.; 分析顯示了有趣的結果。
+Cell 2: crush (v./n.); meaning: 壓碎；迷戀; example: Crush the garlic.; 把大蒜壓碎。
+Cell 3: invasion (n.); meaning: 入侵; example: The invasion began at dawn.; 入侵在黎明時展開。
+Cell 4: rage (n./v.); meaning: 盛怒; example: He was in a rage.; 他暴怒。
+Cell 5: timetable (n.); meaning: 時刻表; example: Check the train timetable.; 查看火車時刻表。
+Cell 6: divorce (n./v.); meaning: 離婚; example: Her parents got divorced.; 她的父母離婚了。
+Cell 7: counter (n.); meaning: 櫃台; example: Pay at the counter.; 在櫃台付款。
+Cell 8: singular (adj./n.); meaning: 單數的; example: "Child" is singular.; child 是單數。
+Cell 9: assistance (n.); meaning: 協助; example: Thank you for your assistance.; 謝謝你的協助。
+Cell 10: timid (adj.); meaning: 膽小的; example: The timid girl didn't speak.; 那個害羞的女孩沒說話。
+Cell 11: brutal (adj.); meaning: 殘忍的; example: It was a brutal attack.; 那是一次殘暴的攻擊。
+Cell 12: terror (n.); meaning: 恐怖; example: The children screamed in terror.; 孩子們驚恐地尖叫。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: canoe (n./v.); meaning: 獨木舟; example: We paddled a canoe on the lake.; 我們在湖上划獨木舟。
+Cell 2: diligence (n.); meaning: 勤勉; example: Her diligence paid off.; 她的勤奮得到了回報。
+Cell 3: economics (n.); meaning: 經濟學; example: She studies economics at university.; 她在大學讀經濟學。
+Cell 4: conductor (n.); meaning: 指揮；列車長; example: The conductor led the orchestra.; 指揮家帶領管弦樂團。
+Cell 5: championship (n.); meaning: 錦標賽；冠軍頭銜; example: Our team won the championship.; 我們隊贏得了冠軍。
+Cell 6: construction (n.); meaning: 建設；構造; example: The road is under construction.; 這條路正在施工。
+Cell 7: extend (v.); meaning: 延長；延伸; example: They extended the deadline.; 他們延長了截止日期。
+Cell 8: arise (v.); meaning: 出現；產生; example: Problems may arise at any time.; 問題隨時可能出現。
+Cell 9: blessing (n.); meaning: 祝福；幸事; example: Good health is a blessing.; 身體健康是一種福氣。
+Cell 10: depression (n.); meaning: 沮喪；憂鬱症; example: He suffered from depression.; 他罹患憂鬱症。
+Cell 11: maximum (adj./n.); meaning: 最大的；最大量; example: The maximum speed is 100 km/h.; 最高速限是時速一百公里。
+Cell 12: admiration (n.); meaning: 欽佩; example: I have great admiration for her.; 我非常欽佩她。

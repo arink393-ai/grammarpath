@@ -38257,6 +38257,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "canoe": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "獨木舟",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diligence": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "勤勉",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "economics": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "經濟學",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conductor": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "指揮；列車長",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "championship": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "錦標賽；冠軍頭銜",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "construction": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "建設；構造",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "extend": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "延長；延伸",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "arise": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "出現；產生",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blessing": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "祝福；幸事",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "depression": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "沮喪；憂鬱症",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "maximum": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "最大的；最大量",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "admiration": {
+      "file": "art/vocab/ceec/sheet-e4a8528a1557.webp",
+      "status": "reviewed",
+      "alt": "欽佩",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "learned": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "博學的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "associate": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "聯想；同事",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "photography": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "攝影",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prediction": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "預測",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "frame": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "框架；相框",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "finance": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "財務；資助",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "curve": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "曲線；彎道",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chemistry": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "化學",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "landscape": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "風景",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "household": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "家庭；家用的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "objective": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "目標；客觀的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "researcher": {
+      "file": "art/vocab/ceec/sheet-1656eb9f4d86.webp",
+      "status": "reviewed",
+      "alt": "研究員",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "analysis": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "分析",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crush": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "壓碎；迷戀",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "invasion": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "入侵",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rage": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "盛怒",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "timetable": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "時刻表",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "divorce": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "離婚",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "counter": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "櫃台",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "singular": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "單數的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assistance": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "協助",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "timid": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "膽小的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brutal": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "殘忍的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terror": {
+      "file": "art/vocab/ceec/sheet-fab93c6b72fe.webp",
+      "status": "reviewed",
+      "alt": "恐怖",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "abstract": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "抽象的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "absolute": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "絕對的；完全的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forbid": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "禁止",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "noble": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "高貴的；崇高的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "romance": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "愛情；浪漫",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surgeon": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "外科醫師",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "quarrel": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "爭吵",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "including": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "包括",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evaluate": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "評估",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "helicopter": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "直升機",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slogan": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "標語",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "theme": {
+      "file": "art/vocab/ceec/sheet-908542d247cb.webp",
+      "status": "reviewed",
+      "alt": "主題",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
