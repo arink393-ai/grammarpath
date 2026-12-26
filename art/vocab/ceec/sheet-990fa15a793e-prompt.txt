@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pioneer (n./v.); meaning: 先驅; example: He was a pioneer in computer science.; 他是電腦科學的先驅。
+Cell 2: injure (v.); meaning: 使受傷; example: He was injured in the accident.; 他在事故中受傷。
+Cell 3: conquer (v.); meaning: 征服；克服; example: You can conquer your fears.; 你可以克服恐懼。
+Cell 4: catalogue (n.); meaning: 目錄; example: Look through the catalogue.; 翻閱這本目錄。
+Cell 5: partnership (n.); meaning: 合夥關係; example: The two companies formed a partnership.; 兩家公司建立了合作關係。
+Cell 6: idle (adj.); meaning: 閒置的；懶散的; example: Don't stay idle all day.; 不要整天閒著。
+Cell 7: translate (v.); meaning: 翻譯; example: Can you translate this into English?; 你可以把這個翻成英文嗎？
+Cell 8: handwriting (n.); meaning: 筆跡; example: Your handwriting is beautiful.; 你的字很漂亮。
+Cell 9: classify (v.); meaning: 分類; example: Classify the words into nouns and verbs.; 把這些字分成名詞和動詞。
+Cell 10: isolation (n.); meaning: 孤立；隔離; example: He lived in isolation for years.; 他孤立地生活了好幾年。
+Cell 11: resign (v.); meaning: 辭職; example: He resigned from his job.; 他辭去了工作。
+Cell 12: professional (adj./n.); meaning: 專業的；專業人士; example: He is a professional photographer.; 他是職業攝影師。

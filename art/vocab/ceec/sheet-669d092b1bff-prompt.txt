@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: immigrant (n.); meaning: 移民; example: Many immigrants live in this city.; 這座城市住著很多移民。
+Cell 2: sincerity (n.); meaning: 真誠; example: I appreciate your sincerity.; 我很欣賞你的真誠。
+Cell 3: companion (n.); meaning: 同伴; example: The dog is my best companion.; 這隻狗是我最好的夥伴。
+Cell 4: desperate (adj.); meaning: 絕望的；極度渴望的; example: He was desperate for money.; 他急需用錢。
+Cell 5: species (n.); meaning: 物種; example: Many species are in danger.; 許多物種瀕臨危險。
+Cell 6: refugee (n.); meaning: 難民; example: Many refugees fled the war.; 許多難民逃離戰爭。
+Cell 7: damp (adj.); meaning: 潮濕的; example: The clothes are still damp.; 衣服還是濕濕的。
+Cell 8: translation (n.); meaning: 翻譯; example: I read the English translation.; 我讀的是英文譯本。
+Cell 9: shameful (adj.); meaning: 可恥的; example: Cheating is shameful.; 作弊是可恥的。
+Cell 10: gulf (n.); meaning: 海灣; example: The ship sailed into the gulf.; 船駛進了海灣。
+Cell 11: concentrate (v.); meaning: 專心; example: I can't concentrate with this noise.; 這噪音讓我無法專心。
+Cell 12: mercy (n.); meaning: 仁慈；憐憫; example: Show some mercy.; 發發慈悲吧。

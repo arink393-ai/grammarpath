@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: association (n.); meaning: 協會；關聯; example: He is a member of the teachers' association.; 他是教師協會的會員。
+Cell 2: identical (adj.); meaning: 完全相同的; example: The twins are identical.; 那對雙胞胎長得一模一樣。
+Cell 3: container (n.); meaning: 容器; example: Put the food in a container.; 把食物放進容器裡。
+Cell 4: grammatical (adj.); meaning: 文法的; example: This sentence is not grammatical.; 這個句子文法不正確。
+Cell 5: inflation (n.); meaning: 通貨膨脹; example: Inflation is making everything more expensive.; 通膨讓所有東西都變貴了。
+Cell 6: nevertheless (adv.); meaning: 然而; example: It was raining. Nevertheless, we went out.; 下著雨，然而我們還是出門了。
+Cell 7: artificial (adj.); meaning: 人造的; example: These flowers are artificial.; 這些花是人造的。
+Cell 8: blade (n.); meaning: 刀片；葉片; example: The blade of the knife is sharp.; 這把刀的刀刃很鋒利。
+Cell 9: violate (v.); meaning: 違反; example: He violated the rules.; 他違反了規定。
+Cell 10: refer (v.); meaning: 提到；參考; example: He referred to the book in his speech.; 他在演講中提到了那本書。
+Cell 11: applicant (n.); meaning: 申請者; example: There were 100 applicants for the job.; 有一百人應徵這份工作。
+Cell 12: gear (n.); meaning: 裝備；齒輪; example: Bring your camping gear.; 帶上你的露營裝備。
