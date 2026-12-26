@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: joint (adj./n.); meaning: 共同的；關節; example: My knee joint hurts.; 我的膝關節會痛。
+Cell 2: within (prep./adv.); meaning: 在…之內; example: Please reply within three days.; 請在三天內回覆。
+Cell 3: author (n.); meaning: 作者; example: Who is the author of this book?; 這本書的作者是誰？
+Cell 4: thought (n.); meaning: 想法; example: That's a good thought.; 那是個好想法。
+Cell 5: bar (n./v.); meaning: 酒吧；條；阻擋; example: I bought a chocolate bar.; 我買了一條巧克力。
+Cell 6: survive (v.); meaning: 存活; example: Only two people survived the accident.; 只有兩個人在事故中倖存。
+Cell 7: central (adj.); meaning: 中央的; example: The hotel is in central Taipei.; 這間飯店在台北市中心。
+Cell 8: steak (n.); meaning: 牛排; example: I'd like a steak, please.; 請給我一份牛排。
+Cell 9: coin (n.); meaning: 硬幣; example: I have some coins in my pocket.; 我口袋裡有一些硬幣。
+Cell 10: painting (n.); meaning: 畫作；繪畫; example: This painting is very famous.; 這幅畫非常有名。
+Cell 11: salty (adj.); meaning: 鹹的; example: The soup is too salty.; 這湯太鹹了。
+Cell 12: edition (n.); meaning: 版本; example: I bought the new edition of the dictionary.; 我買了新版的字典。

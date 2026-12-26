@@ -15217,6 +15217,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "official": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "官方的；官員",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "load": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "負載；裝載",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cancer": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "癌症",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rooster": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "公雞",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tax": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "稅",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "develop": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "發展",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swim": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "游泳",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "poem": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "詩",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mate": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "同伴；配偶",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prayer": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "祈禱",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suitable": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "適合的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "teapot": {
+      "file": "art/vocab/ceec/sheet-b9546f318b5a.webp",
+      "status": "reviewed",
+      "alt": "茶壺",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "measure": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "測量",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gentle": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "溫和的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "album": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "相簿；專輯",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "Internet": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "網際網路",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mango": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "芒果",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prison": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "監獄",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ink": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "墨水",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "novel": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "小說",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "protective": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "保護的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exit": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "出口",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hop": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "單腳跳；（兔子）跳",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bend": {
+      "file": "art/vocab/ceec/sheet-ff8fe75a3f5f.webp",
+      "status": "reviewed",
+      "alt": "彎曲；彎道",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "joint": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "共同的；關節",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "within": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "在…之內",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "author": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "作者",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thought": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "想法",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bar": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "酒吧；條；阻擋",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "survive": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "存活",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "central": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "中央的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "steak": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "牛排",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coin": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "硬幣",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "painting": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "畫作；繪畫",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "salty": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "鹹的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "edition": {
+      "file": "art/vocab/ceec/sheet-6d861a5e3698.webp",
+      "status": "reviewed",
+      "alt": "版本",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motion": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "動作；運動",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contain": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "包含",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reality": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "現實",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "instrument": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "樂器；儀器",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rude": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "無禮的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pain": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "疼痛",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "narrow": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "狹窄的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prize": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "獎品；獎項",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pose": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "擺姿勢；造成",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suggest": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "建議",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "arrow": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "箭；箭頭",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hero": {
+      "file": "art/vocab/ceec/sheet-554a4dde4662.webp",
+      "status": "reviewed",
+      "alt": "英雄",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

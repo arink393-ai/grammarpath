@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: motion (n.); meaning: 動作；運動; example: The car is in motion.; 車子正在移動。
+Cell 2: contain (v.); meaning: 包含; example: This drink contains a lot of sugar.; 這種飲料含有大量的糖。
+Cell 3: reality (n.); meaning: 現實; example: Her dream became a reality.; 她的夢想成真了。
+Cell 4: instrument (n.); meaning: 樂器；儀器; example: Can you play any instruments?; 你會演奏任何樂器嗎？
+Cell 5: rude (adj.); meaning: 無禮的; example: It's rude to interrupt people.; 打斷別人說話很沒禮貌。
+Cell 6: pain (n.); meaning: 疼痛; example: I have a pain in my back.; 我背痛。
+Cell 7: narrow (adj.); meaning: 狹窄的; example: The street is very narrow.; 這條街很窄。
+Cell 8: prize (n.); meaning: 獎品；獎項; example: She won first prize.; 她得了第一名。
+Cell 9: pose (v./n.); meaning: 擺姿勢；造成; example: Smoking poses a risk to health.; 抽菸對健康造成危害。
+Cell 10: suggest (v.); meaning: 建議; example: I suggest going by bus.; 我建議搭公車去。
+Cell 11: arrow (n.); meaning: 箭；箭頭; example: Follow the arrows to the exit.; 跟著箭頭走到出口。
+Cell 12: hero (n.); meaning: 英雄; example: He is my hero.; 他是我的英雄。
