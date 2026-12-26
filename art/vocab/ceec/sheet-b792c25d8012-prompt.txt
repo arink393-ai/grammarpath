@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: thirst (n.); meaning: 口渴; example: I drank water to quench my thirst.; 我喝水解渴。
+Cell 2: besides (adv./prep.); meaning: 此外；除了…之外（還）; example: Besides English, he speaks Japanese.; 除了英文，他還會說日文。
+Cell 3: audience (n.); meaning: 觀眾; example: The audience clapped loudly.; 觀眾大聲鼓掌。
+Cell 4: decrease (v./n.); meaning: 減少; example: The number of students has decreased.; 學生人數減少了。
+Cell 5: approve (v.); meaning: 贊成；批准; example: My parents don't approve of my plan.; 我父母不贊成我的計畫。
+Cell 6: verse (n.); meaning: 詩句；韻文; example: She read a verse from the poem.; 她朗讀了詩中的一節。
+Cell 7: pilot (n.); meaning: 飛行員; example: She wants to be a pilot.; 她想當飛行員。
+Cell 8: spray (v./n.); meaning: 噴灑; example: Spray some water on the plants.; 在植物上噴一些水。
+Cell 9: invent (v.); meaning: 發明; example: Who invented the light bulb?; 誰發明了電燈泡？
+Cell 10: painter (n.); meaning: 畫家; example: Van Gogh was a Dutch painter.; 梵谷是荷蘭畫家。
+Cell 11: lock (v./n.); meaning: 鎖; example: Don't forget to lock the door.; 別忘了鎖門。
+Cell 12: continent (n.); meaning: 大陸；洲; example: Asia is the largest continent.; 亞洲是最大的洲。

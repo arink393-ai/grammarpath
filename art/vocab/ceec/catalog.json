@@ -32497,6 +32497,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "thirst": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "口渴",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "besides": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "此外；除了…之外（還）",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "audience": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "觀眾",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "decrease": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "減少",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "approve": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "贊成；批准",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "verse": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "詩句；韻文",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pilot": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "飛行員",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spray": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "噴灑",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "invent": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "發明",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "painter": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "畫家",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lock": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "鎖",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "continent": {
+      "file": "art/vocab/ceec/sheet-b792c25d8012.webp",
+      "status": "reviewed",
+      "alt": "大陸；洲",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jewelry": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "珠寶（總稱）",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "navy": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "海軍",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jeep": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "吉普車",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bowling": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "保齡球",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "credit": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "信用；功勞",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "puppet": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "木偶",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "regional": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "地區的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plastic": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "塑膠",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mostly": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "大部分地",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "controller": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "控制器；管理員",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "costly": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "昂貴的；代價高的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pigeon": {
+      "file": "art/vocab/ceec/sheet-19360ad7cb85.webp",
+      "status": "reviewed",
+      "alt": "鴿子",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nest": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "巢",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strength": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "力量；優點",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "advise": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "建議；勸告",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "punch": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "用拳頭打",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beetle": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "甲蟲",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sometime": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "某個時候",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "locate": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "位於；找出",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thankful": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "感謝的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "golf": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "高爾夫球",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "visible": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "看得見的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "log": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "原木；登入",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skate": {
+      "file": "art/vocab/ceec/sheet-b7eb54085143.webp",
+      "status": "reviewed",
+      "alt": "溜冰",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "knot": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "結",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "buzz": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "嗡嗡聲",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fund": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "資金；基金",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "monthly": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "每月的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stable": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "穩定的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chimney": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "煙囪",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "designer": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "設計師",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mob": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "暴民；人群",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "joyful": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "快樂的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grasp": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "抓住；理解",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "laundry": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "待洗的衣物；洗衣店",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lollipop": {
+      "file": "art/vocab/ceec/sheet-ef15d25ef05e.webp",
+      "status": "reviewed",
+      "alt": "棒棒糖",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

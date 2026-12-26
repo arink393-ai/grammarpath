@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: jewelry (n.); meaning: 珠寶（總稱）; example: She likes to wear jewelry.; 她喜歡戴珠寶。
+Cell 2: navy (n.); meaning: 海軍; example: My uncle is in the navy.; 我叔叔在海軍服役。
+Cell 3: jeep (n.); meaning: 吉普車; example: We drove a jeep through the mountains.; 我們開吉普車穿越山區。
+Cell 4: bowling (n.); meaning: 保齡球; example: We went bowling last weekend.; 我們上週末去打保齡球。
+Cell 5: credit (n./v.); meaning: 信用；功勞; example: She deserves credit for the success.; 這次成功她功不可沒。
+Cell 6: puppet (n.); meaning: 木偶; example: The kids watched a puppet show.; 孩子們看了一場偶戲。
+Cell 7: regional (adj.); meaning: 地區的; example: This is a regional festival.; 這是一個地方性的節慶。
+Cell 8: plastic (n./adj.); meaning: 塑膠; example: Plastic bags are bad for the environment.; 塑膠袋對環境有害。
+Cell 9: mostly (adv.); meaning: 大部分地; example: The students are mostly girls.; 學生大部分是女生。
+Cell 10: controller (n.); meaning: 控制器；管理員; example: He picked up the game controller.; 他拿起了遊戲手把。
+Cell 11: costly (adj.); meaning: 昂貴的；代價高的; example: The mistake was costly.; 這個錯誤代價很高。
+Cell 12: pigeon (n.); meaning: 鴿子; example: Pigeons are in the park.; 公園裡有鴿子。
