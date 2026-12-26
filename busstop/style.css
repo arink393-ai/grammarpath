@@ -334,3 +334,35 @@ body.focus #tabbar { display: none; }
 .cf-vs { color: var(--muted); font-weight: 800; }
 .cf-note { margin: 9px 0 0; font-size: 14.5px; line-height: 1.6; color: var(--ink); }
 .cf-src { position: absolute; top: 12px; right: 13px; font-family: var(--mono); font-size: 11.5px; color: var(--muted); background: var(--card-2); border-radius: 7px; padding: 2px 7px; }
+.cf-print { display: inline-flex; align-items: center; gap: 7px; margin: 12px 0 0; border: 1.5px solid var(--line); background: var(--card-2); color: var(--ink); border-radius: var(--r-md); padding: 10px 16px; font-family: var(--body); font-size: 15px; font-weight: 700; cursor: pointer; }
+.cf-print:active { transform: scale(.97); }
+.cf-printhint { margin: 7px 2px 0; }
+.cf-printonly { display: none; }
+
+/* ===== 列印版（A4 / 存 PDF）===== */
+@media print {
+  @page { margin: 13mm; }
+  body { background: #fff !important; }
+  #tabbar, .qtop, .cf-searchbox, .cf-print, .cf-printhint, .cf-empty, .cf-w .ico { display: none !important; }
+  #app p.small.muted:not(.cf-printonly) { display: none !important; }
+  #app, .fade, .stack { display: block !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  .cf-intro { border: none !important; box-shadow: none !important; background: #fff !important; padding: 0 0 4px !important; }
+  .cf-title { font-size: 20pt; color: #000; }
+  .cf-sub { display: none; }
+  .cf-printonly { display: block; color: #444; font-size: 10pt; margin: 2px 0 12px; }
+  #cflist { column-count: 2; column-gap: 15px; }
+  .cf-grp { break-inside: avoid; margin: 0 0 11px; }
+  .cf-h { font-size: 12.5pt; color: #000; break-after: avoid; margin-bottom: 1px; }
+  .cf-ic { font-size: 12pt; }
+  .cf-c { background: none !important; color: #666 !important; padding: 0 !important; font-size: 9pt; }
+  .cf-d { font-size: 8.5pt; color: #555; margin: 0 0 6px; }
+  .cf-items { gap: 6px; }
+  .cf-row { break-inside: avoid; border: 1px solid #c8c8c8 !important; box-shadow: none !important; background: #fff !important; padding: 7px 9px !important; }
+  .cf-pair { padding-right: 44px !important; }
+  .cf-w { background: #fff !important; border: 1px solid #bbb !important; font-size: 11pt !important; padding: 2px 7px !important; }
+  .cf-w.a { border-color: #cf8a63 !important; color: #a4552e !important; }
+  .cf-w.b { border-color: #86a093 !important; color: #4c6a5c !important; }
+  .cf-vs { color: #888 !important; }
+  .cf-note { font-size: 9.5pt; color: #111; margin-top: 5px; line-height: 1.5; }
+  .cf-src { position: absolute; font-size: 8pt; color: #888 !important; background: none !important; padding: 0 !important; }
+}

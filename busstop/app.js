@@ -1078,7 +1078,10 @@ function confusableView() {
     <div class="qtop"><a class="iconbtn" href="#home" aria-label="回路線首頁">${I('back')}</a><div class="grow"><div class="qtitle">隨身卡・易混淆字專線</div></div></div>
     <article class="card cf-intro"><h1 class="cf-title">易混淆字總表</h1>
       <p class="cf-sub">龍騰 B1–B5 共 <b>${D0.total}</b> 組高頻易混淆字，依中招方式分類。<b>點單字可聽發音</b>。</p>
+      <p class="cf-printonly">暖陽單字 · 龍騰 B1–B5 · 共 ${D0.total} 組高頻易混淆字</p>
       <div class="cf-searchbox">${I('book', 'sm')}<input class="cf-search" type="search" placeholder="搜尋英文或中文…例如 affect、保育、片語" oninput="cfFilter(this.value)" aria-label="搜尋易混淆字"></div>
+      <button class="cf-print" type="button" onclick="window.print()">🖨️ 列印版（A4・可存 PDF）</button>
+      <p class="cf-printhint small muted">搜尋後再列印，只會印出篩選到的字。</p>
       <p class="cf-empty" hidden>找不到符合「<b></b>」的字。試試別的關鍵字。</p></article>
     <div id="cflist">${D0.groups.map(grp).join('')}</div>
     <p class="small muted center" style="padding:4px 0 10px">同一個字想看例句、文法與延伸用法，到<a href="#list"> 單字本 </a>查即可。</p>
