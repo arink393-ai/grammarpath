@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: consequent (adj.); meaning: 隨之發生的; example: The storm and the consequent flood damaged many homes.; 暴風雨和隨之而來的水災損壞了許多房屋。
+Cell 2: privacy (n.); meaning: 隱私; example: Everyone needs some privacy.; 每個人都需要一點隱私。
+Cell 3: misfortune (n.); meaning: 不幸; example: He had the misfortune to lose his job.; 他不幸失業了。
+Cell 4: lifeguard (n.); meaning: 救生員; example: The lifeguard saved the boy.; 救生員救了那個男孩。
+Cell 5: chamber (n.); meaning: 室；會議廳; example: The meeting was held in the council chamber.; 會議在議事廳舉行。
+Cell 6: input (n.); meaning: 輸入；意見; example: Thank you for your input.; 謝謝你的意見。
+Cell 7: feast (n.); meaning: 盛宴; example: We had a big feast on New Year's Eve.; 我們在除夕吃了一頓大餐。
+Cell 8: restore (v.); meaning: 恢復；修復; example: The old temple was restored.; 那座古廟被修復了。
+Cell 9: prosper (v.); meaning: 繁榮; example: The town prospered after the railway was built.; 鐵路建成後，小鎮繁榮起來。
+Cell 10: efficiency (n.); meaning: 效率; example: We need to improve our efficiency.; 我們需要提高效率。
+Cell 11: context (n.); meaning: 上下文；背景; example: Guess the meaning from the context.; 從上下文猜意思。
+Cell 12: ambitious (adj.); meaning: 有抱負的; example: She is an ambitious student.; 她是個有抱負的學生。

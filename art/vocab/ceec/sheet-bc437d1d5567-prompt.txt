@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: orphan (n.); meaning: 孤兒; example: He became an orphan at a young age.; 他年紀很小就成了孤兒。
+Cell 2: poisonous (adj.); meaning: 有毒的; example: Some mushrooms are poisonous.; 有些蘑菇有毒。
+Cell 3: magnetic (adj.); meaning: 磁性的；有魅力的; example: The fridge magnet is magnetic.; 冰箱磁鐵是有磁性的。
+Cell 4: confusion (n.); meaning: 困惑；混亂; example: There was some confusion about the time.; 對時間有些混淆。
+Cell 5: vain (adj.); meaning: 徒勞的；自負的; example: All his efforts were in vain.; 他所有的努力都白費了。
+Cell 6: foundation (n.); meaning: 基礎；基金會; example: Reading is the foundation of learning.; 閱讀是學習的基礎。
+Cell 7: underneath (prep./adv.); meaning: 在…下面; example: The cat is hiding underneath the car.; 貓躲在車子底下。
+Cell 8: lag (v./n.); meaning: 落後; example: He lagged behind the others.; 他落後其他人。
+Cell 9: arch (n.); meaning: 拱門; example: We walked under the stone arch.; 我們從石拱門下走過。
+Cell 10: consult (v.); meaning: 諮詢; example: You should consult a doctor.; 你應該去看醫生。
+Cell 11: syllable (n.); meaning: 音節; example: "Banana" has three syllables.; banana 有三個音節。
+Cell 12: minimum (adj./n.); meaning: 最低的；最少量; example: The minimum age is 18.; 最低年齡是十八歲。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: technological (adj.); meaning: 科技的; example: We live in an age of technological change.; 我們生活在科技變遷的時代。
+Cell 2: inspiration (n.); meaning: 靈感；鼓舞; example: Nature is her inspiration.; 大自然是她的靈感來源。
+Cell 3: physicist (n.); meaning: 物理學家; example: Einstein was a famous physicist.; 愛因斯坦是著名的物理學家。
+Cell 4: hose (n.); meaning: 水管; example: Water the garden with a hose.; 用水管替花園澆水。
+Cell 5: forecast (n./v.); meaning: 預報; example: The weather forecast says it will rain.; 氣象預報說會下雨。
+Cell 6: assemble (v.); meaning: 組裝；集合; example: We assembled the furniture ourselves.; 我們自己組裝了家具。
+Cell 7: gender (n.); meaning: 性別; example: Gender should not limit your dreams.; 性別不應限制你的夢想。
+Cell 8: revolution (n.); meaning: 革命; example: The Industrial Revolution changed the world.; 工業革命改變了世界。
+Cell 9: gifted (adj.); meaning: 有天分的; example: She is a gifted musician.; 她是一位有天分的音樂家。
+Cell 10: fame (n.); meaning: 名聲; example: She rose to fame after the show.; 那個節目之後她就成名了。
+Cell 11: shady (adj.); meaning: 陰涼的；可疑的; example: We found a shady spot for our picnic.; 我們找到一個陰涼的地方野餐。
+Cell 12: impose (v.); meaning: 強加；徵收; example: The government imposed a new tax.; 政府開徵了一項新稅。
