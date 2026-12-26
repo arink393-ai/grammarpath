@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: novelist (n.); meaning: 小說家; example: She is a famous novelist.; 她是一位知名小說家。
+Cell 2: comfort (n./v.); meaning: 安慰；舒適; example: She comforted her friend.; 她安慰了她的朋友。
+Cell 3: tangerine (n.); meaning: 橘子; example: We eat tangerines during Chinese New Year.; 我們在農曆新年吃橘子。
+Cell 4: omit (v.); meaning: 省略; example: You can omit this word.; 你可以省略這個字。
+Cell 5: poll (n.); meaning: 民意調查; example: The poll shows most people agree.; 民調顯示大多數人同意。
+Cell 6: hatch (v.); meaning: 孵化; example: The eggs will hatch soon.; 這些蛋很快就會孵化。
+Cell 7: grassy (adj.); meaning: 長滿草的; example: We had a picnic on a grassy hill.; 我們在長滿草的山坡上野餐。
+Cell 8: creature (n.); meaning: 生物; example: The ocean is full of strange creatures.; 海洋裡充滿奇特的生物。
+Cell 9: shovel (n./v.); meaning: 鏟子; example: He used a shovel to dig a hole.; 他用鏟子挖洞。
+Cell 10: jail (n.); meaning: 監獄; example: He was sent to jail.; 他被送進監獄。
+Cell 11: cheek (n.); meaning: 臉頰; example: She kissed him on the cheek.; 她親了他的臉頰。
+Cell 12: excellence (n.); meaning: 卓越; example: The school is known for its excellence in teaching.; 這所學校以教學卓越聞名。
