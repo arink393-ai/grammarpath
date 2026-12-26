@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: software (n.); meaning: 軟體; example: He designs computer software.; 他設計電腦軟體。
+Cell 2: resemble (v.); meaning: 像; example: She resembles her mother.; 她長得像她媽媽。
+Cell 3: explosion (n.); meaning: 爆炸; example: There was a loud explosion.; 發生了一聲巨響的爆炸。
+Cell 4: commit (v.); meaning: 犯（罪）；承諾; example: He committed a crime.; 他犯了罪。
+Cell 5: psychologist (n.); meaning: 心理學家; example: She went to see a psychologist.; 她去看了心理師。
+Cell 6: enormous (adj.); meaning: 巨大的; example: The house is enormous.; 那棟房子非常大。
+Cell 7: contribution (n.); meaning: 貢獻; example: She made a great contribution to science.; 她對科學做出了巨大的貢獻。
+Cell 8: fortunate (adj.); meaning: 幸運的; example: We are fortunate to have good friends.; 我們很幸運有好朋友。
+Cell 9: aquarium (n.); meaning: 水族館; example: We visited the aquarium.; 我們參觀了水族館。
+Cell 10: furious (adj.); meaning: 狂怒的; example: She was furious with me.; 她對我非常生氣。
+Cell 11: delight (n./v.); meaning: 高興; example: To my delight, I passed the test.; 令我高興的是，我通過了考試。
+Cell 12: defeat (v./n.); meaning: 擊敗; example: Our team defeated them 5 to 2.; 我們隊以五比二擊敗他們。

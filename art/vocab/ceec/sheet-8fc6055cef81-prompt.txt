@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: housework (n.); meaning: 家事; example: I help my mom with the housework.; 我幫媽媽做家事。
+Cell 2: bandage (n./v.); meaning: 繃帶; example: The nurse put a bandage on my arm.; 護理師在我手臂上綁了繃帶。
+Cell 3: significance (n.); meaning: 重要性; example: This event has great significance.; 這個事件意義重大。
+Cell 4: nutritious (adj.); meaning: 有營養的; example: Vegetables are nutritious.; 蔬菜很有營養。
+Cell 5: pasta (n.); meaning: 義大利麵食; example: I had pasta for dinner.; 我晚餐吃義大利麵。
+Cell 6: reduction (n.); meaning: 減少; example: There is a reduction in prices.; 價格降低了。
+Cell 7: convenience (n.); meaning: 便利; example: For your convenience, we open 24 hours.; 為了您的方便，我們二十四小時營業。
+Cell 8: telegraph (n.); meaning: 電報; example: The telegraph was invented in the 1800s.; 電報在十九世紀被發明。
+Cell 9: broke (adj.); meaning: 身無分文的; example: I'm broke until payday.; 發薪日前我都沒錢。
+Cell 10: cottage (n.); meaning: 小屋; example: They live in a small cottage.; 他們住在一間小屋裡。
+Cell 11: consumer (n.); meaning: 消費者; example: Consumers want lower prices.; 消費者想要更低的價格。
+Cell 12: witness (n./v.); meaning: 目擊者; example: The witness saw the accident.; 目擊者看到了那場事故。

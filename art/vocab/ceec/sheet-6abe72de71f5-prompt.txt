@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: aspirin (n.); meaning: 阿斯匹靈; example: Take an aspirin for your headache.; 吃一顆阿斯匹靈治頭痛。
+Cell 2: tense (adj.); meaning: 緊張的; example: The atmosphere was tense.; 氣氛很緊張。
+Cell 3: analyze (v.); meaning: 分析; example: Scientists analyze the data.; 科學家分析資料。
+Cell 4: contrary (n./adj.); meaning: 相反; example: Contrary to what I expected, the test was easy.; 和我預期的相反，考試很簡單。
+Cell 5: discipline (n./v.); meaning: 紀律; example: The school has strict discipline.; 這所學校紀律嚴格。
+Cell 6: competitor (n.); meaning: 競爭者; example: The company is our main competitor.; 那家公司是我們的主要競爭對手。
+Cell 7: multiple (adj.); meaning: 多重的; example: This is a multiple-choice test.; 這是選擇題考試。
+Cell 8: plentiful (adj.); meaning: 豐富的; example: Food is plentiful here.; 這裡食物很充足。
+Cell 9: lengthen (v.); meaning: 延長; example: The days lengthen in summer.; 夏天白天變長。
+Cell 10: classification (n.); meaning: 分類; example: The classification of animals is important in biology.; 動物分類在生物學中很重要。
+Cell 11: grace (n.); meaning: 優雅；恩典; example: She danced with grace.; 她優雅地跳舞。
+Cell 12: reform (n./v.); meaning: 改革; example: The government plans education reform.; 政府計畫教育改革。
