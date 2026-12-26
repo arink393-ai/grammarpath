@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sketch (n./v.); meaning: 素描; example: She made a sketch of the tree.; 她畫了一幅樹的素描。
+Cell 2: orientation (n.); meaning: 新生訓練；方向; example: New students have orientation on Monday.; 新生週一有新生訓練。
+Cell 3: convey (v.); meaning: 傳達; example: Words cannot convey my feelings.; 言語無法傳達我的感受。
+Cell 4: consume (v.); meaning: 消耗；吃喝; example: Cars consume a lot of fuel.; 汽車消耗大量燃料。
+Cell 5: contrast (n./v.); meaning: 對比; example: There is a big contrast between the two cities.; 這兩座城市形成強烈對比。
+Cell 6: initial (adj./n.); meaning: 最初的；首字母; example: My initial reaction was surprise.; 我最初的反應是驚訝。
+Cell 7: evidence (n.); meaning: 證據; example: There is no evidence that he did it.; 沒有證據顯示是他做的。
+Cell 8: fundamental (adj.); meaning: 基本的; example: Education is a fundamental right.; 受教育是基本權利。
+Cell 9: carrier (n.); meaning: 運送者；航空公司; example: He works for a mail carrier.; 他在一家郵件運送公司工作。
+Cell 10: arms (n.); meaning: 武器; example: The country sells arms to other nations.; 那個國家賣武器給其他國家。
+Cell 11: congratulate (v.); meaning: 恭喜; example: I congratulated her on her success.; 我恭喜她成功。
+Cell 12: digital (adj.); meaning: 數位的; example: We live in a digital age.; 我們生活在數位時代。

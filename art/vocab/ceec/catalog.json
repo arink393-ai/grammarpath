@@ -38833,6 +38833,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "herd": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "獸群",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hardware": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "硬體；五金",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "youthful": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "年輕的；有朝氣的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compose": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "作曲；組成",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "millionaire": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "百萬富翁",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "explanation": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "解釋",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "illustrate": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "說明；畫插圖",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fiction": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "小說；虛構",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "defense": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "防禦",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "physician": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "醫師",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clarify": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "澄清",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "publicity": {
+      "file": "art/vocab/ceec/sheet-75089baeb7d1.webp",
+      "status": "reviewed",
+      "alt": "宣傳；關注",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sketch": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "素描",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orientation": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "新生訓練；方向",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "convey": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "傳達",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consume": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "消耗；吃喝",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contrast": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "對比",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "initial": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "最初的；首字母",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evidence": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "證據",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fundamental": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "基本的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carrier": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "運送者；航空公司",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "arms": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "武器",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "congratulate": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "恭喜",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "digital": {
+      "file": "art/vocab/ceec/sheet-f3adf1d058fb.webp",
+      "status": "reviewed",
+      "alt": "數位的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goods": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "商品",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scarcely": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "幾乎不",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consultant": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "顧問",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "circulate": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "循環；流傳",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "option": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "選擇",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tortoise": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "陸龜",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "council": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "會議；委員會",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vital": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "極重要的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "community": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "社區；群體",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "partial": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "部分的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barrier": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "障礙",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "manufacture": {
+      "file": "art/vocab/ceec/sheet-93ce45e3302f.webp",
+      "status": "reviewed",
+      "alt": "製造",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "imitate": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "模仿",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nowadays": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "現今",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hydrogen": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "氫",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "critical": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "批判的；關鍵的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strengthen": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "加強",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "immigrate": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "移民（移入）",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comment": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "評論",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slight": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "輕微的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tragic": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "悲慘的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "application": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "申請；應用",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exhibit": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "展覽品；展出",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dynamic": {
+      "file": "art/vocab/ceec/sheet-755e1fefa3de.webp",
+      "status": "reviewed",
+      "alt": "充滿活力的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

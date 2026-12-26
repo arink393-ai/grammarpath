@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: herd (n./v.); meaning: 獸群; example: A herd of cows was eating grass.; 一群牛在吃草。
+Cell 2: hardware (n.); meaning: 硬體；五金; example: The computer hardware needs to be updated.; 電腦硬體需要更新了。
+Cell 3: youthful (adj.); meaning: 年輕的；有朝氣的; example: She has a youthful face.; 她有一張年輕的臉。
+Cell 4: compose (v.); meaning: 作曲；組成; example: Mozart composed many famous works.; 莫札特創作了許多名曲。
+Cell 5: millionaire (n.); meaning: 百萬富翁; example: He became a millionaire at 30.; 他三十歲就成了百萬富翁。
+Cell 6: explanation (n.); meaning: 解釋; example: Can you give me an explanation?; 你能給我一個解釋嗎？
+Cell 7: illustrate (v.); meaning: 說明；畫插圖; example: The book is illustrated with pictures.; 這本書配有插圖。
+Cell 8: fiction (n.); meaning: 小說；虛構; example: I like reading science fiction.; 我喜歡讀科幻小說。
+Cell 9: defense (n.); meaning: 防禦; example: The team has a strong defense.; 這支隊伍的防守很強。
+Cell 10: physician (n.); meaning: 醫師; example: She is a family physician.; 她是家庭醫師。
+Cell 11: clarify (v.); meaning: 澄清; example: Could you clarify what you mean?; 你可以說明你的意思嗎？
+Cell 12: publicity (n.); meaning: 宣傳；關注; example: The movie got a lot of publicity.; 這部電影獲得大量宣傳。
