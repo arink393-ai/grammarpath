@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: repetition (n.); meaning: 重複; example: Learning a language requires repetition.; 學習語言需要反覆練習。
+Cell 2: costume (n.); meaning: 服裝；戲服; example: She wore a witch costume for Halloween.; 她萬聖節穿巫婆裝。
+Cell 3: cliff (n.); meaning: 懸崖; example: Don't stand too close to the cliff.; 不要站得離懸崖太近。
+Cell 4: insert (v.); meaning: 插入; example: Insert the card into the machine.; 把卡片插進機器裡。
+Cell 5: polish (v./n.); meaning: 擦亮; example: He polished his shoes.; 他擦亮了鞋子。
+Cell 6: diverse (adj.); meaning: 多樣的; example: Taiwan has a diverse culture.; 台灣有多元的文化。
+Cell 7: dependent (adj.); meaning: 依賴的; example: Babies are dependent on their parents.; 嬰兒依賴父母。
+Cell 8: bin (n.); meaning: 箱；垃圾桶; example: Throw it in the bin.; 把它丟進垃圾桶。
+Cell 9: stripe (n.); meaning: 條紋; example: Zebras have black and white stripes.; 斑馬有黑白條紋。
+Cell 10: emphasis (n.); meaning: 強調; example: The school puts emphasis on reading.; 學校重視閱讀。
+Cell 11: conscience (n.); meaning: 良心; example: He has a guilty conscience.; 他良心不安。
+Cell 12: suspicious (adj.); meaning: 可疑的; example: The police found a suspicious bag.; 警方發現一個可疑的包包。

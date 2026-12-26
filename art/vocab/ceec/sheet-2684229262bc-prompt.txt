@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tremble (v.); meaning: 顫抖; example: Her hands were trembling.; 她的手在發抖。
+Cell 2: mountainous (adj.); meaning: 多山的; example: Taiwan is very mountainous.; 台灣多山。
+Cell 3: frustration (n.); meaning: 挫折; example: He shouted in frustration.; 他沮喪地大叫。
+Cell 4: agreeable (adj.); meaning: 令人愉快的；同意的; example: The weather is agreeable today.; 今天天氣很宜人。
+Cell 5: needy (adj.); meaning: 貧困的; example: We donated food to needy families.; 我們捐食物給貧困家庭。
+Cell 6: status (n.); meaning: 地位；狀態; example: He has a high social status.; 他社會地位很高。
+Cell 7: graduation (n.); meaning: 畢業; example: Her graduation ceremony is next week.; 她的畢業典禮在下週。
+Cell 8: glorious (adj.); meaning: 光榮的；壯麗的; example: It was a glorious day.; 那是燦爛的一天。
+Cell 9: dodge (v.); meaning: 閃避; example: He dodged the ball.; 他閃過了球。
+Cell 10: fierce (adj.); meaning: 兇猛的；激烈的; example: The competition was fierce.; 競爭很激烈。
+Cell 11: urge (v./n.); meaning: 催促；敦促; example: The doctor urged him to stop smoking.; 醫生敦促他戒菸。
+Cell 12: farewell (n.); meaning: 告別; example: We had a farewell party for her.; 我們為她辦了一場歡送會。

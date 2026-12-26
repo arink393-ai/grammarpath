@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: loan (n./v.); meaning: 貸款；借出; example: He took out a loan to buy a house.; 他貸款買房子。
+Cell 2: curiosity (n.); meaning: 好奇心; example: Curiosity killed the cat.; 好奇心會害死貓。
+Cell 3: financial (adj.); meaning: 財務的; example: The company has financial problems.; 這家公司有財務問題。
+Cell 4: identification (n.); meaning: 身分證明; example: Please show your identification.; 請出示你的身分證明。
+Cell 5: greasy (adj.); meaning: 油膩的; example: The food is too greasy.; 這食物太油了。
+Cell 6: basin (n.); meaning: 盆；盆地; example: Taipei is in a basin.; 台北位於盆地中。
+Cell 7: devote (v.); meaning: 奉獻; example: She devoted her life to helping others.; 她一生奉獻於助人。
+Cell 8: publish (v.); meaning: 出版; example: The book was published last year.; 這本書去年出版。
+Cell 9: peer (n./v.); meaning: 同儕；凝視; example: Teenagers are influenced by their peers.; 青少年受同儕影響。
+Cell 10: autobiography (n.); meaning: 自傳; example: She wrote her autobiography.; 她寫了自傳。
+Cell 11: numerous (adj.); meaning: 許多的; example: She has won numerous awards.; 她贏得了許多獎項。
+Cell 12: identify (v.); meaning: 辨認; example: Can you identify the man in the photo?; 你能認出照片裡的人嗎？
