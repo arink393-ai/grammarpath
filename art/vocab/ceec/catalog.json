@@ -33649,6 +33649,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "heap": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "一堆",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elbow": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "手肘",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "react": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "反應",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "apron": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "圍裙",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "playful": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "愛玩的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skillful": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "熟練的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barrel": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "桶",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jet": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "噴射機",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "truthful": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "誠實的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conscious": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "有意識的；察覺的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "closet": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "衣櫥",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tropical": {
+      "file": "art/vocab/ceec/sheet-6d82e396f0b2.webp",
+      "status": "reviewed",
+      "alt": "熱帶的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "kindergarten": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "幼稚園",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sigh": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "嘆氣",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "summit": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "山頂；高峰會",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rectangle": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "長方形",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outer": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "外部的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suffer": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "受苦；罹患",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "misery": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "痛苦；悲慘",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rot": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "腐爛",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "miracle": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "奇蹟",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dragonfly": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "蜻蜓",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "doubtful": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "懷疑的；不確定的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swan": {
+      "file": "art/vocab/ceec/sheet-73bd0cc97174.webp",
+      "status": "reviewed",
+      "alt": "天鵝",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "knight": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "騎士",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lawn": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "草坪",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "salary": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "薪水",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lively": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "活潑的；熱鬧的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "significant": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "重要的；顯著的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lick": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "舔",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "porcelain": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "瓷器",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cave": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "洞穴",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "complain": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "抱怨",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tasty": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "美味的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cupboard": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "櫥櫃",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proof": {
+      "file": "art/vocab/ceec/sheet-55a970dca52b.webp",
+      "status": "reviewed",
+      "alt": "證明；證據",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "creative": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "有創意的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "leak": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "漏；洩漏",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forever": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "永遠",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thumb": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "拇指",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "receipt": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "收據",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "penguin": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "企鵝",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "freeze": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "結冰；冷凍",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "politics": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "政治",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dust": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "灰塵",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grasshopper": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "蚱蜢",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tailor": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "裁縫師",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "majority": {
+      "file": "art/vocab/ceec/sheet-24db81834b3c.webp",
+      "status": "reviewed",
+      "alt": "大多數",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

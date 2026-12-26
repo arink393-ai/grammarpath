@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: kindergarten (n.); meaning: 幼稚園; example: My sister goes to kindergarten.; 我妹妹讀幼稚園。
+Cell 2: sigh (v./n.); meaning: 嘆氣; example: She sighed with relief.; 她鬆了一口氣。
+Cell 3: summit (n.); meaning: 山頂；高峰會; example: They reached the summit of the mountain.; 他們登上了山頂。
+Cell 4: rectangle (n.); meaning: 長方形; example: A rectangle has four right angles.; 長方形有四個直角。
+Cell 5: outer (adj.); meaning: 外部的; example: The astronaut went into outer space.; 太空人進入外太空。
+Cell 6: suffer (v.); meaning: 受苦；罹患; example: He suffers from headaches.; 他受頭痛所苦。
+Cell 7: misery (n.); meaning: 痛苦；悲慘; example: The war caused a lot of misery.; 戰爭造成許多苦難。
+Cell 8: rot (v./n.); meaning: 腐爛; example: The apples began to rot.; 蘋果開始腐爛。
+Cell 9: miracle (n.); meaning: 奇蹟; example: It's a miracle that he survived.; 他能活下來真是個奇蹟。
+Cell 10: dragonfly (n.); meaning: 蜻蜓; example: A dragonfly landed on the water.; 一隻蜻蜓停在水面上。
+Cell 11: doubtful (adj.); meaning: 懷疑的；不確定的; example: I'm doubtful about his story.; 我對他的說法有所懷疑。
+Cell 12: swan (n.); meaning: 天鵝; example: Two swans are swimming in the lake.; 兩隻天鵝在湖裡游泳。

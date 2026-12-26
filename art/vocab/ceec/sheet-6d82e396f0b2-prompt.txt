@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: heap (n.); meaning: 一堆; example: There is a heap of clothes on the bed.; 床上有一堆衣服。
+Cell 2: elbow (n.); meaning: 手肘; example: He hurt his elbow playing tennis.; 他打網球時傷了手肘。
+Cell 3: react (v.); meaning: 反應; example: How did she react to the news?; 她對那個消息有什麼反應？
+Cell 4: apron (n.); meaning: 圍裙; example: Mom wears an apron when she cooks.; 媽媽煮飯時穿著圍裙。
+Cell 5: playful (adj.); meaning: 愛玩的; example: The puppy is very playful.; 那隻小狗很愛玩。
+Cell 6: skillful (adj.); meaning: 熟練的; example: He is a skillful driver.; 他是個熟練的駕駛。
+Cell 7: barrel (n.); meaning: 桶; example: The price of oil is 80 dollars a barrel.; 油價是每桶八十美元。
+Cell 8: jet (n.); meaning: 噴射機; example: The jet flew across the sky.; 噴射機飛越天空。
+Cell 9: truthful (adj.); meaning: 誠實的; example: Please be truthful with me.; 請對我誠實。
+Cell 10: conscious (adj.); meaning: 有意識的；察覺的; example: He was conscious of the danger.; 他察覺到了危險。
+Cell 11: closet (n.); meaning: 衣櫥; example: Hang your coat in the closet.; 把外套掛在衣櫥裡。
+Cell 12: tropical (adj.); meaning: 熱帶的; example: Mangoes are tropical fruits.; 芒果是熱帶水果。

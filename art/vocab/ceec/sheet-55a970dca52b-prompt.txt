@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: knight (n.); meaning: 騎士; example: The knight saved the princess.; 騎士救了公主。
+Cell 2: lawn (n.); meaning: 草坪; example: Dad is mowing the lawn.; 爸爸在除草。
+Cell 3: salary (n.); meaning: 薪水; example: She gets a good salary.; 她的薪水很好。
+Cell 4: lively (adj.); meaning: 活潑的；熱鬧的; example: The night market is very lively.; 夜市很熱鬧。
+Cell 5: significant (adj.); meaning: 重要的；顯著的; example: There has been a significant change.; 已經有了顯著的變化。
+Cell 6: lick (v.); meaning: 舔; example: The dog licked my face.; 狗舔了我的臉。
+Cell 7: porcelain (n.); meaning: 瓷器; example: This vase is made of porcelain.; 這個花瓶是瓷做的。
+Cell 8: cave (n.); meaning: 洞穴; example: Bats live in caves.; 蝙蝠住在洞穴裡。
+Cell 9: complain (v.); meaning: 抱怨; example: He always complains about the food.; 他總是抱怨食物。
+Cell 10: tasty (adj.); meaning: 美味的; example: The food here is tasty.; 這裡的食物很好吃。
+Cell 11: cupboard (n.); meaning: 櫥櫃; example: The cups are in the cupboard.; 杯子在櫥櫃裡。
+Cell 12: proof (n.); meaning: 證明；證據; example: Do you have any proof?; 你有任何證據嗎？
