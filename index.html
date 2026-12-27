@@ -15179,6 +15179,10 @@ const NL_COPY_CSS = `
 .nlcp .nc-zh{font-size:8.5pt;line-height:1.45;color:#555;margin-top:.5mm}
 .nlcp .nc-line{flex:1;border-bottom:1px solid #9C9189}
 .nlcp .nc-tip{flex:.5;padding-top:1mm;font-size:7.5pt;line-height:1.2;color:#8A6A55}
+.nlcp .nc-find{flex:1;display:flex;gap:3mm;min-height:0}
+.nlcp .nc-fl{flex:1;display:flex;flex-direction:column;min-width:0}
+.nlcp .nc-qr{flex:none;width:25mm;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:7pt;line-height:1.2;color:#8A6A55}
+.nlcp .nc-qr svg{width:24mm;height:24mm;display:block}
 .nlcp .nc-words{display:grid;grid-template-columns:1fr 1fr;gap:.2mm 4mm;font-size:8pt;line-height:1.3;color:#444;flex:1}
 .nlcp .nc-words b{font:700 9pt/1.3 Georgia,serif;color:#111}
 .nlcp .nc-wl{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
@@ -15186,6 +15190,41 @@ const NL_COPY_CSS = `
 .nlcp .nc-src{flex:none;border-top:1px solid #E6D6C4;padding-top:1mm;font-size:7pt;line-height:1.3;color:#777}
 #pv-print-preview.ink-saving .sheet.nlcp *{background:transparent!important}
 @media print{#pv-print-preview .pv-doc .sheet.nlcp{width:297mm;height:209.5mm;margin:0;padding:9mm 10mm 7mm;zoom:1!important}}`;
+/* QR code as an inline SVG, made on the device (no outside service): version 4, level M, byte mode — up to 62 ASCII
+   characters, enough for an issue's address. Returns "" when the text is longer. */
+function qrSVG(text){
+  const bytes = [...new TextEncoder().encode(text)], N = 33, DATA = 64, EC = 18;
+  if(bytes.length > DATA - 2) return "";
+  const bits = []; const put = (v,n)=>{ for(let i=n-1;i>=0;i--) bits.push(v>>i&1); };
+  put(4,4); put(bytes.length,8); bytes.forEach(b=>put(b,8)); put(0,Math.min(4, DATA*8-bits.length));
+  while(bits.length % 8) bits.push(0);
+  const data = []; for(let i=0;i<bits.length;i+=8) data.push(parseInt(bits.slice(i,i+8).join(""),2));
+  for(let i=0; data.length<DATA; i++) data.push(i%2 ? 0x11 : 0xEC);
+  const mul = (a,b)=>{ let r=0; for(;b;b>>=1){ if(b&1) r^=a; a=a<<1^(a>>7)*0x11D; } return r; };
+  let gen = [1]; for(let i=0,root=1;i<EC;i++,root=mul(root,2)){ const g=[...gen,0]; gen.forEach((c,j)=>{ g[j+1]^=mul(c,root); }); gen=g; }
+  const ecc = d => { const r=[...d,...Array(EC).fill(0)]; d.forEach((_,i)=>{ const f=r[i]; gen.forEach((c,j)=>{ r[i+j]^=mul(c,f); }); }); return r.slice(-EC); };
+  const A = data.slice(0,32), B = data.slice(32), Ae = ecc(A), Be = ecc(B), words = [];
+  A.forEach((x,i)=>words.push(x,B[i])); Ae.forEach((x,i)=>words.push(x,Be[i]));
+  const m = Array.from({length:N},()=>Array(N).fill(null));             // null = free for data
+  const finder = (r,c)=>{ for(let y=-1;y<8;y++) for(let x=-1;x<8;x++) if(m[r+y] && m[r+y][c+x]!==undefined){
+    const d=Math.max(Math.abs(y-3),Math.abs(x-3)); m[r+y][c+x] = d!==2 && d!==4 ? 1 : 0; } };
+  finder(0,0); finder(0,N-7); finder(N-7,0);
+  for(let i=8;i<N-8;i++) m[6][i] = m[i][6] = i%2 ? 0 : 1;
+  for(let y=-2;y<3;y++) for(let x=-2;x<3;x++) m[26+y][26+x] = Math.max(Math.abs(y),Math.abs(x))===1 ? 0 : 1;
+  const fmt = 0b101010000010010, f = i => fmt>>i&1;                     // level M, mask 0
+  for(let i=0;i<6;i++) m[i][8] = f(i);
+  m[7][8] = f(6); m[8][8] = f(7); m[8][7] = f(8);
+  for(let i=9;i<15;i++) m[8][14-i] = f(i);
+  for(let i=0;i<8;i++) m[8][N-1-i] = f(i);
+  for(let i=8;i<15;i++) m[N-15+i][8] = f(i);
+  m[N-8][8] = 1;
+  let k = 0;
+  for(let c=N-1, up=true; c>0; c-=2, up=!up){ if(c===6) c--;
+    for(let i=0;i<N;i++){ const r = up ? N-1-i : i;
+      for(const x of [c,c-1]) if(m[r][x]===null){ const w=words[k>>3], b = w===undefined ? 0 : w>>(7-k%8)&1; k++; m[r][x] = b ^ ((r+x)%2===0 ? 1 : 0); } } }
+  const path = m.map((row,y)=>row.map((v,x)=>v ? `M${x+4} ${y+4}h1v1h-1z` : "").join("")).join("");
+  return `<svg class="qr" viewBox="0 0 ${N+8} ${N+8}" role="img" aria-label="QR code：${esc(text)}" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h${N+8}v${N+8}H0z"/><path fill="#111" d="${path}"/></svg>`;
+}
 function nlPrintCopy(dateKey){
   const it = (NL321||[]).find(x=>x.date===dateKey); if(!it) return;
   const d = it.date.split("-").map(Number).join("/");
@@ -15199,8 +15238,8 @@ function nlPrintCopy(dateKey){
     <div class="sub">James Clear 3-2-1 週報導讀 · ${d} · ${esc(it.zh)}</div>
     <div class="nc-row nc-cols"><span>📬 週報內容 Read</span><span>✍️ 抄寫 Copy</span></div>
     ${it.ideas.map((x,i)=>copy(i+1, x)).join("")}
-    ${row(3.5, `<div class="nc-l"><span class="nc-n">“</span><div>${it.quotes.map(q=>`<div class="nc-zh"><b>${esc(q.who)}</b>：${esc(q.zh)}</div>`).join("")}</div></div>`,
-      `<span class="nc-tip">到官網全文找出這兩句名言的英文原句，挑一句抄下來：</span>${rule(3)}`)}
+    ${row(4, `<div class="nc-l"><span class="nc-n">“</span><div>${it.quotes.map(q=>`<div class="nc-zh"><b>${esc(q.who)}</b>：${esc(q.zh)}</div>`).join("")}</div></div>`,
+      `<div class="nc-find"><div class="nc-fl"><span class="nc-tip">掃 QR code 到官網全文，找出這兩句名言的英文原句，挑一句抄下來：</span>${rule(3)}</div><div class="nc-qr">${qrSVG(it.url)}<span>📱 掃我看全文</span></div></div>`)}
     ${copy("?", it.question)}
     ${row(3, `<div class="nc-l"><span class="nc-n">Aa</span><div class="nc-words">${it.vocab.map((v,i)=>`<span>${i+1}. <b>${esc(v[0])}</b> ${esc(v[1])} ${esc(v[2])}</span>`).join("")}</div></div>`,
       `<div class="nc-wl">${it.vocab.map((v,i)=>`<span>${i+1}.</span>`).join("")}</div>`)}
