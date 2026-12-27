@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: tribute (n.); meaning: 致敬; example: The concert was a tribute to the singer.; 這場音樂會是向那位歌手致敬。
+Cell 2: tactic (n.); meaning: 策略；戰術（常用 tactics）; example: The coach changed his tactics.; 教練改變了戰術。
+Cell 3: compromise (n./v.); meaning: 妥協; example: They reached a compromise.; 他們達成了妥協。
+Cell 4: credibility (n.); meaning: 可信度; example: The scandal hurt his credibility.; 醜聞損害了他的可信度。
+Cell 5: infinite (adj.); meaning: 無限的; example: The universe seems infinite.; 宇宙似乎是無限的。
+Cell 6: diameter (n.); meaning: 直徑; example: The circle has a diameter of 10 cm.; 這個圓的直徑是十公分。
+Cell 7: heir (n.); meaning: 繼承人; example: He is the heir to a large fortune.; 他是一大筆財產的繼承人。
+Cell 8: stake (n.); meaning: 利害關係；樁; example: There is a lot at stake.; 這關係重大。
+Cell 9: applause (n.); meaning: 掌聲; example: The audience gave a big round of applause.; 觀眾報以熱烈的掌聲。
+Cell 10: attribute (v./n.); meaning: 歸因於；特質; example: She attributes her success to hard work.; 她把成功歸功於努力。
+Cell 11: clarity (n.); meaning: 清晰; example: The teacher explained the rule with clarity.; 老師清楚地解釋了規則。
+Cell 12: medication (n.); meaning: 藥物; example: Take this medication twice a day.; 這個藥一天吃兩次。

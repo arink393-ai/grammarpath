@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: consensus (n.); meaning: 共識; example: The group reached a consensus.; 小組達成了共識。
+Cell 2: reassure (v.); meaning: 使安心; example: The doctor reassured me that I was fine.; 醫生向我保證我沒事。
+Cell 3: donate (v.); meaning: 捐贈; example: She donated money to the hospital.; 她捐錢給醫院。
+Cell 4: rod (n.); meaning: 桿；棒; example: He bought a new fishing rod.; 他買了一支新的釣竿。
+Cell 5: respondent (n.); meaning: 受訪者; example: Most respondents agreed with the plan.; 大多數受訪者同意這個計畫。
+Cell 6: predator (n.); meaning: 掠食者; example: Lions are predators.; 獅子是掠食者。
+Cell 7: abortion (n.); meaning: 墮胎; example: Abortion is a controversial topic.; 墮胎是具爭議性的議題。
+Cell 8: progressive (adj.); meaning: 進步的；漸進的; example: She has progressive ideas.; 她有進步的思想。
+Cell 9: perspective (n.); meaning: 觀點; example: Try to see things from a different perspective.; 試著從不同觀點看事情。
+Cell 10: digestion (n.); meaning: 消化; example: Fiber helps digestion.; 纖維有助於消化。
+Cell 11: supervise (v.); meaning: 監督; example: Teachers supervise students during lunch.; 午餐時間老師監督學生。
+Cell 12: journalist (n.); meaning: 記者; example: The journalist interviewed the mayor.; 記者訪問了市長。

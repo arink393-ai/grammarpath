@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: squat (v./n.); meaning: 蹲; example: He squatted down to look at the flower.; 他蹲下來看花。
+Cell 2: foster (v./adj.); meaning: 培養；寄養的; example: Teachers should foster creativity.; 老師應該培養創造力。
+Cell 3: enthusiastic (adj.); meaning: 熱情的；熱衷的; example: She is enthusiastic about music.; 她熱衷音樂。
+Cell 4: abuse (n./v.); meaning: 濫用；虐待; example: Drug abuse is a serious problem.; 藥物濫用是嚴重的問題。
+Cell 5: realm (n.); meaning: 領域；王國; example: This is beyond the realm of science.; 這超出了科學的範疇。
+Cell 6: shortage (n.); meaning: 短缺; example: There is a water shortage.; 缺水了。
+Cell 7: sequence (n.); meaning: 順序；連續; example: Put the pictures in the right sequence.; 把圖片按正確順序排列。
+Cell 8: specify (v.); meaning: 具體說明; example: Please specify the size you want.; 請註明你要的尺寸。
+Cell 9: allocate (v.); meaning: 分配; example: The money was allocated to schools.; 這筆錢被分配給學校。
+Cell 10: versus (prep.); meaning: 對抗; example: It's Taiwan versus Japan tonight.; 今晚是台灣對日本。
+Cell 11: donation (n.); meaning: 捐款; example: Thank you for your donation.; 謝謝你的捐款。
+Cell 12: minimize (v.); meaning: 減到最少; example: We must minimize the risk.; 我們必須把風險降到最低。
