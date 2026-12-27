@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: abnormal (adj.); meaning: 不正常的; example: The test showed abnormal results.; 檢查顯示結果異常。
+Cell 2: hostility (n.); meaning: 敵意; example: There is hostility between the two groups.; 兩群人之間有敵意。
+Cell 3: sensor (n.); meaning: 感應器; example: The light has a motion sensor.; 這盞燈有動作感應器。
+Cell 4: vomit (v./n.); meaning: 嘔吐; example: He felt sick and vomited.; 他覺得不舒服就吐了。
+Cell 5: directory (n.); meaning: 名錄；目錄; example: Look up the number in the phone directory.; 在電話簿裡查號碼。
+Cell 6: contemporary (adj.); meaning: 當代的; example: I like contemporary art.; 我喜歡當代藝術。
+Cell 7: symptom (n.); meaning: 症狀; example: Fever is a symptom of the flu.; 發燒是流感的症狀。
+Cell 8: premise (n.); meaning: 前提; example: The premise of the story is simple.; 這個故事的前提很簡單。
+Cell 9: skeleton (n.); meaning: 骨骼；骷髏; example: The museum has a dinosaur skeleton.; 博物館有恐龍骨骼。
+Cell 10: pickup (n.); meaning: 小貨車；接送; example: He drives a pickup truck.; 他開一輛小貨車。
+Cell 11: practitioner (n.); meaning: 從業人員; example: She is a medical practitioner.; 她是一名醫療從業人員。
+Cell 12: gasp (v./n.); meaning: 倒抽一口氣; example: She gasped in surprise.; 她驚訝地倒抽一口氣。

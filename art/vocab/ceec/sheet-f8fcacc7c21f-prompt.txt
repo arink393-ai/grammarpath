@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: overwhelm (v.); meaning: 壓倒；使不知所措; example: I was overwhelmed by all the work.; 我被所有的工作壓得喘不過氣。
+Cell 2: viewpoint (n.); meaning: 觀點; example: Everyone has a different viewpoint.; 每個人的觀點不同。
+Cell 3: affection (n.); meaning: 喜愛; example: She shows great affection for her pets.; 她對寵物表現出極大的喜愛。
+Cell 4: voucher (n.); meaning: 禮券；優惠券; example: I got a 500-dollar voucher.; 我拿到一張五百元禮券。
+Cell 5: marine (adj.); meaning: 海洋的; example: We should protect marine life.; 我們應該保護海洋生物。
+Cell 6: preference (n.); meaning: 偏好; example: Do you have a preference?; 你有偏好嗎？
+Cell 7: intensify (v.); meaning: 加強; example: The typhoon is expected to intensify.; 颱風預計會增強。
+Cell 8: distract (v.); meaning: 使分心; example: Don't distract me while I'm studying.; 我讀書時別讓我分心。
+Cell 9: nasty (adj.); meaning: 令人厭惡的；惡劣的; example: That was a nasty thing to say.; 那話說得很惡毒。
+Cell 10: interior (n./adj.); meaning: 內部; example: The interior of the car is clean.; 車子內部很乾淨。
+Cell 11: transit (n.); meaning: 運輸；過境; example: The package was lost in transit.; 包裹在運送途中遺失了。
+Cell 12: riot (n./v.); meaning: 暴動; example: The police stopped the riot.; 警方平息了暴動。

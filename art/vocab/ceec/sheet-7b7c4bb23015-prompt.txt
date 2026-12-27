@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: superb (adj.); meaning: 極好的; example: The food was superb.; 食物棒極了。
+Cell 2: trim (v./n.); meaning: 修剪; example: I need to trim my hair.; 我需要修剪頭髮。
+Cell 3: storage (n.); meaning: 儲存; example: We need more storage space.; 我們需要更多儲存空間。
+Cell 4: shove (v./n.); meaning: 推擠; example: Don't shove!; 不要推！
+Cell 5: investigator (n.); meaning: 調查員; example: The investigators found the cause of the fire.; 調查人員找到了火災的原因。
+Cell 6: ethic (n.); meaning: 倫理；道德（常用 ethics）; example: She has a strong work ethic.; 她有很強的職業道德。
+Cell 7: republican (adj./n.); meaning: 共和黨員；共和的; example: He is a Republican.; 他是共和黨員。
+Cell 8: ridiculous (adj.); meaning: 荒謬的; example: That's a ridiculous idea.; 那是個荒謬的點子。
+Cell 9: hormone (n.); meaning: 荷爾蒙; example: Hormones affect our mood.; 荷爾蒙會影響我們的情緒。
+Cell 10: vertical (adj.); meaning: 垂直的; example: Draw a vertical line.; 畫一條垂直線。
+Cell 11: sophomore (n.); meaning: 二年級生; example: She is a sophomore in college.; 她是大學二年級學生。
+Cell 12: successor (n.); meaning: 繼任者; example: Who will be the successor to the president?; 誰會是總統的繼任者？
