@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: copyright (n.); meaning: 版權; example: The book is protected by copyright.; 這本書受版權保護。
+Cell 2: administrator (n.); meaning: 管理者; example: The school administrator made a new rule.; 學校行政人員訂了新規定。
+Cell 3: salon (n.); meaning: 美容院；沙龍; example: She got her hair cut at a salon.; 她在美髮沙龍剪頭髮。
+Cell 4: continental (adj.); meaning: 大陸的; example: We had a continental breakfast.; 我們吃了歐陸式早餐。
+Cell 5: tackle (v./n.); meaning: 處理；擒抱; example: We must tackle this problem.; 我們必須處理這個問題。
+Cell 6: gross (adj.); meaning: 噁心的；總的; example: That's so gross!; 好噁心！
+Cell 7: immune (adj.); meaning: 免疫的; example: Exercise keeps your immune system strong.; 運動讓你的免疫系統強壯。
+Cell 8: patrol (v./n.); meaning: 巡邏; example: Police patrol the streets at night.; 警察晚上在街上巡邏。
+Cell 9: diagnosis (n.); meaning: 診斷; example: The doctor made a diagnosis quickly.; 醫生很快做出了診斷。
+Cell 10: massive (adj.); meaning: 巨大的; example: The earthquake was massive.; 那場地震規模很大。
+Cell 11: trivial (adj.); meaning: 瑣碎的; example: Don't worry about trivial things.; 不要擔心瑣碎的事。
+Cell 12: theft (n.); meaning: 偷竊; example: He reported the theft to the police.; 他向警方報案遭竊。

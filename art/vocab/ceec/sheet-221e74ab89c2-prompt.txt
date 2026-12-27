@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: scent (n.); meaning: 香味；氣味; example: The flowers have a sweet scent.; 這些花有甜美的香味。
+Cell 2: resemblance (n.); meaning: 相似; example: There is a strong resemblance between the sisters.; 這對姊妹長得很像。
+Cell 3: exploration (n.); meaning: 探索; example: Space exploration is expensive.; 太空探索很昂貴。
+Cell 4: architecture (n.); meaning: 建築；建築學; example: I'm interested in architecture.; 我對建築有興趣。
+Cell 5: prospect (n.); meaning: 前景；可能性; example: The job has good prospects.; 這份工作前景看好。
+Cell 6: slam (v.); meaning: 猛力關上; example: Don't slam the door!; 不要用力甩門！
+Cell 7: exile (n./v.); meaning: 流放；流亡; example: The king lived in exile.; 國王流亡在外。
+Cell 8: torch (n.); meaning: 火炬；手電筒; example: The runner carried the Olympic torch.; 跑者手持奧運聖火。
+Cell 9: arena (n.); meaning: 競技場; example: The concert was held in a big arena.; 演唱會在一座大型場館舉行。
+Cell 10: certificate (n.); meaning: 證書; example: She received a certificate for finishing the course.; 她完成課程後獲得證書。
+Cell 11: sneak (v.); meaning: 偷偷地走; example: He tried to sneak into the theater.; 他試圖偷溜進電影院。
+Cell 12: wary (adj.); meaning: 小心的；警惕的; example: Be wary of strangers.; 要提防陌生人。
