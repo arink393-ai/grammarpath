@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fuse (n./v.); meaning: 保險絲；融合; example: The fuse blew.; 保險絲燒斷了。
+Cell 2: dwelling (n.); meaning: 住所; example: The cave was their dwelling.; 那個山洞是他們的住所。
+Cell 3: concise (adj.); meaning: 簡潔的; example: Your answer should be concise.; 你的答案應該簡潔。
+Cell 4: savage (adj.); meaning: 野蠻的；兇猛的; example: It was a savage attack.; 那是一次兇殘的攻擊。
+Cell 5: crutch (n.); meaning: 拐杖; example: He walks on crutches.; 他拄著拐杖走路。
+Cell 6: cultivate (v.); meaning: 耕種；培養; example: Farmers cultivate rice here.; 農夫在這裡種稻。
+Cell 7: hierarchy (n.); meaning: 階級制度; example: The company has a strict hierarchy.; 這家公司階級分明。
+Cell 8: jockey (n.); meaning: 騎師; example: The jockey rode the horse to victory.; 騎師騎著馬贏得勝利。
+Cell 9: chimpanzee (n.); meaning: 黑猩猩; example: Chimpanzees are very smart.; 黑猩猩非常聰明。
+Cell 10: blot (n./v.); meaning: 汙點；吸乾; example: There is an ink blot on the page.; 頁面上有一團墨漬。
+Cell 11: complement (v./n.); meaning: 補足；互補; example: The wine complements the food.; 這款酒和食物很搭。
+Cell 12: subsidize (v.); meaning: 補貼; example: The government subsidizes school lunches.; 政府補貼學校午餐。

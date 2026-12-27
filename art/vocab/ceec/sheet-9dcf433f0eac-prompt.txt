@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: layout (n.); meaning: 版面配置；格局; example: I like the layout of the house.; 我喜歡這間房子的格局。
+Cell 2: discharge (v./n.); meaning: 出院；排放; example: He was discharged from the hospital.; 他出院了。
+Cell 3: hedge (n./v.); meaning: 樹籬; example: He trimmed the hedge.; 他修剪了樹籬。
+Cell 4: tedious (adj.); meaning: 乏味的; example: The work is tedious.; 這工作很乏味。
+Cell 5: subordinate (n./adj.); meaning: 下屬; example: She treats her subordinates well.; 她對下屬很好。
+Cell 6: ward (n.); meaning: 病房; example: He is in the children's ward.; 他在兒童病房。
+Cell 7: suppress (v.); meaning: 壓制；抑制; example: He suppressed a laugh.; 他忍住不笑。
+Cell 8: chant (v./n.); meaning: 反覆呼喊；誦經; example: The fans chanted the team's name.; 球迷們反覆呼喊球隊的名字。
+Cell 9: resistant (adj.); meaning: 抵抗的；耐…的; example: This watch is water-resistant.; 這支手錶防水。
+Cell 10: equalize (v.); meaning: 使相等; example: The team equalized in the last minute.; 球隊在最後一分鐘扳平比分。
+Cell 11: outgoing (adj.); meaning: 外向的; example: She is very outgoing.; 她非常外向。
+Cell 12: intrude (v.); meaning: 打擾；闖入; example: I don't want to intrude.; 我不想打擾。

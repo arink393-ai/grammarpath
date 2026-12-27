@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: homosexual (adj./n.); meaning: 同性戀的; example: Homosexual couples can marry in Taiwan.; 同性伴侶在台灣可以結婚。
+Cell 2: dictation (n.); meaning: 聽寫; example: We have a dictation test today.; 我們今天有聽寫測驗。
+Cell 3: tenant (n.); meaning: 房客; example: The tenant pays rent every month.; 房客每個月付房租。
+Cell 4: cashier (n.); meaning: 收銀員; example: Please pay the cashier.; 請向收銀員付款。
+Cell 5: conserve (v.); meaning: 保存；節約; example: We should conserve water.; 我們應該節約用水。
+Cell 6: statute (n.); meaning: 法令; example: The statute protects children.; 這條法令保護兒童。
+Cell 7: swarm (n./v.); meaning: 一大群；蜂擁; example: A swarm of bees attacked him.; 一大群蜜蜂攻擊他。
+Cell 8: heroic (adj.); meaning: 英勇的; example: The firefighter made a heroic rescue.; 消防員英勇地救了人。
+Cell 9: torrent (n.); meaning: 急流；洪流; example: The rain fell in torrents.; 大雨傾盆而下。
+Cell 10: ironic (adj.); meaning: 諷刺的; example: It's ironic that the fire station burned down.; 消防局燒掉了，真是諷刺。
+Cell 11: directive (n.); meaning: 指示；指令; example: The staff received a new directive.; 員工收到一項新指令。
+Cell 12: finite (adj.); meaning: 有限的; example: Oil is a finite resource.; 石油是有限的資源。

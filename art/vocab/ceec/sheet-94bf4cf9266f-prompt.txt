@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: reckon (v.); meaning: 認為；估計; example: I reckon it will rain.; 我想會下雨。
+Cell 2: badge (n.); meaning: 徽章; example: The police officer showed his badge.; 警察出示了他的警徽。
+Cell 3: frantic (adj.); meaning: 發狂似的；焦急的; example: She was frantic with worry.; 她急得發狂。
+Cell 4: suitcase (n.); meaning: 行李箱; example: I packed my suitcase.; 我收好了行李箱。
+Cell 5: intake (n.); meaning: 攝取量; example: Reduce your sugar intake.; 減少糖分攝取。
+Cell 6: intersection (n.); meaning: 十字路口; example: Turn left at the next intersection.; 在下一個路口左轉。
+Cell 7: recreational (adj.); meaning: 娛樂的; example: The park has recreational facilities.; 公園有休閒設施。
+Cell 8: vitality (n.); meaning: 活力; example: She is full of vitality.; 她充滿活力。
+Cell 9: socialist (adj./n.); meaning: 社會主義的; example: He is a socialist.; 他是社會主義者。
+Cell 10: longitude (n.); meaning: 經度; example: What is the longitude of Taipei?; 台北的經度是多少？
+Cell 11: vice (n.); meaning: 惡習; example: Smoking is his only vice.; 抽菸是他唯一的惡習。
+Cell 12: notable (adj.); meaning: 值得注意的；著名的; example: It was a notable achievement.; 那是一項了不起的成就。
