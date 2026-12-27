@@ -58417,6 +58417,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "stain": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "汙漬",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compassionate": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "有同情心的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "essence": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "本質；精華",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "version": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "版本",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accounting": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "會計",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wildlife": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "野生動物",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unemployment": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "失業",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unprecedented": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "前所未有的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "custody": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "監護權；拘留",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corporation": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "公司；企業",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "legislation": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "立法；法規",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "certainty": {
+      "file": "art/vocab/ceec/sheet-0285bf30fe2a.webp",
+      "status": "reviewed",
+      "alt": "確定性",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "generator": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "發電機",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "provision": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "提供；條款",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stimulus": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "刺激（物）",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compassion": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "同情；憐憫",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forge": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "建立；偽造",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mount": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "增加；登上",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chord": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "和弦",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cite": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "引用",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "correspondent": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "特派員；記者",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "submit": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "提交",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compact": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "小巧的；緊密的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "core": {
+      "file": "art/vocab/ceec/sheet-cbb1a3946ab3.webp",
+      "status": "reviewed",
+      "alt": "核心",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refuge": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "避難所",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "interval": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "間隔",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prior": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "在先的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surplus": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "過剩；盈餘",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "attorney": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "律師",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rehearsal": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "排練",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "resume": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "重新開始",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "debut": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "首次登台",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contempt": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "輕視",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recommend": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "推薦；建議",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eloquent": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "雄辯的；有說服力的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "extension": {
+      "file": "art/vocab/ceec/sheet-2b27a07d501d.webp",
+      "status": "reviewed",
+      "alt": "延長；分機",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compel": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "強迫",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gravity": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "重力；嚴重性",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "meantime": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "同時；其間",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motive": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "動機",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sob": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "啜泣",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "symbolic": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "象徵的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "delegation": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "代表團",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "midst": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "中間",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "phase": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "階段",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vacuum": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "真空；吸塵",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "erupt": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "爆發",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "embrace": {
+      "file": "art/vocab/ceec/sheet-e3b547580652.webp",
+      "status": "reviewed",
+      "alt": "擁抱；欣然接受",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

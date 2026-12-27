@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: generator (n.); meaning: 發電機; example: The hospital has a backup generator.; 醫院有備用發電機。
+Cell 2: provision (n.); meaning: 提供；條款; example: The provision of clean water is important.; 提供乾淨的水很重要。
+Cell 3: stimulus (n.); meaning: 刺激（物）; example: The new policy was a stimulus to the economy.; 新政策刺激了經濟。
+Cell 4: compassion (n.); meaning: 同情；憐憫; example: She showed compassion for the poor.; 她對窮人表現出同情心。
+Cell 5: forge (v.); meaning: 建立；偽造; example: The two countries forged a strong friendship.; 兩國建立了深厚的友誼。
+Cell 6: mount (v./n.); meaning: 增加；登上; example: Pressure is mounting on the government.; 政府承受的壓力越來越大。
+Cell 7: chord (n.); meaning: 和弦; example: He played a chord on the guitar.; 他在吉他上彈了一個和弦。
+Cell 8: cite (v.); meaning: 引用; example: She cited a famous poem in her speech.; 她在演講中引用了一首名詩。
+Cell 9: correspondent (n.); meaning: 特派員；記者; example: She is a war correspondent.; 她是戰地記者。
+Cell 10: submit (v.); meaning: 提交; example: Please submit your report by Friday.; 請在週五前繳交報告。
+Cell 11: compact (adj.); meaning: 小巧的；緊密的; example: This camera is very compact.; 這台相機很小巧。
+Cell 12: core (n./adj.); meaning: 核心; example: Honesty is a core value.; 誠實是核心價值。

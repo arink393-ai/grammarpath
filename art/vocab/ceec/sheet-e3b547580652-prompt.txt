@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: compel (v.); meaning: 強迫; example: The rain compelled us to stay inside.; 這場雨迫使我們待在室內。
+Cell 2: gravity (n.); meaning: 重力；嚴重性; example: Gravity keeps us on the ground.; 重力使我們留在地面上。
+Cell 3: meantime (n.); meaning: 同時；其間; example: In the meantime, please wait here.; 在此期間，請在這裡等候。
+Cell 4: motive (n.); meaning: 動機; example: What was the motive for the crime?; 犯罪動機是什麼？
+Cell 5: sob (v./n.); meaning: 啜泣; example: The little girl began to sob.; 小女孩開始啜泣。
+Cell 6: symbolic (adj.); meaning: 象徵的; example: The dove is symbolic of peace.; 鴿子象徵和平。
+Cell 7: delegation (n.); meaning: 代表團; example: A delegation from Japan visited our school.; 一個日本代表團參觀了我們學校。
+Cell 8: midst (n.); meaning: 中間; example: In the midst of the storm, the power went out.; 暴風雨中停電了。
+Cell 9: phase (n.); meaning: 階段; example: The project is in its final phase.; 這個計畫正處於最後階段。
+Cell 10: vacuum (n./v.); meaning: 真空；吸塵; example: I vacuum the floor every week.; 我每週吸地板。
+Cell 11: erupt (v.); meaning: 爆發; example: The volcano erupted last year.; 火山去年爆發了。
+Cell 12: embrace (v./n.); meaning: 擁抱；欣然接受; example: She embraced her son.; 她擁抱了兒子。

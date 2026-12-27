@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: refuge (n.); meaning: 避難所; example: They took refuge in a cave.; 他們躲進山洞避難。
+Cell 2: interval (n.); meaning: 間隔; example: Buses leave at 10-minute intervals.; 公車每十分鐘發一班。
+Cell 3: prior (adj.); meaning: 在先的; example: Prior to the meeting, please read the report.; 會議前請先讀報告。
+Cell 4: surplus (n./adj.); meaning: 過剩；盈餘; example: The country has a trade surplus.; 這個國家有貿易順差。
+Cell 5: attorney (n.); meaning: 律師; example: He hired an attorney.; 他請了一位律師。
+Cell 6: rehearsal (n.); meaning: 排練; example: We have a rehearsal tonight.; 我們今晚要彩排。
+Cell 7: resume (v.); meaning: 重新開始; example: Classes will resume next week.; 課程下週恢復。
+Cell 8: debut (n.); meaning: 首次登台; example: The singer made her debut at 16.; 那位歌手十六歲出道。
+Cell 9: contempt (n.); meaning: 輕視; example: He looked at me with contempt.; 他輕蔑地看著我。
+Cell 10: recommend (v.); meaning: 推薦；建議; example: Can you recommend a good book?; 你能推薦一本好書嗎？
+Cell 11: eloquent (adj.); meaning: 雄辯的；有說服力的; example: She gave an eloquent speech.; 她發表了一場雄辯的演說。
+Cell 12: extension (n.); meaning: 延長；分機; example: He asked for an extension.; 他要求延期。
