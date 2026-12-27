@@ -89,8 +89,9 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .progress-card .foot b { color: var(--caramel-deep); font-family: var(--display); }
 
 /* 路線 */
-.route-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 26px 2px 12px; }
-.route-head .lvl { font-family: var(--display); font-weight: 700; font-size: 13.5px; color: var(--ink-2); white-space: nowrap; }
+.route-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 26px 2px 12px; min-width: 0; }
+.route-head h2 { flex: 0 0 auto; }
+.route-head .lvl { flex: 1 1 auto; min-width: 0; text-align: right; font-family: var(--display); font-weight: 700; font-size: 13.5px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .route { padding: 0; overflow: hidden; }
 .route .scene { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--card-2); }
 .stops { display: grid; gap: 10px; padding: 14px; }
