@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sacred (adj.); meaning: 神聖的; example: This mountain is sacred to the tribe.; 這座山對該部落是神聖的。
+Cell 2: loop (n.); meaning: 環；迴圈; example: The road makes a loop around the lake.; 這條路環繞湖泊一圈。
+Cell 3: conform (v.); meaning: 遵守；順從; example: Students must conform to the school rules.; 學生必須遵守校規。
+Cell 4: briefcase (n.); meaning: 公事包; example: He carries a black briefcase to work.; 他帶著黑色公事包上班。
+Cell 5: rattle (v./n.); meaning: 發出嘎嘎聲；搖鈴; example: The windows rattled in the wind.; 窗戶在風中嘎嘎作響。
+Cell 6: chef (n.); meaning: 主廚; example: The chef cooked a great meal.; 主廚煮了一頓美味的餐點。
+Cell 7: diminish (v.); meaning: 減少; example: His fear diminished over time.; 他的恐懼隨著時間減少了。
+Cell 8: banner (n.); meaning: 橫幅; example: They held up a banner.; 他們舉起了布條。
+Cell 9: recipient (n.); meaning: 接受者; example: She was the recipient of an award.; 她是一個獎項的得主。
+Cell 10: notion (n.); meaning: 概念；想法; example: I have no notion of what he means.; 我完全不懂他的意思。
+Cell 11: thereby (adv.); meaning: 因此；藉以; example: He exercised daily, thereby improving his health.; 他每天運動，因此改善了健康。
+Cell 12: supreme (adj.); meaning: 最高的; example: The Supreme Court made a decision.; 最高法院做出了判決。

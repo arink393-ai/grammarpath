@@ -52081,6 +52081,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "undoubtedly": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "無疑地",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sheriff": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "警長",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "insane": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "瘋狂的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "specimen": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "標本；樣本",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "abolish": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "廢除",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contend": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "競爭；主張",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "communism": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "共產主義",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scar": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "傷疤",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "partly": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "部分地",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comedian": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "喜劇演員",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alter": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "改變",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beneficial": {
+      "file": "art/vocab/ceec/sheet-7d13b85a4c3a.webp",
+      "status": "reviewed",
+      "alt": "有益的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sacred": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "神聖的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "loop": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "環；迴圈",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conform": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "遵守；順從",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "briefcase": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "公事包",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rattle": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "發出嘎嘎聲；搖鈴",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chef": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "主廚",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diminish": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "減少",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "banner": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "橫幅",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recipient": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "接受者",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "notion": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "概念；想法",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thereby": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "因此；藉以",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "supreme": {
+      "file": "art/vocab/ceec/sheet-e40493d3ee68.webp",
+      "status": "reviewed",
+      "alt": "最高的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yield": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "產出；讓步",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "abundant": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "豐富的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overtake": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "超越；超車",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "initiate": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "開始；發起",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "substitute": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "代替",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rail": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "欄杆；鐵路",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "superstition": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "迷信",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boundary": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "邊界",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conviction": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "信念；定罪",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ego": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "自我；自尊",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "decent": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "像樣的；體面的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diplomatic": {
+      "file": "art/vocab/ceec/sheet-e4809cb350ee.webp",
+      "status": "reviewed",
+      "alt": "外交的；圓滑的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "complexity": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "複雜性",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "amend": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "修正",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "adolescent": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "青少年",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sparkle": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "閃耀",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "burial": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "埋葬",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "combat": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "戰鬥；對抗",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "batch": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "一批",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intent": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "意圖；專注的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corridor": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "走廊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "execution": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "執行；死刑",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corrupt": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "腐敗的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shiver": {
+      "file": "art/vocab/ceec/sheet-27483c458333.webp",
+      "status": "reviewed",
+      "alt": "顫抖",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

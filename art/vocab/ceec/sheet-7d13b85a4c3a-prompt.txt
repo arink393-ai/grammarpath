@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: undoubtedly (adv.); meaning: 無疑地; example: She is undoubtedly the best player.; 她無疑是最好的選手。
+Cell 2: sheriff (n.); meaning: 警長; example: The sheriff arrested the thief.; 警長逮捕了小偷。
+Cell 3: insane (adj.); meaning: 瘋狂的; example: That idea is insane!; 那個點子太瘋狂了！
+Cell 4: specimen (n.); meaning: 標本；樣本; example: The museum has many insect specimens.; 博物館有很多昆蟲標本。
+Cell 5: abolish (v.); meaning: 廢除; example: Slavery was abolished in the 1800s.; 奴隸制度在十九世紀被廢除。
+Cell 6: contend (v.); meaning: 競爭；主張; example: Three teams are contending for the title.; 三支隊伍爭奪冠軍。
+Cell 7: communism (n.); meaning: 共產主義; example: Communism failed in many countries.; 共產主義在許多國家失敗了。
+Cell 8: scar (n./v.); meaning: 傷疤; example: He has a scar on his face.; 他臉上有一道疤。
+Cell 9: partly (adv.); meaning: 部分地; example: The accident was partly my fault.; 這場意外有部分是我的錯。
+Cell 10: comedian (n.); meaning: 喜劇演員; example: The comedian made everyone laugh.; 那位喜劇演員逗得大家哈哈大笑。
+Cell 11: alter (v.); meaning: 改變; example: We need to alter our plans.; 我們需要改變計畫。
+Cell 12: beneficial (adj.); meaning: 有益的; example: Exercise is beneficial to health.; 運動對健康有益。

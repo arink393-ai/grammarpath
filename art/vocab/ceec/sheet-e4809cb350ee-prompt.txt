@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: yield (v./n.); meaning: 產出；讓步; example: The farm yields a lot of rice.; 這座農場產出大量稻米。
+Cell 2: abundant (adj.); meaning: 豐富的; example: Taiwan has abundant fruit.; 台灣的水果很豐富。
+Cell 3: overtake (v.); meaning: 超越；超車; example: Never overtake on a curve.; 絕對不要在彎道超車。
+Cell 4: initiate (v.); meaning: 開始；發起; example: The school initiated a recycling program.; 學校發起了一項回收計畫。
+Cell 5: substitute (n./v.); meaning: 代替; example: We had a substitute teacher today.; 今天我們有代課老師。
+Cell 6: rail (n.); meaning: 欄杆；鐵路; example: Hold on to the rail.; 抓緊欄杆。
+Cell 7: superstition (n.); meaning: 迷信; example: It's a superstition that 4 is unlucky.; 四是不吉利的數字是一種迷信。
+Cell 8: boundary (n.); meaning: 邊界; example: The river forms the boundary between the two towns.; 這條河是兩鎮的邊界。
+Cell 9: conviction (n.); meaning: 信念；定罪; example: She spoke with conviction.; 她說話充滿信念。
+Cell 10: ego (n.); meaning: 自我；自尊; example: He has a big ego.; 他很自負。
+Cell 11: decent (adj.); meaning: 像樣的；體面的; example: He has a decent job.; 他有一份像樣的工作。
+Cell 12: diplomatic (adj.); meaning: 外交的；圓滑的; example: The two countries have diplomatic relations.; 兩國有外交關係。
