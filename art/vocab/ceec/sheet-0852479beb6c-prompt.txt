@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: nurture (v.); meaning: 養育；培養; example: Parents nurture their children.; 父母養育孩子。
+Cell 2: courtyard (n.); meaning: 庭院; example: The house has a small courtyard.; 這棟房子有一個小庭院。
+Cell 3: solitude (n.); meaning: 獨處; example: She enjoys solitude.; 她享受獨處。
+Cell 4: tuck (v.); meaning: 塞進；把…塞好; example: Tuck your shirt in.; 把襯衫紮進去。
+Cell 5: hail (n./v.); meaning: 冰雹；招呼; example: Hail fell during the storm.; 暴風雨中下了冰雹。
+Cell 6: nude (adj./n.); meaning: 裸體的; example: The museum has nude statues.; 博物館有裸體雕像。
+Cell 7: pebble (n.); meaning: 鵝卵石; example: The beach is covered with pebbles.; 海灘上布滿鵝卵石。
+Cell 8: hijack (v.); meaning: 劫持; example: The plane was hijacked.; 那架飛機遭劫持。
+Cell 9: nationalism (n.); meaning: 民族主義; example: Nationalism grew during the war.; 戰爭期間民族主義高漲。
+Cell 10: affirm (v.); meaning: 斷言；確認; example: He affirmed his support for the plan.; 他重申對計畫的支持。
+Cell 11: workforce (n.); meaning: 勞動力; example: Women make up half of the workforce.; 女性占勞動力的一半。
+Cell 12: solemn (adj.); meaning: 莊嚴的; example: It was a solemn ceremony.; 那是一場莊嚴的典禮。

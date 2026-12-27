@@ -66481,6 +66481,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "nurture": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "養育；培養",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "courtyard": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "庭院",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "solitude": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "獨處",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tuck": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "塞進；把…塞好",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hail": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "冰雹；招呼",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nude": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "裸體的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pebble": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "鵝卵石",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hijack": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "劫持",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nationalism": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "民族主義",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "affirm": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "斷言；確認",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "workforce": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "勞動力",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "solemn": {
+      "file": "art/vocab/ceec/sheet-0852479beb6c.webp",
+      "status": "reviewed",
+      "alt": "莊嚴的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outset": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "開始",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cramp": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "抽筋",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "narrator": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "敘述者",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "virgin": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "原始的；處女",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cram": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "塞滿；臨時抱佛腳",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "friction": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "摩擦",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stabilize": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "使穩定",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spotlight": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "聚光燈；焦點",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "urgency": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "緊急",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vanity": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "虛榮",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "janitor": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "工友",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diesel": {
+      "file": "art/vocab/ceec/sheet-64e7c1f71043.webp",
+      "status": "reviewed",
+      "alt": "柴油",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corpse": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "屍體",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oriental": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "東方的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accomplish": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "完成；達成",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consonant": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "子音",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "royalty": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "皇室；版稅",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oblige": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "迫使；施恩",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vine": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "藤蔓；葡萄藤",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "audit": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "審計；旁聽",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "restrain": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "克制；制止",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blond": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "金髮的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "catastrophe": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "大災難",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cellular": {
+      "file": "art/vocab/ceec/sheet-42490eac4c5d.webp",
+      "status": "reviewed",
+      "alt": "細胞的；行動電話的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "geometry": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "幾何",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comprehensive": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "全面的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "calculator": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "計算機",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "persistence": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "堅持",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oyster": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "牡蠣",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "veto": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "否決",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "polar": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "極地的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shrub": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "灌木",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "assassinate": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "暗殺",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wholesale": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "批發的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glacier": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "冰河",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hygiene": {
+      "file": "art/vocab/ceec/sheet-1a84d1207d3c.webp",
+      "status": "reviewed",
+      "alt": "衛生",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

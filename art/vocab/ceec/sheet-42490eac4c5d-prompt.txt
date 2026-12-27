@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: corpse (n.); meaning: 屍體; example: The police found a corpse.; 警方發現了一具屍體。
+Cell 2: oriental (adj.); meaning: 東方的; example: The museum has oriental art.; 這間博物館有東方藝術。
+Cell 3: accomplish (v.); meaning: 完成；達成; example: We accomplished our goal.; 我們達成了目標。
+Cell 4: consonant (n.); meaning: 子音; example: "B" is a consonant.; 「B」是子音。
+Cell 5: royalty (n.); meaning: 皇室；版稅; example: The writer earns royalties from her books.; 那位作家從書中賺取版稅。
+Cell 6: oblige (v.); meaning: 迫使；施恩; example: I felt obliged to help.; 我覺得有義務幫忙。
+Cell 7: vine (n.); meaning: 藤蔓；葡萄藤; example: Grapes grow on vines.; 葡萄長在藤上。
+Cell 8: audit (n./v.); meaning: 審計；旁聽; example: The company had an audit.; 公司接受了審計。
+Cell 9: restrain (v.); meaning: 克制；制止; example: He couldn't restrain his anger.; 他無法克制怒氣。
+Cell 10: blond (adj./n.); meaning: 金髮的; example: She has blond hair.; 她有一頭金髮。
+Cell 11: catastrophe (n.); meaning: 大災難; example: The flood was a catastrophe.; 這場洪水是一場大災難。
+Cell 12: cellular (adj.); meaning: 細胞的；行動電話的; example: Please turn off your cellular phone.; 請關掉你的手機。

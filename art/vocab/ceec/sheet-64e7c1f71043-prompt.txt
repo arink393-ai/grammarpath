@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: outset (n.); meaning: 開始; example: I knew from the outset that it would be hard.; 我一開始就知道會很難。
+Cell 2: cramp (n.); meaning: 抽筋; example: I got a cramp in my leg.; 我的腿抽筋了。
+Cell 3: narrator (n.); meaning: 敘述者; example: The narrator of the story is a dog.; 這個故事的敘述者是一隻狗。
+Cell 4: virgin (adj./n.); meaning: 原始的；處女; example: This is a virgin forest.; 這是一片原始森林。
+Cell 5: cram (v.); meaning: 塞滿；臨時抱佛腳; example: He crammed for the exam all night.; 他整晚臨時抱佛腳準備考試。
+Cell 6: friction (n.); meaning: 摩擦; example: There is friction between the two groups.; 兩組人之間有摩擦。
+Cell 7: stabilize (v.); meaning: 使穩定; example: The patient's condition has stabilized.; 病人的情況已經穩定。
+Cell 8: spotlight (n.); meaning: 聚光燈；焦點; example: She loves being in the spotlight.; 她喜歡成為焦點。
+Cell 9: urgency (n.); meaning: 緊急; example: There is a sense of urgency.; 有一種急迫感。
+Cell 10: vanity (n.); meaning: 虛榮; example: His vanity made him buy expensive clothes.; 他的虛榮心讓他買昂貴的衣服。
+Cell 11: janitor (n.); meaning: 工友; example: The janitor cleans the school.; 工友打掃學校。
+Cell 12: diesel (n.); meaning: 柴油; example: This truck runs on diesel.; 這輛卡車使用柴油。

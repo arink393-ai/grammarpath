@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: geometry (n.); meaning: 幾何; example: I'm learning geometry.; 我在學幾何。
+Cell 2: comprehensive (adj.); meaning: 全面的; example: We need a comprehensive plan.; 我們需要一個全面的計畫。
+Cell 3: calculator (n.); meaning: 計算機; example: You may use a calculator.; 你可以使用計算機。
+Cell 4: persistence (n.); meaning: 堅持; example: Success requires persistence.; 成功需要堅持。
+Cell 5: oyster (n.); meaning: 牡蠣; example: I love oyster omelets.; 我愛吃蚵仔煎。
+Cell 6: veto (n./v.); meaning: 否決; example: The president vetoed the bill.; 總統否決了法案。
+Cell 7: polar (adj.); meaning: 極地的; example: Polar bears live in the Arctic.; 北極熊住在北極。
+Cell 8: shrub (n.); meaning: 灌木; example: We planted some shrubs.; 我們種了一些灌木。
+Cell 9: assassinate (v.); meaning: 暗殺; example: The president was assassinated in 1963.; 那位總統在 1963 年遭暗殺。
+Cell 10: wholesale (adj./n.); meaning: 批發的; example: We buy rice at wholesale prices.; 我們用批發價買米。
+Cell 11: glacier (n.); meaning: 冰河; example: The glacier is melting.; 冰河正在融化。
+Cell 12: hygiene (n.); meaning: 衛生; example: Good hygiene prevents disease.; 良好的衛生能預防疾病。
