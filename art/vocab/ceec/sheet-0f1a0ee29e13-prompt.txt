@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: prone (adj.); meaning: 易於…的; example: He is prone to colds.; 他容易感冒。
+Cell 2: script (n.); meaning: 劇本; example: The actor read the script.; 演員讀了劇本。
+Cell 3: driveway (n.); meaning: 車道; example: He parked the car in the driveway.; 他把車停在車道上。
+Cell 4: intervention (n.); meaning: 干預; example: Early intervention can help children with learning problems.; 早期介入能幫助有學習問題的孩子。
+Cell 5: saddle (n.); meaning: 馬鞍；坐墊; example: He put the saddle on the horse.; 他把馬鞍放在馬背上。
+Cell 6: contradiction (n.); meaning: 矛盾; example: There is a contradiction in his story.; 他的說法有矛盾。
+Cell 7: tumor (n.); meaning: 腫瘤; example: The doctor found a tumor.; 醫生發現了一顆腫瘤。
+Cell 8: venture (n./v.); meaning: 冒險事業; example: The new business venture was a success.; 新的事業很成功。
+Cell 9: component (n.); meaning: 零件；成分; example: The factory makes computer components.; 這間工廠生產電腦零件。
+Cell 10: petition (n.); meaning: 請願書; example: We signed a petition to save the park.; 我們連署請願拯救公園。
+Cell 11: indigenous (adj.); meaning: 原住民的；本土的; example: Taiwan has 16 indigenous tribes.; 台灣有十六個原住民族。
+Cell 12: outsider (n.); meaning: 局外人; example: I felt like an outsider at the party.; 我在派對上覺得自己像個局外人。

@@ -56689,6 +56689,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "articulate": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "清楚表達；口齒清晰的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "condemn": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "譴責",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prescribe": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "開藥方",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nomination": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "提名",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grill": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "燒烤；烤架",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "judicial": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "司法的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intact": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "完整無缺的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outlet": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "插座；暢貨中心；出口",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "filter": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "過濾器；過濾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overall": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "整體的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "incorporate": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "包含；納入",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trigger": {
+      "file": "art/vocab/ceec/sheet-9636f2fd441f.webp",
+      "status": "reviewed",
+      "alt": "引發；扳機",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prone": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "易於…的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "script": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "劇本",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "driveway": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "車道",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intervention": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "干預",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "saddle": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "馬鞍；坐墊",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contradiction": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "矛盾",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tumor": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "腫瘤",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "venture": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "冒險事業",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "component": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "零件；成分",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "petition": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "請願書",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "indigenous": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "原住民的；本土的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outsider": {
+      "file": "art/vocab/ceec/sheet-0f1a0ee29e13.webp",
+      "status": "reviewed",
+      "alt": "局外人",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "equivalent": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "相等的；等同物",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yacht": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "遊艇",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contractor": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "承包商",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clause": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "子句；條款",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boredom": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "無聊",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flip": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "翻轉；輕拋",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "donor": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "捐贈者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "howl": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "嚎叫",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inherit": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "繼承",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conversion": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "轉換",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fraction": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "一小部分；分數",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compliance": {
+      "file": "art/vocab/ceec/sheet-65697ecdd819.webp",
+      "status": "reviewed",
+      "alt": "遵守",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discourse": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "論述；談話",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mock": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "嘲笑；模擬的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carnival": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "嘉年華會",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ethical": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "道德的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "utilize": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "利用",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shield": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "盾；保護",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coordinate": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "協調",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soar": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "高飛；暴漲",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "choir": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "合唱團",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "throne": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "王位",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "canvas": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "帆布；畫布",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cling": {
+      "file": "art/vocab/ceec/sheet-fe437612c009.webp",
+      "status": "reviewed",
+      "alt": "緊抓；黏住",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

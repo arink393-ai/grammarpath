@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: equivalent (adj./n.); meaning: 相等的；等同物; example: One dollar is equivalent to 30 NT dollars.; 一美元相當於三十元新台幣。
+Cell 2: yacht (n.); meaning: 遊艇; example: The rich man owns a yacht.; 那位富翁擁有一艘遊艇。
+Cell 3: contractor (n.); meaning: 承包商; example: The contractor built our new house.; 承包商蓋了我們的新房子。
+Cell 4: clause (n.); meaning: 子句；條款; example: This sentence has two clauses.; 這個句子有兩個子句。
+Cell 5: boredom (n.); meaning: 無聊; example: He played games out of boredom.; 他因為無聊而打電動。
+Cell 6: flip (v./n.); meaning: 翻轉；輕拋; example: Let's flip a coin.; 我們擲硬幣決定吧。
+Cell 7: donor (n.); meaning: 捐贈者; example: He is a blood donor.; 他是捐血者。
+Cell 8: howl (v./n.); meaning: 嚎叫; example: The wolves howled at the moon.; 狼對著月亮嚎叫。
+Cell 9: inherit (v.); meaning: 繼承; example: She inherited a house from her grandmother.; 她從祖母那裡繼承了一棟房子。
+Cell 10: conversion (n.); meaning: 轉換; example: The conversion of the old factory into a museum took two years.; 把舊工廠改建成博物館花了兩年。
+Cell 11: fraction (n.); meaning: 一小部分；分數; example: Only a fraction of the students passed.; 只有一小部分學生及格。
+Cell 12: compliance (n.); meaning: 遵守; example: All products must be in compliance with safety rules.; 所有產品都必須符合安全規定。

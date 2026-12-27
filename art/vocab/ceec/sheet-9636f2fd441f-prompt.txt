@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: articulate (v./adj.); meaning: 清楚表達；口齒清晰的; example: She is very articulate.; 她口才很好。
+Cell 2: condemn (v.); meaning: 譴責; example: Everyone condemned the attack.; 大家都譴責這次攻擊。
+Cell 3: prescribe (v.); meaning: 開藥方; example: The doctor prescribed some medicine.; 醫生開了一些藥。
+Cell 4: nomination (n.); meaning: 提名; example: The film received three nominations.; 這部電影獲得三項提名。
+Cell 5: grill (v./n.); meaning: 燒烤；烤架; example: We grilled some fish.; 我們烤了一些魚。
+Cell 6: judicial (adj.); meaning: 司法的; example: The judicial system must be fair.; 司法制度必須公平。
+Cell 7: intact (adj.); meaning: 完整無缺的; example: The vase arrived intact.; 花瓶完好無缺地送達。
+Cell 8: outlet (n.); meaning: 插座；暢貨中心；出口; example: Is there an outlet near the desk?; 書桌附近有插座嗎？
+Cell 9: filter (n./v.); meaning: 過濾器；過濾; example: This filter cleans the water.; 這個濾水器能淨化水。
+Cell 10: overall (adj./adv.); meaning: 整體的; example: Overall, it was a good trip.; 整體來說，那是一趟愉快的旅行。
+Cell 11: incorporate (v.); meaning: 包含；納入; example: We incorporated your ideas into the plan.; 我們把你的想法納入計畫中。
+Cell 12: trigger (v./n.); meaning: 引發；扳機; example: Stress can trigger headaches.; 壓力可能引發頭痛。
