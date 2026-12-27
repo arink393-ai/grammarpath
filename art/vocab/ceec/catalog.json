@@ -69361,6 +69361,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "firecracker": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "鞭炮",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "soothe": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "安撫；緩和",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "awhile": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "片刻",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "caffeine": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "咖啡因",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spectacle": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "壯觀的景象",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "allege": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "宣稱；指控",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "subscription": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "訂閱",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "villa": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "別墅",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transcript": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "成績單；文字紀錄",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diversify": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "使多樣化",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "revolt": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "反叛",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orphanage": {
+      "file": "art/vocab/ceec/sheet-2a3f52f7a8c5.webp",
+      "status": "reviewed",
+      "alt": "孤兒院",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "abstraction": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "抽象概念",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eclipse": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "日蝕；月蝕",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "Celsius": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "攝氏",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "navigation": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "導航",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disbelief": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "不相信",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dictatorship": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "獨裁政權",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "archaeology": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "考古學",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disastrous": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "災難性的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "permissible": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "允許的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commonplace": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "平常的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "imposing": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "壯觀的；令人印象深刻的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "continuity": {
+      "file": "art/vocab/ceec/sheet-64d8aa6a73b3.webp",
+      "status": "reviewed",
+      "alt": "連續性",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "potent": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "強效的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trout": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "鱒魚",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "treasury": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "國庫；寶庫",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "illuminate": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "照亮；闡明",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forsake": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "拋棄",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "velvet": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "天鵝絨",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outnumber": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "數量上超過",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intrigue": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "引起興趣；陰謀",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boulevard": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "林蔭大道",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fiance": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "未婚夫（fiancé）",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vaccine": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "疫苗",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "staple": {
+      "file": "art/vocab/ceec/sheet-44210b32497f.webp",
+      "status": "reviewed",
+      "alt": "主食；訂書針",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "teller": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "銀行出納員",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rotation": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "旋轉；輪流",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obsess": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "使著迷",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lining": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "襯裡",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "banquet": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "宴會",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "innumerable": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "無數的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "maiden": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "首次的；少女",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vibrate": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "振動",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slay": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "殺死（文學用法）",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dispense": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "分配；配藥",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mimic": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "模仿",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wag": {
+      "file": "art/vocab/ceec/sheet-f01d4fd265e8.webp",
+      "status": "reviewed",
+      "alt": "搖擺",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

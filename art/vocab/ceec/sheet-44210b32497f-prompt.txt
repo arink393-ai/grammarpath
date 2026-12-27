@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: potent (adj.); meaning: 強效的; example: This is a potent medicine.; 這是強效藥。
+Cell 2: trout (n.); meaning: 鱒魚; example: We caught some trout.; 我們釣到一些鱒魚。
+Cell 3: treasury (n.); meaning: 國庫；寶庫; example: The book is a treasury of stories.; 這本書是故事的寶庫。
+Cell 4: illuminate (v.); meaning: 照亮；闡明; example: The fireworks illuminated the sky.; 煙火照亮了夜空。
+Cell 5: forsake (v.); meaning: 拋棄; example: He would never forsake his friends.; 他絕不會拋棄朋友。
+Cell 6: velvet (n.); meaning: 天鵝絨; example: She wore a velvet dress.; 她穿著天鵝絨洋裝。
+Cell 7: outnumber (v.); meaning: 數量上超過; example: Girls outnumber boys in our class.; 我們班女生比男生多。
+Cell 8: intrigue (v./n.); meaning: 引起興趣；陰謀; example: The story intrigued me.; 這個故事引起我的興趣。
+Cell 9: boulevard (n.); meaning: 林蔭大道; example: We walked along the boulevard.; 我們沿著林蔭大道散步。
+Cell 10: fiance (n.); meaning: 未婚夫（fiancé）; example: She introduced her fiance to us.; 她向我們介紹她的未婚夫。
+Cell 11: vaccine (n.); meaning: 疫苗; example: Have you had the flu vaccine?; 你打過流感疫苗了嗎？
+Cell 12: staple (n./adj.); meaning: 主食；訂書針; example: Rice is a staple food in Asia.; 米是亞洲的主食。
