@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: forthcoming (adj.); meaning: 即將到來的; example: The forthcoming election is important.; 即將到來的選舉很重要。
+Cell 2: seduce (v.); meaning: 引誘; example: The low prices seduced many shoppers.; 低價吸引了許多購物者。
+Cell 3: discreet (adj.); meaning: 謹慎的; example: Please be discreet about this.; 這件事請保密。
+Cell 4: reminiscent (adj.); meaning: 使人想起的; example: The smell is reminiscent of my childhood.; 這味道讓我想起童年。
+Cell 5: cement (n./v.); meaning: 水泥; example: The workers mixed cement.; 工人在攪拌水泥。
+Cell 6: disposable (adj.); meaning: 一次性的; example: Avoid using disposable cups.; 避免使用免洗杯。
+Cell 7: swamp (n./v.); meaning: 沼澤；使應接不暇; example: I'm swamped with work.; 我工作忙得不可開交。
+Cell 8: folklore (n.); meaning: 民間傳說; example: The story comes from Taiwanese folklore.; 這個故事來自台灣民間傳說。
+Cell 9: sociable (adj.); meaning: 好交際的; example: She is very sociable.; 她很好相處、愛交朋友。
+Cell 10: falter (v.); meaning: 搖晃；結巴; example: His voice faltered.; 他的聲音顫抖了。
+Cell 11: eyelid (n.); meaning: 眼皮; example: My eyelid is twitching.; 我的眼皮在跳。
+Cell 12: familiarity (n.); meaning: 熟悉; example: Familiarity with the city helps.; 熟悉這座城市很有幫助。

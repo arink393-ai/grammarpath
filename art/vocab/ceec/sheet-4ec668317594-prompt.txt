@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: unconditional (adj.); meaning: 無條件的; example: A mother's love is unconditional.; 母愛是無條件的。
+Cell 2: ounce (n.); meaning: 盎司; example: The letter weighs two ounces.; 這封信重兩盎司。
+Cell 3: loudspeaker (n.); meaning: 擴音器; example: The news was announced through a loudspeaker.; 消息透過擴音器宣布。
+Cell 4: hoarse (adj.); meaning: 嘶啞的; example: My voice is hoarse from shouting.; 我喊到聲音沙啞。
+Cell 5: martial (adj.); meaning: 武術的；軍事的; example: He practices martial arts.; 他練武術。
+Cell 6: superstitious (adj.); meaning: 迷信的; example: My grandmother is superstitious.; 我奶奶很迷信。
+Cell 7: relentless (adj.); meaning: 不間斷的；無情的; example: The rain was relentless.; 雨下個不停。
+Cell 8: shriek (v./n.); meaning: 尖叫; example: She shrieked with laughter.; 她尖聲大笑。
+Cell 9: animate (v./adj.); meaning: 使有生氣；動畫; example: The movie was animated by computer.; 這部電影是電腦動畫製作的。
+Cell 10: invariably (adv.); meaning: 總是; example: He is invariably late.; 他總是遲到。
+Cell 11: expenditure (n.); meaning: 支出; example: The government cut its expenditure.; 政府削減了支出。
+Cell 12: cumulative (adj.); meaning: 累積的; example: The effects of stress are cumulative.; 壓力的影響是累積的。

@@ -60721,6 +60721,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "perish": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "死亡；毀滅",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intonation": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "語調",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conscientious": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "認真負責的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exempt": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "免除的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tan": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "曬黑",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "escort": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "護送",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "petroleum": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "石油",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "detergent": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "洗潔劑",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "majesty": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "威嚴；陛下",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "harmonica": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "口琴",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beautify": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "美化",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cracker": {
+      "file": "art/vocab/ceec/sheet-eaf25f933afe.webp",
+      "status": "reviewed",
+      "alt": "餅乾；鞭炮",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ozone": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "臭氧",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "smuggle": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "走私",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "serial": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "連續的；連續劇",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "restoration": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "修復",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "superiority": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "優越",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "paradox": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "矛盾；悖論",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "emigration": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "移民出境",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "civilize": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "使開化",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "certify": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "證明；認證",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "withhold": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "扣留；保留",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "punctual": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "準時的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mustache": {
+      "file": "art/vocab/ceec/sheet-596de551768f.webp",
+      "status": "reviewed",
+      "alt": "小鬍子",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "forthcoming": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "即將到來的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "seduce": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "引誘",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discreet": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "謹慎的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reminiscent": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "使人想起的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cement": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "水泥",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disposable": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "一次性的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "swamp": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "沼澤；使應接不暇",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "folklore": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "民間傳說",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sociable": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "好交際的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "falter": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "搖晃；結巴",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eyelid": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "眼皮",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "familiarity": {
+      "file": "art/vocab/ceec/sheet-06e06faa4cb6.webp",
+      "status": "reviewed",
+      "alt": "熟悉",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unconditional": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "無條件的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ounce": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "盎司",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "loudspeaker": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "擴音器",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hoarse": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "嘶啞的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "martial": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "武術的；軍事的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "superstitious": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "迷信的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relentless": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "不間斷的；無情的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shriek": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "尖叫",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "animate": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "使有生氣；動畫",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "invariably": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "總是",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expenditure": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "支出",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cumulative": {
+      "file": "art/vocab/ceec/sheet-4ec668317594.webp",
+      "status": "reviewed",
+      "alt": "累積的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

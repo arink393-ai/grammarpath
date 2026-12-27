@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: perish (v.); meaning: 死亡；毀滅; example: Many people perished in the fire.; 許多人在火災中喪生。
+Cell 2: intonation (n.); meaning: 語調; example: English intonation is important.; 英文語調很重要。
+Cell 3: conscientious (adj.); meaning: 認真負責的; example: She is a conscientious student.; 她是個認真負責的學生。
+Cell 4: exempt (adj./v.); meaning: 免除的; example: Students are exempt from the fee.; 學生免繳費用。
+Cell 5: tan (n./v.); meaning: 曬黑; example: She got a tan at the beach.; 她在海邊曬黑了。
+Cell 6: escort (v./n.); meaning: 護送; example: The police escorted him home.; 警察護送他回家。
+Cell 7: petroleum (n.); meaning: 石油; example: Plastic is made from petroleum.; 塑膠是由石油製成的。
+Cell 8: detergent (n.); meaning: 洗潔劑; example: Add some detergent to the washing machine.; 在洗衣機裡加一些洗衣精。
+Cell 9: majesty (n.); meaning: 威嚴；陛下; example: We admired the majesty of the mountains.; 我們欣賞山脈的雄偉。
+Cell 10: harmonica (n.); meaning: 口琴; example: He plays the harmonica.; 他吹口琴。
+Cell 11: beautify (v.); meaning: 美化; example: They planted flowers to beautify the street.; 他們種花美化街道。
+Cell 12: cracker (n.); meaning: 餅乾；鞭炮; example: I ate some crackers with cheese.; 我吃了一些餅乾配起司。

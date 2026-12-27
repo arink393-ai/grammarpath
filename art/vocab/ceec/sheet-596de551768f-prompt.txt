@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ozone (n.); meaning: 臭氧; example: The ozone layer protects the Earth.; 臭氧層保護地球。
+Cell 2: smuggle (v.); meaning: 走私; example: They smuggled drugs into the country.; 他們把毒品走私進國內。
+Cell 3: serial (adj./n.); meaning: 連續的；連續劇; example: He is a serial killer in the movie.; 他在電影裡是連續殺人犯。
+Cell 4: restoration (n.); meaning: 修復; example: The restoration of the temple took two years.; 這座廟的修復花了兩年。
+Cell 5: superiority (n.); meaning: 優越; example: He has a sense of superiority.; 他有一種優越感。
+Cell 6: paradox (n.); meaning: 矛盾；悖論; example: It's a paradox that more choice makes us less happy.; 選擇越多反而越不快樂，真是矛盾。
+Cell 7: emigration (n.); meaning: 移民出境; example: Emigration increased during the war.; 戰爭期間移居國外的人增加了。
+Cell 8: civilize (v.); meaning: 使開化; example: Education can civilize people.; 教育可以使人文明。
+Cell 9: certify (v.); meaning: 證明；認證; example: The doctor certified that he was healthy.; 醫生證明他很健康。
+Cell 10: withhold (v.); meaning: 扣留；保留; example: He decided to withhold the information.; 他決定隱瞞這項資訊。
+Cell 11: punctual (adj.); meaning: 準時的; example: Please be punctual.; 請準時。
+Cell 12: mustache (n.); meaning: 小鬍子; example: My father has a mustache.; 我爸爸留著小鬍子。
