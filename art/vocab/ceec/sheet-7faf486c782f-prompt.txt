@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: miraculous (adj.); meaning: 奇蹟般的; example: He made a miraculous recovery.; 他奇蹟般地康復了。
+Cell 2: accumulate (v.); meaning: 累積; example: Dust accumulated on the shelf.; 架子上積了灰塵。
+Cell 3: rivalry (n.); meaning: 競爭; example: There is a strong rivalry between the two schools.; 兩校之間競爭激烈。
+Cell 4: draught (n.); meaning: 氣流；（英）草稿; example: Close the window; there's a draught.; 關上窗戶，有風灌進來。
+Cell 5: gleam (v./n.); meaning: 閃爍; example: Her eyes gleamed with joy.; 她的眼睛閃爍著喜悅。
+Cell 6: longevity (n.); meaning: 長壽; example: The secret of longevity is a healthy life.; 長壽的祕訣是健康的生活。
+Cell 7: discomfort (n.); meaning: 不適; example: I felt some discomfort in my back.; 我的背有點不舒服。
+Cell 8: airtight (adj.); meaning: 密封的; example: Keep the cookies in an airtight box.; 把餅乾放在密封盒裡。
+Cell 9: disciplinary (adj.); meaning: 紀律的；懲戒的; example: The student faced disciplinary action.; 那名學生面臨紀律處分。
+Cell 10: intimacy (n.); meaning: 親密; example: Trust is important for intimacy.; 信任對親密關係很重要。
+Cell 11: hemisphere (n.); meaning: 半球; example: Taiwan is in the Northern Hemisphere.; 台灣位於北半球。
+Cell 12: outlook (n.); meaning: 觀點；前景; example: She has a positive outlook on life.; 她對人生抱持樂觀的看法。

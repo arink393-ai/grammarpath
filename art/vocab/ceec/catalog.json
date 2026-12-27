@@ -61297,6 +61297,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "cater": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "迎合；承辦宴席",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "knowledgeable": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "博學的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "foe": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "敵人",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deprive": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "剝奪",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expire": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "到期",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fireproof": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "防火的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "literate": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "識字的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glide": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "滑行",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "restraint": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "克制",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "paperback": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "平裝書",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "layman": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "外行人",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "radiant": {
+      "file": "art/vocab/ceec/sheet-4df609a5e8e8.webp",
+      "status": "reviewed",
+      "alt": "容光煥發的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "miraculous": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "奇蹟般的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accumulate": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "累積",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rivalry": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "競爭",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "draught": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "氣流；（英）草稿",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gleam": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "閃爍",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "longevity": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "長壽",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discomfort": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "不適",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "airtight": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "密封的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disciplinary": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "紀律的；懲戒的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intimacy": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "親密",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hemisphere": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "半球",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outlook": {
+      "file": "art/vocab/ceec/sheet-7faf486c782f.webp",
+      "status": "reviewed",
+      "alt": "觀點；前景",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "radish": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "蘿蔔",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fume": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "煙霧；發怒",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hostel": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "青年旅館",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contestant": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "參賽者",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exclusion": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "排除",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jolly": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "快活的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shaver": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "刮鬍刀",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "snore": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "打鼾",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refreshment": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "茶點；提神",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "harden": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "變硬",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lofty": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "崇高的；高聳的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grease": {
+      "file": "art/vocab/ceec/sheet-fc3cf5897626.webp",
+      "status": "reviewed",
+      "alt": "油脂",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "applicable": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "適用的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "indignant": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "憤慨的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peninsula": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "半島",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spur": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "激勵",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lease": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "租約",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "veterinarian": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "獸醫",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grapefruit": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "葡萄柚",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "breakdown": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "故障；崩潰",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "admiral": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "海軍上將",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eyelash": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "睫毛",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "incline": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "傾向；斜坡",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "setback": {
+      "file": "art/vocab/ceec/sheet-57425fdad5f0.webp",
+      "status": "reviewed",
+      "alt": "挫折",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

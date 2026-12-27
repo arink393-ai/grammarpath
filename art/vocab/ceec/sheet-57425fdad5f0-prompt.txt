@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: applicable (adj.); meaning: 適用的; example: This rule is applicable to everyone.; 這條規則適用於每個人。
+Cell 2: indignant (adj.); meaning: 憤慨的; example: She was indignant at the unfair rule.; 她對不公平的規定感到憤慨。
+Cell 3: peninsula (n.); meaning: 半島; example: Korea is on a peninsula.; 韓國位於一個半島上。
+Cell 4: spur (v./n.); meaning: 激勵; example: The prize spurred him to work harder.; 獎品激勵他更努力。
+Cell 5: lease (n./v.); meaning: 租約; example: We signed a two-year lease.; 我們簽了兩年的租約。
+Cell 6: veterinarian (n.); meaning: 獸醫; example: We took our dog to the veterinarian.; 我們帶狗去看獸醫。
+Cell 7: grapefruit (n.); meaning: 葡萄柚; example: I drink grapefruit juice.; 我喝葡萄柚汁。
+Cell 8: breakdown (n.); meaning: 故障；崩潰; example: Our car had a breakdown on the highway.; 我們的車在高速公路上拋錨了。
+Cell 9: admiral (n.); meaning: 海軍上將; example: The admiral led the fleet.; 海軍上將率領艦隊。
+Cell 10: eyelash (n.); meaning: 睫毛; example: She has long eyelashes.; 她有長長的睫毛。
+Cell 11: incline (v./n.); meaning: 傾向；斜坡; example: I'm inclined to agree with you.; 我傾向於同意你。
+Cell 12: setback (n.); meaning: 挫折; example: The injury was a setback.; 受傷是一個挫折。

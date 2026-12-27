@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: radish (n.); meaning: 蘿蔔; example: I made radish cake.; 我做了蘿蔔糕。
+Cell 2: fume (n./v.); meaning: 煙霧；發怒; example: The fumes from the factory are toxic.; 工廠排出的煙有毒。
+Cell 3: hostel (n.); meaning: 青年旅館; example: We stayed at a youth hostel.; 我們住青年旅館。
+Cell 4: contestant (n.); meaning: 參賽者; example: Each contestant sang a song.; 每位參賽者唱了一首歌。
+Cell 5: exclusion (n.); meaning: 排除; example: He felt a sense of exclusion.; 他有被排擠的感覺。
+Cell 6: jolly (adj.); meaning: 快活的; example: Santa is a jolly old man.; 聖誕老人是個快活的老人。
+Cell 7: shaver (n.); meaning: 刮鬍刀; example: He uses an electric shaver.; 他用電動刮鬍刀。
+Cell 8: snore (v./n.); meaning: 打鼾; example: My dad snores loudly.; 我爸打鼾很大聲。
+Cell 9: refreshment (n.); meaning: 茶點；提神; example: Refreshments will be served.; 會提供茶點。
+Cell 10: harden (v.); meaning: 變硬; example: The cement will harden overnight.; 水泥一夜之間會變硬。
+Cell 11: lofty (adj.); meaning: 崇高的；高聳的; example: She has lofty goals.; 她有崇高的目標。
+Cell 12: grease (n./v.); meaning: 油脂; example: There is grease on the pan.; 鍋子上有油漬。

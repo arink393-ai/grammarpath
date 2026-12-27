@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cater (v.); meaning: 迎合；承辦宴席; example: The restaurant caters for weddings.; 這家餐廳承辦婚宴。
+Cell 2: knowledgeable (adj.); meaning: 博學的; example: He is knowledgeable about history.; 他對歷史很有研究。
+Cell 3: foe (n.); meaning: 敵人; example: They are old foes.; 他們是宿敵。
+Cell 4: deprive (v.); meaning: 剝奪; example: Lack of sleep deprives you of energy.; 睡眠不足會讓你缺乏活力。
+Cell 5: expire (v.); meaning: 到期; example: My passport will expire next month.; 我的護照下個月到期。
+Cell 6: fireproof (adj.); meaning: 防火的; example: The door is fireproof.; 這扇門是防火的。
+Cell 7: literate (adj.); meaning: 識字的; example: Most people here are literate.; 這裡大部分的人都識字。
+Cell 8: glide (v.); meaning: 滑行; example: The bird glided over the lake.; 鳥在湖面上滑翔。
+Cell 9: restraint (n.); meaning: 克制; example: She showed great restraint.; 她表現出極大的克制。
+Cell 10: paperback (n.); meaning: 平裝書; example: I bought the paperback version.; 我買了平裝版。
+Cell 11: layman (n.); meaning: 外行人; example: Explain it in layman's terms.; 用外行人聽得懂的話解釋。
+Cell 12: radiant (adj.); meaning: 容光煥發的; example: The bride looked radiant.; 新娘看起來容光煥發。
