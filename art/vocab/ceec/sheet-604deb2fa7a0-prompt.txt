@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: butcher (n.); meaning: 肉販; example: I bought some pork from the butcher.; 我向肉販買了一些豬肉。
+Cell 2: discriminate (v.); meaning: 歧視；區別; example: It is wrong to discriminate against women.; 歧視女性是不對的。
+Cell 3: confront (v.); meaning: 面對；對抗; example: She confronted her fears.; 她面對了自己的恐懼。
+Cell 4: temptation (n.); meaning: 誘惑; example: It's hard to resist temptation.; 很難抗拒誘惑。
+Cell 5: manifest (v./adj.); meaning: 顯示；明顯的; example: His anger manifested itself in violence.; 他的憤怒以暴力的形式表現出來。
+Cell 6: squash (v./n.); meaning: 壓扁；南瓜; example: Don't squash the bread.; 不要把麵包壓扁。
+Cell 7: array (n.); meaning: 一系列; example: The shop sells a wide array of goods.; 這家店販售各式各樣的商品。
+Cell 8: worship (v./n.); meaning: 崇拜；禮拜; example: People worship at the temple.; 人們在廟裡參拜。
+Cell 9: lawmaker (n.); meaning: 立法者; example: Lawmakers passed a new bill.; 立法者通過了一項新法案。
+Cell 10: hockey (n.); meaning: 曲棍球; example: He plays ice hockey.; 他打冰上曲棍球。
+Cell 11: laser (n.); meaning: 雷射; example: The doctor used a laser to fix my eyes.; 醫生用雷射治療我的眼睛。
+Cell 12: soften (v.); meaning: 使變軟; example: Soften the butter before using it.; 使用前先把奶油放軟。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: assault (n./v.); meaning: 攻擊；襲擊; example: He was arrested for assault.; 他因傷害罪被捕。
+Cell 2: torment (n./v.); meaning: 折磨; example: He was tormented by guilt.; 他受罪惡感折磨。
+Cell 3: grant (v./n.); meaning: 給予；補助金; example: She was granted a scholarship.; 她獲得了獎學金。
+Cell 4: scheme (n.); meaning: 計畫；陰謀; example: It was a scheme to make money.; 那是一個賺錢的計畫。
+Cell 5: epidemic (n.); meaning: 流行病; example: The flu epidemic spread fast.; 流感疫情迅速擴散。
+Cell 6: disrupt (v.); meaning: 擾亂; example: The typhoon disrupted flights.; 颱風擾亂了航班。
+Cell 7: sober (adj.); meaning: 清醒的；嚴肅的; example: He is never sober on weekends.; 他週末從來沒清醒過。
+Cell 8: comply (v.); meaning: 遵守; example: All drivers must comply with traffic laws.; 所有駕駛都必須遵守交通法規。
+Cell 9: analyst (n.); meaning: 分析師; example: He works as a data analyst.; 他擔任資料分析師。
+Cell 10: widespread (adj.); meaning: 普遍的; example: The flu is widespread this year.; 今年流感很普遍。
+Cell 11: subsequent (adj.); meaning: 隨後的; example: Subsequent events proved him right.; 後來的事證明他是對的。
+Cell 12: poetic (adj.); meaning: 詩意的; example: The movie is very poetic.; 這部電影很有詩意。

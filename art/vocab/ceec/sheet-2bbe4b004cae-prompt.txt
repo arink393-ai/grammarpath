@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: curriculum (n.); meaning: 課程; example: The school changed its curriculum.; 學校改了課程。
+Cell 2: salmon (n.); meaning: 鮭魚; example: I had grilled salmon for dinner.; 我晚餐吃了烤鮭魚。
+Cell 3: ceremony (n.); meaning: 典禮; example: The wedding ceremony was beautiful.; 婚禮儀式很美。
+Cell 4: genetic (adj.); meaning: 基因的; example: Some diseases are genetic.; 有些疾病是遺傳的。
+Cell 5: exterior (n./adj.); meaning: 外部; example: The exterior of the house is white.; 房子的外觀是白色的。
+Cell 6: abrupt (adj.); meaning: 突然的；唐突的; example: The car came to an abrupt stop.; 車子突然停了下來。
+Cell 7: hence (adv.); meaning: 因此; example: He was sick, hence his absence.; 他生病了，因此缺席。
+Cell 8: provoke (v.); meaning: 激怒；引起; example: Don't provoke the dog.; 不要激怒那隻狗。
+Cell 9: envious (adj.); meaning: 羨慕的; example: I'm envious of her success.; 我羨慕她的成功。
+Cell 10: ban (v./n.); meaning: 禁止; example: Smoking is banned in restaurants.; 餐廳內禁止吸菸。
+Cell 11: courteous (adj.); meaning: 有禮貌的; example: The staff were courteous and helpful.; 員工有禮貌又熱心。
+Cell 12: undo (v.); meaning: 解開；取消; example: Can you undo this knot?; 你能解開這個結嗎？

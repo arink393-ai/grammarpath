@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: collaboration (n.); meaning: 合作; example: The project was a collaboration between two schools.; 這個計畫是兩校合作的成果。
+Cell 2: ass (n.); meaning: 驢子；傻瓜; example: Don't make an ass of yourself.; 別讓自己出醜。
+Cell 3: resort (n.); meaning: 度假勝地; example: We stayed at a beach resort.; 我們住在海灘度假村。
+Cell 4: seminar (n.); meaning: 研討會; example: I attended a seminar on climate change.; 我參加了一場關於氣候變遷的研討會。
+Cell 5: fluid (n./adj.); meaning: 液體；流暢的; example: Drink plenty of fluids when you have a cold.; 感冒時要多喝流質。
+Cell 6: undergraduate (n./adj.); meaning: 大學生; example: She is an undergraduate at NTU.; 她是台大的大學部學生。
+Cell 7: wheelchair (n.); meaning: 輪椅; example: She uses a wheelchair.; 她使用輪椅。
+Cell 8: rental (n./adj.); meaning: 租賃; example: We got a rental car.; 我們租了一輛車。
+Cell 9: compliment (n./v.); meaning: 稱讚; example: She paid me a compliment on my dress.; 她稱讚了我的洋裝。
+Cell 10: plea (n.); meaning: 懇求; example: She made a plea for help.; 她懇求幫助。
+Cell 11: hazard (n.); meaning: 危險; example: Smoking is a health hazard.; 吸菸危害健康。
+Cell 12: despair (n.); meaning: 絕望; example: He was in despair after losing his job.; 他失業後陷入絕望。
