@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: bleach (n./v.); meaning: 漂白劑；漂白; example: Don't mix bleach with other cleaners.; 不要把漂白水和其他清潔劑混用。
+Cell 2: unanimous (adj.); meaning: 一致同意的; example: The decision was unanimous.; 這個決定是全體一致通過的。
+Cell 3: barbarian (n.); meaning: 野蠻人; example: The Romans called them barbarians.; 羅馬人稱他們為野蠻人。
+Cell 4: synonym (n.); meaning: 同義詞; example: "Big" is a synonym for "large."; 「big」是「large」的同義詞。
+Cell 5: affiliate (v./n.); meaning: 使附屬；分會; example: The hospital is affiliated with the university.; 這家醫院隸屬於該大學。
+Cell 6: customary (adj.); meaning: 習慣的；慣例的; example: It is customary to give red envelopes at New Year.; 過年發紅包是習俗。
+Cell 7: bilateral (adj.); meaning: 雙邊的; example: The two countries signed a bilateral agreement.; 兩國簽署了雙邊協議。
+Cell 8: conquest (n.); meaning: 征服; example: The Spanish conquest of Mexico began in 1519.; 西班牙征服墨西哥始於 1519 年。
+Cell 9: amplify (v.); meaning: 放大; example: Use a microphone to amplify your voice.; 用麥克風放大你的聲音。
+Cell 10: symphony (n.); meaning: 交響樂; example: We went to a symphony concert.; 我們去聽了交響樂音樂會。
+Cell 11: sermon (n.); meaning: 講道; example: The priest gave a sermon.; 牧師講道。
+Cell 12: sympathize (v.); meaning: 同情; example: I sympathize with you.; 我很同情你。

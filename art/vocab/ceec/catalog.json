@@ -60145,6 +60145,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "bleach": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "漂白劑；漂白",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unanimous": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "一致同意的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "barbarian": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "野蠻人",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "synonym": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "同義詞",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "affiliate": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "使附屬；分會",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "customary": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "習慣的；慣例的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bilateral": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "雙邊的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conquest": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "征服",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "amplify": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "放大",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "symphony": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "交響樂",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sermon": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "講道",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sympathize": {
+      "file": "art/vocab/ceec/sheet-b0896d21083c.webp",
+      "status": "reviewed",
+      "alt": "同情",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "manuscript": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "手稿",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "madam": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "女士",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hospitable": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "好客的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oath": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "誓言",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ponder": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "沉思",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thermometer": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "溫度計",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "detach": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "分離；拆下",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spontaneous": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "自發的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mound": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "土堆；投手丘",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "maple": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "楓樹",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "boycott": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "抵制",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "radius": {
+      "file": "art/vocab/ceec/sheet-8fd6071d173b.webp",
+      "status": "reviewed",
+      "alt": "半徑",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "instinctive": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "本能的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diversion": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "改道；消遣",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "twilight": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "黃昏；暮光",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "revolve": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "旋轉；圍繞",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scroll": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "捲動；卷軸",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "astronaut": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "太空人",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "excess": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "過量",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chili": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "辣椒",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "terrace": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "梯田；露台",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "provisional": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "暫時的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "relay": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "接力；轉達",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "persistent": {
+      "file": "art/vocab/ceec/sheet-00b5e611d7d6.webp",
+      "status": "reviewed",
+      "alt": "持續的；堅持不懈的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mingle": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "交際；混合",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glamour": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "魅力",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stylish": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "時髦的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "woodpecker": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "啄木鳥",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "redundancy": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "多餘；裁員",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "junction": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "交叉口",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cowardly": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "膽小的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pickpocket": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "扒手",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "livestock": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "家畜",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aluminum": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "鋁",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "subscribe": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "訂閱",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disclosure": {
+      "file": "art/vocab/ceec/sheet-f920e4508321.webp",
+      "status": "reviewed",
+      "alt": "揭露",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
