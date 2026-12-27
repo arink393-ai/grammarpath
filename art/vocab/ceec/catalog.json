@@ -68209,6 +68209,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "monetary": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "貨幣的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dissent": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "異議",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accusation": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "指控",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unveil": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "揭幕；公布",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "capsule": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "膠囊",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evacuate": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "撤離",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "underestimate": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "低估",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "landlady": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "女房東",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "archive": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "檔案館；檔案",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "annoyance": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "惱怒；討厭的事",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brook": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "小溪",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scrape": {
+      "file": "art/vocab/ceec/sheet-dc1cf1ac6c2c.webp",
+      "status": "reviewed",
+      "alt": "刮；擦傷",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "antonym": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "反義詞",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dismay": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "驚愕；沮喪",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "faction": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "派系",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "joyous": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "歡樂的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shred": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "切碎",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "radiate": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "散發",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intimidate": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "恐嚇",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inland": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "內陸的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "detention": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "拘留；留校察看",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "examinee": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "考生",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "psychiatry": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "精神醫學",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "applaud": {
+      "file": "art/vocab/ceec/sheet-3e575c5d3a4d.webp",
+      "status": "reviewed",
+      "alt": "鼓掌；稱讚",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "revival": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "復興",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "itch": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "癢",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "calligraphy": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "書法",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "walnut": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "核桃",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lotus": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "蓮花",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strait": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "海峽",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stroll": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "散步",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "serving": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "一份",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "symbolize": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "象徵",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stepchild": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "繼子女",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "medieval": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "中世紀的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shabby": {
+      "file": "art/vocab/ceec/sheet-e9849fb1b282.webp",
+      "status": "reviewed",
+      "alt": "破舊的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "patriotic": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "愛國的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "upright": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "直立的；正直的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "statesman": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "政治家",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wardrobe": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "衣櫥",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stature": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "身高；聲望",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "salvage": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "搶救",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eyesight": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "視力",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overhear": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "無意中聽到",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "legislator": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "立法委員",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "marvel": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "驚嘆；奇蹟",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "industrialize": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "工業化",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transmit": {
+      "file": "art/vocab/ceec/sheet-2e3e88c0bd3f.webp",
+      "status": "reviewed",
+      "alt": "傳送；傳染",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

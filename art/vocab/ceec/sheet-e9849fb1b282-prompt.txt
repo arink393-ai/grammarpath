@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: revival (n.); meaning: 復興; example: There has been a revival of interest in vinyl records.; 黑膠唱片重新受到關注。
+Cell 2: itch (n./v.); meaning: 癢; example: My arm itches.; 我的手臂好癢。
+Cell 3: calligraphy (n.); meaning: 書法; example: My grandfather practices calligraphy.; 我祖父練書法。
+Cell 4: walnut (n.); meaning: 核桃; example: Walnuts are good for the brain.; 核桃對大腦有益。
+Cell 5: lotus (n.); meaning: 蓮花; example: Lotus flowers bloom in summer.; 蓮花在夏天盛開。
+Cell 6: strait (n.); meaning: 海峽; example: The Taiwan Strait separates Taiwan from China.; 台灣海峽將台灣與中國分隔。
+Cell 7: stroll (v./n.); meaning: 散步; example: We strolled along the beach.; 我們沿著海灘散步。
+Cell 8: serving (n.); meaning: 一份; example: This recipe makes four servings.; 這份食譜可做四人份。
+Cell 9: symbolize (v.); meaning: 象徵; example: The dove symbolizes peace.; 鴿子象徵和平。
+Cell 10: stepchild (n.); meaning: 繼子女; example: She has two stepchildren.; 她有兩個繼子女。
+Cell 11: medieval (adj.); meaning: 中世紀的; example: We visited a medieval castle.; 我們參觀了一座中世紀城堡。
+Cell 12: shabby (adj.); meaning: 破舊的; example: He wore a shabby coat.; 他穿著一件破舊的外套。
