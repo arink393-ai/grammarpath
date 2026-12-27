@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: vein (n.); meaning: 靜脈; example: The nurse put a needle in my vein.; 護理師把針刺入我的靜脈。
+Cell 2: mandate (n./v.); meaning: 授權；強制; example: The law mandates that children wear seat belts.; 法律規定兒童必須繫安全帶。
+Cell 3: slavery (n.); meaning: 奴隸制度; example: Slavery was abolished long ago.; 奴隸制度很久以前就廢除了。
+Cell 4: graphic (adj./n.); meaning: 圖像的；生動的; example: She is a graphic designer.; 她是平面設計師。
+Cell 5: afterward (adv.); meaning: 之後; example: We had dinner and went to a movie afterward.; 我們吃了晚餐，之後去看電影。
+Cell 6: commuter (n.); meaning: 通勤者; example: The train was full of commuters.; 火車上擠滿了通勤族。
+Cell 7: nutrient (n.); meaning: 營養素; example: Vegetables are full of nutrients.; 蔬菜富含營養素。
+Cell 8: wig (n.); meaning: 假髮; example: The actor wore a wig.; 那位演員戴了假髮。
+Cell 9: province (n.); meaning: 省; example: Canada has ten provinces.; 加拿大有十個省。
+Cell 10: spectrum (n.); meaning: 光譜；範圍; example: We support a wide spectrum of activities.; 我們支持各式各樣的活動。
+Cell 11: hostile (adj.); meaning: 敵意的; example: The crowd was hostile.; 群眾充滿敵意。
+Cell 12: warehouse (n.); meaning: 倉庫; example: The goods are stored in a warehouse.; 貨物存放在倉庫裡。

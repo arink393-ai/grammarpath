@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cemetery (n.); meaning: 墓地; example: His grandfather is buried in this cemetery.; 他祖父葬在這座墓園。
+Cell 2: patch (n.); meaning: 補丁；一小塊; example: His jeans have a patch on the knee.; 他的牛仔褲膝蓋上有補丁。
+Cell 3: coverage (n.); meaning: 報導；覆蓋範圍; example: The news coverage of the event was huge.; 媒體對此事件大量報導。
+Cell 4: depict (v.); meaning: 描繪; example: The painting depicts a village.; 這幅畫描繪一個村莊。
+Cell 5: heritage (n.); meaning: 遺產；傳統; example: We must protect our cultural heritage.; 我們必須保護文化遺產。
+Cell 6: mammal (n.); meaning: 哺乳動物; example: Whales are mammals.; 鯨魚是哺乳動物。
+Cell 7: strategic (adj.); meaning: 戰略的; example: The city is in a strategic location.; 這座城市位於戰略要地。
+Cell 8: competent (adj.); meaning: 能幹的; example: He is a competent driver.; 他是一位能幹的駕駛。
+Cell 9: sentiment (n.); meaning: 情感；看法; example: Public sentiment is against the plan.; 民意反對這個計畫。
+Cell 10: lest (conj.); meaning: 以免; example: Speak quietly lest you wake the baby.; 說話小聲點，以免吵醒寶寶。
+Cell 11: repay (v.); meaning: 償還；報答; example: I will repay you next week.; 我下週會還你錢。
+Cell 12: rack (n.); meaning: 架子; example: Put your bike in the bike rack.; 把你的腳踏車停在車架上。

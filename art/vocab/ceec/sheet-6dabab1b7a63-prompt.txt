@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: server (n.); meaning: 伺服器；服務生; example: The server is down.; 伺服器當機了。
+Cell 2: honorable (adj.); meaning: 可敬的；光榮的; example: He is an honorable man.; 他是個正直的人。
+Cell 3: contaminate (v.); meaning: 汙染; example: The river was contaminated by factory waste.; 河川被工廠廢水汙染。
+Cell 4: complication (n.); meaning: 併發症；複雜化; example: There were complications after the surgery.; 手術後出現了併發症。
+Cell 5: autonomy (n.); meaning: 自主權; example: Students should have some autonomy in learning.; 學生在學習上應該有一些自主權。
+Cell 6: tangle (v./n.); meaning: 糾結; example: My headphone cord is tangled.; 我的耳機線纏在一起了。
+Cell 7: quota (n.); meaning: 配額; example: Each country has a quota.; 每個國家都有配額。
+Cell 8: update (v./n.); meaning: 更新; example: Please update the app.; 請更新應用程式。
+Cell 9: morality (n.); meaning: 道德; example: The story teaches morality to children.; 這個故事教孩子道德。
+Cell 10: chaos (n.); meaning: 混亂; example: The city was in chaos after the earthquake.; 地震後城市一片混亂。
+Cell 11: cathedral (n.); meaning: 大教堂; example: The cathedral was built 500 years ago.; 這座大教堂建於五百年前。
+Cell 12: theoretical (adj.); meaning: 理論上的; example: The course is too theoretical.; 這門課太偏理論了。
