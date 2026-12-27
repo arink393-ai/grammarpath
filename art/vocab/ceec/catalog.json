@@ -53233,6 +53233,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "errand": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "差事",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "statistical": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "統計的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recruit": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "招募",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "output": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "產量；輸出",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "concede": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "承認；讓步",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pension": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "退休金",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "interference": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "干涉",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mansion": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "豪宅",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "portfolio": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "作品集",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "siege": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "圍攻",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "qualify": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "有資格；合格",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flexibility": {
+      "file": "art/vocab/ceec/sheet-975ea8f8a1ae.webp",
+      "status": "reviewed",
+      "alt": "彈性",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stimulate": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "刺激",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "federal": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "聯邦的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gathering": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "聚會",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "architect": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "建築師",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "browse": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "瀏覽",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "anticipate": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "預期",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bias": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "偏見",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "administration": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "行政；管理",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deputy": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "副手；代理人",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "theology": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "神學",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "organism": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "生物；有機體",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evolve": {
+      "file": "art/vocab/ceec/sheet-d368c68ab8c8.webp",
+      "status": "reviewed",
+      "alt": "演化；發展",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conduct": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "進行；指揮；行為",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "enterprise": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "企業",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spacious": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "寬敞的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "syndrome": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "症候群",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lounge": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "休息室",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "extensive": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "廣泛的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proportion": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "比例",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "venue": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "場地",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "infect": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "感染",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contagious": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "傳染性的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "franchise": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "加盟店；經銷權",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "faculty": {
+      "file": "art/vocab/ceec/sheet-80713ab1dcd2.webp",
+      "status": "reviewed",
+      "alt": "全體教職員；能力",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "milestone": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "里程碑",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mortality": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "死亡率",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rim": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "邊緣",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "execute": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "執行；處決",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contemplate": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "沉思；考慮",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "columnist": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "專欄作家",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vicious": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "惡毒的；兇猛的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thriller": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "驚悚片",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lawsuit": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "訴訟",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "presumably": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "大概",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clinical": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "臨床的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lump": {
+      "file": "art/vocab/ceec/sheet-cb1a3cb2d68b.webp",
+      "status": "reviewed",
+      "alt": "塊；腫塊",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

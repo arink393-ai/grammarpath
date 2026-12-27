@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: milestone (n.); meaning: 里程碑; example: Graduation is a milestone in life.; 畢業是人生的里程碑。
+Cell 2: mortality (n.); meaning: 死亡率; example: The infant mortality rate has dropped.; 嬰兒死亡率已經下降。
+Cell 3: rim (n.); meaning: 邊緣; example: There is a crack on the rim of the cup.; 杯緣有一道裂痕。
+Cell 4: execute (v.); meaning: 執行；處決; example: The plan was executed perfectly.; 計畫被完美執行。
+Cell 5: contemplate (v.); meaning: 沉思；考慮; example: He contemplated moving abroad.; 他考慮過搬到國外。
+Cell 6: columnist (n.); meaning: 專欄作家; example: She is a columnist for a newspaper.; 她是報紙專欄作家。
+Cell 7: vicious (adj.); meaning: 惡毒的；兇猛的; example: The dog is vicious.; 那隻狗很兇。
+Cell 8: thriller (n.); meaning: 驚悚片; example: I like watching thrillers.; 我喜歡看驚悚片。
+Cell 9: lawsuit (n.); meaning: 訴訟; example: He filed a lawsuit against the company.; 他對那家公司提起訴訟。
+Cell 10: presumably (adv.); meaning: 大概; example: Presumably, he forgot.; 他大概是忘了。
+Cell 11: clinical (adj.); meaning: 臨床的; example: The new drug is in clinical trials.; 這種新藥正在進行臨床試驗。
+Cell 12: lump (n.); meaning: 塊；腫塊; example: I found a lump on my neck.; 我在脖子上摸到一個腫塊。

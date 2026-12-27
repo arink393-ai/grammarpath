@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: stimulate (v.); meaning: 刺激; example: The government wants to stimulate the economy.; 政府想刺激經濟。
+Cell 2: federal (adj.); meaning: 聯邦的; example: The U.S. has a federal government.; 美國有聯邦政府。
+Cell 3: gathering (n.); meaning: 聚會; example: We have a family gathering every Chinese New Year.; 我們每年過年都有家庭聚會。
+Cell 4: architect (n.); meaning: 建築師; example: The architect designed the museum.; 那位建築師設計了這座博物館。
+Cell 5: browse (v.); meaning: 瀏覽; example: I like to browse in bookstores.; 我喜歡在書店裡隨意瀏覽。
+Cell 6: anticipate (v.); meaning: 預期; example: We didn't anticipate any problems.; 我們沒預料到會有任何問題。
+Cell 7: bias (n.); meaning: 偏見; example: The judge showed no bias.; 法官毫無偏見。
+Cell 8: administration (n.); meaning: 行政；管理; example: She works in school administration.; 她在學校行政部門工作。
+Cell 9: deputy (n.); meaning: 副手；代理人; example: She is the deputy mayor.; 她是副市長。
+Cell 10: theology (n.); meaning: 神學; example: He studies theology.; 他研究神學。
+Cell 11: organism (n.); meaning: 生物；有機體; example: Bacteria are tiny organisms.; 細菌是微小的生物。
+Cell 12: evolve (v.); meaning: 演化；發展; example: Humans evolved from apes.; 人類從猿類演化而來。

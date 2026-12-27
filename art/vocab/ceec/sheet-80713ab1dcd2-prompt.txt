@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: conduct (v./n.); meaning: 進行；指揮；行為; example: The scientists conducted an experiment.; 科學家進行了一項實驗。
+Cell 2: enterprise (n.); meaning: 企業; example: Small enterprises need support.; 小企業需要支持。
+Cell 3: spacious (adj.); meaning: 寬敞的; example: The living room is spacious.; 客廳很寬敞。
+Cell 4: syndrome (n.); meaning: 症候群; example: He has Down syndrome.; 他有唐氏症。
+Cell 5: lounge (n.); meaning: 休息室; example: We waited in the airport lounge.; 我們在機場貴賓室等候。
+Cell 6: extensive (adj.); meaning: 廣泛的; example: She has extensive knowledge of history.; 她對歷史有廣泛的知識。
+Cell 7: proportion (n.); meaning: 比例; example: A large proportion of students passed.; 大部分學生都及格了。
+Cell 8: venue (n.); meaning: 場地; example: The venue for the concert has changed.; 音樂會的場地改了。
+Cell 9: infect (v.); meaning: 感染; example: The virus infected thousands of people.; 這種病毒感染了數千人。
+Cell 10: contagious (adj.); meaning: 傳染性的; example: The flu is very contagious.; 流感的傳染性很強。
+Cell 11: franchise (n.); meaning: 加盟店；經銷權; example: He owns a fast-food franchise.; 他擁有一家速食加盟店。
+Cell 12: faculty (n.); meaning: 全體教職員；能力; example: The faculty met to discuss the new rules.; 教職員開會討論新規定。
