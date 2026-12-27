@@ -64177,6 +64177,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "academy": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "學院；專科學校",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trademark": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "商標；特徵",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skim": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "略讀；撈去",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rotate": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "旋轉；輪流",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coastline": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "海岸線",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diplomacy": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "外交",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "offspring": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "子女；後代",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gauge": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "量表；評估",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outright": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "徹底的；直率地",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "violinist": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "小提琴家",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shutter": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "百葉窗；快門",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "asthma": {
+      "file": "art/vocab/ceec/sheet-9b51a77c2711.webp",
+      "status": "reviewed",
+      "alt": "氣喘",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shortcoming": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "缺點",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pimple": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "青春痘",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "casualty": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "傷亡人員",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brink": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "邊緣",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inhabit": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "居住於",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "latitude": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "緯度",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hybrid": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "混合物；油電車",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slang": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "俚語",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "charitable": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "慈善的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fertilizer": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "肥料",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "isle": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "小島",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "persevere": {
+      "file": "art/vocab/ceec/sheet-6e89969f06ae.webp",
+      "status": "reviewed",
+      "alt": "堅持不懈",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pianist": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "鋼琴家",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disable": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "使失能；停用",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "irritable": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "易怒的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sloppy": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "草率的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dressing": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "調味醬；敷料",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "antibiotic": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "抗生素",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "priceless": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "無價的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comet": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "彗星",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "feasible": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "可行的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prose": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "散文",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "irritate": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "激怒；刺激",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outskirts": {
+      "file": "art/vocab/ceec/sheet-1e9092fb67b8.webp",
+      "status": "reviewed",
+      "alt": "郊區",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "communicative": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "溝通的；健談的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chestnut": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "栗子",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "summon": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "召喚；召集",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lunar": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "月亮的；農曆的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disposal": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "處理；可自由使用",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "anthem": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "國歌；頌歌",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "puff": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "噴煙；吹氣",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cavity": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "蛀洞；腔",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fortify": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "強化；加固",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "magnify": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "放大",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brochure": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "小冊子",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bass": {
+      "file": "art/vocab/ceec/sheet-ae85bbf2f79d.webp",
+      "status": "reviewed",
+      "alt": "低音；貝斯",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

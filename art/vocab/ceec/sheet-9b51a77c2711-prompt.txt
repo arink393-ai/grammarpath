@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: academy (n.); meaning: 學院；專科學校; example: She studies at a music academy.; 她在音樂學院讀書。
+Cell 2: trademark (n.); meaning: 商標；特徵; example: The red hat is his trademark.; 紅帽子是他的招牌。
+Cell 3: skim (v.); meaning: 略讀；撈去; example: Skim the article first.; 先略讀這篇文章。
+Cell 4: rotate (v.); meaning: 旋轉；輪流; example: The Earth rotates once a day.; 地球每天自轉一次。
+Cell 5: coastline (n.); meaning: 海岸線; example: Taiwan has a beautiful coastline.; 台灣有美麗的海岸線。
+Cell 6: diplomacy (n.); meaning: 外交; example: The problem was solved through diplomacy.; 這個問題透過外交解決了。
+Cell 7: offspring (n.); meaning: 子女；後代; example: Animals protect their offspring.; 動物會保護牠們的後代。
+Cell 8: gauge (n./v.); meaning: 量表；評估; example: Check the fuel gauge.; 看一下油表。
+Cell 9: outright (adj./adv.); meaning: 徹底的；直率地; example: She won outright.; 她完勝。
+Cell 10: violinist (n.); meaning: 小提琴家; example: She is a talented violinist.; 她是一位有天分的小提琴家。
+Cell 11: shutter (n.); meaning: 百葉窗；快門; example: Close the shutters.; 關上百葉窗。
+Cell 12: asthma (n.); meaning: 氣喘; example: She has asthma.; 她有氣喘。

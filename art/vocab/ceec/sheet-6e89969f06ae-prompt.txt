@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: shortcoming (n.); meaning: 缺點; example: Everyone has shortcomings.; 每個人都有缺點。
+Cell 2: pimple (n.); meaning: 青春痘; example: I have a pimple on my nose.; 我鼻子上長了一顆痘痘。
+Cell 3: casualty (n.); meaning: 傷亡人員; example: There were no casualties in the fire.; 火災中沒有人傷亡。
+Cell 4: brink (n.); meaning: 邊緣; example: The company is on the brink of failure.; 這家公司瀕臨倒閉。
+Cell 5: inhabit (v.); meaning: 居住於; example: Many birds inhabit the island.; 許多鳥類棲息在這座島上。
+Cell 6: latitude (n.); meaning: 緯度; example: Taipei is at a latitude of 25 degrees north.; 台北位於北緯二十五度。
+Cell 7: hybrid (n./adj.); meaning: 混合物；油電車; example: He drives a hybrid car.; 他開油電混合車。
+Cell 8: slang (n.); meaning: 俚語; example: "Cool" is a slang word.; 「cool」是一個俚語。
+Cell 9: charitable (adj.); meaning: 慈善的; example: She gives money to charitable groups.; 她捐錢給慈善團體。
+Cell 10: fertilizer (n.); meaning: 肥料; example: Farmers use fertilizer on their crops.; 農夫在作物上施肥。
+Cell 11: isle (n.); meaning: 小島; example: We visited the Isle of Skye.; 我們去了斯凱島。
+Cell 12: persevere (v.); meaning: 堅持不懈; example: If you persevere, you will succeed.; 只要堅持，你就會成功。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pianist (n.); meaning: 鋼琴家; example: She is a famous pianist.; 她是一位知名鋼琴家。
+Cell 2: disable (v.); meaning: 使失能；停用; example: The accident disabled him.; 那場意外讓他失能。
+Cell 3: irritable (adj.); meaning: 易怒的; example: He gets irritable when he is tired.; 他累的時候容易發脾氣。
+Cell 4: sloppy (adj.); meaning: 草率的; example: His work is sloppy.; 他的工作很草率。
+Cell 5: dressing (n.); meaning: 調味醬；敷料; example: I'd like salad dressing on the side.; 沙拉醬請另外放。
+Cell 6: antibiotic (n.); meaning: 抗生素; example: The doctor gave me antibiotics.; 醫生開了抗生素給我。
+Cell 7: priceless (adj.); meaning: 無價的; example: The painting is priceless.; 這幅畫是無價之寶。
+Cell 8: comet (n.); meaning: 彗星; example: We saw a comet in the sky.; 我們在天空看到一顆彗星。
+Cell 9: feasible (adj.); meaning: 可行的; example: Is the plan feasible?; 這個計畫可行嗎？
+Cell 10: prose (n.); meaning: 散文; example: The book is written in prose.; 這本書是用散文寫的。
+Cell 11: irritate (v.); meaning: 激怒；刺激; example: His jokes irritate me.; 他的笑話讓我很煩。
+Cell 12: outskirts (n.); meaning: 郊區; example: They live on the outskirts of the city.; 他們住在城市的郊區。
