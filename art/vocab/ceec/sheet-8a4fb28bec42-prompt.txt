@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: incur (v.); meaning: 招致; example: You will incur a fine if you are late.; 遲到的話你會被罰款。
+Cell 2: warranty (n.); meaning: 保固; example: The phone has a one-year warranty.; 這支手機有一年保固。
+Cell 3: fragrant (adj.); meaning: 芳香的; example: The tea is very fragrant.; 這茶很香。
+Cell 4: reconcile (v.); meaning: 和解；調和; example: They finally reconciled.; 他們終於和好了。
+Cell 5: liable (adj.); meaning: 有責任的；易於…; example: You are liable for the damage.; 你要為損壞負責。
+Cell 6: humiliate (v.); meaning: 羞辱; example: He felt humiliated.; 他覺得受到羞辱。
+Cell 7: infectious (adj.); meaning: 傳染的；有感染力的; example: Her laughter is infectious.; 她的笑聲很有感染力。
+Cell 8: freak (n./adj.); meaning: 怪胎；狂熱者; example: He is a health freak.; 他是個健康狂。
+Cell 9: hover (v.); meaning: 盤旋; example: A helicopter hovered above us.; 一架直升機在我們頭上盤旋。
+Cell 10: stride (n./v.); meaning: 大步；進展; example: She has made great strides in English.; 她的英文有很大的進步。
+Cell 11: avert (v.); meaning: 避免；轉移（目光）; example: We must avert a crisis.; 我們必須避免危機。
+Cell 12: dental (adj.); meaning: 牙齒的; example: I have a dental appointment.; 我約了看牙。

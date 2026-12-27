@@ -69937,6 +69937,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "veil": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "面紗；掩蓋",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dubious": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "可疑的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nostril": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "鼻孔",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "correspondence": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "通信",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prohibition": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "禁止",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mortal": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "凡人的；致命的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "astronomy": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "天文學",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "climax": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "高潮",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ratify": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "批准",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "indifference": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "冷漠",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cosmetics": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "化妝品",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "heroin": {
+      "file": "art/vocab/ceec/sheet-83d0c5f28eee.webp",
+      "status": "reviewed",
+      "alt": "海洛因",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prestige": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "聲望",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "extract": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "提取；拔出",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "socialism": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "社會主義",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "uprising": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "起義",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "playwright": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "劇作家",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "implicit": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "含蓄的；絕對的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "outing": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "出遊",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "heterosexual": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "異性戀的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "curb": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "抑制；路緣",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pilgrim": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "朝聖者",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commonwealth": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "聯邦；共和國",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aviation": {
+      "file": "art/vocab/ceec/sheet-e9e685a70875.webp",
+      "status": "reviewed",
+      "alt": "航空",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "incur": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "招致",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "warranty": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "保固",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fragrant": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "芳香的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reconcile": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "和解；調和",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "liable": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "有責任的；易於…",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "humiliate": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "羞辱",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "infectious": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "傳染的；有感染力的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "freak": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "怪胎；狂熱者",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hover": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "盤旋",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stride": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "大步；進展",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "avert": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "避免；轉移（目光）",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dental": {
+      "file": "art/vocab/ceec/sheet-8a4fb28bec42.webp",
+      "status": "reviewed",
+      "alt": "牙齒的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "discard": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "丟棄",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "healthful": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "有益健康的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jingle": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "叮噹聲；廣告歌",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "doze": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "打瞌睡",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "precede": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "在…之前",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "merchandise": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "商品",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "esteem": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "尊重",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "imminent": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "即將發生的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "referendum": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "公投",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "selective": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "選擇性的；挑剔的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reflective": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "反光的；沉思的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gangster": {
+      "file": "art/vocab/ceec/sheet-a032c4c0c5d1.webp",
+      "status": "reviewed",
+      "alt": "歹徒；幫派份子",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

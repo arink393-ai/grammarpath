@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: discard (v.); meaning: 丟棄; example: Discard the old batteries properly.; 舊電池要妥善丟棄。
+Cell 2: healthful (adj.); meaning: 有益健康的; example: Eat healthful food.; 吃有益健康的食物。
+Cell 3: jingle (n./v.); meaning: 叮噹聲；廣告歌; example: The keys jingled in his pocket.; 鑰匙在他口袋裡叮噹作響。
+Cell 4: doze (v./n.); meaning: 打瞌睡; example: Grandpa dozed off on the sofa.; 爺爺在沙發上打瞌睡。
+Cell 5: precede (v.); meaning: 在…之前; example: A storm often precedes a flood.; 暴風雨常在洪水之前發生。
+Cell 6: merchandise (n.); meaning: 商品; example: The store sells sports merchandise.; 這家店賣運動商品。
+Cell 7: esteem (n./v.); meaning: 尊重; example: She is held in high esteem.; 她備受尊敬。
+Cell 8: imminent (adj.); meaning: 即將發生的; example: A storm is imminent.; 暴風雨即將來臨。
+Cell 9: referendum (n.); meaning: 公投; example: The country held a referendum.; 這個國家舉行了公投。
+Cell 10: selective (adj.); meaning: 選擇性的；挑剔的; example: She is selective about her friends.; 她交朋友很挑剔。
+Cell 11: reflective (adj.); meaning: 反光的；沉思的; example: Wear a reflective vest at night.; 晚上穿反光背心。
+Cell 12: gangster (n.); meaning: 歹徒；幫派份子; example: The movie is about gangsters.; 這部電影是關於幫派份子的。
