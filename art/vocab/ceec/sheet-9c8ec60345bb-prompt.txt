@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: gut (n.); meaning: 腸；直覺; example: Trust your gut.; 相信你的直覺。
+Cell 2: therapist (n.); meaning: 治療師; example: She sees a therapist every week.; 她每週去看心理治療師。
+Cell 3: bureau (n.); meaning: 局；處; example: She works for the tourism bureau.; 她在觀光局工作。
+Cell 4: constraint (n.); meaning: 限制; example: We have time constraints.; 我們有時間上的限制。
+Cell 5: trait (n.); meaning: 特質; example: Kindness is her best trait.; 善良是她最好的特質。
+Cell 6: strap (n./v.); meaning: 帶子; example: The strap of my bag broke.; 我包包的帶子斷了。
+Cell 7: fiber (n.); meaning: 纖維; example: Vegetables are high in fiber.; 蔬菜富含纖維。
+Cell 8: transaction (n.); meaning: 交易; example: The bank charges a fee for each transaction.; 銀行對每筆交易收取手續費。
+Cell 9: deceive (v.); meaning: 欺騙; example: He deceived his friends.; 他欺騙了朋友。
+Cell 10: legacy (n.); meaning: 遺產；傳承; example: The artist left a great legacy.; 那位藝術家留下了偉大的遺產。
+Cell 11: innovation (n.); meaning: 創新; example: Innovation drives the economy.; 創新推動經濟。
+Cell 12: scrap (n./v.); meaning: 碎片；廢棄; example: He wrote the number on a scrap of paper.; 他把號碼寫在一張紙條上。

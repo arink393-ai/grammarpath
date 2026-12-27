@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: indifferent (adj.); meaning: 漠不關心的; example: He is indifferent to politics.; 他對政治漠不關心。
+Cell 2: grip (n./v.); meaning: 緊握; example: Keep a firm grip on the rope.; 緊緊抓住繩子。
+Cell 3: delegate (n./v.); meaning: 代表；委派; example: She was chosen as a delegate.; 她被選為代表。
+Cell 4: casino (n.); meaning: 賭場; example: He lost all his money at the casino.; 他在賭場輸光了所有的錢。
+Cell 5: notify (v.); meaning: 通知; example: Please notify us of any changes.; 如有任何變更請通知我們。
+Cell 6: herb (n.); meaning: 香草；藥草; example: I grow herbs in my garden.; 我在花園裡種香草。
+Cell 7: structural (adj.); meaning: 結構的; example: The building has structural problems.; 這棟建築有結構問題。
+Cell 8: thrive (v.); meaning: 茁壯成長；興盛; example: Plants thrive in sunlight.; 植物在陽光下茁壯成長。
+Cell 9: stall (n./v.); meaning: 攤位；熄火; example: She runs a food stall at the night market.; 她在夜市擺小吃攤。
+Cell 10: inject (v.); meaning: 注射；注入; example: The nurse injected the medicine.; 護理師注射了藥物。
+Cell 11: executive (n./adj.); meaning: 主管；行政的; example: She is a senior executive.; 她是一位高階主管。
+Cell 12: testify (v.); meaning: 作證; example: She testified in court.; 她在法庭上作證。

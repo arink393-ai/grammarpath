@@ -50353,6 +50353,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "scramble": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "爭奪；攀爬",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mustard": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "芥末",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "irony": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "諷刺",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sole": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "唯一的；鞋底",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "advocate": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "提倡；擁護者",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "skull": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "頭骨",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "undergo": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "經歷；接受",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conceal": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "隱藏",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sustainable": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "永續的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trauma": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "創傷",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commission": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "委員會；佣金",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "constitutional": {
+      "file": "art/vocab/ceec/sheet-cbaac617a67b.webp",
+      "status": "reviewed",
+      "alt": "憲法的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gut": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "腸；直覺",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "therapist": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "治療師",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bureau": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "局；處",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "constraint": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "限制",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trait": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "特質",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strap": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "帶子",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fiber": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "纖維",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transaction": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "交易",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deceive": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "欺騙",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "legacy": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "遺產；傳承",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "innovation": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "創新",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scrap": {
+      "file": "art/vocab/ceec/sheet-9c8ec60345bb.webp",
+      "status": "reviewed",
+      "alt": "碎片；廢棄",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "therapy": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "治療",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "masterpiece": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "傑作",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bodyguard": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "保鑣",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "missionary": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "傳教士",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expedition": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "遠征；探險",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suburban": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "郊區的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cognitive": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "認知的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tuna": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "鮪魚",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "descend": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "下降",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sandal": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "涼鞋",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "domain": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "領域；網域",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thrust": {
+      "file": "art/vocab/ceec/sheet-358909379ec7.webp",
+      "status": "reviewed",
+      "alt": "猛推；刺",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "indifferent": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "漠不關心的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grip": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "緊握",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "delegate": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "代表；委派",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "casino": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "賭場",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "notify": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "通知",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "herb": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "香草；藥草",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "structural": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "結構的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thrive": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "茁壯成長；興盛",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stall": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "攤位；熄火",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inject": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "注射；注入",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "executive": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "主管；行政的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "testify": {
+      "file": "art/vocab/ceec/sheet-1d4e979b2f2c.webp",
+      "status": "reviewed",
+      "alt": "作證",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

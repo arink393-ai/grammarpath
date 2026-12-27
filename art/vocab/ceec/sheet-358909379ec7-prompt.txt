@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: therapy (n.); meaning: 治療; example: He needs physical therapy.; 他需要物理治療。
+Cell 2: masterpiece (n.); meaning: 傑作; example: The Mona Lisa is a masterpiece.; 《蒙娜麗莎》是一幅傑作。
+Cell 3: bodyguard (n.); meaning: 保鑣; example: The singer has two bodyguards.; 那位歌手有兩名保鑣。
+Cell 4: missionary (n.); meaning: 傳教士; example: The missionary built a school.; 那位傳教士蓋了一所學校。
+Cell 5: expedition (n.); meaning: 遠征；探險; example: They went on an expedition to the South Pole.; 他們前往南極探險。
+Cell 6: suburban (adj.); meaning: 郊區的; example: They live in a suburban area.; 他們住在郊區。
+Cell 7: cognitive (adj.); meaning: 認知的; example: Reading improves cognitive skills.; 閱讀能提升認知能力。
+Cell 8: tuna (n.); meaning: 鮪魚; example: I had a tuna sandwich for lunch.; 我午餐吃了鮪魚三明治。
+Cell 9: descend (v.); meaning: 下降; example: The plane began to descend.; 飛機開始下降。
+Cell 10: sandal (n.); meaning: 涼鞋; example: She wore sandals to the beach.; 她穿涼鞋去海邊。
+Cell 11: domain (n.); meaning: 領域；網域; example: Science is not my domain.; 科學不是我的專長領域。
+Cell 12: thrust (v./n.); meaning: 猛推；刺; example: He thrust the money into my hand.; 他把錢塞進我手裡。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: scramble (v.); meaning: 爭奪；攀爬; example: People scrambled for the free tickets.; 人們爭搶免費門票。
+Cell 2: mustard (n.); meaning: 芥末; example: I like mustard on my hot dog.; 我喜歡在熱狗上加芥末。
+Cell 3: irony (n.); meaning: 諷刺; example: The irony is that he hates water but became a swimmer.; 諷刺的是他討厭水卻成了游泳選手。
+Cell 4: sole (adj./n.); meaning: 唯一的；鞋底; example: She was the sole survivor.; 她是唯一的倖存者。
+Cell 5: advocate (v./n.); meaning: 提倡；擁護者; example: She advocates for animal rights.; 她提倡動物權益。
+Cell 6: skull (n.); meaning: 頭骨; example: The helmet protects your skull.; 安全帽保護你的頭骨。
+Cell 7: undergo (v.); meaning: 經歷；接受; example: He will undergo surgery next week.; 他下週要接受手術。
+Cell 8: conceal (v.); meaning: 隱藏; example: He tried to conceal his feelings.; 他試圖隱藏自己的感受。
+Cell 9: sustainable (adj.); meaning: 永續的; example: We need sustainable energy.; 我們需要永續能源。
+Cell 10: trauma (n.); meaning: 創傷; example: She suffered trauma after the accident.; 她在事故後受到創傷。
+Cell 11: commission (n.); meaning: 委員會；佣金; example: The salesman gets a commission on each sale.; 業務員每賣出一筆都有佣金。
+Cell 12: constitutional (adj.); meaning: 憲法的; example: Free speech is a constitutional right.; 言論自由是憲法賦予的權利。
