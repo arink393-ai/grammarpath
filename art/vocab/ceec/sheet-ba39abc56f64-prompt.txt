@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: debris (n.); meaning: 殘骸；碎片; example: Debris from the storm covered the road.; 暴風雨留下的殘骸覆蓋了道路。
+Cell 2: regime (n.); meaning: 政權; example: The regime controlled the media.; 那個政權控制媒體。
+Cell 3: eternal (adj.); meaning: 永恆的; example: They promised eternal love.; 他們許下永恆的愛。
+Cell 4: sow (v.); meaning: 播種; example: Farmers sow seeds in spring.; 農夫在春天播種。
+Cell 5: cautious (adj.); meaning: 謹慎的; example: Be cautious when crossing the street.; 過馬路時要小心。
+Cell 6: narrative (n./adj.); meaning: 敘述；故事; example: The book has a strong narrative.; 這本書的敘事很強。
+Cell 7: tin (n.); meaning: 錫；罐頭; example: We opened a tin of tuna.; 我們打開一罐鮪魚。
+Cell 8: activist (n.); meaning: 社運人士; example: She is an environmental activist.; 她是一位環保運動人士。
+Cell 9: attic (n.); meaning: 閣樓; example: We keep old things in the attic.; 我們把舊東西放在閣樓。
+Cell 10: disapprove (v.); meaning: 不贊成; example: My parents disapprove of my plan.; 我父母不贊成我的計畫。
+Cell 11: viable (adj.); meaning: 可行的; example: Is this plan viable?; 這個計畫可行嗎？
+Cell 12: pitcher (n.); meaning: 投手；水罐; example: He is the team's best pitcher.; 他是隊上最好的投手。

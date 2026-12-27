@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: underline (v.); meaning: 在…下面畫線；強調; example: Underline the important words.; 把重要的字畫底線。
+Cell 2: illusion (n.); meaning: 錯覺；幻想; example: The mirror creates an illusion of space.; 鏡子製造空間變大的錯覺。
+Cell 3: slap (v./n.); meaning: 打耳光; example: She slapped him in the face.; 她打了他一巴掌。
+Cell 4: discrimination (n.); meaning: 歧視; example: Racial discrimination is illegal.; 種族歧視是違法的。
+Cell 5: gorgeous (adj.); meaning: 華麗的；極美的; example: You look gorgeous!; 你看起來好美！
+Cell 6: presume (v.); meaning: 推測；假定; example: I presume you are hungry.; 我猜你餓了。
+Cell 7: decline (v./n.); meaning: 下降；婉拒; example: The number of students has declined.; 學生人數下降了。
+Cell 8: entity (n.); meaning: 實體; example: The two companies are separate entities.; 這兩家公司是不同的實體。
+Cell 9: facilitate (v.); meaning: 促進；使容易; example: Technology can facilitate learning.; 科技能促進學習。
+Cell 10: alongside (prep./adv.); meaning: 在旁邊；與…一起; example: She worked alongside her father.; 她和父親一起工作。
+Cell 11: hostage (n.); meaning: 人質; example: The man took three people hostage.; 那名男子挾持了三名人質。
+Cell 12: opponent (n.); meaning: 對手; example: He beat his opponent easily.; 他輕鬆擊敗對手。
