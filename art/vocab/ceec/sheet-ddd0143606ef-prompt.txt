@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: envision (v.); meaning: 想像；展望; example: I envision a better future.; 我展望更美好的未來。
+Cell 2: transition (n.); meaning: 過渡；轉變; example: The transition from high school to college is hard.; 從高中到大學的過渡期很辛苦。
+Cell 3: prosecution (n.); meaning: 起訴；檢方; example: The prosecution presented new evidence.; 檢方提出了新證據。
+Cell 4: confrontation (n.); meaning: 對峙；衝突; example: There was a confrontation between police and protesters.; 警方和抗議者之間發生了衝突。
+Cell 5: variable (adj./n.); meaning: 多變的；變數; example: The weather is variable in spring.; 春天的天氣多變。
+Cell 6: whine (v./n.); meaning: 發牢騷；哀鳴; example: Stop whining!; 別再抱怨了！
+Cell 7: verdict (n.); meaning: 判決; example: The jury reached a verdict.; 陪審團做出判決。
+Cell 8: erect (v./adj.); meaning: 豎立；直立的; example: A statue was erected in the park.; 公園裡豎立了一座雕像。
+Cell 9: alcoholic (adj./n.); meaning: 含酒精的；酗酒者; example: Beer is an alcoholic drink.; 啤酒是含酒精的飲料。
+Cell 10: mortgage (n.); meaning: 房貸; example: They took out a mortgage to buy the house.; 他們辦了房貸買房子。
+Cell 11: adore (v.); meaning: 崇拜；非常喜愛; example: She adores her grandmother.; 她非常喜愛她的奶奶。
+Cell 12: radical (adj.); meaning: 激進的；根本的; example: They made radical changes.; 他們做了徹底的改變。

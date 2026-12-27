@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: commute (v./n.); meaning: 通勤; example: I commute to work by MRT.; 我搭捷運通勤上班。
+Cell 2: denial (n.); meaning: 否認; example: He is in denial about his problem.; 他不肯承認自己有問題。
+Cell 3: cuisine (n.); meaning: 菜餚; example: I love Japanese cuisine.; 我愛日本料理。
+Cell 4: prophet (n.); meaning: 先知; example: He was seen as a prophet.; 他被視為先知。
+Cell 5: betray (v.); meaning: 背叛; example: He betrayed his friend.; 他背叛了他的朋友。
+Cell 6: perception (n.); meaning: 認知；看法; example: Our perception of beauty has changed.; 我們對美的認知已經改變。
+Cell 7: colonial (adj.); meaning: 殖民的; example: The city has many colonial buildings.; 這座城市有許多殖民時期的建築。
+Cell 8: render (v.); meaning: 使成為；提供; example: The news rendered him speechless.; 這個消息讓他說不出話來。
+Cell 9: premium (n./adj.); meaning: 保險費；優質的; example: We sell premium tea.; 我們販售高級茶葉。
+Cell 10: merge (v.); meaning: 合併; example: The two companies merged.; 兩家公司合併了。
+Cell 11: naive (adj.); meaning: 天真的; example: Don't be so naive.; 別這麼天真。
+Cell 12: recite (v.); meaning: 背誦; example: She recited a poem.; 她背誦了一首詩。

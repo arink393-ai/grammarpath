@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: democrat (n.); meaning: 民主主義者；民主黨員; example: He is a Democrat.; 他是民主黨員。
+Cell 2: allergic (adj.); meaning: 過敏的; example: I'm allergic to cats.; 我對貓過敏。
+Cell 3: coffin (n.); meaning: 棺材; example: The coffin was carried into the church.; 棺木被抬進教堂。
+Cell 4: odds (n.); meaning: 機率; example: The odds of winning are low.; 贏的機率很低。
+Cell 5: accessible (adj.); meaning: 可到達的；容易取得的; example: The museum is accessible by MRT.; 搭捷運可以到博物館。
+Cell 6: bulk (n.); meaning: 大量；大部分; example: We buy rice in bulk.; 我們大量採購米。
+Cell 7: personnel (n.); meaning: 人員；人事; example: All personnel must wear ID cards.; 所有人員都必須配戴識別證。
+Cell 8: deliberate (adj.); meaning: 故意的；慎重的; example: It was a deliberate mistake.; 那是故意犯的錯。
+Cell 9: obscure (adj.); meaning: 不為人知的；模糊的; example: He is an obscure poet.; 他是一位不知名的詩人。
+Cell 10: overturn (v.); meaning: 翻覆；推翻; example: The truck overturned on the highway.; 卡車在高速公路上翻覆。
+Cell 11: transmission (n.); meaning: 傳播；傳送; example: Wash your hands to stop the transmission of disease.; 洗手以阻止疾病傳播。
+Cell 12: inherent (adj.); meaning: 固有的; example: There are risks inherent in any sport.; 任何運動都有固有的風險。

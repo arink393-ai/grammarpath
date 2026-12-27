@@ -49777,6 +49777,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "envision": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "想像；展望",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transition": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "過渡；轉變",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prosecution": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "起訴；檢方",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "confrontation": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "對峙；衝突",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "variable": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "多變的；變數",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whine": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "發牢騷；哀鳴",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "verdict": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "判決",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "erect": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "豎立；直立的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alcoholic": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "含酒精的；酗酒者",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mortgage": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "房貸",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "adore": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "崇拜；非常喜愛",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "radical": {
+      "file": "art/vocab/ceec/sheet-ddd0143606ef.webp",
+      "status": "reviewed",
+      "alt": "激進的；根本的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wither": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "枯萎",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sovereignty": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "主權",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "awe": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "敬畏",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "noticeable": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "明顯的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "wilderness": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "荒野",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "corruption": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "貪汙",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "institute": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "機構；學院",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exclaim": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "驚叫",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "undermine": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "削弱",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "considerate": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "體貼的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "doctrine": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "教條；學說",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "particle": {
+      "file": "art/vocab/ceec/sheet-051a24973c32.webp",
+      "status": "reviewed",
+      "alt": "微粒",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commute": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "通勤",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "denial": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "否認",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cuisine": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "菜餚",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prophet": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "先知",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "betray": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "背叛",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "perception": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "認知；看法",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "colonial": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "殖民的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "render": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "使成為；提供",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "premium": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "保險費；優質的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "merge": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "合併",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "naive": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "天真的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "recite": {
+      "file": "art/vocab/ceec/sheet-c9b2c0f22cd3.webp",
+      "status": "reviewed",
+      "alt": "背誦",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "democrat": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "民主主義者；民主黨員",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "allergic": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "過敏的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coffin": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "棺材",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "odds": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "機率",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accessible": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "可到達的；容易取得的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bulk": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "大量；大部分",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "personnel": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "人員；人事",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deliberate": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "故意的；慎重的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obscure": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "不為人知的；模糊的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overturn": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "翻覆；推翻",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transmission": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "傳播；傳送",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inherent": {
+      "file": "art/vocab/ceec/sheet-bf76b88b702b.webp",
+      "status": "reviewed",
+      "alt": "固有的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
