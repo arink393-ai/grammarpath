@@ -836,6 +836,15 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-plain .rd-gw{font-weight:inherit;color:inherit;border-bottom:0;cursor:text;background:none}
 .rd-plain .rd-gw::after,.rd-plain .rd-gw::before{display:none}
 .rd-plain .rd-phm{border-bottom:0;cursor:text}
+/* 🟦🟥 句子結構：主詞藍底、動詞紅底（levels.x.sx，tools/gen_sv.py 產生） */
+.sv-hl-s,.sv-hl-v{border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sv-hl-s{background:#D3E3FF;box-shadow:inset 0 -2px 0 #1D4ED8}
+.sv-hl-v{background:#FFD6D6;box-shadow:inset 0 -2px 0 #DC2626}
+.rd-sv-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);font-size:13px;line-height:1.55}
+.rd-sv-legend small{flex:1 1 260px;color:var(--muted)}
+.rdsv-chip{font-weight:800;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.rdsv-chip.s{background:#D3E3FF;color:#1E3A8A;box-shadow:inset 0 -2px 0 #1D4ED8}
+.rdsv-chip.v{background:#FFD6D6;color:#991B1B;box-shadow:inset 0 -2px 0 #DC2626}
 .rd-st-btn{font:700 13px var(--sans);color:var(--navy);background:var(--paper);border:1.5px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
 .rd-st-btn:hover,.rd-st-btn.on{border-color:#E8B46A;background:#FFF4E2}
 .rd-st{border:1.5px solid #F0DDBF;background:#FFFAF1;border-radius:12px;padding:11px 14px;margin:0 0 14px;font-size:14px;line-height:1.7}
@@ -13712,7 +13721,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=80c00425", "2026-08": "readings/2026-08.json?v=1c069b4e", "2026-09": "readings/2026-09.json?v=97d67890", "2026-10": "readings/2026-10.json?v=377a4d42", "2026-11": "readings/2026-11.json?v=8dd57ac6", "2026-12": "readings/2026-12.json?v=11fe0d8e", "2027-01": "readings/2027-01.json?v=ebb88efc"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=98183788", "2026-08": "readings/2026-08.json?v=9f0be6da", "2026-09": "readings/2026-09.json?v=72ac13f4", "2026-10": "readings/2026-10.json?v=9d88139c", "2026-11": "readings/2026-11.json?v=df2e6766", "2026-12": "readings/2026-12.json?v=b6a0a250", "2027-01": "readings/2027-01.json?v=8505a3f4"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -15376,6 +15385,35 @@ function rdToggleGloss(){ RD_GLOSS = !RD_GLOSS; renderReading(rdCurId, true); }
    第一段與最後一段以外（或標了主題句的段落）沒被標到的句子＝支持論述。st 的句子都是 text 的原文片段（build_readings.py 會檢查）。 */
 let RD_ST = false;
 function rdToggleSt(){ RD_ST = !RD_ST; renderReading(rdCurId, true); }
+let RD_SV = (()=>{ try{ return localStorage.getItem("eci-rd-sv")==="on"; }catch(e){ return false; } })();
+function rdToggleSv(){ RD_SV = !RD_SV; try{ localStorage.setItem("eci-rd-sv", RD_SV?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
+/* 文章畫好之後，依 lv.sx.p[段]（"S0-5 V6-9 …"，UTF-16 位置）把主詞／動詞包成 .sv-hl-s／.sv-hl-v。
+   直接處理文字節點，所以不管裡面有生詞粗體、片語虛線或文章結構標籤都能疊上去；
+   段落文字對不上（資料過期）就整段不標。 */
+function rdSvApply(lv){
+  if(!RD_SV || !lv.sx || !lv.sx.p) return;
+  app.querySelectorAll(".rd-article .rd-p").forEach((pe, i)=>{
+    const spec = lv.sx.p[i]; if(!spec) return;
+    const rs = spec.split(" ").map(x=>/^([SV])(\d+)-(\d+)$/.exec(x)).filter(Boolean).map(m=>({t:m[1], a:+m[2], b:+m[3]}));
+    const walker = document.createTreeWalker(pe, NodeFilter.SHOW_TEXT), nodes = [];
+    while(walker.nextNode()){ const n = walker.currentNode; if(!n.parentElement.closest(".rd-pn,.st-tag")) nodes.push(n); }
+    if(nodes.map(n=>n.data).join("") !== lv.text[i]) return;
+    let off = 0;
+    nodes.forEach(n=>{
+      const s = n.data, lo = off, hi = off + s.length; off = hi;
+      const hit = rs.filter(r=>r.a < hi && r.b > lo); if(!hit.length) return;
+      const frag = document.createDocumentFragment(); let at = 0;
+      hit.forEach(r=>{
+        const a = Math.max(r.a, lo) - lo, b = Math.min(r.b, hi) - lo;
+        if(a > at) frag.append(s.slice(at, a));
+        const sp = document.createElement("span"); sp.className = r.t === "S" ? "sv-hl-s" : "sv-hl-v"; sp.textContent = s.slice(a, b);
+        frag.append(sp); at = b;
+      });
+      if(at < s.length) frag.append(s.slice(at));
+      n.replaceWith(frag);
+    });
+  });
+}
 /* 文章裡的單字（粗體＋點我看中文）和片語底線：可以關掉，讓學生讀乾淨的原文 */
 let RD_MARKS = (()=>{ try{ return localStorage.getItem("eci-rd-marks")!=="off"; }catch(e){ return true; } })();
 function rdToggleMarks(){ RD_MARKS = !RD_MARKS; try{ localStorage.setItem("eci-rd-marks", RD_MARKS?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
@@ -16585,7 +16623,8 @@ function renderReading(id, keepScroll){
     <div class="rd-article${RD_MARKS?"":" rd-plain"}">
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
-      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
+      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
+      ${RD_SV && lv.sx ? `<div class="rd-sv-legend"><span class="rdsv-chip s">主詞 S</span><span class="rdsv-chip v">動詞 V</span><small>每個子句都標出主詞和動詞：助動詞算在動詞裡，中間夾 not 或副詞就分開標。There is / are 標的是後面的真主詞；祈使句沒有主詞。標註由程式自動分析，少數句子可能不完全正確。</small></div>` : ""}
       ${stOn ? rdStPanel(lv) : ""}
       <div class="rd-tools rd-follow-bar">${speakBtn}
         ${rgFollowToggleHTML()}
@@ -16618,6 +16657,7 @@ function renderReading(id, keepScroll){
       改寫自 <b>${r.src}</b> 等媒體之公開報導（${r.date}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載；文中觀點與用字為教學改寫，著作權歸原報導媒體所有。</div>
     ${echoModalHTML()}
   </div>`;
+  rdSvApply(lv);
   rdPrepareWordHighlights();
   rgPaintPlayback();
   rvRender();

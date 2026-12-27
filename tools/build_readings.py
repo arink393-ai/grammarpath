@@ -120,6 +120,10 @@ def load():
                         for x in xs:
                             if x and not any(x in p for p in paras):
                                 errs.append(f'{rid}/{lv}：文章結構 st.{k}「{x[:40]}」在文章裡找不到（要逐字照抄原文）')
+                if 'sx' in L:   # 句子結構（主詞／動詞）：uv run tools/gen_sv.py 產生，內文改過就要重跑
+                    sx, paras = L['sx'], L.get('text') or []
+                    if sx.get('h') != hashlib.sha1('\n'.join(paras).encode('utf-8')).hexdigest()[:8] or len(sx.get('p') or []) != len(paras):
+                        errs.append(f'{rid}/{lv}：內文改過，句子結構 sx 過期，請執行 uv run tools/gen_sv.py')
                 if 'tz' in L and len(L['tz']) != len(L.get('text') or []):
                     errs.append(f'{rid}/{lv}：tz（全文翻譯）有 {len(L["tz"])} 段，text 有 {len(L.get("text") or [])} 段，要一段對一段')
                 for qi, q in enumerate(L.get('q') or []):
@@ -163,6 +167,8 @@ def main():
         print(f'readings ok：{len(all_rs)} 篇，{len(files)} 個月份檔'); return
     if new != s: open(HTML, 'w', encoding='utf-8').write(new)
     no_st = [r['id'] for r in all_rs if any('st' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
+    no_sx = [r['id'] for r in all_rs if any('sx' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
+    if no_sx: print(f'⚠️ 這 {len(no_sx)} 篇還沒有句子結構 sx（請執行 uv run tools/gen_sv.py，否則不會出現「句子結構」按鈕）：', ', '.join(no_sx))
     if no_st: print(f'⚠️ 這 {len(no_st)} 篇還沒有文章結構 st（不影響上線，但不會出現「文章結構」按鈕）：', ', '.join(no_st))
     print(f'已建置 READINGS：{len(all_rs)} 篇（{", ".join(sorted(files))}）')
 
