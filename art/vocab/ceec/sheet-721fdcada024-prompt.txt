@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: octopus (n.); meaning: 章魚; example: An octopus has eight arms.; 章魚有八隻腳。
+Cell 2: surgical (adj.); meaning: 外科的; example: Wear a surgical mask.; 戴醫療口罩。
+Cell 3: lucrative (adj.); meaning: 賺錢的; example: It's a lucrative business.; 這是一門賺錢的生意。
+Cell 4: realization (n.); meaning: 領悟；實現; example: I came to the realization that I was wrong.; 我領悟到自己錯了。
+Cell 5: preside (v.); meaning: 主持; example: The principal presided over the meeting.; 校長主持了會議。
+Cell 6: reside (v.); meaning: 居住; example: He resides in Taipei.; 他住在台北。
+Cell 7: lure (v./n.); meaning: 引誘; example: The cheese lured the mouse into the trap.; 起司把老鼠誘進陷阱。
+Cell 8: overflow (v./n.); meaning: 溢出; example: The river overflowed after the rain.; 雨後河水氾濫。
+Cell 9: clam (n.); meaning: 蛤蜊; example: We had clam soup for dinner.; 我們晚餐喝了蛤蜊湯。
+Cell 10: alligator (n.); meaning: 短吻鱷; example: We saw an alligator in the river.; 我們在河裡看到一隻短吻鱷。
+Cell 11: elevate (v.); meaning: 提升；抬高; example: Elevate your leg to reduce swelling.; 把腿抬高以消腫。
+Cell 12: thereafter (adv.); meaning: 此後; example: He moved to Tokyo and lived there thereafter.; 他搬到東京，此後就一直住在那裡。

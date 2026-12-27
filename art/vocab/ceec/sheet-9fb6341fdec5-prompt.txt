@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: kindle (v.); meaning: 點燃；激起; example: The teacher kindled my interest in history.; 老師激起了我對歷史的興趣。
+Cell 2: tilt (v./n.); meaning: 傾斜; example: He tilted his head.; 他歪著頭。
+Cell 3: analytical (adj.); meaning: 分析的; example: She has strong analytical skills.; 她有很強的分析能力。
+Cell 4: hurdle (n.); meaning: 障礙；跨欄; example: We overcame many hurdles.; 我們克服了許多障礙。
+Cell 5: goalkeeper (n.); meaning: 守門員; example: The goalkeeper saved the ball.; 守門員擋下了球。
+Cell 6: preventive (adj.); meaning: 預防的; example: Preventive medicine is important.; 預防醫學很重要。
+Cell 7: cigar (n.); meaning: 雪茄; example: He smoked a cigar.; 他抽了一根雪茄。
+Cell 8: reproduce (v.); meaning: 繁殖；複製; example: Some animals reproduce quickly.; 有些動物繁殖得很快。
+Cell 9: accustom (v.); meaning: 使習慣; example: It took time to accustom myself to the cold.; 我花了時間才習慣寒冷。
+Cell 10: celery (n.); meaning: 芹菜; example: I don't like celery.; 我不喜歡芹菜。
+Cell 11: captivity (n.); meaning: 囚禁; example: The animals were born in captivity.; 這些動物在圈養環境中出生。
+Cell 12: referee (n.); meaning: 裁判; example: The referee blew the whistle.; 裁判吹了哨。

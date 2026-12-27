@@ -61873,6 +61873,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "kindle": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "點燃；激起",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tilt": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "傾斜",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "analytical": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "分析的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hurdle": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "障礙；跨欄",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goalkeeper": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "守門員",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "preventive": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "預防的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cigar": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "雪茄",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reproduce": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "繁殖；複製",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accustom": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "使習慣",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "celery": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "芹菜",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "captivity": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "囚禁",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "referee": {
+      "file": "art/vocab/ceec/sheet-9fb6341fdec5.webp",
+      "status": "reviewed",
+      "alt": "裁判",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "octopus": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "章魚",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surgical": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "外科的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lucrative": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "賺錢的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "realization": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "領悟；實現",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "preside": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "主持",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reside": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "居住",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lure": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "引誘",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overflow": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "溢出",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clam": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "蛤蜊",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "alligator": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "短吻鱷",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elevate": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "提升；抬高",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thereafter": {
+      "file": "art/vocab/ceec/sheet-721fdcada024.webp",
+      "status": "reviewed",
+      "alt": "此後",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "approximate": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "大約的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chirp": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "啾啾叫",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "monarch": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "君主",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "succession": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "連續；繼承",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "screwdriver": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "螺絲起子",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mainland": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "本土；大陸",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "aboriginal": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "原住民的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "perch": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "棲息",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "villain": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "壞人；反派",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "gospel": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "福音",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "splendor": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "壯麗",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nucleus": {
+      "file": "art/vocab/ceec/sheet-07f069ef7c91.webp",
+      "status": "reviewed",
+      "alt": "核心；原子核",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "handicraft": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "手工藝品",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "woe": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "悲哀；困難",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "scrutiny": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "仔細檢查",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "encyclopedia": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "百科全書",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "muse": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "繆思；沉思",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mournful": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "悲傷的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spokeswoman": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "女發言人",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "morale": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "士氣",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "iceberg": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "冰山",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "monstrous": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "巨大的；駭人的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reliance": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "依賴",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inquire": {
+      "file": "art/vocab/ceec/sheet-d8d72573ca1e.webp",
+      "status": "reviewed",
+      "alt": "詢問",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: approximate (adj.); meaning: 大約的; example: The approximate cost is 500 dollars.; 大約的費用是五百元。
+Cell 2: chirp (v./n.); meaning: 啾啾叫; example: The birds chirped in the morning.; 鳥兒在早上啾啾叫。
+Cell 3: monarch (n.); meaning: 君主; example: The monarch ruled for 50 years.; 那位君主統治了五十年。
+Cell 4: succession (n.); meaning: 連續；繼承; example: He won three games in succession.; 他連贏三場。
+Cell 5: screwdriver (n.); meaning: 螺絲起子; example: I need a screwdriver.; 我需要一把螺絲起子。
+Cell 6: mainland (n.); meaning: 本土；大陸; example: The island is far from the mainland.; 這座島離本土很遠。
+Cell 7: aboriginal (adj./n.); meaning: 原住民的; example: The museum shows aboriginal art.; 博物館展示原住民藝術。
+Cell 8: perch (v./n.); meaning: 棲息; example: A bird perched on the branch.; 一隻鳥棲息在樹枝上。
+Cell 9: villain (n.); meaning: 壞人；反派; example: The villain was caught in the end.; 反派最後被抓了。
+Cell 10: gospel (n.); meaning: 福音; example: He sings gospel music.; 他唱福音歌曲。
+Cell 11: splendor (n.); meaning: 壯麗; example: We admired the splendor of the palace.; 我們欣賞宮殿的壯麗。
+Cell 12: nucleus (n.); meaning: 核心；原子核; example: The nucleus is the center of an atom.; 原子核是原子的中心。

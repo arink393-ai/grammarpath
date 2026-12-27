@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: handicraft (n.); meaning: 手工藝品; example: The shop sells local handicrafts.; 這家店販售當地手工藝品。
+Cell 2: woe (n.); meaning: 悲哀；困難; example: The flood added to the town's woes.; 洪水讓這個小鎮雪上加霜。
+Cell 3: scrutiny (n.); meaning: 仔細檢查; example: The plan is under scrutiny.; 這個計畫正在接受審查。
+Cell 4: encyclopedia (n.); meaning: 百科全書; example: Look it up in the encyclopedia.; 在百科全書裡查查看。
+Cell 5: muse (n./v.); meaning: 繆思；沉思; example: She was the artist's muse.; 她是那位藝術家的繆思。
+Cell 6: mournful (adj.); meaning: 悲傷的; example: The song has a mournful tune.; 這首歌的曲調很哀傷。
+Cell 7: spokeswoman (n.); meaning: 女發言人; example: The spokeswoman answered questions.; 女發言人回答了問題。
+Cell 8: morale (n.); meaning: 士氣; example: The win boosted the team's morale.; 這場勝利提振了球隊的士氣。
+Cell 9: iceberg (n.); meaning: 冰山; example: The ship hit an iceberg.; 那艘船撞上了冰山。
+Cell 10: monstrous (adj.); meaning: 巨大的；駭人的; example: It was a monstrous wave.; 那是一道巨浪。
+Cell 11: reliance (n.); meaning: 依賴; example: Our reliance on oil is a problem.; 我們對石油的依賴是個問題。
+Cell 12: inquire (v.); meaning: 詢問; example: I called to inquire about the price.; 我打電話詢問價格。
