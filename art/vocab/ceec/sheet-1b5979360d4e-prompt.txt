@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: devour (v.); meaning: 狼吞虎嚥；如饑似渴地讀; example: The hungry boy devoured the pizza.; 飢餓的男孩狼吞虎嚥地吃掉披薩。
+Cell 2: heighten (v.); meaning: 提高；加強; example: The music heightened the tension.; 音樂加強了緊張感。
+Cell 3: reckless (adj.); meaning: 魯莽的; example: He is a reckless driver.; 他開車很魯莽。
+Cell 4: tempo (n.); meaning: 節奏；速度; example: The song has a fast tempo.; 這首歌節奏很快。
+Cell 5: dedication (n.); meaning: 奉獻; example: Her dedication to her students is amazing.; 她對學生的奉獻令人驚嘆。
+Cell 6: modernization (n.); meaning: 現代化; example: The modernization of the city took years.; 城市的現代化花了好幾年。
+Cell 7: ordeal (n.); meaning: 苦難；嚴峻考驗; example: The flight was an ordeal.; 那趟飛行簡直是折磨。
+Cell 8: outrageous (adj.); meaning: 離譜的；駭人的; example: The prices are outrageous.; 價格太離譜了。
+Cell 9: fracture (n./v.); meaning: 骨折; example: He has a fracture in his arm.; 他手臂骨折了。
+Cell 10: lengthy (adj.); meaning: 冗長的; example: The meeting was lengthy.; 會議很冗長。
+Cell 11: abbreviate (v.); meaning: 縮寫; example: "Doctor" is often abbreviated to "Dr."; 「Doctor」常縮寫為「Dr.」。
+Cell 12: imperative (adj./n.); meaning: 緊急的；必要的; example: It is imperative that we act now.; 我們必須立即行動。
