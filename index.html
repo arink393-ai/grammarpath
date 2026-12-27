@@ -9,7 +9,7 @@
 <title>English Cat Island — Learn · Practice · Grow</title>
 <link rel="stylesheet" href="daily.css?v=18">
 <link rel="stylesheet" href="adventure.css?v=11">
-<link rel="stylesheet" href="lesson-notes.css?v=3">
+<link rel="stylesheet" href="lesson-notes.css?v=4">
 <link rel="stylesheet" href="homework.css?v=14">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -82,10 +82,11 @@ body.nav-open{overflow:hidden}
 .view{animation:fadeup .28s ease}
 @keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* 全站優雅過場：各區塊分段漸顯 + 捲動揭示（由 armReveals() 掛在路由上啟用） */
-.rv-host{animation:none}
-.rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .6s cubic-bezier(.22,.61,.36,1)}
-.rv.rv-show{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv,.rv.rv-show{opacity:1!important;transform:none!important;transition:none!important}}
+.pgrv-host{animation:none}
+/* 注意：不可叫 .rv —— 那是閱讀頁「玩單字／跟讀錄音」卡片的 class */
+.pgrv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .6s cubic-bezier(.22,.61,.36,1)}
+.pgrv.pgrv-show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.pgrv,.pgrv.pgrv-show{opacity:1!important;transform:none!important;transition:none!important}}
 .eyebrow{font:600 11.5px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
 h1.display{font:600 36px/1.15 var(--serif);color:var(--navy);margin:0 0 10px}
 h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
@@ -1183,7 +1184,8 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .res-audio{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--teal-line);background:var(--teal-bg);cursor:pointer;font-size:14px;display:grid;place-items:center;transition:background .12s ease,transform .12s ease;padding:0}
 .res-audio:hover{background:#FBE4D3;transform:scale(1.08)}
 .res-audio.slow{font-size:13px}
-.res-audio.mini{width:22px;height:22px;font-size:11px;border-width:1px;vertical-align:middle;margin-left:4px}
+.res-audio.mini{display:inline-grid;width:22px;height:22px;font-size:11px;border-width:1px;vertical-align:middle;margin-left:4px}
+@media(max-width:640px){.res-audio.mini{width:32px;height:32px;font-size:14px}.rd-ph-tr{min-height:32px;padding:4px 12px;font-size:12.5px}}
 /* phonics word chips */
 .ph-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:11px 0;border-bottom:1px dashed var(--line)}
 .ph-row:last-child{border-bottom:none}
@@ -2078,6 +2080,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .ul-txt{flex:1;min-width:0}
 .ul-t{font:600 15px var(--sans);color:var(--navy)}
 .ul-s{font-size:13px;color:var(--muted);line-height:1.5}
+.ul-acts{display:flex;flex-direction:column;gap:6px;flex:none}
 @media(max-width:640px){
   .xp-pill,.streak-pill{display:none}
   .can-pill,.checkin-pill{font-size:12px;padding:5px 11px}
@@ -2567,7 +2570,7 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 <script src="usage.js?v=2"></script>
 <script src="methods.js?v=5"></script>
 <script src="ving-game.js?v=1"></script>
-<script src="offline-content.js?v=24"></script>
+<script src="offline-content.js?v=25"></script>
 <script src="daily.js?v=19"></script>
 <script src="adventure.js?v=11"></script>
 <script src="vocab/books.js?v=6"></script>
@@ -3264,14 +3267,14 @@ function armReveals(){
     if(!("IntersectionObserver" in window)) return;
     const view = app.querySelector(".view");
     if(!view) return;
-    view.classList.add("rv-host");
+    view.classList.add("pgrv-host");
     const kids = Array.from(view.children).filter(el=> el instanceof HTMLElement && el.nodeName!=="SCRIPT");
     if(!kids.length) return;
     if(_rvIO) _rvIO.disconnect();
-    kids.forEach((el,i)=>{ el.classList.add("rv"); el._rvIdx = i; });
+    kids.forEach((el,i)=>{ el.classList.add("pgrv"); el._rvIdx = i; });
     const reveal = els=>{
       els.sort((a,b)=>a._rvIdx-b._rvIdx);
-      els.forEach((el,i)=>{ el.style.transitionDelay = (Math.min(i,8)*70)+"ms"; el.classList.add("rv-show"); });
+      els.forEach((el,i)=>{ el.style.transitionDelay = (Math.min(i,8)*70)+"ms"; el.classList.add("pgrv-show"); });
     };
     _rvIO = new IntersectionObserver((entries,obs)=>{
       const shown = [];
@@ -3279,7 +3282,7 @@ function armReveals(){
       if(shown.length) reveal(shown);
     }, {threshold:.06, rootMargin:"0px 0px -6% 0px"});
     kids.forEach(el=> _rvIO.observe(el));
-    setTimeout(()=>{ kids.forEach(el=>{ if(!el.classList.contains("rv-show")) el.classList.add("rv-show"); }); }, 1200);
+    setTimeout(()=>{ kids.forEach(el=>{ if(!el.classList.contains("pgrv-show")) el.classList.add("pgrv-show"); }); }, 1200);
   }catch(e){}
 }
 function setNav(open){
@@ -11571,7 +11574,7 @@ function feedUnit(id){
     toast("餵養成功！小貓「" + cat.zh + " " + cat.en + "」來到你的貓咪島了 🐱🎉");
     route();
   } else {
-    toast(`罐罐不夠囉，還差 ${cost-(store.data.cans||0)} 罐。每天背 5 個單字 +10、做練習 +3~5 🥫`);
+    toast(`罐罐不夠囉，還差 ${cost-(store.data.cans||0)} 罐。到「暖陽單字」每天背 5 個單字 +10、做練習每次 +3~5 🥫`);
   }
 }
 function renderLevel(lvl){
@@ -11591,8 +11594,10 @@ function renderLevel(lvl){
       ? `<div class="card unit-locked">
            <div class="ul-icon">🔒</div>
            <div class="ul-txt"><div class="ul-t">${u.level==="advanced"?"進階":"中級"}單元 · 餵養解鎖 Unlock with cans</div>
-             <div class="ul-s">花 ${unlockCost(u.id)} 個罐罐 🥫 餵養貓咪，就能打開這個單元的所有課程（解鎖後永久保留）。<br>你現在有 <b>${store.data.cans||0}</b> 罐${(store.data.cans||0)>=unlockCost(u.id)?"，夠了！":`，還差 <b>${unlockCost(u.id)-(store.data.cans||0)}</b> 罐（每天背 5 個單字 +10、做練習 +3~5）`}</div></div>
-           <button class="btn btn-navy" onclick="feedUnit('${u.id}')">🥫 餵養 ${unlockCost(u.id)} 解鎖</button>
+             <div class="ul-s">花 ${unlockCost(u.id)} 個罐罐 🥫 餵養貓咪，就能打開這個單元的所有課程（解鎖後永久保留）。<br>你現在有 <b>${store.data.cans||0}</b> 罐${(store.data.cans||0)>=unlockCost(u.id)?"，夠了！":`，還差 <b>${unlockCost(u.id)-(store.data.cans||0)}</b> 罐（到「暖陽單字」每天背 5 個單字 +10、做練習每次 +3~5）`}</div></div>
+           ${(store.data.cans||0)>=unlockCost(u.id)
+             ? `<button class="btn btn-navy" onclick="feedUnit('${u.id}')">🥫 餵養 ${unlockCost(u.id)} 解鎖</button>`
+             : `<div class="ul-acts"><button class="btn btn-navy" onclick="location.href='busstop/'">📚 去背單字賺罐罐</button><button class="btn btn-ghost" onclick="feedUnit('${u.id}')">🥫 需要 ${unlockCost(u.id)} 罐</button></div>`}
          </div>`
       : `<div class="card">${rows}</div>${ur}`;
     return `<div class="unit"><div class="unit-h"><span class="u-eyebrow">${u.n}</span><h2 class="section" style="margin:0">${u.name}${locked?" 🔒":""}</h2></div>${body}</div>`;

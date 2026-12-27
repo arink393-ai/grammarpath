@@ -55,7 +55,7 @@
 .lnerr-show:hover,.lnerr-show:focus-visible{color:var(--teal);border-color:var(--teal-line)}
 .lnerr.done .lnerr-show{display:none}
 .lnerr{padding-right:84px}
-@media (max-width:600px){.lnerr{padding-right:14px}.lnerr-show{position:static;display:block;margin:6px 0 0 auto}}
+@media (max-width:600px){.lnerr{padding-right:14px}.lnerr-show{position:static;display:block;margin:6px 0 0 auto;min-height:34px;padding:5px 14px;font-size:13px}}
 .ln-count{font:600 13px var(--sans);color:var(--teal);background:var(--teal-bg);border-radius:99px;padding:2px 9px;vertical-align:middle}
 .ln-count.full{color:#3F6236;background:var(--good-bg)}
 .ln-count.full::after{content:" ✓"}

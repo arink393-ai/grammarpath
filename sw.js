@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v466-vocab94";
+const CACHE = "eci-v467-weekly-qa";
 const SHELL = [
   "./",
   "./index.html",
@@ -80,7 +80,7 @@ const SHELL = [
   "./art/breeds/turkish-van.webp",
   "./daily.css?v=18",
   "./adventure.css?v=11",
-  "./lesson-notes.css?v=3",
+  "./lesson-notes.css?v=4",
   "./homework.css?v=14",
   "./nouns-art.css?v=4",
   "./academic-challenge.js?v=1",
@@ -94,7 +94,7 @@ const SHELL = [
   "./usage.js?v=2",
   "./methods.js?v=5",
   "./ving-game.js?v=1",
-  "./offline-content.js?v=24",
+  "./offline-content.js?v=25",
   "./daily.js?v=19",
   "./adventure.js?v=11",
   "./vocab/books.js?v=6",
