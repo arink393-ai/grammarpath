@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sneaky (adj.); meaning: 鬼鬼祟祟的; example: That was a sneaky trick.; 那是個卑鄙的花招。
+Cell 2: transplant (n./v.); meaning: 移植; example: He had a heart transplant.; 他接受了心臟移植。
+Cell 3: sparrow (n.); meaning: 麻雀; example: A sparrow landed on the window.; 一隻麻雀停在窗戶上。
+Cell 4: plow (n./v.); meaning: 犁；耕; example: The farmer plowed the field.; 農夫犁田。
+Cell 5: coalition (n.); meaning: 聯盟; example: The parties formed a coalition.; 這些政黨組成了聯盟。
+Cell 6: lush (adj.); meaning: 茂盛的; example: The hills are lush and green.; 山丘青翠茂盛。
+Cell 7: caterpillar (n.); meaning: 毛毛蟲; example: The caterpillar became a butterfly.; 毛毛蟲變成了蝴蝶。
+Cell 8: confederation (n.); meaning: 聯邦；同盟; example: The tribes formed a confederation.; 這些部落組成了聯盟。
+Cell 9: novice (n.); meaning: 新手; example: I'm a novice at cooking.; 我是烹飪新手。
+Cell 10: majestic (adj.); meaning: 雄偉的; example: The mountains look majestic.; 群山看起來很雄偉。
+Cell 11: carefree (adj.); meaning: 無憂無慮的; example: Children live a carefree life.; 孩子們過著無憂無慮的生活。
+Cell 12: destined (adj.); meaning: 命中注定的; example: He was destined to become a star.; 他注定成為明星。

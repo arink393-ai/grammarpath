@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: renowned (adj.); meaning: 著名的; example: She is a renowned artist.; 她是一位著名的藝術家。
+Cell 2: refute (v.); meaning: 駁斥; example: He refuted the claim.; 他駁斥了這項說法。
+Cell 3: airway (n.); meaning: 呼吸道; example: Make sure his airway is clear.; 確保他的呼吸道暢通。
+Cell 4: imperial (adj.); meaning: 帝國的；皇家的; example: We visited the imperial palace.; 我們參觀了皇宮。
+Cell 5: glitter (v./n.); meaning: 閃閃發光; example: All that glitters is not gold.; 閃閃發光的未必是金子。
+Cell 6: complexion (n.); meaning: 膚色；氣色; example: She has a fair complexion.; 她皮膚白皙。
+Cell 7: lifelong (adj.); meaning: 終身的; example: They became lifelong friends.; 他們成了一輩子的朋友。
+Cell 8: crackdown (n.); meaning: 嚴厲取締; example: The police launched a crackdown on drunk driving.; 警方展開取締酒駕行動。
+Cell 9: slaughter (v./n.); meaning: 屠殺; example: Thousands of animals were slaughtered.; 數千隻動物遭到屠宰。
+Cell 10: emigrate (v.); meaning: 移居外國; example: His family emigrated to Canada.; 他的家人移民到加拿大。
+Cell 11: preview (n./v.); meaning: 預告；預覽; example: We watched the movie preview.; 我們看了電影預告。
+Cell 12: mobilize (v.); meaning: 動員; example: The school mobilized volunteers.; 學校動員了志工。

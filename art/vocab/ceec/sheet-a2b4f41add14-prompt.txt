@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: mourn (v.); meaning: 哀悼; example: The nation mourned the death of the leader.; 全國哀悼領袖的逝世。
+Cell 2: span (n./v.); meaning: 期間；跨越; example: Her career spans 30 years.; 她的職業生涯長達三十年。
+Cell 3: orderly (adj.); meaning: 整齊的；有秩序的; example: The students left in an orderly way.; 學生們有秩序地離開。
+Cell 4: prehistoric (adj.); meaning: 史前的; example: They found prehistoric tools.; 他們發現了史前工具。
+Cell 5: revelation (n.); meaning: 揭露；啟示; example: The trip was a revelation to me.; 這趟旅行讓我大開眼界。
+Cell 6: congresswoman (n.); meaning: 女國會議員; example: The congresswoman gave a speech.; 那位女國會議員發表了演說。
+Cell 7: vineyard (n.); meaning: 葡萄園; example: We visited a vineyard in France.; 我們參觀了法國的一座葡萄園。
+Cell 8: peril (n.); meaning: 危險; example: The ship was in peril.; 那艘船處於危險中。
+Cell 9: deafen (v.); meaning: 使耳聾; example: The noise was deafening.; 噪音震耳欲聾。
+Cell 10: token (n.); meaning: 象徵；代幣; example: He gave her a gift as a token of thanks.; 他送她一份禮物以表謝意。
+Cell 11: acne (n.); meaning: 青春痘; example: Many teenagers have acne.; 許多青少年長青春痘。
+Cell 12: detain (v.); meaning: 拘留; example: The man was detained by the police.; 那名男子被警方拘留。

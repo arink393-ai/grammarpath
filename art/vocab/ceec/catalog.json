@@ -63601,6 +63601,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "gallop": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "疾馳",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beverage": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "飲料",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yogurt": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "優格",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "downward": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "向下",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "injustice": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "不公平",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inflict": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "施加（痛苦）",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vigor": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "活力",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sly": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "狡猾的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "psychotherapy": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "心理治療",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intervene": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "介入；干預",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "emigrant": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "移居外國者",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "astronomer": {
+      "file": "art/vocab/ceec/sheet-8174700edfd7.webp",
+      "status": "reviewed",
+      "alt": "天文學家",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mourn": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "哀悼",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "span": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "期間；跨越",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orderly": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "整齊的；有秩序的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prehistoric": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "史前的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "revelation": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "揭露；啟示",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "congresswoman": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "女國會議員",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vineyard": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "葡萄園",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peril": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "危險",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deafen": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "使耳聾",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "token": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "象徵；代幣",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "acne": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "青春痘",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "detain": {
+      "file": "art/vocab/ceec/sheet-a2b4f41add14.webp",
+      "status": "reviewed",
+      "alt": "拘留",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "renowned": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "著名的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "refute": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "駁斥",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "airway": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "呼吸道",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "imperial": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "帝國的；皇家的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "glitter": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "閃閃發光",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "complexion": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "膚色；氣色",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lifelong": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "終身的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crackdown": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "嚴厲取締",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slaughter": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "屠殺",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "emigrate": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "移居外國",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "preview": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "預告；預覽",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mobilize": {
+      "file": "art/vocab/ceec/sheet-0bae163ba44f.webp",
+      "status": "reviewed",
+      "alt": "動員",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sneaky": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "鬼鬼祟祟的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "transplant": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "移植",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sparrow": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "麻雀",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plow": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "犁；耕",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "coalition": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "聯盟",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lush": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "茂盛的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "caterpillar": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "毛毛蟲",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "confederation": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "聯邦；同盟",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "novice": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "新手",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "majestic": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "雄偉的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carefree": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "無憂無慮的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "destined": {
+      "file": "art/vocab/ceec/sheet-7535133843ef.webp",
+      "status": "reviewed",
+      "alt": "命中注定的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
