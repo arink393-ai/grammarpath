@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: abundance (n.); meaning: 豐富; example: There is an abundance of fruit in summer.; 夏天水果很豐富。
+Cell 2: petrol (n.); meaning: 汽油; example: The car ran out of petrol.; 車子沒油了。
+Cell 3: dual (adj.); meaning: 雙重的; example: She has dual citizenship.; 她有雙重國籍。
+Cell 4: roam (v.); meaning: 漫遊; example: Cows roam freely on the farm.; 牛在農場上自由漫步。
+Cell 5: unification (n.); meaning: 統一; example: The unification of Germany happened in 1990.; 德國在 1990 年統一。
+Cell 6: outlaw (v./n.); meaning: 宣布…為非法；不法之徒; example: The government outlawed smoking in restaurants.; 政府禁止在餐廳吸菸。
+Cell 7: subjective (adj.); meaning: 主觀的; example: Taste is subjective.; 品味是主觀的。
+Cell 8: synthetic (adj.); meaning: 合成的; example: This shirt is made of synthetic fabric.; 這件襯衫是合成纖維做的。
+Cell 9: waterproof (adj.); meaning: 防水的; example: This jacket is waterproof.; 這件外套防水。
+Cell 10: narrate (v.); meaning: 敘述；旁白; example: The story is narrated by a child.; 這個故事由一個孩子敘述。
+Cell 11: tropic (n.); meaning: 回歸線；熱帶; example: The Tropic of Cancer passes through Taiwan.; 北回歸線經過台灣。
+Cell 12: advisory (adj.); meaning: 諮詢的；警告的; example: A typhoon advisory was issued.; 颱風警報已發布。

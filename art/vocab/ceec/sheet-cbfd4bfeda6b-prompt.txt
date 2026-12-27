@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: broth (n.); meaning: 湯；高湯; example: She made chicken broth.; 她煮了雞湯。
+Cell 2: distress (n./v.); meaning: 痛苦；苦惱; example: The ship sent a distress signal.; 船發出了求救信號。
+Cell 3: ceramic (adj./n.); meaning: 陶瓷的; example: She makes ceramic cups.; 她做陶瓷杯。
+Cell 4: vanilla (n.); meaning: 香草; example: I'd like vanilla ice cream.; 我想要香草冰淇淋。
+Cell 5: exert (v.); meaning: 施加；盡力; example: Don't exert yourself too much.; 別太勉強自己。
+Cell 6: outward (adj./adv.); meaning: 外表的；向外的; example: His outward calm hid his fear.; 他外表的平靜掩藏了恐懼。
+Cell 7: trustee (n.); meaning: 受託人；董事; example: She is a trustee of the museum.; 她是博物館的董事。
+Cell 8: intruder (n.); meaning: 入侵者; example: The dog barked at the intruder.; 狗對入侵者吠叫。
+Cell 9: utter (v./adj.); meaning: 說出；完全的; example: He didn't utter a word.; 他一句話也沒說。
+Cell 10: default (n./adj.); meaning: 預設；違約; example: The default language is English.; 預設語言是英文。
+Cell 11: honorary (adj.); meaning: 榮譽的; example: She received an honorary degree.; 她獲頒榮譽學位。
+Cell 12: coral (n./adj.); meaning: 珊瑚; example: Coral reefs are in danger.; 珊瑚礁正面臨危險。

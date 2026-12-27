@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: stagger (v.); meaning: 搖晃；使震驚; example: He staggered home.; 他搖搖晃晃地回家。
+Cell 2: simplify (v.); meaning: 簡化; example: Let me simplify the problem.; 讓我把問題簡化。
+Cell 3: sneaker (n.); meaning: 運動鞋; example: I bought new sneakers.; 我買了新運動鞋。
+Cell 4: revive (v.); meaning: 使復甦; example: The doctor revived the man.; 醫生救醒了那個男人。
+Cell 5: purify (v.); meaning: 淨化; example: This machine purifies the air.; 這台機器能淨化空氣。
+Cell 6: fragrance (n.); meaning: 香氣; example: The flowers have a sweet fragrance.; 這些花有甜美的香氣。
+Cell 7: scorn (n./v.); meaning: 輕蔑; example: She looked at him with scorn.; 她輕蔑地看著他。
+Cell 8: acclaim (n./v.); meaning: 稱讚; example: The movie won critical acclaim.; 這部電影獲得影評人好評。
+Cell 9: tiresome (adj.); meaning: 令人厭煩的; example: The long meeting was tiresome.; 冗長的會議令人厭煩。
+Cell 10: overwork (v./n.); meaning: 過度工作; example: He got sick from overwork.; 他因過勞而生病。
+Cell 11: cholesterol (n.); meaning: 膽固醇; example: Eggs are high in cholesterol.; 蛋的膽固醇很高。
+Cell 12: limp (v./adj.); meaning: 跛行；無力的; example: He limped after the game.; 比賽後他一跛一跛地走。
