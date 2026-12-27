@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: blunt (adj.); meaning: 鈍的；直率的; example: The knife is blunt.; 這把刀很鈍。
+Cell 2: surname (n.); meaning: 姓; example: What is your surname?; 你姓什麼？
+Cell 3: rehearse (v.); meaning: 排練; example: The band rehearsed for the concert.; 樂團為演唱會排練。
+Cell 4: hospitality (n.); meaning: 好客；款待; example: Thank you for your hospitality.; 謝謝你的款待。
+Cell 5: clasp (v./n.); meaning: 緊握；扣環; example: She clasped her hands together.; 她雙手緊握。
+Cell 6: outbreak (n.); meaning: 爆發; example: There was an outbreak of flu.; 爆發了流感疫情。
+Cell 7: hunch (n.); meaning: 預感; example: I have a hunch he will win.; 我有預感他會贏。
+Cell 8: liberation (n.); meaning: 解放; example: They celebrated their liberation.; 他們慶祝獲得解放。
+Cell 9: serene (adj.); meaning: 寧靜的; example: The lake was serene.; 湖面很寧靜。
+Cell 10: ambiguity (n.); meaning: 模稜兩可; example: There is some ambiguity in the rules.; 規則中有些模糊之處。
+Cell 11: champagne (n.); meaning: 香檳; example: They drank champagne at the wedding.; 他們在婚禮上喝香檳。
+Cell 12: lotion (n.); meaning: 乳液; example: Put on some sun lotion.; 擦一些防曬乳。

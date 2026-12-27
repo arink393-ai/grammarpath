@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: checkup (n.); meaning: 健康檢查; example: I go for a checkup every year.; 我每年做一次健康檢查。
+Cell 2: boxing (n.); meaning: 拳擊; example: He is interested in boxing.; 他對拳擊有興趣。
+Cell 3: flaw (n.); meaning: 缺點；瑕疵; example: There is a flaw in your plan.; 你的計畫有個缺陷。
+Cell 4: reptile (n.); meaning: 爬蟲類; example: Snakes are reptiles.; 蛇是爬蟲類。
+Cell 5: gorilla (n.); meaning: 大猩猩; example: The gorilla is eating leaves.; 大猩猩在吃葉子。
+Cell 6: kin (n.); meaning: 親屬; example: He has no kin in Taiwan.; 他在台灣沒有親人。
+Cell 7: cape (n.); meaning: 披風；岬角; example: The superhero wears a red cape.; 那位超級英雄穿紅色披風。
+Cell 8: aesthetic (adj.); meaning: 美學的; example: The design has aesthetic value.; 這個設計有美學價值。
+Cell 9: literal (adj.); meaning: 字面的; example: A literal translation is often not natural.; 逐字直譯往往不自然。
+Cell 10: logo (n.); meaning: 標誌; example: The company changed its logo.; 公司換了標誌。
+Cell 11: psychic (adj./n.); meaning: 通靈的；靈媒; example: She claims to be psychic.; 她自稱有通靈能力。
+Cell 12: remainder (n.); meaning: 剩餘部分; example: I spent the remainder of the day reading.; 我那天剩下的時間都在讀書。

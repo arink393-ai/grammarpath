@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: upward (adv./adj.); meaning: 向上; example: Prices are moving upward.; 物價正在上漲。
+Cell 2: retrieve (v.); meaning: 取回; example: I retrieved my bag from the lost and found.; 我從失物招領處取回了包包。
+Cell 3: algebra (n.); meaning: 代數; example: We are learning algebra in math class.; 我們在數學課學代數。
+Cell 4: radioactive (adj.); meaning: 放射性的; example: Radioactive waste is dangerous.; 放射性廢料很危險。
+Cell 5: cynical (adj.); meaning: 憤世嫉俗的; example: He is cynical about politics.; 他對政治很憤世嫉俗。
+Cell 6: haunt (v.); meaning: 鬧鬼；縈繞; example: The house is said to be haunted.; 據說這間房子鬧鬼。
+Cell 7: ruthless (adj.); meaning: 無情的; example: He is a ruthless businessman.; 他是個無情的生意人。
+Cell 8: dwarf (n./v.); meaning: 矮人；使相形見絀; example: Snow White met seven dwarfs.; 白雪公主遇見了七個小矮人。
+Cell 9: premiere (n.); meaning: 首映; example: The movie premiere is next week.; 電影首映在下週。
+Cell 10: astray (adv.); meaning: 迷路；誤入歧途; example: The letter went astray.; 那封信寄丟了。
+Cell 11: whiskey (n.); meaning: 威士忌; example: He drinks whiskey.; 他喝威士忌。
+Cell 12: comrade (n.); meaning: 同志；夥伴; example: He fought with his comrades.; 他和戰友並肩作戰。
