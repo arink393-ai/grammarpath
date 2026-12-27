@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fascination (n.); meaning: 著迷; example: He has a fascination with space.; 他對太空很著迷。
+Cell 2: vibration (n.); meaning: 振動; example: I felt the vibration of the train.; 我感覺到火車的震動。
+Cell 3: cub (n.); meaning: 幼獸; example: The lion cub played with its mother.; 小獅子和媽媽玩耍。
+Cell 4: rehabilitate (v.); meaning: 使康復；使復原; example: The center rehabilitates injured animals.; 這個中心幫受傷的動物復健。
+Cell 5: dwell (v.); meaning: 居住；老是想著; example: Don't dwell on the past.; 不要老是想著過去。
+Cell 6: peacock (n.); meaning: 孔雀; example: The peacock spread its tail.; 孔雀開屏了。
+Cell 7: motto (n.); meaning: 座右銘; example: My motto is "Never give up."; 我的座右銘是「永不放棄」。
+Cell 8: divert (v.); meaning: 轉移；使改道; example: The flight was diverted to Tainan.; 班機轉降台南。
+Cell 9: propel (v.); meaning: 推進; example: The boat is propelled by wind.; 這艘船靠風推進。
+Cell 10: orthodox (adj.); meaning: 正統的; example: He uses orthodox methods.; 他使用傳統的方法。
+Cell 11: packet (n.); meaning: 小包; example: I bought a packet of seeds.; 我買了一小包種子。
+Cell 12: slum (n.); meaning: 貧民窟; example: She grew up in a slum.; 她在貧民窟長大。

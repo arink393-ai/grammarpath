@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: console (v./n.); meaning: 安慰；遊戲主機; example: She consoled her crying friend.; 她安慰哭泣的朋友。
+Cell 2: addiction (n.); meaning: 上癮; example: Phone addiction is common among teens.; 手機成癮在青少年中很常見。
+Cell 3: distraction (n.); meaning: 分心的事物; example: Phones are a distraction in class.; 手機在課堂上會讓人分心。
+Cell 4: plague (n./v.); meaning: 瘟疫；困擾; example: The plague killed millions.; 瘟疫奪走數百萬人的性命。
+Cell 5: predecessor (n.); meaning: 前任; example: She is better than her predecessor.; 她比前任好。
+Cell 6: populate (v.); meaning: 居住於; example: The area is densely populated.; 這個地區人口稠密。
+Cell 7: orient (v.); meaning: 使適應；定方位; example: The program helps new students orient themselves.; 這個計畫幫助新生適應環境。
+Cell 8: beep (n./v.); meaning: 嗶嗶聲; example: The machine beeped.; 機器發出嗶聲。
+Cell 9: rubbish (n.); meaning: 垃圾；胡說; example: Put the rubbish in the bin.; 把垃圾丟進垃圾桶。
+Cell 10: brotherhood (n.); meaning: 兄弟情誼; example: They share a strong brotherhood.; 他們有深厚的兄弟情誼。
+Cell 11: adolescence (n.); meaning: 青春期; example: Adolescence can be a difficult time.; 青春期可能是一段艱難的時期。
+Cell 12: bribe (n./v.); meaning: 賄賂; example: He tried to bribe the officer.; 他試圖賄賂那名警員。

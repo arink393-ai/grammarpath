@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: fowl (n.); meaning: 家禽; example: Chickens and ducks are fowl.; 雞和鴨是家禽。
+Cell 2: porter (n.); meaning: 搬運工; example: The porter carried our bags.; 搬運工幫我們提行李。
+Cell 3: blaze (n./v.); meaning: 火焰；熊熊燃燒; example: Firefighters put out the blaze.; 消防員撲滅了大火。
+Cell 4: precision (n.); meaning: 精確; example: The machine works with precision.; 這台機器運作精準。
+Cell 5: occurrence (n.); meaning: 發生；事件; example: Earthquakes are a common occurrence in Taiwan.; 地震在台灣很常見。
+Cell 6: closure (n.); meaning: 關閉; example: The road closure caused traffic jams.; 道路封閉造成塞車。
+Cell 7: conspiracy (n.); meaning: 陰謀; example: He believes in conspiracy theories.; 他相信陰謀論。
+Cell 8: crocodile (n.); meaning: 鱷魚; example: The crocodile opened its mouth.; 鱷魚張開了嘴。
+Cell 9: sneeze (v./n.); meaning: 打噴嚏; example: Cover your mouth when you sneeze.; 打噴嚏時要遮住嘴巴。
+Cell 10: harness (v./n.); meaning: 利用；馬具; example: We can harness the power of the wind.; 我們可以利用風力。
+Cell 11: intellect (n.); meaning: 智力; example: She is a woman of great intellect.; 她是一位非常有智慧的女性。
+Cell 12: sovereign (adj./n.); meaning: 有主權的；君主; example: Every sovereign country has its own laws.; 每個主權國家都有自己的法律。

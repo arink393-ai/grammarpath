@@ -64753,6 +64753,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "fascination": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "著迷",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vibration": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "振動",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cub": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "幼獸",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rehabilitate": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "使康復；使復原",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dwell": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "居住；老是想著",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "peacock": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "孔雀",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "motto": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "座右銘",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "divert": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "轉移；使改道",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "propel": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "推進",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orthodox": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "正統的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "packet": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "小包",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slum": {
+      "file": "art/vocab/ceec/sheet-f61d8a144b7d.webp",
+      "status": "reviewed",
+      "alt": "貧民窟",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "console": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "安慰；遊戲主機",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "addiction": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "上癮",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distraction": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "分心的事物",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "plague": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "瘟疫；困擾",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "predecessor": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "前任",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "populate": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "居住於",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orient": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "使適應；定方位",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beep": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "嗶嗶聲",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rubbish": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "垃圾；胡說",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brotherhood": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "兄弟情誼",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "adolescence": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "青春期",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bribe": {
+      "file": "art/vocab/ceec/sheet-5dcaaeb05cbf.webp",
+      "status": "reviewed",
+      "alt": "賄賂",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accumulation": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "累積",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "successive": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "連續的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "freeway": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "高速公路",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lavish": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "奢華的；慷慨的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "grumble": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "抱怨",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consolation": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "安慰",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "garment": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "衣服",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "unify": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "統一",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "provincial": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "省的；地方的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cozy": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "舒適的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "analogy": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "類比",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lesbian": {
+      "file": "art/vocab/ceec/sheet-321de296f84f.webp",
+      "status": "reviewed",
+      "alt": "女同性戀的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fowl": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "家禽",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "porter": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "搬運工",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blaze": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "火焰；熊熊燃燒",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "precision": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "精確",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "occurrence": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "發生；事件",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "closure": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "關閉",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "conspiracy": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "陰謀",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crocodile": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "鱷魚",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sneeze": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "打噴嚏",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "harness": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "利用；馬具",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "intellect": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "智力",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sovereign": {
+      "file": "art/vocab/ceec/sheet-e7518f38e321.webp",
+      "status": "reviewed",
+      "alt": "有主權的；君主",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
