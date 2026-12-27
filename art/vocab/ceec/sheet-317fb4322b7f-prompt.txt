@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: dilemma (n.); meaning: 兩難; example: I'm in a dilemma.; 我陷入兩難。
+Cell 2: solo (adj./n.); meaning: 獨自的；獨奏; example: She sang a solo.; 她獨唱了一首歌。
+Cell 3: scan (v./n.); meaning: 掃描；瀏覽; example: Please scan the QR code.; 請掃描 QR 碼。
+Cell 4: institution (n.); meaning: 機構；制度; example: Banks are financial institutions.; 銀行是金融機構。
+Cell 5: sponsor (v./n.); meaning: 贊助；贊助者; example: The company sponsored the concert.; 那家公司贊助了這場音樂會。
+Cell 6: commentator (n.); meaning: 評論員；播報員; example: He is a sports commentator.; 他是體育主播。
+Cell 7: texture (n.); meaning: 質地; example: This fabric has a soft texture.; 這種布料質地柔軟。
+Cell 8: backyard (n.); meaning: 後院; example: The kids are playing in the backyard.; 孩子們在後院玩。
+Cell 9: patent (n.); meaning: 專利; example: He has a patent on his invention.; 他的發明有專利。
+Cell 10: juvenile (adj./n.); meaning: 青少年的; example: Juvenile crime is a social problem.; 青少年犯罪是社會問題。
+Cell 11: saint (n.); meaning: 聖人; example: She is a saint for helping so many people.; 她幫助那麼多人，真是個聖人。
+Cell 12: mentor (n.); meaning: 導師; example: She was my mentor at work.; 她是我工作上的導師。
