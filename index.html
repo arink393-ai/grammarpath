@@ -3012,21 +3012,37 @@ function islandSceneNight(){
   const starPos = [[230,40,1.4],[300,80,1],[360,38,2],[420,96,1.2],[480,52,1.6],[540,102,1],[600,40,1.8],[660,88,1.2],[720,48,1.5],[780,96,1],[844,44,1.7],[270,132,1],[330,152,1.3],[452,142,1.1],[560,150,1.6],[642,132,1],[760,146,1.2],[500,24,2.1],[386,116,1],[704,118,1.4]];
   const stars = starPos.map((p,i)=>`<circle class="isl-star" style="animation-delay:${(i*0.41).toFixed(2)}s" cx="${p[0]}" cy="${p[1]}" r="${p[2]}" fill="#FDFCF2"/>`).join("");
   const sleepCat = (x,y,kind,d)=>`<g transform="translate(${x} ${y}) scale(.5)"><g class="isl-sleep" style="animation-delay:${d}s">${catParts(kind, true)}</g></g>`;
-  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A quiet night on the island — a moon, a bright lighthouse, and sleeping cats">
+  // 真實月相（盈虧）：依現在日期計算，與日曆一致。基準為 2000-01-06 新月、朔望月 29.530589 天。
+  const MCX=132, MCY=74, MR=30, SYN=29.530588853, REFNEW=Date.UTC(2000,0,6,18,14);
+  const moonPh = ((((Date.now()-REFNEW)/86400000)%SYN)+SYN)%SYN / SYN;   // 0新月 .25上弦 .5滿月 .75下弦
+  const moonLitFrac = (1 - Math.cos(2*Math.PI*moonPh))/2;                 // 照亮比例 0..1（北半球盈時右亮）
+  const termRx = (Math.abs(Math.cos(moonPh*2*Math.PI))*MR).toFixed(2);    // 明暗界線半橢圓的水平半徑
+  let mS0, mS1;
+  if(moonPh<0.25){ mS0=1; mS1=0; }       // 眉月 waxing crescent（右側細弧）
+  else if(moonPh<0.5){ mS0=1; mS1=1; }   // 盈凸 waxing gibbous
+  else if(moonPh<0.75){ mS0=0; mS1=0; }  // 虧凸 waning gibbous
+  else { mS0=0; mS1=1; }                  // 殘月 waning crescent（左側細弧）
+  const moonLit = `M ${MCX} ${MCY-MR} A ${MR} ${MR} 0 0 ${mS0} ${MCX} ${MCY+MR} A ${termRx} ${MR} 0 0 ${mS1} ${MCX} ${MCY-MR} Z`;
+  const moonGlowOp = (0.28 + 0.72*moonLitFrac).toFixed(2);               // 殘月時光暈較弱、滿月時最亮
+  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A quiet night on the island — the moon, a bright lighthouse, and sleeping cats">
   <defs>
     <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141E38"/><stop offset=".55" stop-color="#243356"/><stop offset="1" stop-color="#3A4C72"/></linearGradient>
     <linearGradient id="seaN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28395B"/><stop offset="1" stop-color="#1B2844"/></linearGradient>
     <radialGradient id="moonGlowN" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F3F0DF" stop-opacity=".5"/><stop offset="1" stop-color="#F3F0DF" stop-opacity="0"/></radialGradient>
     <radialGradient id="lampGlowN" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF2AE" stop-opacity=".95"/><stop offset=".6" stop-color="#FFE9A0" stop-opacity=".35"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient>
     <linearGradient id="beamN" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF4C0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF4C0" stop-opacity="0"/></linearGradient>
+    <clipPath id="moonClipN"><path d="${moonLit}"/></clipPath>
   </defs>
   <rect width="920" height="340" fill="url(#skyN)"/>
   ${stars}
-  <circle class="isl-moonglow" cx="132" cy="74" r="72" fill="url(#moonGlowN)"/>
-  <circle cx="132" cy="74" r="30" fill="#F4F1E0"/>
-  <circle cx="122" cy="66" r="5.5" fill="#E3DEC8" opacity=".65"/>
-  <circle cx="142" cy="82" r="4" fill="#E3DEC8" opacity=".55"/>
-  <circle cx="134" cy="60" r="3" fill="#E3DEC8" opacity=".45"/>
+  <g style="opacity:${moonGlowOp}"><circle class="isl-moonglow" cx="132" cy="74" r="72" fill="url(#moonGlowN)"/></g>
+  <circle cx="132" cy="74" r="30" fill="#26324F" opacity=".5"/>
+  <path d="${moonLit}" fill="#F4F1E0"/>
+  <g clip-path="url(#moonClipN)">
+    <circle cx="122" cy="66" r="5.5" fill="#E3DEC8" opacity=".5"/>
+    <circle cx="142" cy="82" r="4" fill="#E3DEC8" opacity=".45"/>
+    <circle cx="134" cy="60" r="3" fill="#E3DEC8" opacity=".4"/>
+  </g>
   <g class="isl-cloud c1"><ellipse cx="300" cy="66" rx="46" ry="15" fill="#43527A" opacity=".55"/><ellipse cx="336" cy="58" rx="30" ry="12" fill="#43527A" opacity=".5"/></g>
   <g class="isl-cloud c2"><ellipse cx="620" cy="46" rx="40" ry="13" fill="#3C4A70" opacity=".5"/><ellipse cx="652" cy="40" rx="26" ry="10" fill="#3C4A70" opacity=".45"/></g>
   <path d="M540 232 Q560 168 640 158 Q740 146 830 156 Q900 164 920 200 L920 340 L540 340 Z" fill="#2C3A58"/>
@@ -3038,8 +3054,8 @@ function islandSceneNight(){
   ${sleepCat(596,140,"black",.2)}${sleepCat(662,150,"cow",.9)}${sleepCat(728,140,"orange",1.6)}
   <g class="isl-zzz"><text x="758" y="118" font-size="13" font-weight="700" fill="#DDE6F4" font-family="'IBM Plex Sans',sans-serif" opacity=".55">z</text><text x="770" y="104" font-size="17" font-weight="700" fill="#E6EDF8" font-family="'IBM Plex Sans',sans-serif" opacity=".75">Z</text><text x="786" y="88" font-size="22" font-weight="700" fill="#F1F5FC" font-family="'IBM Plex Sans',sans-serif">Z</text></g>
   <rect y="208" width="920" height="132" fill="url(#seaN)"/>
-  <ellipse cx="132" cy="286" rx="24" ry="72" fill="#EDEAD7" opacity=".09"/>
   <ellipse cx="132" cy="236" rx="40" ry="5" fill="#EDEAD7" opacity=".12"/>
+  <ellipse cx="132" cy="248" rx="30" ry="3.5" fill="#EDEAD7" opacity=".09"/>
   <g class="isl-boat"><g class="isl-rock">
     <path d="M0 26 h84 l-16 24 h-52 Z" fill="#6F4D39"/>
     <path d="M0 26 h84 l-4 6 h-76 Z" fill="#5A3B2C"/>
