@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: mar (v.); meaning: 損壞；破壞; example: The rain marred our trip.; 這場雨毀了我們的旅行。
+Cell 2: fable (n.); meaning: 寓言; example: Aesop's fables teach lessons.; 伊索寓言傳達教訓。
+Cell 3: amid (prep.); meaning: 在…之中; example: The meeting continued amid protests.; 會議在抗議聲中繼續進行。
+Cell 4: prospective (adj.); meaning: 未來的；潛在的; example: We met prospective students.; 我們見了未來的學生。
+Cell 5: dispensable (adj.); meaning: 非必要的; example: Some items on the list are dispensable.; 清單上有些東西是可有可無的。
+Cell 6: pastime (n.); meaning: 消遣; example: Reading is my favorite pastime.; 閱讀是我最喜歡的消遣。
+Cell 7: dictator (n.); meaning: 獨裁者; example: The dictator ruled for 30 years.; 那位獨裁者統治了三十年。
+Cell 8: dividend (n.); meaning: 股利；紅利; example: The company paid a dividend.; 公司發放了股利。
+Cell 9: hamper (v.); meaning: 妨礙; example: Heavy rain hampered the rescue.; 大雨阻礙了救援。
+Cell 10: breadth (n.); meaning: 寬度；廣度; example: The river is 50 meters in breadth.; 這條河寬五十公尺。
+Cell 11: graze (v.); meaning: 吃草；擦傷; example: Cows are grazing in the field.; 牛在田裡吃草。
+Cell 12: mentality (n.); meaning: 心態; example: We need to change our mentality.; 我們需要改變心態。

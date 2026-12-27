@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: clone (n./v.); meaning: 複製; example: Scientists cloned a sheep.; 科學家複製了一隻羊。
+Cell 2: carton (n.); meaning: 紙盒; example: I bought a carton of milk.; 我買了一盒牛奶。
+Cell 3: flourish (v.); meaning: 繁榮；茂盛; example: Plants flourish in this climate.; 植物在這種氣候下生長茂盛。
+Cell 4: ivy (n.); meaning: 常春藤; example: Ivy covered the old wall.; 常春藤爬滿了老牆。
+Cell 5: procession (n.); meaning: 遊行隊伍; example: The procession moved slowly through the streets.; 遊行隊伍緩緩穿過街道。
+Cell 6: sorrowful (adj.); meaning: 悲傷的; example: She had a sorrowful look.; 她神情悲傷。
+Cell 7: strangle (v.); meaning: 勒死；扼殺; example: The weeds strangled the flowers.; 雜草把花悶死了。
+Cell 8: superficial (adj.); meaning: 表面的；膚淺的; example: He has only a superficial knowledge of history.; 他對歷史只有膚淺的了解。
+Cell 9: curfew (n.); meaning: 宵禁；門禁; example: My parents set a curfew of 10 p.m.; 我爸媽規定晚上十點門禁。
+Cell 10: caretaker (n.); meaning: 看管人；照顧者; example: The caretaker opened the gate.; 管理員打開了大門。
+Cell 11: slump (v./n.); meaning: 暴跌；癱坐; example: Sales slumped last year.; 去年銷售暴跌。
+Cell 12: dormitory (n.); meaning: 宿舍; example: I live in a dormitory.; 我住宿舍。

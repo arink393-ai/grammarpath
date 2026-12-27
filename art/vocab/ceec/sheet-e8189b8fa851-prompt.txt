@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: cosmetic (adj.); meaning: 美容的；表面的; example: She had cosmetic surgery.; 她做了整形手術。
+Cell 2: flake (n.); meaning: 薄片; example: Flakes of snow fell from the sky.; 雪花從天空飄落。
+Cell 3: inventory (n.); meaning: 存貨；清單; example: We need to check the inventory.; 我們需要清點存貨。
+Cell 4: suffocate (v.); meaning: 窒息; example: The smoke almost suffocated him.; 濃煙差點讓他窒息。
+Cell 5: fertility (n.); meaning: 肥沃；生育力; example: The soil's fertility is high.; 這片土壤很肥沃。
+Cell 6: surge (n./v.); meaning: 激增；洶湧; example: There was a surge in demand.; 需求激增。
+Cell 7: lessen (v.); meaning: 減輕; example: The medicine lessened the pain.; 藥物減輕了疼痛。
+Cell 8: stutter (v./n.); meaning: 口吃; example: He stutters when he is nervous.; 他緊張時會結巴。
+Cell 9: migrant (n.); meaning: 移工；候鳥; example: Many migrant workers work in Taiwan.; 許多移工在台灣工作。
+Cell 10: expiration (n.); meaning: 到期; example: Check the expiration date.; 檢查有效期限。
+Cell 11: breakup (n.); meaning: 分手; example: She was sad after the breakup.; 分手後她很難過。
+Cell 12: sharpen (v.); meaning: 削尖; example: Sharpen your pencil.; 把鉛筆削尖。

@@ -59569,6 +59569,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "mar": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "損壞；破壞",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fable": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "寓言",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "amid": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "在…之中",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prospective": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "未來的；潛在的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dispensable": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "非必要的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pastime": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "消遣",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dictator": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "獨裁者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dividend": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "股利；紅利",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "hamper": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "妨礙",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "breadth": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "寬度；廣度",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "graze": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "吃草；擦傷",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mentality": {
+      "file": "art/vocab/ceec/sheet-64937a32505b.webp",
+      "status": "reviewed",
+      "alt": "心態",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clone": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "複製",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "carton": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "紙盒",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flourish": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "繁榮；茂盛",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ivy": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "常春藤",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "procession": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "遊行隊伍",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sorrowful": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "悲傷的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strangle": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "勒死；扼殺",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "superficial": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "表面的；膚淺的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "curfew": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "宵禁；門禁",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "caretaker": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "看管人；照顧者",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slump": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "暴跌；癱坐",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dormitory": {
+      "file": "art/vocab/ceec/sheet-e78db2f57698.webp",
+      "status": "reviewed",
+      "alt": "宿舍",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "trillion": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "兆",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prototype": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "原型",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "simultaneous": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "同時的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "poultry": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "家禽",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deduct": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "扣除",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stepfather": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "繼父",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "feminine": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "女性的；陰柔的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dictate": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "口述；命令",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vocational": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "職業的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "robust": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "強健的；穩固的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "caption": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "圖說；字幕",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shuffle": {
+      "file": "art/vocab/ceec/sheet-07f47b59ccef.webp",
+      "status": "reviewed",
+      "alt": "洗牌；拖著腳走",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cosmetic": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "美容的；表面的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flake": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "薄片",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inventory": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "存貨；清單",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suffocate": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "窒息",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fertility": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "肥沃；生育力",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "surge": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "激增；洶湧",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lessen": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "減輕",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stutter": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "口吃",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "migrant": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "移工；候鳥",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "expiration": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "到期",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "breakup": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "分手",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sharpen": {
+      "file": "art/vocab/ceec/sheet-e8189b8fa851.webp",
+      "status": "reviewed",
+      "alt": "削尖",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [
