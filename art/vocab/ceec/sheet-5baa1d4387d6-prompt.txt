@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: agony (n.); meaning: 極大的痛苦; example: He was in agony after the accident.; 他在事故後痛苦不堪。
+Cell 2: optimism (n.); meaning: 樂觀; example: She faces the future with optimism.; 她樂觀地面對未來。
+Cell 3: compatible (adj.); meaning: 相容的; example: This app is compatible with iPhones.; 這個應用程式與 iPhone 相容。
+Cell 4: exceed (v.); meaning: 超過; example: Don't exceed the speed limit.; 不要超速。
+Cell 5: bruise (n./v.); meaning: 瘀青; example: He had a bruise on his arm.; 他手臂上有瘀青。
+Cell 6: neutral (adj.); meaning: 中立的; example: Switzerland is a neutral country.; 瑞士是中立國。
+Cell 7: modify (v.); meaning: 修改; example: We modified the plan.; 我們修改了計畫。
+Cell 8: generate (v.); meaning: 產生; example: Wind can generate electricity.; 風能可以發電。
+Cell 9: format (n.); meaning: 格式; example: Please save the file in PDF format.; 請把檔案存成 PDF 格式。
+Cell 10: undertake (v.); meaning: 承擔；著手; example: She will undertake the project.; 她將承擔這個計畫。
+Cell 11: destination (n.); meaning: 目的地; example: Japan is a popular travel destination.; 日本是熱門的旅遊目的地。
+Cell 12: souvenir (n.); meaning: 紀念品; example: I bought a souvenir for my mom.; 我買了一個紀念品給媽媽。

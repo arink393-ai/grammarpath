@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: ideology (n.); meaning: 意識形態; example: They have different political ideologies.; 他們有不同的政治意識形態。
+Cell 2: mint (n.); meaning: 薄荷; example: I like mint tea.; 我喜歡薄荷茶。
+Cell 3: consumption (n.); meaning: 消耗；消費; example: Our energy consumption is too high.; 我們的能源消耗太高了。
+Cell 4: revenue (n.); meaning: 收入；稅收; example: The company's revenue increased.; 公司的營收增加了。
+Cell 5: moan (v./n.); meaning: 呻吟；抱怨; example: He moaned in pain.; 他痛苦地呻吟。
+Cell 6: stock (n./v.); meaning: 存貨；股票; example: The shop has many items in stock.; 這家店有很多存貨。
+Cell 7: agricultural (adj.); meaning: 農業的; example: Taiwan has many agricultural products.; 台灣有許多農產品。
+Cell 8: alternate (adj./v.); meaning: 交替的；輪流; example: We take turns on alternate days.; 我們隔天輪流。
+Cell 9: scope (n.); meaning: 範圍; example: This is beyond the scope of the class.; 這超出了課程的範圍。
+Cell 10: interpretation (n.); meaning: 詮釋；口譯; example: There are different interpretations of the poem.; 這首詩有不同的詮釋。
+Cell 11: integration (n.); meaning: 整合；融合; example: Social integration is important for immigrants.; 社會融合對移民很重要。
+Cell 12: quiver (v./n.); meaning: 顫抖; example: Her voice quivered.; 她的聲音在顫抖。
