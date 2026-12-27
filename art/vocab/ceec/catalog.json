@@ -67057,6 +67057,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "deter": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "阻止；嚇阻",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lethal": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "致命的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contradict": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "反駁；與…矛盾",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tentative": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "暫定的；猶豫的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "offshore": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "離岸的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "proficiency": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "精通",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "overdo": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "做得過頭",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "condense": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "濃縮",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dusk": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "黃昏",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deplete": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "耗盡",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "purity": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "純淨",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "weary": {
+      "file": "art/vocab/ceec/sheet-4c2acf916dc0.webp",
+      "status": "reviewed",
+      "alt": "疲倦的；厭倦的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "affectionate": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "深情的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pneumonia": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "肺炎",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nag": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "嘮叨",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "contention": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "爭論；論點",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bulky": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "龐大的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "evergreen": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "常綠的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "electrician": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "電工",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "syrup": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "糖漿",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lottery": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "樂透",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "attendant": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "服務員",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "moody": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "喜怒無常的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "telecommunications": {
+      "file": "art/vocab/ceec/sheet-6f5534a4a57f.webp",
+      "status": "reviewed",
+      "alt": "電信",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "compile": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "編纂",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "align": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "對齊；結盟",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "disturbance": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "干擾；騷動",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mistress": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "女主人",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deem": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "認為",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "yearn": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "渴望",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "melancholy": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "憂鬱",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "defiance": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "違抗",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "retort": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "反駁",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mastery": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "精通",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brace": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "使做好準備；牙套",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "descent": {
+      "file": "art/vocab/ceec/sheet-d3b136b9655c.webp",
+      "status": "reviewed",
+      "alt": "下降；血統",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nickel": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "鎳；五分錢",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "collision": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "碰撞",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accessory": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "配件",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accordance": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "一致",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "altitude": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "海拔；高度",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "slash": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "大幅削減；斜線",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "victor": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "勝利者",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "groan": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "呻吟；抱怨",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "goodwill": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "善意；商譽",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dresser": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "梳妝台；五斗櫃",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "formidable": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "強大的；可怕的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pending": {
+      "file": "art/vocab/ceec/sheet-1e1d41f98cb1.webp",
+      "status": "reviewed",
+      "alt": "懸而未決的；在…之前",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

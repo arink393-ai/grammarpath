@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: deter (v.); meaning: 阻止；嚇阻; example: The cameras deter thieves.; 攝影機能嚇阻小偷。
+Cell 2: lethal (adj.); meaning: 致命的; example: The snake's bite is lethal.; 那條蛇的咬傷是致命的。
+Cell 3: contradict (v.); meaning: 反駁；與…矛盾; example: His actions contradict his words.; 他的行為和言語矛盾。
+Cell 4: tentative (adj.); meaning: 暫定的；猶豫的; example: We have a tentative plan.; 我們有一個暫定的計畫。
+Cell 5: offshore (adj./adv.); meaning: 離岸的; example: They built an offshore wind farm.; 他們建了一座離岸風場。
+Cell 6: proficiency (n.); meaning: 精通; example: She has high proficiency in English.; 她的英文程度很高。
+Cell 7: overdo (v.); meaning: 做得過頭; example: Don't overdo it at the gym.; 健身時別做過頭。
+Cell 8: condense (v.); meaning: 濃縮; example: Can you condense the report into one page?; 你能把報告濃縮成一頁嗎？
+Cell 9: dusk (n.); meaning: 黃昏; example: The lights come on at dusk.; 燈在黃昏時亮起。
+Cell 10: deplete (v.); meaning: 耗盡; example: We are depleting natural resources.; 我們正在耗盡自然資源。
+Cell 11: purity (n.); meaning: 純淨; example: The purity of the water is tested daily.; 水的純度每天都會檢測。
+Cell 12: weary (adj.); meaning: 疲倦的；厭倦的; example: I'm weary of his excuses.; 我厭倦了他的藉口。
