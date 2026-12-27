@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: rugged (adj.); meaning: 崎嶇的; example: The coast is rugged.; 海岸崎嶇。
+Cell 2: endeavor (n./v.); meaning: 努力; example: She endeavored to finish on time.; 她努力準時完成。
+Cell 3: motherhood (n.); meaning: 母親身分; example: Motherhood changed her life.; 成為母親改變了她的人生。
+Cell 4: rejoice (v.); meaning: 欣喜; example: The people rejoiced at the news.; 人們聽到消息欣喜萬分。
+Cell 5: auditorium (n.); meaning: 禮堂; example: The concert is in the auditorium.; 音樂會在禮堂舉行。
+Cell 6: relic (n.); meaning: 遺物；遺跡; example: The museum has relics from ancient times.; 博物館有古代遺物。
+Cell 7: wholesome (adj.); meaning: 有益健康的; example: Eat wholesome food.; 吃有益健康的食物。
+Cell 8: sociology (n.); meaning: 社會學; example: She studies sociology.; 她讀社會學。
+Cell 9: chemist (n.); meaning: 化學家；藥劑師; example: She is a chemist.; 她是化學家。
+Cell 10: nearsighted (adj.); meaning: 近視的; example: She is nearsighted.; 她近視。
+Cell 11: disgrace (n./v.); meaning: 恥辱; example: His behavior was a disgrace.; 他的行為是一種恥辱。
+Cell 12: preach (v.); meaning: 講道；鼓吹; example: The priest preached on Sunday.; 牧師週日講道。
