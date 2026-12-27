@@ -50929,6 +50929,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "sponsorship": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "贊助",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pulse": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "脈搏",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jug": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "壺；罐",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "premature": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "過早的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "elaborate": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "精心的；詳細說明",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inning": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "（棒球）局",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "originality": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "原創性",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "prejudice": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "偏見",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "retail": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "零售",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "triple": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "三倍的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "nutrition": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "營養",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "exaggeration": {
+      "file": "art/vocab/ceec/sheet-c08cd95133b2.webp",
+      "status": "reviewed",
+      "alt": "誇大",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "incentive": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "誘因；激勵",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "derive": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "得到；源自",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "belongings": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "財物",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mechanism": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "機制",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "consecutive": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "連續的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shuttle": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "接駁車",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obligation": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "義務",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "premier": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "首相；首要的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "subtle": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "微妙的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inquiry": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "詢問；調查",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "preliminary": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "初步的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "convert": {
+      "file": "art/vocab/ceec/sheet-190b8f4c7a26.webp",
+      "status": "reviewed",
+      "alt": "轉換；改變信仰",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "vocal": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "聲音的；直言的",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "integrity": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "正直",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diaper": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "尿布",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "canal": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "運河",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pillar": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "柱子；支柱",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "cripple": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "使癱瘓；嚴重損害",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "distinctive": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "獨特的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pedal": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "踏板；踩踏板",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sensation": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "感覺；轟動",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tournament": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "錦標賽",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "olive": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "橄欖",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crucial": {
+      "file": "art/vocab/ceec/sheet-f9a63f81e04f.webp",
+      "status": "reviewed",
+      "alt": "關鍵的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spine": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "脊椎",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "rebellion": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "叛亂；反抗",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "startle": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "使嚇一跳",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pirate": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "海盜；盜版",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "journalism": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "新聞學；新聞業",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "norm": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "常態；規範",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "straightforward": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "直接的；簡單的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sturdy": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "堅固的",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "legislative": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "立法的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "diagnose": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "診斷",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fascinate": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "使著迷",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "optional": {
+      "file": "art/vocab/ceec/sheet-d6c66033613a.webp",
+      "status": "reviewed",
+      "alt": "選修的；可選擇的",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

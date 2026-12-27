@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: spine (n.); meaning: 脊椎; example: Sit up straight to protect your spine.; 坐直以保護脊椎。
+Cell 2: rebellion (n.); meaning: 叛亂；反抗; example: The rebellion was put down quickly.; 叛亂很快就被平定了。
+Cell 3: startle (v.); meaning: 使嚇一跳; example: The noise startled me.; 那個聲音嚇了我一跳。
+Cell 4: pirate (n./v.); meaning: 海盜；盜版; example: The pirates attacked the ship.; 海盜攻擊了那艘船。
+Cell 5: journalism (n.); meaning: 新聞學；新聞業; example: She studied journalism in college.; 她在大學讀新聞。
+Cell 6: norm (n.); meaning: 常態；規範; example: Working from home is now the norm.; 在家工作現在已是常態。
+Cell 7: straightforward (adj.); meaning: 直接的；簡單的; example: The instructions are straightforward.; 說明很簡單明瞭。
+Cell 8: sturdy (adj.); meaning: 堅固的; example: This table is very sturdy.; 這張桌子很堅固。
+Cell 9: legislative (adj.); meaning: 立法的; example: The Legislative Yuan makes laws.; 立法院負責制定法律。
+Cell 10: diagnose (v.); meaning: 診斷; example: The doctor diagnosed him with flu.; 醫生診斷他得了流感。
+Cell 11: fascinate (v.); meaning: 使著迷; example: Space has always fascinated me.; 太空一直讓我著迷。
+Cell 12: optional (adj.); meaning: 選修的；可選擇的; example: The trip is optional.; 這趟旅行可自由參加。

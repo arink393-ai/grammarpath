@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: incentive (n.); meaning: 誘因；激勵; example: Bonuses are an incentive to work harder.; 獎金是努力工作的誘因。
+Cell 2: derive (v.); meaning: 得到；源自; example: Many English words derive from Latin.; 許多英文字源自拉丁文。
+Cell 3: belongings (n.); meaning: 財物; example: Don't leave your belongings unattended.; 請勿將個人物品置於無人看管處。
+Cell 4: mechanism (n.); meaning: 機制; example: The body has a defense mechanism.; 身體有防禦機制。
+Cell 5: consecutive (adj.); meaning: 連續的; example: It rained for five consecutive days.; 連續下了五天雨。
+Cell 6: shuttle (n./v.); meaning: 接駁車; example: Take the shuttle bus to the airport.; 搭接駁車到機場。
+Cell 7: obligation (n.); meaning: 義務; example: You have no obligation to buy anything.; 你沒有義務購買任何東西。
+Cell 8: premier (n./adj.); meaning: 首相；首要的; example: The premier gave a speech.; 首相發表了演說。
+Cell 9: subtle (adj.); meaning: 微妙的; example: There is a subtle difference.; 有細微的差別。
+Cell 10: inquiry (n.); meaning: 詢問；調查; example: We received many inquiries about the job.; 我們收到很多關於這份工作的詢問。
+Cell 11: preliminary (adj.); meaning: 初步的; example: The preliminary results look good.; 初步結果看起來不錯。
+Cell 12: convert (v.); meaning: 轉換；改變信仰; example: They converted the garage into a bedroom.; 他們把車庫改成臥室。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: sponsorship (n.); meaning: 贊助; example: The team is looking for sponsorship.; 這支隊伍正在尋找贊助。
+Cell 2: pulse (n.); meaning: 脈搏; example: The nurse checked my pulse.; 護理師量了我的脈搏。
+Cell 3: jug (n.); meaning: 壺；罐; example: She poured water from the jug.; 她從水壺倒水。
+Cell 4: premature (adj.); meaning: 過早的; example: The baby was born premature.; 寶寶早產了。
+Cell 5: elaborate (adj./v.); meaning: 精心的；詳細說明; example: She made an elaborate plan.; 她擬定了一個詳盡的計畫。
+Cell 6: inning (n.); meaning: （棒球）局; example: The game went into the tenth inning.; 比賽進入第十局。
+Cell 7: originality (n.); meaning: 原創性; example: Her work shows great originality.; 她的作品很有原創性。
+Cell 8: prejudice (n.); meaning: 偏見; example: We should fight against prejudice.; 我們應該對抗偏見。
+Cell 9: retail (n./adj.); meaning: 零售; example: She works in retail.; 她從事零售業。
+Cell 10: triple (adj./v.); meaning: 三倍的; example: Prices have tripled.; 價格漲了三倍。
+Cell 11: nutrition (n.); meaning: 營養; example: Good nutrition is important for children.; 良好的營養對孩子很重要。
+Cell 12: exaggeration (n.); meaning: 誇大; example: It's no exaggeration to say he is a genius.; 說他是天才一點也不誇張。
