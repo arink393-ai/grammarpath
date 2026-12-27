@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: deploy (v.); meaning: 部署; example: Troops were deployed to the area.; 軍隊被部署到該地區。
+Cell 2: density (n.); meaning: 密度; example: Taipei has a high population density.; 台北的人口密度很高。
+Cell 3: maintenance (n.); meaning: 維修；保養; example: The elevator is under maintenance.; 電梯正在維修中。
+Cell 4: porch (n.); meaning: 門廊; example: We sat on the porch.; 我們坐在門廊上。
+Cell 5: ultimate (adj.); meaning: 最終的；極致的; example: Our ultimate goal is to win.; 我們的最終目標是贏。
+Cell 6: windshield (n.); meaning: 擋風玻璃; example: A stone cracked the windshield.; 一顆石頭打裂了擋風玻璃。
+Cell 7: confidential (adj.); meaning: 機密的; example: This information is confidential.; 這份資料是機密的。
+Cell 8: framework (n.); meaning: 架構; example: We need a framework for the project.; 我們需要這個計畫的架構。
+Cell 9: purchase (v./n.); meaning: 購買; example: You can purchase tickets online.; 你可以在網路上購票。
+Cell 10: bronze (n./adj.); meaning: 青銅；銅牌; example: She won a bronze medal.; 她贏得一面銅牌。
+Cell 11: beloved (adj./n.); meaning: 心愛的; example: She lost her beloved dog.; 她失去了心愛的狗。
+Cell 12: injection (n.); meaning: 注射; example: The doctor gave me an injection.; 醫生給我打了一針。

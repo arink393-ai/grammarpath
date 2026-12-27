@@ -49201,6 +49201,582 @@
         3
       ],
       "ratio": 1.125
+    },
+    "collector": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "收藏家",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "tile": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "磁磚",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "civic": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "公民的；市民的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "strand": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "使困住；一縷",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "commodity": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "商品；日用品",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "whereabouts": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "下落",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shed": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "脫落；流（淚）；小屋",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "molecule": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "分子",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "treaty": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "條約",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "sheer": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "純粹的；陡峭的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fabulous": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "極好的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stance": {
+      "file": "art/vocab/ceec/sheet-454957f8d3b7.webp",
+      "status": "reviewed",
+      "alt": "立場",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thesis": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "論文",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bid": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "出價；努力",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "blast": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "爆炸；強風",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "orchard": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "果園",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crude": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "粗糙的；原油的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "descriptive": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "描述的",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deficit": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "赤字",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "speculate": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "推測",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "petty": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "瑣碎的；小氣的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "setting": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "背景；設定",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "risky": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "有風險的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ritual": {
+      "file": "art/vocab/ceec/sheet-7badc5b4d9ec.webp",
+      "status": "reviewed",
+      "alt": "儀式；例行公事",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pedestrian": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "行人",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "landlord": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "房東",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "celebrity": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "名人",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "icon": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "圖示；偶像",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "fluency": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "流利",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "thrill": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "興奮；使興奮",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "threshold": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "門檻",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "chapel": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "小教堂",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "controversy": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "爭議",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "utility": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "公用事業；效用",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "projection": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "預測；投影",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "poke": {
+      "file": "art/vocab/ceec/sheet-e068ff331f5a.webp",
+      "status": "reviewed",
+      "alt": "戳",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "deploy": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "部署",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "density": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "密度",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "maintenance": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "維修；保養",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "porch": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "門廊",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ultimate": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "最終的；極致的",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "windshield": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "擋風玻璃",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "confidential": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "機密的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "framework": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "架構",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "purchase": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "購買",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bronze": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "青銅；銅牌",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "beloved": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "心愛的",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "injection": {
+      "file": "art/vocab/ceec/sheet-9e77da7c49ac.webp",
+      "status": "reviewed",
+      "alt": "注射",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: collector (n.); meaning: 收藏家; example: He is a stamp collector.; 他是集郵家。
+Cell 2: tile (n.); meaning: 磁磚; example: The bathroom floor has white tiles.; 浴室地板鋪著白色磁磚。
+Cell 3: civic (adj.); meaning: 公民的；市民的; example: Voting is a civic duty.; 投票是公民的責任。
+Cell 4: strand (v./n.); meaning: 使困住；一縷; example: We were stranded at the airport.; 我們被困在機場。
+Cell 5: commodity (n.); meaning: 商品；日用品; example: Rice is an important commodity.; 米是重要的商品。
+Cell 6: whereabouts (n.); meaning: 下落; example: His whereabouts are unknown.; 他的下落不明。
+Cell 7: shed (v./n.); meaning: 脫落；流（淚）；小屋; example: Snakes shed their skin.; 蛇會蛻皮。
+Cell 8: molecule (n.); meaning: 分子; example: Water molecules are very small.; 水分子非常小。
+Cell 9: treaty (n.); meaning: 條約; example: The two countries signed a peace treaty.; 兩國簽署了和平條約。
+Cell 10: sheer (adj.); meaning: 純粹的；陡峭的; example: It was sheer luck.; 那純粹是運氣。
+Cell 11: fabulous (adj.); meaning: 極好的; example: We had a fabulous time.; 我們玩得很開心。
+Cell 12: stance (n.); meaning: 立場; example: What is your stance on this issue?; 你對這個議題的立場是什麼？

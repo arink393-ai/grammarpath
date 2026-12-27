@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pedestrian (n.); meaning: 行人; example: Pedestrians should use the crosswalk.; 行人應該走斑馬線。
+Cell 2: landlord (n.); meaning: 房東; example: My landlord raised the rent.; 我的房東漲房租了。
+Cell 3: celebrity (n.); meaning: 名人; example: Many celebrities came to the party.; 許多名人來參加派對。
+Cell 4: icon (n.); meaning: 圖示；偶像; example: Click the icon to open the app.; 點擊圖示開啟應用程式。
+Cell 5: fluency (n.); meaning: 流利; example: She speaks English with fluency.; 她英文說得很流利。
+Cell 6: thrill (n./v.); meaning: 興奮；使興奮; example: Riding a roller coaster is a thrill.; 坐雲霄飛車很刺激。
+Cell 7: threshold (n.); meaning: 門檻; example: She has a low pain threshold.; 她很怕痛。
+Cell 8: chapel (n.); meaning: 小教堂; example: They got married in a small chapel.; 他們在一間小教堂結婚。
+Cell 9: controversy (n.); meaning: 爭議; example: The decision caused a lot of controversy.; 這個決定引起很大的爭議。
+Cell 10: utility (n.); meaning: 公用事業；效用; example: The rent includes utilities.; 房租包含水電費。
+Cell 11: projection (n.); meaning: 預測；投影; example: Sales projections for next year are good.; 明年的銷售預測很不錯。
+Cell 12: poke (v./n.); meaning: 戳; example: Don't poke me!; 別戳我！

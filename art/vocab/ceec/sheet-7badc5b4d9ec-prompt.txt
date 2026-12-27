@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: thesis (n.); meaning: 論文; example: She is writing her master's thesis.; 她正在寫碩士論文。
+Cell 2: bid (n./v.); meaning: 出價；努力; example: He made a bid for the painting.; 他為那幅畫出了價。
+Cell 3: blast (n./v.); meaning: 爆炸；強風; example: There was a loud blast.; 傳來一聲巨大的爆炸聲。
+Cell 4: orchard (n.); meaning: 果園; example: We picked apples in the orchard.; 我們在果園裡摘蘋果。
+Cell 5: crude (adj.); meaning: 粗糙的；原油的; example: The price of crude oil went up.; 原油價格上漲了。
+Cell 6: descriptive (adj.); meaning: 描述的; example: Use descriptive words in your writing.; 在寫作中使用描述性的字詞。
+Cell 7: deficit (n.); meaning: 赤字; example: The country has a large budget deficit.; 這個國家有龐大的預算赤字。
+Cell 8: speculate (v.); meaning: 推測; example: People speculated about the cause.; 人們對原因議論紛紛。
+Cell 9: petty (adj.); meaning: 瑣碎的；小氣的; example: Don't argue about petty things.; 不要為小事爭吵。
+Cell 10: setting (n.); meaning: 背景；設定; example: The story's setting is Taipei.; 這個故事的背景在台北。
+Cell 11: risky (adj.); meaning: 有風險的; example: It's risky to invest all your money.; 把所有錢拿去投資很冒險。
+Cell 12: ritual (n.); meaning: 儀式；例行公事; example: Drinking coffee is my morning ritual.; 喝咖啡是我早上的例行公事。
