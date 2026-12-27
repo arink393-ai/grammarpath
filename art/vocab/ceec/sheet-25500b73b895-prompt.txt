@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: proclaim (v.); meaning: 宣布; example: The king proclaimed a holiday.; 國王宣布放假一天。
+Cell 2: antique (n./adj.); meaning: 古董; example: This vase is an antique.; 這個花瓶是古董。
+Cell 3: snatch (v./n.); meaning: 搶奪; example: A man snatched her bag.; 一名男子搶了她的包包。
+Cell 4: regardless (adv.); meaning: 不管; example: He went regardless of the danger.; 他不顧危險還是去了。
+Cell 5: plunge (v./n.); meaning: 驟降；跳入; example: Stock prices plunged.; 股價暴跌。
+Cell 6: accommodation (n.); meaning: 住宿; example: The price includes accommodation.; 價格包含住宿。
+Cell 7: breakthrough (n.); meaning: 突破; example: Scientists made a breakthrough in cancer research.; 科學家在癌症研究上有了突破。
+Cell 8: convict (v./n.); meaning: 判有罪；囚犯; example: He was convicted of murder.; 他被判謀殺罪。
+Cell 9: assert (v.); meaning: 主張；斷言; example: He asserted that he was innocent.; 他堅稱自己是無辜的。
+Cell 10: witty (adj.); meaning: 機智的；風趣的; example: He is a witty speaker.; 他是位風趣的演講者。
+Cell 11: bound (v./n.); meaning: 跳躍；界限; example: The dog bounded across the field.; 狗跳躍著跑過草地。
+Cell 12: smog (n.); meaning: 霧霾; example: The city is covered in smog.; 城市被霧霾籠罩。
