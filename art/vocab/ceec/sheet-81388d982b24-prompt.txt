@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: extinct (adj.); meaning: 絕種的; example: Dinosaurs are extinct.; 恐龍已經絕種了。
+Cell 2: segment (n.); meaning: 部分；片段; example: The show has three segments.; 這個節目有三個單元。
+Cell 3: blush (v./n.); meaning: 臉紅; example: She blushed when he smiled at her.; 他對她微笑時，她臉紅了。
+Cell 4: apt (adj.); meaning: 易於…的；恰當的; example: He is apt to forget things.; 他容易忘東忘西。
+Cell 5: transparent (adj.); meaning: 透明的; example: The glass is transparent.; 玻璃是透明的。
+Cell 6: emission (n.); meaning: 排放; example: We must reduce carbon emissions.; 我們必須減少碳排放。
+Cell 7: athletics (n.); meaning: 田徑運動; example: She is good at athletics.; 她擅長田徑。
+Cell 8: exclusive (adj.); meaning: 獨有的；高級的; example: This is an exclusive interview.; 這是獨家專訪。
+Cell 9: bonus (n.); meaning: 獎金; example: Workers get a bonus at the end of the year.; 員工年底有獎金。
+Cell 10: upgrade (v./n.); meaning: 升級; example: I want to upgrade my computer.; 我想升級我的電腦。
+Cell 11: rigid (adj.); meaning: 嚴格的；僵硬的; example: The school has rigid rules.; 這間學校規定很嚴格。
+Cell 12: correlation (n.); meaning: 關聯; example: There is a correlation between sleep and health.; 睡眠和健康有關聯。

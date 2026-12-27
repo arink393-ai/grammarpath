@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: racism (n.); meaning: 種族歧視; example: Racism is still a problem.; 種族歧視仍是個問題。
+Cell 2: spouse (n.); meaning: 配偶; example: You may bring your spouse to the party.; 你可以帶配偶參加派對。
+Cell 3: sustain (v.); meaning: 維持；遭受; example: We can't sustain this speed.; 我們無法維持這個速度。
+Cell 4: forum (n.); meaning: 論壇; example: The school held a forum on bullying.; 學校舉辦了一場關於霸凌的論壇。
+Cell 5: documentary (n.); meaning: 紀錄片; example: We watched a documentary about whales.; 我們看了一部關於鯨魚的紀錄片。
+Cell 6: defy (v.); meaning: 違抗；不服從; example: Many teens defy their parents.; 許多青少年會違抗父母。
+Cell 7: mainstream (n./adj.); meaning: 主流; example: Her music is not mainstream.; 她的音樂不是主流。
+Cell 8: corporate (adj.); meaning: 公司的; example: He has a corporate job.; 他在大公司上班。
+Cell 9: spicy (adj.); meaning: 辣的; example: I love spicy food.; 我愛吃辣。
+Cell 10: pier (n.); meaning: 碼頭; example: We walked along the pier.; 我們沿著碼頭散步。
+Cell 11: performer (n.); meaning: 表演者; example: The performer sang beautifully.; 那位表演者唱得很好聽。
+Cell 12: accommodate (v.); meaning: 容納；提供住宿; example: The hotel can accommodate 500 guests.; 這間飯店可容納五百位客人。

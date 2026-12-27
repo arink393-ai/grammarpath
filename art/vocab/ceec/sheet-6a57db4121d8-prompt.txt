@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: bully (v./n.); meaning: 霸凌；惡霸; example: He was bullied at school.; 他在學校被霸凌。
+Cell 2: surveillance (n.); meaning: 監視; example: The police kept him under surveillance.; 警方對他進行監視。
+Cell 3: guideline (n.); meaning: 準則; example: Please follow the safety guidelines.; 請遵守安全準則。
+Cell 4: photographic (adj.); meaning: 攝影的; example: She has a photographic memory.; 她有過目不忘的記憶力。
+Cell 5: pledge (n./v.); meaning: 保證；誓言; example: They pledged to protect the forest.; 他們發誓保護森林。
+Cell 6: weird (adj.); meaning: 奇怪的; example: That's a weird idea.; 那是個奇怪的想法。
+Cell 7: series (n.); meaning: 系列; example: I'm watching a TV series.; 我在看一部影集。
+Cell 8: whatsoever (adv.); meaning: 一點也（不）; example: I have no idea whatsoever.; 我完全不知道。
+Cell 9: fabric (n.); meaning: 布料；結構; example: This fabric is soft.; 這塊布料很柔軟。
+Cell 10: genre (n.); meaning: 類型; example: What genre of music do you like?; 你喜歡哪一類音樂？
+Cell 11: prolong (v.); meaning: 延長; example: Exercise can prolong your life.; 運動能延長壽命。
+Cell 12: commentary (n.); meaning: 評論；實況報導; example: He gave a live commentary on the game.; 他為比賽做實況轉播。
