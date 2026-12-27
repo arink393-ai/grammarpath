@@ -70513,6 +70513,678 @@
         3
       ],
       "ratio": 1.125
+    },
+    "yoga": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "瑜伽",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "clockwise": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "順時針地",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suspension": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "暫停；停學",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "accountable": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "應負責的",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "literacy": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "讀寫能力",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "census": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "人口普查",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "comparative": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "比較的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "warrant": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "搜索令；證明正當",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "stationery": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "文具",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "shortsighted": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "近視的；短視的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "dazzle": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "使目眩；使驚嘆",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "starvation": {
+      "file": "art/vocab/ceec/sheet-413c0332301b.webp",
+      "status": "reviewed",
+      "alt": "飢餓",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pinch": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "捏",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reap": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "收穫",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "supplement": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "補充",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "eternity": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "永恆",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "excel": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "擅長",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jade": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "玉",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "mischievous": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "調皮的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "organizer": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "組織者",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "definitive": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "決定性的；權威的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "miscellaneous": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "各式各樣的",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oppress": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "壓迫",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "endurance": {
+      "file": "art/vocab/ceec/sheet-6c5f788dc808.webp",
+      "status": "reviewed",
+      "alt": "耐力",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "symmetry": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "對稱",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "headphone": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "耳機（常用 headphones）",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "inclusive": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "包含的；包容的",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "broaden": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "拓寬",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "batter": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "麵糊；打擊手",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "seagull": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "海鷗",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "suspense": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "懸疑",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "originate": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "起源",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "notorious": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "惡名昭彰的",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "brassiere": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "胸罩（常簡稱 bra）",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bosom": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "胸懷",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lodge": {
+      "file": "art/vocab/ceec/sheet-9dcf31da5911.webp",
+      "status": "reviewed",
+      "alt": "小屋；投宿",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "booklet": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "小冊子",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "obstinate": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "固執的",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "qualification": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "資格",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "crater": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "火山口；坑洞",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "interpreter": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "口譯員",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "concession": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "讓步",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "colloquial": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "口語的",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "bachelor": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "單身漢；學士",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "oppression": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "壓迫",
+      "tile": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "reef": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "礁",
+      "tile": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "jasmine": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "茉莉花",
+      "tile": [
+        2,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "spiral": {
+      "file": "art/vocab/ceec/sheet-e57b24343d7d.webp",
+      "status": "reviewed",
+      "alt": "螺旋",
+      "tile": [
+        3,
+        2,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "posture": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "姿勢",
+      "tile": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "ascend": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "上升；攀登",
+      "tile": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "flunk": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "不及格",
+      "tile": [
+        2,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "abide": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "遵守；忍受",
+      "tile": [
+        3,
+        0,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "pharmacy": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "藥局",
+      "tile": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "backbone": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "脊椎；支柱",
+      "tile": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "lullaby": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "搖籃曲",
+      "tile": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
+    },
+    "odor": {
+      "file": "art/vocab/ceec/sheet-5669237e2b50.webp",
+      "status": "reviewed",
+      "alt": "氣味",
+      "tile": [
+        3,
+        1,
+        4,
+        3
+      ],
+      "ratio": 1.125
     }
   },
   "words": [

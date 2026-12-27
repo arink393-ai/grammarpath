@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: pinch (v./n.); meaning: 捏; example: He pinched my arm.; 他捏了我的手臂。
+Cell 2: reap (v.); meaning: 收穫; example: You reap what you sow.; 種瓜得瓜，種豆得豆。
+Cell 3: supplement (n./v.); meaning: 補充; example: I take vitamin supplements.; 我吃維他命補充品。
+Cell 4: eternity (n.); meaning: 永恆; example: The wait felt like an eternity.; 等待感覺像永恆一樣漫長。
+Cell 5: excel (v.); meaning: 擅長; example: She excels at math.; 她數學很好。
+Cell 6: jade (n.); meaning: 玉; example: She wears a jade bracelet.; 她戴著玉鐲。
+Cell 7: mischievous (adj.); meaning: 調皮的; example: The mischievous boy hid his sister's shoes.; 那個調皮的男孩把姊姊的鞋藏起來。
+Cell 8: organizer (n.); meaning: 組織者; example: The organizers thanked the volunteers.; 主辦單位感謝志工們。
+Cell 9: definitive (adj.); meaning: 決定性的；權威的; example: This is the definitive guide to Taipei.; 這是台北的權威指南。
+Cell 10: miscellaneous (adj.); meaning: 各式各樣的; example: The box is full of miscellaneous items.; 箱子裡裝滿各種雜物。
+Cell 11: oppress (v.); meaning: 壓迫; example: The king oppressed his people.; 國王壓迫他的人民。
+Cell 12: endurance (n.); meaning: 耐力; example: Running a marathon requires endurance.; 跑馬拉松需要耐力。

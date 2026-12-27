@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: symmetry (n.); meaning: 對稱; example: The building has perfect symmetry.; 這棟建築完美對稱。
+Cell 2: headphone (n.); meaning: 耳機（常用 headphones）; example: I listen to music with headphones.; 我戴耳機聽音樂。
+Cell 3: inclusive (adj.); meaning: 包含的；包容的; example: The price is inclusive of tax.; 價格含稅。
+Cell 4: broaden (v.); meaning: 拓寬; example: Travel broadens the mind.; 旅行能開闊眼界。
+Cell 5: batter (n./v.); meaning: 麵糊；打擊手; example: Pour the batter into the pan.; 把麵糊倒進鍋裡。
+Cell 6: seagull (n.); meaning: 海鷗; example: Seagulls flew over the beach.; 海鷗飛越海灘。
+Cell 7: suspense (n.); meaning: 懸疑; example: The movie is full of suspense.; 這部電影充滿懸疑。
+Cell 8: originate (v.); meaning: 起源; example: The game originated in China.; 這種遊戲起源於中國。
+Cell 9: notorious (adj.); meaning: 惡名昭彰的; example: The area is notorious for crime.; 這區以犯罪猖獗出名。
+Cell 10: brassiere (n.); meaning: 胸罩（常簡稱 bra）; example: Brassiere is the full form of "bra."; brassiere 是 bra 的完整說法。
+Cell 11: bosom (n.); meaning: 胸懷; example: She held the baby to her bosom.; 她把寶寶抱在懷裡。
+Cell 12: lodge (n./v.); meaning: 小屋；投宿; example: We stayed in a mountain lodge.; 我們住在山上的小屋。

@@ -1,0 +1,13 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: yoga (n.); meaning: 瑜伽; example: I do yoga every morning.; 我每天早上做瑜伽。
+Cell 2: clockwise (adv./adj.); meaning: 順時針地; example: Turn the key clockwise.; 把鑰匙順時針轉。
+Cell 3: suspension (n.); meaning: 暫停；停學; example: He got a three-day suspension.; 他被停學三天。
+Cell 4: accountable (adj.); meaning: 應負責的; example: You are accountable for your actions.; 你要為自己的行為負責。
+Cell 5: literacy (n.); meaning: 讀寫能力; example: Literacy is important for everyone.; 讀寫能力對每個人都很重要。
+Cell 6: census (n.); meaning: 人口普查; example: The government takes a census every ten years.; 政府每十年做一次人口普查。
+Cell 7: comparative (adj.); meaning: 比較的; example: "Bigger" is the comparative form of "big."; 「bigger」是「big」的比較級。
+Cell 8: warrant (n./v.); meaning: 搜索令；證明正當; example: The police had a search warrant.; 警方有搜索令。
+Cell 9: stationery (n.); meaning: 文具; example: I bought some stationery.; 我買了一些文具。
+Cell 10: shortsighted (adj.); meaning: 近視的；短視的; example: It was a shortsighted decision.; 那是個短視的決定。
+Cell 11: dazzle (v.); meaning: 使目眩；使驚嘆; example: The bright lights dazzled me.; 明亮的燈光讓我目眩。
+Cell 12: starvation (n.); meaning: 飢餓; example: Many people died of starvation.; 許多人死於飢餓。

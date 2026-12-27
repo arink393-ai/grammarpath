@@ -1,0 +1,9 @@
+Use case: scientific-educational. Original warm watercolor and colored-pencil English vocabulary learning atlas. Landscape 3:2 canvas, EXACTLY 4 columns and 3 rows of equal-size cells. No grid lines, no text, no letters, no numerals, no captions. Ivory paper background. Each scene must be wholly inside the central 70% of its cell with wide blank margins. DO NOT crop subjects or let objects cross cell boundaries. In strict left-to-right row-major order, illustrate each listed English word in the specified Chinese meaning; use the example to disambiguate. Concrete nouns: clear recognizable object. Verbs, adjectives and abstract words: meaningful specific everyday scene, not a generic symbol. No generic book substitute. For function words use spatial relationships or contrasts. Gentle children’s picturebook style, warm natural colors. Every cell has a DIFFERENT concept. Empty unused cells stay blank.
+Cell 1: posture (n.); meaning: 姿勢; example: Good posture is important.; 良好的姿勢很重要。
+Cell 2: ascend (v.); meaning: 上升；攀登; example: The plane began to ascend.; 飛機開始爬升。
+Cell 3: flunk (v.); meaning: 不及格; example: He flunked the math test.; 他數學考不及格。
+Cell 4: abide (v.); meaning: 遵守；忍受; example: All players must abide by the rules.; 所有球員都必須遵守規則。
+Cell 5: pharmacy (n.); meaning: 藥局; example: I bought it at the pharmacy.; 我在藥局買的。
+Cell 6: backbone (n.); meaning: 脊椎；支柱; example: Farmers are the backbone of the country.; 農民是國家的支柱。
+Cell 7: lullaby (n.); meaning: 搖籃曲; example: She sang a lullaby to her baby.; 她對寶寶唱搖籃曲。
+Cell 8: odor (n.); meaning: 氣味; example: There was a strange odor in the room.; 房間裡有一股怪味。
