@@ -836,6 +836,23 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-plain .rd-gw{font-weight:inherit;color:inherit;border-bottom:0;cursor:text;background:none}
 .rd-plain .rd-gw::after,.rd-plain .rd-gw::before{display:none}
 .rd-plain .rd-phm{border-bottom:0;cursor:text}
+/* 🎯 挑戰模式：生詞先猜再看（.rd-chal 時 tooltip 要猜過才出現），中文翻譯做完測驗才開放 */
+.rd-chal .rd-gw:not(.rd-g-done)::after,.rd-chal .rd-gw:not(.rd-g-done)::before{display:none}
+.rd-chal .rd-gw:not(.rd-g-done),.rd-chal .rd-phm:not(.rd-g-done){cursor:pointer}
+.rd-chal .rd-gw.rd-g-ok,.rd-chal .rd-phm.rd-g-ok{border-bottom:2px solid #2F9E62}
+.rd-chal .rd-gw.rd-g-no,.rd-chal .rd-phm.rd-g-no{border-bottom:2px solid #E0962B}
+.rd-chal-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;padding:9px 12px;border:1.5px solid #E8B46A;border-radius:12px;background:#FFF8EC;font-size:13px;line-height:1.55;color:#5A3A00}
+.rd-chal-legend small{flex:1 1 260px;color:var(--muted)}
+.rd-chal-score{font-weight:800;white-space:nowrap}
+#rdGuess{position:absolute;z-index:70;width:min(300px,calc(100vw - 24px));background:#fff;border:2px solid #E8B46A;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.2);padding:12px 12px 10px;font:500 14px/1.5 var(--sans);color:var(--ink)}
+#rdGuess .g-h{font-weight:800;color:#7A4B00;margin-bottom:2px}
+#rdGuess .g-hint{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+#rdGuess .g-opt{display:block;width:100%;text-align:left;font:600 14px var(--sans);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:8px 11px;margin-top:6px;cursor:pointer}
+#rdGuess .g-opt:hover{border-color:#E8B46A;background:#FFF4E2}
+#rdGuess .g-res{font-weight:800}#rdGuess .g-res.ok{color:#1F6B43}#rdGuess .g-res.no{color:#9A5600}
+#rdGuess .g-ans{margin-top:4px}#rdGuess .g-ans b{color:var(--navy)}
+#rdGuess .g-x{float:right;border:0;background:none;font-size:16px;cursor:pointer;color:var(--muted);line-height:1}
+.rd-tz-lock{margin:14px 0;padding:10px 14px;border:1.5px dashed var(--line);border-radius:12px;font-size:14px;color:var(--muted)}
 /* 🟦🟥 句子結構：主詞藍底、動詞紅底（levels.x.sx，tools/gen_sv.py 產生） */
 .sv-hl-s,.sv-hl-v{border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .sv-hl-s{background:#D3E3FF;box-shadow:inset 0 -2px 0 #1D4ED8}
@@ -15517,7 +15534,83 @@ function rdReset(){ RD_ANS = {}; RD_SHOW = false; rdEvClear(); renderReading(rdC
 /* 📍 證據句：q.ev = [原文整句…]（tools/gen_ev.py）。RD_EVSEL[題]＝學生標的根據（全文第幾句，data-rg-line）；
    RD_EVPICK＝正在替哪一題標根據；RD_EVQ＝對完答案後正在看哪一題的證據。 */
 let RD_EVSEL = {}, RD_EVPICK = null, RD_EVQ = null;
-function rdEvClear(){ RD_EVSEL = {}; RD_EVPICK = null; RD_EVQ = null; }
+function rdEvClear(){ RD_EVSEL = {}; RD_EVPICK = null; RD_EVQ = null; RD_GUESS = {}; rdGuessClose(); }
+/* 🎯 挑戰模式（RD_CHAL，記在 eci-rd-chal）：點粗體生詞／虛線片語先出三選一「依上下文猜意思」，
+   猜過才顯示中文（RD_GUESS[key] = true 猜對／false 猜錯）；中文翻譯要對完答案才開放。
+   誘答＝同篇其他生詞（同詞性優先）或其他片語的中文，不需要額外資料。 */
+let RD_CHAL = (()=>{ try{ return localStorage.getItem("eci-rd-chal")==="on"; }catch(e){ return false; } })();
+let RD_GUESS = {};
+function rdToggleChal(){ RD_CHAL = !RD_CHAL; try{ localStorage.setItem("eci-rd-chal", RD_CHAL?"on":"off"); }catch(e){} rdGuessClose(); renderReading(rdCurId, true); }
+function rdStartChallenge(){ RD_CHAL = true; try{ localStorage.setItem("eci-rd-chal","on"); }catch(e){} rdStartReading(); }
+function rdGuessKey(el){ return el.classList.contains("rd-gw") ? "w:" + el.dataset.zh : "p:" + (el.dataset.ph || ""); }
+function rdGuessClose(){ const g = document.getElementById("rdGuess"); if(g) g.remove(); }
+function rdGuessScore(){
+  const v = Object.values(RD_GUESS), el = document.getElementById("rdChalScore");
+  if(el) el.textContent = v.length ? `猜對 ${v.filter(Boolean).length} / ${v.length}` : "還沒猜";
+}
+/* 畫完文章後：片語的 title 會直接露出中文，挑戰模式先收起來；猜過的字加上對錯底線 */
+function rdChalApply(){
+  if(!RD_CHAL) return;
+  app.querySelectorAll(".rd-article .rd-phm").forEach(el=>{ if(el.title){ el.dataset.ph = el.title; el.removeAttribute("title"); } });
+  app.querySelectorAll(".rd-article .rd-gw, .rd-article .rd-phm").forEach(el=>{
+    const r = RD_GUESS[rdGuessKey(el)]; if(r === undefined) return;
+    el.classList.add("rd-g-done", r ? "rd-g-ok" : "rd-g-no");
+  });
+  rdGuessScore();
+}
+function rdGuessOpen(el){
+  const r = rdById(rdCurId), lv = r && r.levels && r.levels[RD_LEVEL]; if(!lv) return;
+  const isW = el.classList.contains("rd-gw"), key = rdGuessKey(el);
+  let word, pos = "", zh, pool;
+  if(isW){ word = el.textContent; pos = el.dataset.pos || ""; zh = el.dataset.zh;
+    const others = (lv.gloss || []).filter(g=>g[2] !== zh);
+    pool = [...others.filter(g=>g[1] === pos), ...others.filter(g=>g[1] !== pos)].map(g=>g[2]);
+  } else { const t = el.dataset.ph || "", j = t.indexOf("："); word = j < 0 ? el.textContent : t.slice(0, j); zh = j < 0 ? "" : t.slice(j + 1);
+    pool = (lv.ph || []).map(x=>x.zh).filter(z=>z && z !== zh);
+  }
+  if(!zh) return;
+  const pick = []; for(const z of pool){ if(pick.length >= 2) break; if(!pick.includes(z) && Math.random() < .85) pick.push(z); }
+  for(const z of pool){ if(pick.length >= 2) break; if(!pick.includes(z)) pick.push(z); }
+  const opts = [zh, ...pick].sort(()=>Math.random() - .5);
+  rdGuessClose();
+  const g = document.createElement("div"); g.id = "rdGuess"; g.setAttribute("role", "dialog");
+  const done = RD_GUESS[key];
+  const ans = `<div class="g-ans"><b>${esc(word)}</b>${pos ? ` <i>${esc(pos)}</i>` : ""}　${esc(zh)}</div>`;
+  g.innerHTML = done !== undefined
+    ? `<button class="g-x" aria-label="關閉">✕</button><div class="g-res ${done?"ok":"no"}">${done?"✓ 你猜對過了":"上次猜錯了，再讀一次這句"}</div>${ans}`
+    : opts.length < 2
+    ? `<button class="g-x" aria-label="關閉">✕</button><div class="g-h">🎯 先猜猜看</div><div class="g-hint">讀讀前後句，想想它的意思，再點下面看答案</div><button class="g-opt" data-z="${esc(zh)}">看答案</button>`
+    : `<button class="g-x" aria-label="關閉">✕</button><div class="g-h">🎯 先猜猜看：「${esc(word)}」最可能是？</div>
+       <div class="g-hint">${pos ? `提示：詞性 ${esc(pos)}　` : ""}讀讀這句和前後句，找出線索再選</div>
+       ${opts.map(z=>`<button class="g-opt" data-z="${esc(z)}">${esc(z)}</button>`).join("")}`;
+  document.body.appendChild(g);
+  const rc = el.getBoundingClientRect(), w = g.offsetWidth;
+  g.style.left = Math.max(12, Math.min(window.scrollX + rc.left, window.scrollX + document.documentElement.clientWidth - w - 12)) + "px";
+  const below = rc.bottom + 8 + g.offsetHeight < window.innerHeight;
+  g.style.top = (window.scrollY + (below ? rc.bottom + 8 : rc.top - g.offsetHeight - 8)) + "px";
+  g.addEventListener("click", ev=>{
+    ev.stopPropagation();
+    if(ev.target.closest(".g-x")){ rdGuessClose(); return; }
+    const b = ev.target.closest(".g-opt"); if(!b) return;
+    const ok = b.dataset.z === zh || opts.length < 2;
+    if(opts.length >= 2) RD_GUESS[key] = ok; else RD_GUESS[key] = true;
+    app.querySelectorAll(".rd-article .rd-gw, .rd-article .rd-phm").forEach(x=>{ if(rdGuessKey(x) === key) x.classList.add("rd-g-done", RD_GUESS[key] ? "rd-g-ok" : "rd-g-no"); });
+    rdGuessScore();
+    g.querySelectorAll(".g-opt").forEach(x=>{ x.disabled = true; if(x.dataset.z === zh) x.style.cssText = "border-color:#2F9E62;background:#E5F6EC"; else if(x === b) x.style.cssText = "border-color:#E0962B;background:#FFF1E0"; });
+    g.insertAdjacentHTML("beforeend", `<div class="g-res ${ok?"ok":"no"}" style="margin-top:8px">${opts.length < 2 ? "" : ok ? "✓ 猜對了！" : "✗ 再讀一次這句，想想線索在哪裡"}</div>${ans}`);
+  });
+}
+if(!window.__rdChalClick){ window.__rdChalClick = true;
+  document.addEventListener("click", e=>{
+    if(!RD_CHAL || RD_EVPICK != null || !e.target.closest) return;
+    if(e.target.closest("#rdGuess")) return;
+    const el = e.target.closest(".rd-article:not(.rd-plain) .rd-gw, .rd-article:not(.rd-plain) .rd-phm");
+    if(!el){ rdGuessClose(); return; }
+    if(el.classList.contains("rd-gw") && el.classList.contains("rd-g-done")) return;   // 猜過的生詞：照原本點一下看中文
+    e.preventDefault(); e.stopPropagation(); rdGuessOpen(el);
+  }, true);
+  document.addEventListener("keydown", e=>{ if(e.key === "Escape") rdGuessClose(); });
+}
 function rdEvLines(lv){ const out = []; lv.text.forEach((p, pi)=>rgSplitLines(p).forEach(t=>out.push({t:t.trim(), pi}))); return out; }
 function rdEvHits(lv, q){
   const ev = (q.ev || []).map(x=>x.trim()).filter(Boolean), hit = new Set();
@@ -16722,7 +16815,9 @@ function renderReading(id, keepScroll){
     return `<p class="rd-p"><span class="rd-pn">${i+1}</span>${lines}</p>`;
   }).join("");
   const currentGame = RG?.id === id && RG.lvl === RD_LEVEL ? RG : null;
-  const translation = lv.tz?.length === lv.text.length
+  const translation = lv.tz?.length === lv.text.length && RD_CHAL && !RD_SHOW
+    ? `<div class="rd-tz-lock">🔒 中文翻譯：🎯 挑戰模式下，做完下面的閱讀測驗、按「對答案」後才開放</div>`
+    : lv.tz?.length === lv.text.length
     ? `<details><summary>中文翻譯</summary>${lv.tz.map((p,i)=>{
       const fixed = currentGame?.paras[i].filter(seg=>currentGame.fixed[seg.id]).map(seg=>seg.correct) || [];
       return `<p class="rg-zh">${rgMarkChinese(p, fixed, lv)}</p>`;
@@ -16790,7 +16885,7 @@ function renderReading(id, keepScroll){
       ${lv.gloss.length ? `<div class="rd-pre-sub">📝 單字 Words</div><div class="rd-gloss">${gloss}</div>${rdQuizBtn(r, lv)}` : ""}
       ${rdPhrasesHTML(lv)}
       ${lv.gloss.length >= 2 ? rvSec : ""}
-      ${started ? "" : `<div class="rd-pre-go"><button class="btn btn-primary" onclick="rdStartReading()">✓ 背好了，開始閱讀 Step 2 →</button><small>按下後出現文章、跟讀錄音和閱讀測驗</small></div>`}
+      ${started ? "" : `<div class="rd-pre-go"><button class="btn btn-primary" onclick="rdStartReading()">✓ 背好了，開始閱讀 Step 2 →</button><button class="btn btn-ghost" onclick="rdStartChallenge()">🎯 先不背，直接挑戰</button><small>按下後出現文章、跟讀錄音和閱讀測驗；「直接挑戰」會開啟挑戰模式：生詞先從上下文猜</small></div>`}
     </section>`
     : `<div class="rd-pre-bar"><span>✓ Step 1 單字片語已背過（${lv.gloss.length} 個單字${nPh ? `・${nPh} 個片語` : ""}）</span><button class="rd-pre-fold" onclick="rdTogglePre()">展開複習 ▼</button></div>`;
 
@@ -16804,11 +16899,12 @@ function renderReading(id, keepScroll){
     <div class="rd-lv-tabs">${tabs}</div>
     ${preSec}
     ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
-    <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_EVPICK!=null?" rd-ev-picking":""}">
+    <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_CHAL?" rd-chal":""}${RD_EVPICK!=null?" rd-ev-picking":""}">
       ${RD_EVPICK!=null && lv.q[RD_EVPICK] ? `<div class="rd-ev-banner">📍 第 ${RD_EVPICK+1} 題：<b>點文章裡一句</b>你選這個答案的根據<button class="rd-ev-btn" onclick="rdEvCancel()">取消，回到題目</button></div>` : ""}
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
-      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
+      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}<button class="rd-st-btn ${RD_CHAL?"on":""}" onclick="rdToggleChal()" aria-pressed="${RD_CHAL}">🎯 ${RD_CHAL?"關閉":"開啟"}挑戰模式</button>${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
+      ${RD_CHAL ? `<div class="rd-chal-legend"><b>🎯 挑戰模式</b><span class="rd-chal-score" id="rdChalScore"></span><small>${RD_MARKS ? "點粗體單字或虛線片語，先依上下文猜意思再看答案。" : "單字講解已隱藏：遇到不會的字，先從前後句猜猜看。"}中文翻譯要做完測驗才開放。</small></div>` : ""}
       ${RD_SV && lv.sx ? `<div class="rd-sv-legend"><span class="rdsv-chip s">主詞 S</span><span class="rdsv-chip v">動詞 V</span><small>每個子句都標出主詞和動詞：助動詞算在動詞裡，中間夾 not 或副詞就分開標。There is / are 標的是後面的真主詞；祈使句沒有主詞。標註由程式自動分析，少數句子可能不完全正確。</small></div>` : ""}
       ${stOn ? rdStPanel(lv) : ""}
       <div class="rd-tools rd-follow-bar">${speakBtn}
@@ -16843,8 +16939,10 @@ function renderReading(id, keepScroll){
     ${echoModalHTML()}
     ${evQ != null ? `<button class="rd-ev-back" onclick="rdEvBack()">↩ 回到第 ${evQ+1} 題</button>` : ""}
   </div>`;
+  rdGuessClose();
   rdSvApply(lv);
   rdPrepareWordHighlights();
+  rdChalApply();
   rgPaintPlayback();
   rvRender();
   raRender();
