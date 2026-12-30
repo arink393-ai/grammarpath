@@ -1155,6 +1155,26 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .mr-pts{margin-top:4px}
 .mr-cta{display:flex;flex-direction:column;align-items:center;gap:8px}
 .rd-why{font:400 13px/1.7 var(--sans);border-radius:9px;padding:9px 12px;margin-top:9px}
+/* 📍 證據句：作答時標出自己的根據（黃色波浪），對答案後看證據句（綠底） */
+.rd-ev-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:9px;font-size:13px;color:var(--muted)}
+.rd-ev-row q{color:var(--ink);quotes:"「" "」"}
+.rd-ev-btn{font:700 12.5px var(--sans);color:#7A4B00;background:#FFF4E2;border:1.5px solid #E8B46A;border-radius:99px;padding:4px 12px;cursor:pointer}
+.rd-ev-btn:hover,.rd-ev-btn.on{background:#FFE7BF}
+.rd-ev-btn.go{color:#1F6B43;background:#E5F6EC;border-color:#5BB585}
+.rd-ev-btn.go:hover,.rd-ev-btn.go.on{background:#CDEEDB}
+.rd-ev-res{font-weight:700}.rd-ev-res.ok{color:#1F6B43}.rd-ev-res.no{color:#9A5600}
+.rd-ev-banner{position:sticky;top:64px;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px;padding:10px 14px;background:#FFF4E2;border:2px solid #E8B46A;border-radius:12px;font:600 14px/1.5 var(--sans);color:#5A3A00;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.rd-ev-banner b{color:#7A4B00}
+.rd-ev-banner .rd-ev-btn{margin-left:auto}
+.rd-ev-picking .rd-p .rg-line{cursor:pointer;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rd-ev-picking .rd-p .rg-line:hover{background:#FFF1C9;box-shadow:inset 0 -2px 0 #E8B46A}
+.rg-line.rd-ev-hit{background:#D7F1E1;box-shadow:inset 0 -3px 0 #2F9E62;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rg-line.rd-ev-mine{text-decoration:underline wavy #E0962B;text-decoration-thickness:2px;text-underline-offset:5px}
+.rd-ev-tag{display:inline-block;font:800 11px/1 var(--sans);color:#fff;background:#2F9E62;border-radius:99px;padding:3px 7px;margin-right:4px;vertical-align:2px;text-decoration:none}
+.rd-ev-tag.mine{background:#E0962B}
+.rd-score small{display:block;font-size:13px;font-weight:600;margin-top:2px}
+.rd-ev-back{position:fixed;right:18px;bottom:18px;z-index:60;font:800 14px var(--sans);color:#fff;background:#2F9E62;border:0;border-radius:99px;padding:11px 18px;box-shadow:0 6px 18px rgba(0,0,0,.22);cursor:pointer}
+@media print{.rd-ev-back,.rd-ev-banner{display:none}}
 .rd-why.ok{background:#EDF4EA;color:#4C6B43;border:1px solid #CFE3C6}
 .rd-why.no{background:#FBEDE8;color:#8C4B33;border:1px solid #F2D2C3}
 .rd-cta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0 6px}
@@ -13782,7 +13802,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=98183788", "2026-08": "readings/2026-08.json?v=9f0be6da", "2026-09": "readings/2026-09.json?v=72ac13f4", "2026-10": "readings/2026-10.json?v=9d88139c", "2026-11": "readings/2026-11.json?v=df2e6766", "2026-12": "readings/2026-12.json?v=b6a0a250", "2027-01": "readings/2027-01.json?v=e9b42558"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=8d2b4f0d", "2026-08": "readings/2026-08.json?v=d880c2dc", "2026-09": "readings/2026-09.json?v=dc957ac8", "2026-10": "readings/2026-10.json?v=fae2b428", "2026-11": "readings/2026-11.json?v=b4508db3", "2026-12": "readings/2026-12.json?v=749939d6", "2027-01": "readings/2027-01.json?v=8008c521"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -15490,10 +15510,33 @@ function renderNobelWeek(teacher){
   </div>`;
   window.scrollTo(0,0);
 }
-function rdSetLevel(l){ if(l !== RD_LEVEL) tts.stop(); RD_LEVEL = l; RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; renderReading(rdCurId); }
+function rdSetLevel(l){ if(l !== RD_LEVEL) tts.stop(); RD_LEVEL = l; RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; rdEvClear(); renderReading(rdCurId); }
 function rdPick(qi, oi){ if(RD_SHOW) return; RD_ANS[qi] = oi; renderReading(rdCurId, true); }
 function rdCheck(){ RD_SHOW = true; renderReading(rdCurId, true); }
-function rdReset(){ RD_ANS = {}; RD_SHOW = false; renderReading(rdCurId); }
+function rdReset(){ RD_ANS = {}; RD_SHOW = false; rdEvClear(); renderReading(rdCurId); }
+/* 📍 證據句：q.ev = [原文整句…]（tools/gen_ev.py）。RD_EVSEL[題]＝學生標的根據（全文第幾句，data-rg-line）；
+   RD_EVPICK＝正在替哪一題標根據；RD_EVQ＝對完答案後正在看哪一題的證據。 */
+let RD_EVSEL = {}, RD_EVPICK = null, RD_EVQ = null;
+function rdEvClear(){ RD_EVSEL = {}; RD_EVPICK = null; RD_EVQ = null; }
+function rdEvLines(lv){ const out = []; lv.text.forEach((p, pi)=>rgSplitLines(p).forEach(t=>out.push({t:t.trim(), pi}))); return out; }
+function rdEvHits(lv, q){
+  const ev = (q.ev || []).map(x=>x.trim()).filter(Boolean), hit = new Set();
+  rdEvLines(lv).forEach((l, i)=>{ if(l.t && ev.some(e=>e===l.t || e.includes(l.t) || l.t.includes(e))) hit.add(i); });
+  return hit;
+}
+function rdEvScroll(sel, center){ const el = app.querySelector(sel); if(el) el.scrollIntoView({block: center ? "center" : "start", behavior:"smooth"}); }
+function rdEvPick(qi){ RD_EVQ = null; RD_EVPICK = qi; renderReading(rdCurId, true); rdEvScroll(".rd-article"); }
+function rdEvCancel(){ const qi = RD_EVPICK; RD_EVPICK = null; renderReading(rdCurId, true); rdEvScroll("#rdq-" + qi); }
+function rdEvShow(qi){ RD_EVPICK = null; RD_EVQ = RD_EVQ === qi ? null : qi; renderReading(rdCurId, true);
+  if(RD_EVQ != null) rdEvScroll(".rd-ev-hit", true); else rdEvScroll("#rdq-" + qi); }
+function rdEvBack(){ const qi = RD_EVQ; RD_EVQ = null; renderReading(rdCurId, true); rdEvScroll("#rdq-" + qi); }
+if(!window.__rdEvClick){ window.__rdEvClick = true; document.addEventListener("click", e=>{
+  if(RD_EVPICK == null || !e.target.closest) return;
+  const line = e.target.closest(".rd-article .rd-p .rg-line"); if(!line) return;
+  e.preventDefault(); e.stopPropagation();
+  const qi = RD_EVPICK; RD_EVSEL[qi] = +line.dataset.rgLine; RD_EVPICK = null;
+  renderReading(rdCurId, true); rdEvScroll("#rdq-" + qi);
+}, true); }
 function rdToggleGloss(){ RD_GLOSS = !RD_GLOSS; renderReading(rdCurId, true); }
 /* 🧭 文章結構：把 lv.st 標的主旨句(m)、各段主題句(t)、結論句(c) 上色；
    第一段與最後一段以外（或標了主題句的段落）沒被標到的句子＝支持論述。st 的句子都是 text 的原文片段（build_readings.py 會檢查）。 */
@@ -16660,14 +16703,22 @@ function rdPrepareWordHighlights(){
 function renderReading(id, keepScroll){
   if(!rdById(id).levels) return rdNeed(rdById(id), ()=>renderReading(id, keepScroll));
   const y = keepScroll ? window.scrollY : 0;
-  const r = rdById(id); rdCurId = r.id;
+  const r = rdById(id);
+  if(rdCurId !== r.id){ RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; rdEvClear(); }   // 換一篇文章：作答紀錄歸零
+  rdCurId = r.id;
   const lv = r.levels[RD_LEVEL];
+  const evQ = RD_SHOW && RD_EVQ != null && lv.q[RD_EVQ] ? RD_EVQ : null;
+  const evHit = evQ != null ? rdEvHits(lv, lv.q[evQ]) : null;
+  const evMine = RD_EVPICK != null ? RD_EVSEL[RD_EVPICK] : evQ != null ? RD_EVSEL[evQ] : null;
+  const evLines = rdEvLines(lv);
   const tabs = [["a","A1–A2","初級"],["b","B1–B2","中級"],["c","C1–C2","高級"]]
     .map(t=>`<button class="rd-lv-tab ${RD_LEVEL===t[0]?"active":""}" onclick="rdSetLevel('${t[0]}')">${t[1]}<span>${t[2]}</span></button>`).join("");
   const stOn = RD_ST && lv.st;
   let lineIndex = 0;
   const paras = lv.text.map((p,i)=>{
-    const lines = rgSplitLines(p).map(line=>`<span class="rg-line" data-rg-line="${lineIndex++}">${stOn ? rdStMark(line, i, lv) : rdMarkText(line, lv)}</span>`).join("");
+    const lines = rgSplitLines(p).map(line=>{ const li = lineIndex++, hit = evHit && evHit.has(li), mine = evMine === li;
+      const tag = hit ? `<span class="rd-ev-tag st-tag">Q${evQ+1} 證據</span>` : mine ? `<span class="rd-ev-tag mine st-tag">我的根據</span>` : "";
+      return `<span class="rg-line${hit?" rd-ev-hit":""}${mine?" rd-ev-mine":""}" data-rg-line="${li}">${tag}${stOn ? rdStMark(line, i, lv) : rdMarkText(line, lv)}</span>`; }).join("");
     return `<p class="rd-p"><span class="rd-pn">${i+1}</span>${lines}</p>`;
   }).join("");
   const currentGame = RG?.id === id && RG.lvl === RD_LEVEL ? RG : null;
@@ -16690,18 +16741,37 @@ function renderReading(id, keepScroll){
       return `<button class="${cls}" onclick="rdPick(${qi},${oi})"><span class="rd-let">${LET[oi]}</span>${o}</button>`;
     }).join("");
     const fb = RD_SHOW ? `<div class="rd-why ${picked===q.a?"ok":"no"}">${picked===q.a?"✓ 答對了！":"✗ 正確答案："+LET[q.a]}　${q.why}</div>` : "";
+    const sel = RD_EVSEL[qi], selW = sel != null && evLines[sel] ? evLines[sel].t.split(/\s+/) : null;
+    const selTxt = selW ? `第 ${evLines[sel].pi+1} 段<q>${esc(selW.slice(0,9).join(" "))}${selW.length>9?" …":""}</q>` : "";
+    let evRow = "";
+    if(!RD_SHOW && picked !== undefined){
+      evRow = sel != null
+        ? `<div class="rd-ev-row">📍 我的根據：${selTxt}<button class="rd-ev-btn" onclick="rdEvPick(${qi})">改</button></div>`
+        : `<div class="rd-ev-row"><button class="rd-ev-btn ${RD_EVPICK===qi?"on":""}" onclick="rdEvPick(${qi})">📍 標出我的根據</button>在文章裡點一句「你為什麼選這個答案」（可略過）</div>`;
+    } else if(RD_SHOW){
+      const hits = (q.ev||[]).length ? rdEvHits(lv, q) : new Set();
+      const res = sel == null ? "" : hits.has(sel)
+        ? `<span class="rd-ev-res ok">✓ 你標的根據找對了</span>`
+        : `<span class="rd-ev-res no">你標的是${selTxt}，對照看看綠色的證據句</span>`;
+      evRow = hits.size
+        ? `<div class="rd-ev-row"><button class="rd-ev-btn go ${RD_EVQ===qi?"on":""}" onclick="rdEvShow(${qi})">📍 ${RD_EVQ===qi?"收起":"看"}證據句</button>${res}${/主旨/.test(q.t)?`<span>主旨題的根據是主旨句和各段主題句</span>`:""}</div>`
+        : `<div class="rd-ev-row">📍 這題要綜合全文判斷，沒有單一證據句${sel!=null?`（你標的是${selTxt}）`:""}</div>`;
+    }
     const sk = rdSkillOfQ(q);
     const tipBtn = sk ? `<button class="rd-tip-btn ${RD_TIP[qi]?"on":""}" onclick="rdToggleTip(${qi})" aria-expanded="${!!RD_TIP[qi]}" title="這題可以用什麼技巧？">💡 技巧</button>` : "";
     const tip = sk && RD_TIP[qi] ? `<div class="rd-tip"><b>${sk.icon} ${sk.zh}</b>　${sk.one}
       <ul>${sk.steps.slice(0,3).map(x=>`<li>${x}</li>`).join("")}</ul>
       <a href="#/reading/skills/${sk.key}">看完整技巧和例句 →</a></div>` : "";
-    return `<div class="rd-q"><div class="rd-q-h"><span class="rd-qt">${q.t}</span>${tipBtn}<span class="rd-qn">${qi+1}</span></div>
-      ${tip}<div class="rd-q-text">${q.q}</div><div class="rd-opts">${opts}</div>${fb}</div>`;
+    return `<div class="rd-q" id="rdq-${qi}"><div class="rd-q-h"><span class="rd-qt">${q.t}</span>${tipBtn}<span class="rd-qn">${qi+1}</span></div>
+      ${tip}<div class="rd-q-text">${q.q}</div><div class="rd-opts">${opts}</div>${fb}${evRow}</div>`;
   }).join("");
   const done = Object.keys(RD_ANS).length, total = lv.q.length;
   const score = RD_SHOW ? lv.q.filter((q,i)=>RD_ANS[i]===q.a).length : 0;
   const cta = RD_SHOW
-    ? `<div class="rd-score">得分 ${score} / ${total}　${Math.round(score/total*100)}%</div>
+    ? `<div class="rd-score">得分 ${score} / ${total}　${Math.round(score/total*100)}%${(()=>{
+        const tried = lv.q.map((q,i)=>i).filter(i=>RD_EVSEL[i]!=null && (lv.q[i].ev||[]).length);
+        return tried.length ? `<small>📍 根據找對 ${tried.filter(i=>rdEvHits(lv, lv.q[i]).has(RD_EVSEL[i])).length} / ${tried.length} 題</small>` : "";
+      })()}</div>
        <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>`
     : `<button class="btn btn-primary" ${done<total?"disabled":""} onclick="rdCheck()">${done<total?`還有 ${total-done} 題未作答`:"對答案 Check answers →"}</button>`;
   const speakBtn = `<button class="btn btn-ghost" onclick="rdPlayFollow('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`;
@@ -16734,7 +16804,8 @@ function renderReading(id, keepScroll){
     <div class="rd-lv-tabs">${tabs}</div>
     ${preSec}
     ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
-    <div class="rd-article${RD_MARKS?"":" rd-plain"}">
+    <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_EVPICK!=null?" rd-ev-picking":""}">
+      ${RD_EVPICK!=null && lv.q[RD_EVPICK] ? `<div class="rd-ev-banner">📍 第 ${RD_EVPICK+1} 題：<b>點文章裡一句</b>你選這個答案的根據<button class="rd-ev-btn" onclick="rdEvCancel()">取消，回到題目</button></div>` : ""}
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
       <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
@@ -16770,6 +16841,7 @@ function renderReading(id, keepScroll){
     <div class="rd-source"><div class="rd-source-h">📰 資料來源 Source</div>
       改寫自 <b>${r.src}</b> 等媒體之公開報導（${r.date}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載；文中觀點與用字為教學改寫，著作權歸原報導媒體所有。</div>
     ${echoModalHTML()}
+    ${evQ != null ? `<button class="rd-ev-back" onclick="rdEvBack()">↩ 回到第 ${evQ+1} 題</button>` : ""}
   </div>`;
   rdSvApply(lv);
   rdPrepareWordHighlights();

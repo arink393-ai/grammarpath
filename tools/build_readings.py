@@ -127,6 +127,9 @@ def load():
                 if 'tz' in L and len(L['tz']) != len(L.get('text') or []):
                     errs.append(f'{rid}/{lv}：tz（全文翻譯）有 {len(L["tz"])} 段，text 有 {len(L.get("text") or [])} 段，要一段對一段')
                 for qi, q in enumerate(L.get('q') or []):
+                    for x in q.get('ev') or []:   # 證據句：要逐字照抄原文（tools/gen_ev.py 可自動補）
+                        if not any(x in p for p in (L.get('text') or [])):
+                            errs.append(f'{rid}/{lv} 第 {qi+1} 題證據句 ev「{x[:40]}」在文章裡找不到（要逐字照抄原文）')
                     opts = q.get('opts') or []
                     if not (isinstance(q.get('a'), int) and 0 <= q['a'] < len(opts)):
                         errs.append(f'{rid}/{lv} 第 {qi+1} 題答案索引不對'); continue
