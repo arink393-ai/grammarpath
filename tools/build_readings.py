@@ -124,6 +124,13 @@ def load():
                     sx, paras = L['sx'], L.get('text') or []
                     if sx.get('h') != hashlib.sha1('\n'.join(paras).encode('utf-8')).hexdigest()[:8] or len(sx.get('p') or []) != len(paras):
                         errs.append(f'{rid}/{lv}：內文改過，句子結構 sx 過期，請執行 uv run tools/gen_sv.py')
+                for li, x in enumerate(L.get('ls') or []):   # 長難句拆解：p＝[片段, 層級]，0＝主幹、1…＝第幾步加回的修飾語
+                    tag = f'{rid}/{lv} 長難句 {li+1}'
+                    if not any(x.get('en', '') in p for p in (L.get('text') or [])): errs.append(f'{tag}：en 在文章裡找不到（要逐字照抄原文一整句）')
+                    ps, st = x.get('p') or [], x.get('s') or []
+                    if ''.join(str(q[0]) for q in ps) != x.get('en'): errs.append(f'{tag}：p 的片段接起來要等於 en')
+                    if {q[1] for q in ps} != set(range(len(st) + 1)): errs.append(f'{tag}：p 的層級要剛好是 0…{len(st)}（s 有 {len(st)} 步）')
+                    if any(not y.get('k') for y in st) or not x.get('zh'): errs.append(f'{tag}：每一步要有 k（類型），也要有 zh（整句翻譯）')
                 if 'tz' in L and len(L['tz']) != len(L.get('text') or []):
                     errs.append(f'{rid}/{lv}：tz（全文翻譯）有 {len(L["tz"])} 段，text 有 {len(L.get("text") or [])} 段，要一段對一段')
                 for qi, q in enumerate(L.get('q') or []):

@@ -836,6 +836,34 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-plain .rd-gw{font-weight:inherit;color:inherit;border-bottom:0;cursor:text;background:none}
 .rd-plain .rd-gw::after,.rd-plain .rd-gw::before{display:none}
 .rd-plain .rd-phm{border-bottom:0;cursor:text}
+/* 🧩 長難句拆解（levels.x.ls）：原句 → 主幹 → 一層一層加回修飾語 → 整句翻譯 */
+.rd-ls{margin:18px 0 6px;padding:16px 18px;background:var(--paper);border:1.5px solid var(--line);border-radius:16px}
+.rd-ls-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px}
+.rd-ls-h h3{margin:0;font:800 17px var(--sans);color:var(--navy)}
+.rd-ls-h span{font-size:13px;color:var(--muted)}
+.rd-ls-card{border-top:1px dashed var(--line);padding-top:12px;margin-top:12px}
+.rd-ls-card:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.rd-ls-en{font:500 18px/2.05 var(--serif,Georgia,serif);color:var(--ink);margin:2px 0 10px}
+.rd-ls-en .ls-core{font-weight:700}
+.rd-ls-en .ls-off{color:#B9AFA6;font-weight:400}
+.rd-ls-en .ls-on{border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rd-ls-en .ls-new{box-shadow:0 0 0 2px rgba(0,0,0,.18)}
+.ls-tag{display:inline-block;font:800 11px/1 var(--sans);color:#fff;border-radius:99px;padding:3px 7px;margin:0 3px;vertical-align:3px}
+.ls-k-prep{background:#E3F4F1}.ls-k-prep.ls-tag,.ls-tag.ls-k-prep{background:#2A9D8F}
+.ls-k-rel{background:#F1E8FB}.ls-tag.ls-k-rel{background:#8E5BD0}
+.ls-k-part{background:#FFEFDD}.ls-tag.ls-k-part{background:#D9730D}
+.ls-k-inf{background:#E8F5E0}.ls-tag.ls-k-inf{background:#4C9A2A}
+.ls-k-adv{background:#FCF1D3}.ls-tag.ls-k-adv{background:#A67C00}
+.ls-k-app{background:#FCE7EF}.ls-tag.ls-k-app{background:#C2477A}
+.ls-k-conj{background:#ECEFF3}.ls-tag.ls-k-conj{background:#5C6B7A}
+.rd-ls-note{font-size:14px;line-height:1.7;color:var(--ink);background:#FFFDF8;border:1px solid var(--line);border-radius:12px;padding:9px 13px}
+.rd-ls-note .core{font:700 16px var(--serif,Georgia,serif);color:var(--navy)}
+.rd-ls-note ol{margin:6px 0 0;padding-left:0;list-style:none}
+.rd-ls-note li{margin:3px 0}
+.rd-ls-note li.new{font-weight:700}
+.rd-ls-note .zh{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.rd-ls-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.rd-ls-nav .n{font:700 12.5px var(--sans);color:var(--muted);margin-left:auto}
 /* 🎯 挑戰模式：生詞先猜再看（.rd-chal 時 tooltip 要猜過才出現），中文翻譯做完測驗才開放 */
 .rd-chal .rd-gw:not(.rd-g-done)::after,.rd-chal .rd-gw:not(.rd-g-done)::before{display:none}
 .rd-chal .rd-gw:not(.rd-g-done),.rd-chal .rd-phm:not(.rd-g-done){cursor:pointer}
@@ -13819,7 +13847,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=8d2b4f0d", "2026-08": "readings/2026-08.json?v=d880c2dc", "2026-09": "readings/2026-09.json?v=dc957ac8", "2026-10": "readings/2026-10.json?v=fae2b428", "2026-11": "readings/2026-11.json?v=b4508db3", "2026-12": "readings/2026-12.json?v=749939d6", "2027-01": "readings/2027-01.json?v=8008c521"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=8df2eaf8", "2026-08": "readings/2026-08.json?v=6849a261", "2026-09": "readings/2026-09.json?v=22746e63", "2026-10": "readings/2026-10.json?v=de61e56c", "2026-11": "readings/2026-11.json?v=addf8ec2", "2026-12": "readings/2026-12.json?v=83f7b661", "2027-01": "readings/2027-01.json?v=356a2f76"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -15635,6 +15663,80 @@ function rdToggleGloss(){ RD_GLOSS = !RD_GLOSS; renderReading(rdCurId, true); }
    第一段與最後一段以外（或標了主題句的段落）沒被標到的句子＝支持論述。st 的句子都是 text 的原文片段（build_readings.py 會檢查）。 */
 let RD_ST = false;
 function rdToggleSt(){ RD_ST = !RD_ST; renderReading(rdCurId, true); }
+/* 🧩 長難句拆解：lv.ls = [{en, p:[[片段, 層級]…], s:[{k 類型, m 說明}…], zh}]；層級 0＝主幹，1…＝第幾步加回的修飾語。
+   RD_LS[篇|級|句] = 目前在第幾個畫面：0 原句、1 主幹、2…n+1 依序加回修飾語（最後一步附整句翻譯）。 */
+const RD_LS = {};
+const LS_NUM = "①②③④⑤⑥⑦⑧";
+function rdLsKind(k){ return /介系詞/.test(k) ? "prep" : /關係|名詞子句|同位語子句/.test(k) ? "rel" : /分詞/.test(k) ? "part" : /不定詞/.test(k) ? "inf"
+  : /副詞|比較/.test(k) ? "adv" : /對等/.test(k) ? "conj" : "app"; }
+function rdLsCore(x){
+  let t = x.p.filter(q=>q[1]===0).map(q=>q[0]).join(" ").replace(/\s+/g," ").trim()
+    .replace(/\s+([,.;:!?])/g,"$1").replace(/([,;:—–])(\s*[,;:—–])+/g,"$1").replace(/^[\s,;:—–-]+/,"").replace(/[,;:—–]\s*([.!?])$/,"$1").replace(/^(And|But|So|Yet|Or),\s*/,"$1 ");
+  if(!/[.!?]$/.test(t)) t += ".";
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+/* 主幹的主詞／動詞：借用 lv.sx（句子結構）在這句裡的位置 */
+function rdLsSvSpans(lv, en){
+  if(!lv.sx || !lv.sx.p) return [];
+  const pi = lv.text.findIndex(p=>p.includes(en)); if(pi < 0 || !lv.sx.p[pi]) return [];
+  const off = lv.text[pi].indexOf(en);
+  return lv.sx.p[pi].split(" ").map(z=>/^([SV])(\d+)-(\d+)$/.exec(z)).filter(Boolean)
+    .map(m=>({t:m[1], a:+m[2]-off, b:+m[3]-off})).filter(r=>r.a >= 0 && r.b <= en.length);
+}
+function rdLsSeg(text, at, sv){   // 一個片段（從句中第 at 字開始）套上主詞／動詞底色
+  let out = "", i = 0;
+  sv.filter(r=>r.a < at + text.length && r.b > at).forEach(r=>{
+    const a = Math.max(r.a - at, i), b = Math.min(r.b - at, text.length); if(b <= a) return;
+    out += esc(text.slice(i, a)) + `<span class="${r.t==="S"?"sv-hl-s":"sv-hl-v"}">${esc(text.slice(a, b))}</span>`; i = b;
+  });
+  return out + esc(text.slice(i));
+}
+function rdLsCard(lv, i){
+  const x = lv.ls[i], n = x.s.length, key = rdCurId + "|" + RD_LEVEL + "|" + i;
+  const st = Math.min(Math.max(RD_LS[key] || 0, 0), n + 1), shown = st - 1;   // shown＝已加回幾個修飾語
+  const sv = st >= 1 ? rdLsSvSpans(lv, x.en) : [];
+  let at = 0;
+  const en = x.p.map(([t, L])=>{
+    const start = at; at += t.length;
+    if(st === 0) return esc(t);
+    if(L === 0) return `<span class="ls-core">${rdLsSeg(t, start, sv)}</span>`;
+    if(L > shown) return `<span class="ls-off">${esc(t)}</span>`;
+    const k = rdLsKind(x.s[L-1].k), lead = t.match(/^\s*/)[0], body = t.slice(lead.length);
+    const first = x.p.findIndex(q=>q[1]===L) === x.p.findIndex(q=>q[0]===t && q[1]===L);
+    const tag = L === shown && first ? `<span class="ls-tag ls-k-${k}">${LS_NUM[L-1]} ${esc(x.s[L-1].k)}</span>` : "";
+    return `${lead}${tag}<span class="ls-on ls-k-${k}${L===shown?" ls-new":""}">${esc(body)}</span>`;
+  }).join("");
+  const words = x.en.split(/\s+/).length;
+  let note;
+  if(st === 0) note = `這句有 <b>${words} 個字</b>，看起來很長？先別怕。按「拆解 ▶」，先把修飾語拿掉，只看句子的<b>主幹</b>。`;
+  else {
+    const items = x.s.slice(0, Math.max(shown, 0)).map((y, j)=>{
+      const frag = x.p.filter(q=>q[1]===j+1).map(q=>q[0]).join(" … ").replace(/\s+/g," ").replace(/^[\s,;:—–]+|[\s,;:—–]+$/g,"");
+      return `<li class="${j===shown-1?"new":""}"><span class="ls-tag ls-k-${rdLsKind(y.k)}">${LS_NUM[j]} ${esc(y.k)}</span>「${esc(frag)}」：${esc(y.m||"")}</li>`;
+    }).join("");
+    note = `<div>🌳 主幹：<span class="core">${esc(rdLsCore(x))}</span></div>`
+      + (st === 1 ? `<div>先讀懂主幹：<span class="sv-hl-s">主詞</span>是誰、<span class="sv-hl-v">動詞</span>做了什麼。灰色的都是修飾語，下一步開始一個一個加回來。</div>` : "")
+      + (items ? `<ol>${items}</ol>` : "")
+      + (st === n + 1 ? `<div class="zh">🈶 整句翻譯：${esc(x.zh)}</div>` : "");
+  }
+  const next = st === 0 ? "拆解 ▶" : st <= n ? `加回 ${LS_NUM[st-1]} ▶` : "↺ 從頭再看";
+  return `<div class="rd-ls-card" id="rd-ls-${i}">
+    <div class="rd-ls-en">${en}</div>
+    <div class="rd-ls-note">${note}</div>
+    <div class="rd-ls-nav">${st > 0 ? `<button class="btn btn-ghost" onclick="rdLsGo(${i},-1)">◀ 上一步</button>` : ""}<button class="btn btn-primary" onclick="rdLsGo(${i},${st===n+1?"'reset'":1})">${next}</button>${st>0&&st<=n?`<button class="btn btn-ghost" onclick="rdLsGo(${i},'end')">全部加回</button>`:""}<span class="n">${st===0?"原句":st===1?"主幹":`加回 ${shown} / ${n}`}</span></div>
+  </div>`;
+}
+function rdLsGo(i, d){
+  const r = rdById(rdCurId), lv = r && r.levels && r.levels[RD_LEVEL]; if(!lv || !lv.ls || !lv.ls[i]) return;
+  const key = rdCurId + "|" + RD_LEVEL + "|" + i, n = lv.ls[i].s.length;
+  RD_LS[key] = d === "reset" ? 0 : d === "end" ? n + 1 : Math.min(Math.max((RD_LS[key] || 0) + d, 0), n + 1);
+  const el = document.getElementById("rd-ls-" + i); if(el) el.outerHTML = rdLsCard(lv, i);
+}
+function rdLsHTML(lv){
+  if(!lv.ls || !lv.ls.length) return "";
+  return `<section class="rd-ls"><div class="rd-ls-h"><h3>🧩 長難句拆解</h3><span>挑出本篇最長、最難的句子：先找主幹，再一層一層把修飾語加回來</span></div>
+    ${lv.ls.map((_, i)=>rdLsCard(lv, i)).join("")}</section>`;
+}
 let RD_SV = (()=>{ try{ return localStorage.getItem("eci-rd-sv")==="on"; }catch(e){ return false; } })();
 function rdToggleSv(){ RD_SV = !RD_SV; try{ localStorage.setItem("eci-rd-sv", RD_SV?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
 /* 文章畫好之後，依 lv.sx.p[段]（"S0-5 V6-9 …"，UTF-16 位置）把主詞／動詞包成 .sv-hl-s／.sv-hl-v。
@@ -15977,6 +16079,15 @@ function rdSheetHTML(r, lv, label){
     <p class="ws-tip">① 先在<b>中文題目</b>找出主詞和動詞：<span class="sv-key sv-key-s">主詞</span>用<b>藍筆</b>劃線，<span class="sv-key sv-key-v">動詞</span>用<b>紅筆</b>劃線。② 再翻成<b>完整的英文句子</b>，寫完後在<b>你的英文句子</b>裡也劃出主詞（藍）和動詞（紅）。<span class="sv-mono">（沒有色筆：主詞劃直線、動詞劃波浪線。）</span>提示字可以用，記得注意時態和單複數。</p>
     <div class="ak-inline sv-legend">教師版標示：<span class="sv-s">主詞</span>藍線、<span class="sv-v">動詞</span>紅線<span class="sv-mono">（黑白列印：主詞直線、動詞波浪線）</span>（每個子句都標；中文用形容詞當述語時也標紅，例如「很常見」，英文要補 be 動詞）。</div>
     <ol class="tr">${tr.map(x=>{ const h=wsHints(x.en, lv.gloss), m=wsSv(x); return `<li><div class="gt-zh">${m.zh}</div>${h.length?`<div class="tr-hint">提示：${h.map(rdEsc).join("、")}</div>`:""}<div class="wl"></div><div class="wl"></div><div class="ak-inline">✓ ${m.en}</div></li>`; }).join("")}</ol></div>` : "";
+  /* 🧩 長難句拆解：學生版＝原句＋步驟格線；教師版解答＝修飾語加括號編號、主幹、整句翻譯 */
+  const ls = lv.ls && lv.ls.length ? lv.ls : null;
+  const lsSec = ls ? `<div class="ls-sec"><h2>Long Sentence 長難句拆解</h2>
+    <p class="ws-tip">① 把修飾語（介系詞片語、關係子句、分詞片語、同位語…）用（　）括起來。② 在主幹的<b>主詞</b>下劃<b>藍線</b>、<b>動詞</b>下劃<b>紅線</b>。③ 寫出主幹，再翻譯整句。</p>
+    <ol class="ls-ws">${ls.map(x=>`<li><div class="ls-ws-en">${rdEsc(x.en)}</div><div class="ls-ws-row"><b>主幹</b><div class="wl"></div></div><div class="ls-ws-row"><b>翻譯</b><div class="wl"></div></div><div class="wl"></div></li>`).join("")}</ol></div>` : "";
+  const lsAns = ls ? `<div class="ak-sec"><b>Long Sentence 長難句拆解（修飾語加括號，數字＝加回的順序）</b>${ls.map((x,i)=>`<div class="ak">${i+1}. ${x.p.map(([t,L])=>{ if(!L) return rdEsc(t); const lead=t.match(/^\s*/)[0]; return `${lead}<span class="ls-br">(<sup>${LS_NUM[L-1]}</sup>${rdEsc(t.slice(lead.length).replace(/\s+$/,""))})</span>${/\s$/.test(t)?" ":""}`; }).join("")}
+      <div>主幹：<b>${rdEsc(rdLsCore(x))}</b></div>
+      <div>${x.s.map((y,j)=>`${LS_NUM[j]} ${rdEsc(y.k)}`).join("　")}</div>
+      <div>翻譯：${rdEsc(x.zh)}</div></div>`).join("")}</div>` : "";
   const trAns = tr ? `<div class="ak-sec"><b>Sentence Translation 整句翻譯（參考答案；<span class="sv-s">主詞</span>藍線、<span class="sv-v">動詞</span>紅線<span class="sv-mono">；黑白列印：主詞直線、動詞波浪線</span>）</b>${tr.map((x,i)=>`<div class="ak">${i+1}. ${wsSv(x).en}</div>`).join("")}</div>` : "";
   return `<section class="sheet">
   <div class="name-row"><span>Name 姓名: ____________</span><span>Class 班級: ________</span><span>Date 日期: ${label?`<b>${rdEsc(label)}</b>`:"________"}</span><span>Score 分數: ______</span></div>
@@ -15993,14 +16104,14 @@ function rdSheetHTML(r, lv, label){
   <h2>Comprehension Questions 閱讀測驗</h2>
   ${qs}
   ${stSec}
-  ${phSec}${gtSec}${czSec}${trSec}
+  ${phSec}${gtSec}${czSec}${trSec}${lsSec}
   ${discuss && !gt?`<div class="dw-sec"><h2>Discussion &amp; Writing 討論與寫作</h2>
   <div class="dw-how"><span>① 先和老師、同學討論　② 用<b>完整的英文句子</b>寫下你的想法</span><span class="dw-when">☐ 課堂完成　☐ 回家作業　繳交日：________</span></div>
   <div class="dw-tip">${DW.need}　每題第一行有 ✏️ 開頭提示，可以照著接下去寫，也可以用自己的話開頭。</div>
   <ol class="disc">${discuss}</ol>
   <div class="dw-check">寫完自我檢查：☐ 大寫開頭　☐ 句尾有句號或問號　☐ 每句都有主詞和動詞　☐ 有說出理由（because / for example）</div></div>`:""}
   <div class="src-note">📰 Source 資料來源：改寫自 ${rdEsc(r.src)} 等媒體之公開報導（${rdEsc(r.date)}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載，著作權歸原報導媒體所有。</div>
-  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">Answers 解答與解析</h2>${answers}${stAns}${cwAns}${phAns}${gtAns}${czAns}${trAns}</div>
+  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">Answers 解答與解析</h2>${answers}${stAns}${cwAns}${phAns}${gtAns}${czAns}${trAns}${lsAns}</div>
 </section>`;
 }
 /* Same-page preview avoids blocked popup windows and keeps the reading answers intact. */
@@ -16044,6 +16155,13 @@ function rdOpenWorksheet(sections, docTitle, html){   // html：已組好的學�
 #rd-print-preview .meta{font:9.5pt system-ui,sans-serif;color:#555;margin-bottom:18px}
 #rd-print-preview .cefr{display:inline-block;border:1px solid #B4623B;color:#79401F;border-radius:99px;padding:1px 9px;font:700 9pt system-ui,sans-serif;margin-right:6px}
 #rd-print-preview .article p{margin:0 0 10px;text-align:justify}
+#rd-print-preview ol.ls-ws{margin:0;padding-left:22px}
+#rd-print-preview ol.ls-ws li{margin:0 0 14px;break-inside:avoid;page-break-inside:avoid}
+#rd-print-preview .ls-ws-en{font-size:12.5pt;line-height:2.1;margin-bottom:4px}
+#rd-print-preview .ls-ws-row{display:flex;align-items:flex-end;gap:8px;font:600 10pt system-ui,sans-serif}
+#rd-print-preview .ls-ws-row .wl{flex:1}
+#rd-print-preview .ls-br{color:#7A3E9D}
+#rd-print-preview .ls-br sup{font:700 8pt system-ui,sans-serif}
 #rd-print-preview h2{font:700 13pt system-ui,sans-serif;color:#7A5B49;border-bottom:2px solid #EEE0D0;padding-bottom:4px;margin:24px 0 12px}
 #rd-print-preview .pre-sub{font:700 10.5pt system-ui,sans-serif;color:#79401F;margin:10px 0 5px}
 #rd-print-preview ul.ph-list{list-style:none;margin:0;padding:8px 14px;background:#FBF3E8;border:1px solid #F0E2CE;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font:10.5pt system-ui,sans-serif}
@@ -16923,6 +17041,7 @@ function renderReading(id, keepScroll){
         <span class="lx-hint">英翻中・實戰應用・中翻英，一張 A4</span></div>
       ${RD_GLOSS?`<div class="rd-gloss">${gloss}</div>`:""}
     </div>
+    ${rdLsHTML(lv)}
     ${preOpen ? "" : rdPhrasesHTML(lv) + rvSec}
     <section class="rv ra">
       <div class="rv-head"><h3>🎤 跟讀錄音 Read Aloud</h3><span>先逐句跟讀練習，再整篇錄音交給老師</span></div>

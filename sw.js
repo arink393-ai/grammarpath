@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v506-reading-challenge";
+const CACHE = "eci-v507-long-sentences";
 const SHELL = [
   "./",
   "./index.html",
