@@ -16,6 +16,7 @@
   python3 tools/build_readings.py --extract  一次性：把 index.html 裡完整的 READINGS 拆成 readings/*.json
 """
 import glob, hashlib, json, os, random, re, subprocess, sys
+QT_OK = ['主旨', '細節', '指涉', '順序', '字義', '推論', '語氣', '篇章', '素養']
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(REPO, 'readings')
@@ -106,6 +107,9 @@ def load():
                 L = (r.get('levels') or {}).get(lv)
                 if not L: errs.append(f'{rid}：缺少 levels.{lv}'); continue
                 if not L.get('text'): errs.append(f'{rid}/{lv}：缺少 text')
+                for qi, q in enumerate(L.get('q') or []):   # 題型要用固定的標籤，「📊 題型分析」才統計得到
+                    if str(q.get('t', '')).split(' ')[0] not in QT_OK:
+                        errs.append(f'{rid}/{lv}：第 {qi+1} 題的題型 t「{q.get("t")}」不在 {"、".join(QT_OK)} 裡（見 readings/README.md）')
                 if 'ph' in L:
                     lo, hi = {'a': (3, 4), 'b': (4, 6), 'c': (5, 8)}[lv]
                     if not lo <= len(L['ph']) <= hi:

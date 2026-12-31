@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v510-prereading-warmup";
+const CACHE = "eci-v511-question-types";
 const SHELL = [
   "./",
   "./index.html",

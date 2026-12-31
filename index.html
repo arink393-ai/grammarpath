@@ -1199,6 +1199,51 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-skills-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
 .rd-skills-head h2{font:700 18px var(--sans);color:var(--navy);margin:0}
 .rd-skills-head a{font:600 13px var(--sans)}
+.rd-skills-links{display:flex;gap:14px;flex-wrap:wrap}
+/* 📊 題型分析 #/reading/types */
+.qt-empty{padding:22px;text-align:center;line-height:1.8;max-width:560px;margin:18px auto}
+.qt-sum{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.qt-big{display:flex;align-items:center;gap:10px;background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px 18px}
+.qt-big b{font:800 30px var(--sans);color:var(--navy)}
+.qt-big small{font:500 12.5px/1.4 var(--sans);color:var(--muted)}
+.qt-lvs{display:flex;gap:8px;flex-wrap:wrap}
+.qt-lv{font:500 13px var(--sans);border-radius:999px;padding:5px 12px;border:1.5px solid var(--line);background:var(--paper)}
+.qt-lv.lo,.qt-c.lo{background:#FBEDE8;border-color:#EBC3B8}.qt-lv.mid,.qt-c.mid{background:#FFF4E0;border-color:#EED39E}.qt-lv.hi,.qt-c.hi{background:#EAF4EC;border-color:#BBD9C2}
+.qt-weak{background:#FFF6F2;border:1.5px solid #EBC3B8;border-radius:14px;padding:14px 18px;margin:12px 0}
+.qt-weak.qt-ok{background:#EAF4EC;border-color:#BBD9C2}
+.qt-weak-h{font:600 15.5px var(--sans);color:var(--navy)}
+.qt-weak p{margin:6px 0;font-size:14px;line-height:1.7}
+.qt-weak ul,.qd-tip ul{margin:4px 0 8px 1.2em;padding:0;font-size:13.5px;line-height:1.7}
+.qt-weak-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.qt-h2{font:700 17px var(--sans);color:var(--navy);margin:22px 0 8px}.qt-h2 small{font-weight:500;color:var(--muted);font-size:13px}
+.qt-list{display:flex;flex-direction:column;gap:8px}
+.qt-row{display:flex;align-items:center;gap:12px;background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px}
+.qt-ic{font-size:24px;width:32px;text-align:center}
+.qt-main{flex:1;min-width:0}
+.qt-name{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.qt-name b{color:var(--navy);font-size:15px}.qt-name small{color:var(--muted);font-size:12px}
+.qt-tag{font:700 11px var(--sans);border-radius:999px;padding:1px 8px}.qt-tag.lo{background:#D2665A;color:#fff}.qt-tag.hi{background:#4E9F6E;color:#fff}.qt-tag.na{background:var(--line);color:var(--muted)}.qt-tag.mid{background:#E0A040;color:#fff}
+.qt-bar{height:9px;background:#EEE8E2;border-radius:99px;margin:6px 0 4px;overflow:hidden}
+.qt-bar i{display:block;height:100%;border-radius:99px}.qt-bar i.lo{background:#D2665A}.qt-bar i.mid{background:#E0A040}.qt-bar i.hi{background:#4E9F6E}
+.qt-last{font-size:12px;color:var(--muted)}.qt-last span{display:inline-block;width:17px;text-align:center;font-weight:700}.qt-last .ok{color:#4E9F6E}.qt-last .no{color:#D2665A}
+.qt-num{text-align:right;min-width:64px}.qt-num b{display:block;font:800 18px var(--sans);color:var(--navy)}.qt-num small{font-size:12px;color:var(--muted)}
+.qt-go{font:600 13px var(--sans);white-space:nowrap;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;text-decoration:none}
+.qt-note{font-size:12.5px;color:var(--muted);margin-top:14px}
+@media (max-width:560px){.qt-row{flex-wrap:wrap}.qt-main{flex-basis:calc(100% - 50px)}.qt-num{text-align:left;margin-left:44px}}
+.qd-tip{background:#EEF6F4;border:1.5px solid #BFDDD5;border-radius:14px;padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7}.qd-tip b{color:#2F6F63}
+.qd-lv{margin:8px 0 14px}
+.qd-prog{font:600 13.5px var(--sans);color:var(--muted);margin:4px 0 8px}
+.qd-src{padding:14px 18px;margin-bottom:12px}
+.qd-src-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font:600 14.5px var(--sans);margin-bottom:6px}.qd-src-h small{color:var(--muted);font-weight:500;font-size:12.5px}
+.qd-end{text-align:center;padding:24px}.qd-end-n{font:800 40px var(--sans);color:var(--navy)}.qd-end .qt-weak-btns{justify-content:center}
+.tc-qt{padding:18px;margin-top:16px}.tc-qt h3{margin:0 0 6px}.tc-qt-weak{font-size:14px;margin:6px 0 10px}
+.tc-qt-wrap{overflow-x:auto}
+.tc-qt-tab{border-collapse:collapse;width:100%;font-size:13px;min-width:640px}
+.tc-qt-tab th,.tc-qt-tab td{border:1px solid var(--line);padding:6px 7px;text-align:center}
+.tc-qt-tab th{font-weight:600;font-size:12px;background:var(--bg)}
+.tc-qt-tab td:first-child{text-align:left;white-space:nowrap}
+.tc-qt-tab tr.avg td{font-weight:700}
+.qt-c small{display:block;font-size:10.5px;color:var(--muted);font-weight:400}
+.qt-c.na{color:var(--muted)}
 .rd-skills-sub{font-size:13.5px;color:var(--muted);margin:4px 0 12px}
 .rd-skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .rd-skill{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .12s ease,transform .12s ease}
@@ -3424,6 +3469,7 @@ async function route(){
   else if(h[0]==="resources") renderResources(h[1]);
   else if(h[0]==="reading" && h[1]==="topic") renderReadings(h[2]);
   else if(h[0]==="reading" && h[1]==="week") renderReadings(null, h[2]);
+  else if(h[0]==="reading" && h[1]==="types") renderReadingTypes(h[2]);
   else if(h[0]==="reading" && h[1]==="skills") renderReadingSkills(h[2]);
   else if(h[0]==="reading" && h[1] && h[2]==="rec"&& typeof hwOpenReadAloud==="function") hwOpenReadAloud(h[1], h[3], h[4]);   // 從作業跳到指定文章錄音
   else if(h[0]==="reading" && h[1]) renderReading(h[1]);
@@ -15236,7 +15282,7 @@ function rdSkillOfQ(q){ return RD_SKILL_BY_QT[String(q.t||"").split(/\s/)[0]] ||
 function rdSkillsHomeHTML(){
   return `<section class="rd-skills" aria-labelledby="rdSkillsH">
     <div class="rd-skills-head"><h2 id="rdSkillsH">📖 閱讀技巧 Reading Strategies</h2>
-      <a href="#/reading/skills">看全部技巧與例句 →</a></div>
+      <span class="rd-skills-links"><a href="#/reading/types">📊 我的題型弱點</a><a href="#/reading/skills">看全部技巧與例句 →</a></span></div>
     <p class="rd-skills-sub">讀文章之前先挑一個技巧來練。每個技巧都對應測驗的一種題型，例句都出自我們讀過的文章。</p>
     <div class="rd-skills-grid">${RD_SKILLS.map(s=>`<a class="rd-skill" href="#/reading/skills/${s.key}">
       <span class="rd-skill-ic" aria-hidden="true">${s.icon}</span>
@@ -15640,7 +15686,7 @@ function renderNobelWeek(teacher){
 }
 function rdSetLevel(l){ if(l !== RD_LEVEL) tts.stop(); RD_LEVEL = l; RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; rdEvClear(); renderReading(rdCurId); }
 function rdPick(qi, oi){ if(RD_SHOW) return; RD_ANS[qi] = oi; renderReading(rdCurId, true); }
-function rdCheck(){ RD_SHOW = true; renderReading(rdCurId, true); }
+function rdCheck(){ RD_SHOW = true; rdQtRecord(rdCurId, RD_LEVEL); renderReading(rdCurId, true); }
 function rdReset(){ RD_ANS = {}; RD_SHOW = false; rdEvClear(); renderReading(rdCurId); }
 /* 📍 證據句：q.ev = [原文整句…]（tools/gen_ev.py）。RD_EVSEL[題]＝學生標的根據（全文第幾句，data-rg-line）；
    RD_EVPICK＝正在替哪一題標根據；RD_EVQ＝對完答案後正在看哪一題的證據。 */
@@ -16107,6 +16153,162 @@ function rdPgCheckHTML(lv){
       ? `<div class="rd-pg-score">猜對 ${ok} / ${pg.length} 句<small>${ok === pg.length ? "全對！你的背景知識很夠用。" : "猜錯很正常：讀前預測的重點，是讀的時候發現「文章和我想的不一樣」。回到文章找找說明裡提到的那一句。"}</small></div><button class="btn btn-ghost" onclick="rdPgReset()">重新預測 ↻</button>`
       : `<button class="btn btn-primary" onclick="rdPgShow()">對照答案 Check →</button><small>${n < pg.length ? `還有 ${pg.length - n} 句沒判斷，也可以先看答案` : "三句都判斷好了"}</small>`}</div>
   </section>`;
+}
+/* 📊 依題型分析弱點：每週閱讀測驗「第一次作答」的對錯記在 store.data.rdq（會跟著帳號同步，老師後台看得到）。
+   格式 rdq["文章id|難度"] = { 題號: "技巧key,1答對/0答錯,日序" }（用字串不用陣列，兩台裝置同步合併時才不會被當成集合合併）；重做、特訓已做過的題目都不會改紀錄。
+   題型＝RD_SKILLS 裡有 qt 的 8 種技巧（主旨、細節(含順序)、字義、指涉、推論、篇章、語氣、素養）。
+   #/reading/types 是學生自己的分析頁；#/reading/types/<key> 是該題型的弱點特訓（挑還沒做過的題，附證據段落）。 */
+const RD_QT = RD_SKILLS.filter(s=>s.qt);
+const RD_QT_KEYS = new Set(RD_QT.map(s=>s.key));
+const RD_LV_ZH = {a:"初級 A1–A2", b:"中級 B1–B2", c:"高級 C1–C2"};
+function rdDayNum(){ const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset()*60000)/86400000); }
+function rdQtRecord(id, lvKey, qi, ok){   // qi 省略＝整份測驗（RD_ANS）一起記
+  const r = READINGS.find(x=>x.id===id), lv = r && r.levels && r.levels[lvKey]; if(!lv) return;
+  const all = store.data.rdq = store.data.rdq || {}, k = id + "|" + lvKey, rec = all[k] = all[k] || {}, t = rdDayNum();
+  let n = 0;
+  (qi == null ? lv.q.map((q,i)=>i) : [qi]).forEach(i=>{
+    const q = lv.q[i], sk = q && rdSkillOfQ(q);
+    if(!sk || rec[i] || (qi == null && RD_ANS[i] === undefined)) return;
+    rec[i] = sk.key + "," + ((qi == null ? RD_ANS[i] === q.a : ok) ? 1 : 0) + "," + t; n++;
+  });
+  if(!Object.keys(rec).length) delete all[k];
+  if(n) store.save();
+}
+/* 把一份 rdq（自己的或學生同步上來的，一律當不可信資料檢查）整理成統計 */
+function rdQtStats(rdq){
+  const by = {}, lv = {a:[0,0], b:[0,0], c:[0,0]}, seq = []; let n = 0, ok = 0;
+  RD_QT.forEach(s=>by[s.key] = {n:0, ok:0, last:[]});
+  if(rdq && typeof rdq === "object") Object.keys(rdq).forEach(k=>{
+    const rec = rdq[k], l = String(k).split("|")[1]; if(!rec || typeof rec !== "object") return;
+    Object.keys(rec).forEach(i=>{ const x = typeof rec[i] === "string" ? rec[i].split(",") : null;
+      if(!x || !RD_QT_KEYS.has(x[0])) return;
+      const good = Number(x[1]) === 1 ? 1 : 0;
+      by[x[0]].n++; by[x[0]].ok += good; n++; ok += good;
+      if(lv[l]){ lv[l][0]++; lv[l][1] += good; }
+      seq.push([Number(x[2]) || 0, x[0], good]); });
+  });
+  seq.sort((a,b)=>a[0]-b[0]).forEach(([,key,good])=>by[key].last.push(good));
+  RD_QT.forEach(s=>{ const b = by[s.key]; b.pct = b.n ? Math.round(b.ok/b.n*100) : null; b.last = b.last.slice(-5); });
+  const ranked = RD_QT.filter(s=>by[s.key].n >= 3).sort((a,b)=>by[a.key].pct - by[b.key].pct || by[b.key].n - by[a.key].n);
+  const weak = ranked.filter(s=>by[s.key].pct < 70).slice(0, 2);
+  return {by, lv, n, ok, pct: n ? Math.round(ok/n*100) : null, weak, strong: ranked.length > 1 ? ranked.at(-1) : null};
+}
+function rdQtCls(p){ return p == null ? "na" : p < 50 ? "lo" : p < 70 ? "mid" : "hi"; }
+function renderReadingTypes(key){
+  if(key && RD_QT_KEYS.has(key)) return rdQdStart(key);
+  const st = rdQtStats(store.data.rdq), by = st.by;
+  const head = `<div class="crumb"><a href="#/reading">每週閱讀</a> › 我的題型分析</div>
+    <div class="eyebrow">Reading report · 閱讀題型分析</div>
+    <h1 class="display">📊 我的閱讀弱點<span class="zh-term-lg">Question Types</span></h1>
+    <p class="lede">每篇閱讀測驗的題目都有題型（主旨、細節、推論…）。這裡統計你<b>第一次作答</b>每種題型的答對率，找出最需要加強的地方，再用「🎯 特訓」專練那一種題型。重做同一份測驗不會改變分數。</p>`;
+  if(!st.n){ app.innerHTML = `<div class="view">${head}
+    <div class="card qt-empty">還沒有作答紀錄。<br>到 <a href="#/reading">每週閱讀</a> 讀一篇文章、做完測驗按「對答案」，這裡就會出現你的題型分析。</div></div>`; return; }
+  const weakBox = st.weak.length ? st.weak.map((s,i)=>{ const b = by[s.key];
+      return `<div class="qt-weak">
+        <div class="qt-weak-h">${i ? "🔸 其次" : "🔻 最需要加強"}：<b>${s.icon} ${s.zh}</b>（${s.qt}題，答對 ${b.pct}%，${b.ok} / ${b.n} 題）</div>
+        <p>${s.one}</p>
+        <ul>${s.steps.slice(0,3).map(x=>`<li>${x}</li>`).join("")}</ul>
+        <div class="qt-weak-btns"><a class="btn btn-primary" href="#/reading/types/${s.key}">🎯 ${s.zh} 特訓 5 題</a><a class="btn btn-ghost" href="#/reading/skills/${s.key}">看完整技巧和例句 →</a></div>
+      </div>`; }).join("")
+    : `<div class="qt-weak qt-ok"><div class="qt-weak-h">👍 目前沒有明顯的弱點</div><p>${RD_QT.some(s=>by[s.key].n && by[s.key].n < 3) ? "有些題型題數還少（不到 3 題），多讀幾篇統計會更準。" : "每種題型都答對七成以上，可以挑戰更高的難度。"}</p></div>`;
+  const rows = RD_QT.slice().sort((a,b)=>(by[a.key].pct ?? 101) - (by[b.key].pct ?? 101)).map(s=>{ const b = by[s.key], c = rdQtCls(b.pct);
+    const tag = st.weak.includes(s) ? `<span class="qt-tag lo">弱點</span>` : b.n >= 3 && b.pct < 70 ? `<span class="qt-tag mid">待加強</span>` : st.strong === s && b.pct >= 70 ? `<span class="qt-tag hi">強項</span>` : b.n && b.n < 3 ? `<span class="qt-tag na">題數少</span>` : "";
+    return `<div class="qt-row ${c}">
+      <span class="qt-ic" aria-hidden="true">${s.icon}</span>
+      <div class="qt-main"><div class="qt-name"><b>${s.zh}</b><small>${s.qt}題・${s.en}</small>${tag}</div>
+        <div class="qt-bar" role="img" aria-label="答對 ${b.pct ?? 0}%"><i class="${c}" style="width:${b.pct ?? 0}%"></i></div>
+        ${b.last.length ? `<div class="qt-last">最近 ${b.last.length} 題 ${b.last.map(g=>`<span class="${g?"ok":"no"}">${g?"✓":"✗"}</span>`).join("")}</div>` : `<div class="qt-last">還沒做過這種題型</div>`}</div>
+      <div class="qt-num"><b>${b.pct == null ? "—" : b.pct + "%"}</b><small>${b.ok} / ${b.n} 題</small></div>
+      <a class="qt-go" href="#/reading/types/${s.key}" title="${s.zh} 特訓">🎯 特訓</a>
+    </div>`; }).join("");
+  const lvChips = ["a","b","c"].filter(l=>st.lv[l][0]).map(l=>{ const [n, ok] = st.lv[l], p = Math.round(ok/n*100);
+    return `<span class="qt-lv ${rdQtCls(p)}">${RD_LV_ZH[l]}　<b>${p}%</b>（${ok} / ${n}）</span>`; }).join("");
+  app.innerHTML = `<div class="view">${head}
+    <div class="qt-sum"><div class="qt-big"><b>${st.pct}%</b><small>整體答對率<br>共 ${st.n} 題</small></div><div class="qt-lvs">${lvChips}</div></div>
+    ${weakBox}
+    <h2 class="qt-h2">各題型答對率 <small>由弱到強</small></h2>
+    <div class="qt-list">${rows}</div>
+    <p class="qt-note">${CLOUD.on && CLOUD.user ? "紀錄會跟著帳號同步，老師在後台「📊 全班統計」也看得到。" : "目前沒有登入，紀錄只存在這台裝置；登入後會跟著帳號同步。"}</p>
+  </div>`;
+}
+/* 🎯 弱點特訓：同一題型、還沒做過的題目，最多 5 題（每篇最多 1 題），附上證據所在的段落（主旨、篇章、語氣、素養題附全文） */
+let QD = null;
+const RD_QD_FULL = new Set(["main","signal","tone","apply"]);
+function rdArtOpen(r){ const d = r.day || (typeof rdFeatMonday === "function" && rdFeatMonday(r)) || r.date; return !d || rdOpen(d); }
+function rdQdLevel(){ const c = {a:0, b:0, c:0}; Object.keys(store.data.rdq || {}).forEach(k=>{ const l = k.split("|")[1]; if(l in c) c[l]++; });
+  const top = Object.keys(c).sort((a,b)=>c[b]-c[a])[0]; return c[top] ? top : (RD_LEVEL || "a"); }
+function rdQdStart(key, lvKey){
+  const s = RD_QT.find(x=>x.key===key); if(!s){ location.hash = "#/reading/types"; return; }
+  const lv = lvKey || (QD && QD.key === key && QD.lv) || rdQdLevel(), hash = location.hash;
+  QD = {key, lv, items:null, i:0, pick:null, ok:0, err:false};
+  rdQdPaint();
+  const done = store.data.rdq || {}, arts = READINGS.filter(rdArtOpen);
+  const months = [...new Set(arts.map(rdMonth))].sort(()=>Math.random()-.5);
+  const cand = [], seen = new Set();
+  const collect = ()=>arts.forEach(r=>{ if(seen.has(r.id) || !r.levels || !r.levels[lv]) return; seen.add(r.id);
+    const rec = done[r.id + "|" + lv] || {}, qs = r.levels[lv].q.map((q,qi)=>({q,qi})).filter(({q,qi})=>!rec[qi] && rdSkillOfQ(q) === s);
+    if(qs.length){ const pick = qs[Math.floor(Math.random()*qs.length)]; cand.push({id:r.id, qi:pick.qi}); } });
+  const cur = QD;
+  (async ()=>{ collect();
+    for(const m of months){ if(cand.length >= 12) break;
+      const r0 = arts.find(r=>rdMonth(r)===m && !r.levels); if(!r0) continue;
+      await rdEnsure(r0); collect(); if(QD !== cur) return; }
+  })().then(()=>{ if(QD !== cur || location.hash !== hash) return;
+      cur.items = cand.sort(()=>Math.random()-.5).slice(0, 5); rdQdPaint(); })
+    .catch(()=>{ if(QD !== cur || location.hash !== hash) return; cur.err = true; rdQdPaint(); });
+}
+function rdQdAnswer(oi){ const it = QD && QD.items && QD.items[QD.i]; if(!it || QD.pick != null) return;
+  const q = READINGS.find(r=>r.id===it.id).levels[QD.lv].q[it.qi];
+  QD.pick = oi; if(oi === q.a) QD.ok++; rdQtRecord(it.id, QD.lv, it.qi, oi === q.a); rdQdPaint(); }
+function rdQdNext(){ if(!QD) return; QD.i++; QD.pick = null; rdQdPaint(); window.scrollTo({top:0, behavior:"instant"}); }
+function rdQdPaint(){
+  const s = RD_QT.find(x=>x.key===QD.key), LET = "ABCD";
+  const lvBtns = ["a","b","c"].map(l=>`<button class="rd-tab ${QD.lv===l?"on":""}" onclick="rdQdStart('${QD.key}','${l}')">${RD_LV_ZH[l]}</button>`).join("");
+  const top = `<div class="crumb"><a href="#/reading">每週閱讀</a> › <a href="#/reading/types">我的題型分析</a> › ${s.zh} 特訓</div>
+    <div class="eyebrow">Skill drill · 題型特訓</div>
+    <h1 class="display">${s.icon} ${s.zh} 特訓<span class="zh-term-lg">${s.en}</span></h1>
+    <div class="qd-tip"><b>💡 ${s.qt}題怎麼做</b>　${s.one}<ul>${s.steps.slice(0,3).map(x=>`<li>${x}</li>`).join("")}</ul></div>
+    <div class="rd-tabs qd-lv">${lvBtns}</div>`;
+  let body;
+  if(QD.err) body = `<div class="card qt-empty" role="alert">題目載入失敗，請確認網路後再試一次。<br><button class="btn btn-primary" style="margin-top:10px" onclick="rdQdStart('${QD.key}','${QD.lv}')">重試</button></div>`;
+  else if(!QD.items) body = `<p class="tc-loading" role="status">挑選題目中… Loading questions…</p>`;
+  else if(!QD.items.length) body = `<div class="card qt-empty">這個難度的「${s.zh}」題你都做過了！換個難度試試，或等新的文章上架。<br><a class="btn btn-ghost" style="margin-top:10px" href="#/reading/types">← 回題型分析</a></div>`;
+  else if(QD.i >= QD.items.length){ const n = QD.items.length;
+    body = `<div class="card qd-end"><div class="qd-end-n">${QD.ok} / ${n}</div>
+      <p>${QD.ok === n ? "全對！這種題型你已經掌握了 🎉" : QD.ok >= n*0.6 ? "不錯！錯的題目再看一次解析和證據句。" : "再接再厲：答題前先照上面的步驟找證據，再選答案。"}</p>
+      <div class="qt-weak-btns"><button class="btn btn-primary" onclick="rdQdStart('${QD.key}','${QD.lv}')">再練 5 題 ↻</button><a class="btn btn-ghost" href="#/reading/types">看我的題型分析</a></div></div>`; }
+  else {
+    const it = QD.items[QD.i], r = READINGS.find(x=>x.id===it.id), lv = r.levels[QD.lv], q = lv.q[it.qi], shown = QD.pick != null;
+    const lines = rdEvLines(lv), hits = rdEvHits(lv, q), paras = new Set();
+    if(RD_QD_FULL.has(QD.key) || !hits.size) lv.text.forEach((p,i)=>paras.add(i)); else hits.forEach(li=>paras.add(lines[li].pi));
+    const passage = [...paras].sort((a,b)=>a-b).map(pi=>`<p class="rd-p"><span class="rd-pn">${pi+1}</span>${
+      lines.map((l,li)=>l.pi === pi ? `<span class="rg-line${shown && hits.has(li) ? " rd-ev-hit" : ""}">${shown && hits.has(li) ? `<span class="rd-ev-tag st-tag">證據</span>` : ""}${esc(l.t)} </span>` : "").join("")}</p>`).join("");
+    const opts = q.opts.map((o,oi)=>{ let cls = "rd-opt";
+      if(shown){ if(oi === q.a) cls += " right"; else if(QD.pick === oi) cls += " wrong"; }
+      return `<button class="${cls}" ${shown ? "disabled" : ""} onclick="rdQdAnswer(${oi})"><span class="rd-let">${LET[oi]}</span>${o}</button>`; }).join("");
+    body = `<div class="qd-prog">第 ${QD.i+1} / ${QD.items.length} 題　答對 ${QD.ok}</div>
+      <div class="card qd-src"><div class="qd-src-h">📰 <a href="#/reading/${r.id}">${esc(lv.title || r.topic)}</a><small>${paras.size === lv.text.length ? "全文" : "第 " + [...paras].sort((a,b)=>a-b).map(x=>x+1).join("、") + " 段"}・${lv.cefr}</small></div>${passage}</div>
+      <div class="rd-q"><div class="rd-q-h"><span class="rd-qt">${q.t}</span><span class="rd-qn">${QD.i+1}</span></div>
+        <div class="rd-q-text">${q.q}</div><div class="rd-opts">${opts}</div>
+        ${shown ? `<div class="rd-why ${QD.pick===q.a?"ok":"no"}">${QD.pick===q.a?"✓ 答對了！":"✗ 正確答案："+LET[q.a]}　${q.why}</div>` : ""}</div>
+      ${shown ? `<div class="rd-cta"><button class="btn btn-primary" onclick="rdQdNext()">${QD.i+1 < QD.items.length ? "下一題 →" : "看結果 →"}</button></div>` : ""}`;
+  }
+  app.innerHTML = `<div class="view qd">${top}${body}</div>`;
+}
+/* 老師後台「📊 全班統計」：每位學生各題型答對率（第一次作答） */
+function tcQtBody(students, progById){
+  const rows = students.map(p=>({p, st: rdQtStats(((progById[p.id] || {}).data || {}).rdq)})).filter(x=>x.st.n);
+  if(!rows.length) return `<div class="card tc-qt"><h3>📊 閱讀題型答對率</h3><p class="tc-sub">還沒有學生做過每週閱讀測驗。學生按「對答案」後，這裡會顯示每種題型（主旨、細節、推論…）的答對率。</p></div>`;
+  const tot = {}; RD_QT.forEach(s=>tot[s.key] = [0,0]);
+  rows.forEach(({st})=>RD_QT.forEach(s=>{ tot[s.key][0] += st.by[s.key].n; tot[s.key][1] += st.by[s.key].ok; }));
+  const cell = (n, ok)=>{ if(!n) return `<td class="qt-c na">—</td>`; const p = Math.round(ok/n*100); return `<td class="qt-c ${rdQtCls(p)}" title="${ok} / ${n} 題">${p}%<small>${n}</small></td>`; };
+  const classWeak = RD_QT.filter(s=>tot[s.key][0] >= 5).sort((a,b)=>tot[a.key][1]/tot[a.key][0] - tot[b.key][1]/tot[b.key][0])[0];
+  return `<div class="card tc-qt"><h3>📊 閱讀題型答對率 <span class="tc-sub">每週閱讀測驗・只算第一次作答（${rows.length} 位學生有紀錄）</span></h3>
+    ${classWeak ? `<p class="tc-qt-weak">全班最需要加強：<b>${classWeak.icon} ${classWeak.zh}</b>（${classWeak.qt}題，答對 ${Math.round(tot[classWeak.key][1]/tot[classWeak.key][0]*100)}%）。可帶全班看 <a href="#/reading/skills/${classWeak.key}">這個技巧的例句</a>，再讓學生做「🎯 特訓」。</p>` : ""}
+    <div class="tc-qt-wrap"><table class="tc-qt-tab"><thead><tr><th>學生</th><th>整體</th>${RD_QT.map(s=>`<th title="${s.en}">${s.icon}<br>${s.qt}</th>`).join("")}<th>最弱</th></tr></thead>
+    <tbody><tr class="avg"><td>全班</td>${cell(rows.reduce((a,x)=>a+x.st.n,0), rows.reduce((a,x)=>a+x.st.ok,0))}${RD_QT.map(s=>cell(tot[s.key][0], tot[s.key][1])).join("")}<td>${classWeak ? classWeak.qt : "—"}</td></tr>
+    ${rows.map(({p, st})=>`<tr><td>${esc(p.name || p.email || "")}</td>${cell(st.n, st.ok)}${RD_QT.map(s=>cell(st.by[s.key].n, st.by[s.key].ok)).join("")}<td>${st.weak.length ? st.weak.map(s=>s.qt).join("、") : "—"}</td></tr>`).join("")}</tbody></table></div>
+    <p class="tc-sub">數字是答對率，小字是作答題數；某題型少於 3 題時不列入「最弱」。紅：低於 50%，黃：50–69%，綠：70% 以上。</p></div>`;
 }
 /* 文章裡的單字（粗體＋點我看中文）和片語底線：可以關掉，讓學生讀乾淨的原文 */
 let RD_MARKS = (()=>{ try{ return localStorage.getItem("eci-rd-marks")!=="off"; }catch(e){ return true; } })();
@@ -17351,7 +17553,8 @@ function renderReading(id, keepScroll){
         const tried = lv.q.map((q,i)=>i).filter(i=>RD_EVSEL[i]!=null && (lv.q[i].ev||[]).length);
         return tried.length ? `<small>📍 根據找對 ${tried.filter(i=>rdEvHits(lv, lv.q[i]).has(RD_EVSEL[i])).length} / ${tried.length} 題</small>` : "";
       })()}</div>
-       <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>`
+       <button class="btn btn-ghost" onclick="rdReset()">再做一次 ↻</button>
+       <a class="btn btn-ghost" href="#/reading/types">📊 我的題型分析</a>`
     : `<button class="btn btn-primary" ${done<total?"disabled":""} onclick="rdCheck()">${done<total?`還有 ${total-done} 題未作答`:"對答案 Check answers →"}</button>`;
   const speakBtn = `<button class="btn btn-ghost" onclick="rdPlayFollow('${r.id}','${RD_LEVEL}')">🔊 朗讀全文</button><button class="btn btn-ghost" onclick="tts.stop()">⏹ 停止</button>`;
   /* Step 1 先背單字片語（見 rdStartReading） */
@@ -21233,7 +21436,7 @@ function paintTeacher(){
     body = `<div class="tc-stats">
       ${[["班級人數 Students",n],["近7天活躍 Active",activeN],["平均完成單元 Avg units",avgDone],["平均 XP",avgXp],["作業數 Assignments",TDATA.assignments.length],["總繳交數 Submissions",totalSubs]]
         .map(([l,v])=>`<div class="card tc-stat"><div class="n">${v}</div><div class="l">${l}</div></div>`).join("")}
-    </div>`;
+    </div>${tcQtBody(students, progById)}`;
   }
 
   else if(TTAB==="methods"){
