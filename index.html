@@ -1228,6 +1228,10 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .qt-num{text-align:right;min-width:64px}.qt-num b{display:block;font:800 18px var(--sans);color:var(--navy)}.qt-num small{font-size:12px;color:var(--muted)}
 .qt-go{font:600 13px var(--sans);white-space:nowrap;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;text-decoration:none}
 .qt-note{font-size:12.5px;color:var(--muted);margin-top:14px}
+.qt-empty-sm{max-width:none;margin:8px 0;font-size:14px}
+a.qt-lv{text-decoration:none;color:inherit}
+.qt-gps{margin:6px 0;font-size:13.5px;line-height:2}.qt-gps-solo{background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;margin-top:10px}
+.qt-gp{display:inline-block;background:#FBEDE8;border:1px solid #EBC3B8;border-radius:999px;padding:1px 10px;margin:0 6px 4px 0;font-size:13px;line-height:1.7}.qt-gp small{color:var(--muted);margin-left:5px;font-size:11px}
 @media (max-width:560px){.qt-row{flex-wrap:wrap}.qt-main{flex-basis:calc(100% - 50px)}.qt-num{text-align:left;margin-left:44px}}
 .qd-tip{background:#EEF6F4;border:1.5px solid #BFDDD5;border-radius:14px;padding:12px 16px;margin:12px 0;font-size:14px;line-height:1.7}.qd-tip b{color:#2F6F63}
 .qd-lv{margin:8px 0 14px}
@@ -16200,9 +16204,11 @@ function renderReadingTypes(key){
   const head = `<div class="crumb"><a href="#/reading">每週閱讀</a> › 我的題型分析</div>
     <div class="eyebrow">Reading report · 閱讀題型分析</div>
     <h1 class="display">📊 我的閱讀弱點<span class="zh-term-lg">Question Types</span></h1>
-    <p class="lede">每篇閱讀測驗的題目都有題型（主旨、細節、推論…）。這裡統計你<b>第一次作答</b>每種題型的答對率，找出最需要加強的地方，再用「🎯 特訓」專練那一種題型。重做同一份測驗不會改變分數。</p>`;
+    <p class="lede">每篇閱讀測驗的題目都有題型（主旨、細節、推論…），每月複習卷則有學測大題（聽力、詞彙、文法、綜合測驗…）。這裡統計你<b>第一次作答</b>的答對率，找出最需要加強的地方，再用「🎯 特訓」專練那一種題型。重做同一份測驗不會改變分數。</p>`;
+  mrTypesPrep();
   if(!st.n){ app.innerHTML = `<div class="view">${head}
-    <div class="card qt-empty">還沒有作答紀錄。<br>到 <a href="#/reading">每週閱讀</a> 讀一篇文章、做完測驗按「對答案」，這裡就會出現你的題型分析。</div></div>`; return; }
+    <div class="card qt-empty">還沒有每週閱讀的作答紀錄。<br>到 <a href="#/reading">每週閱讀</a> 讀一篇文章、做完測驗按「對答案」，這裡就會出現你的題型分析。</div>
+    ${mrTypesHTML()}</div>`; return; }
   const weakBox = st.weak.length ? st.weak.map((s,i)=>{ const b = by[s.key];
       return `<div class="qt-weak">
         <div class="qt-weak-h">${i ? "🔸 其次" : "🔻 最需要加強"}：<b>${s.icon} ${s.zh}</b>（${s.qt}題，答對 ${b.pct}%，${b.ok} / ${b.n} 題）</div>
@@ -16228,6 +16234,7 @@ function renderReadingTypes(key){
     ${weakBox}
     <h2 class="qt-h2">各題型答對率 <small>由弱到強</small></h2>
     <div class="qt-list">${rows}</div>
+    ${mrTypesHTML()}
     <p class="qt-note">${CLOUD.on && CLOUD.user ? "紀錄會跟著帳號同步，老師在後台「📊 全班統計」也看得到。" : "目前沒有登入，紀錄只存在這台裝置；登入後會跟著帳號同步。"}</p>
   </div>`;
 }
@@ -17281,12 +17288,134 @@ function mrToggle(n, oi){ if(!MR || MR.done) return; const s = new Set(MR.ans[n]
 function mrSubmit(){
   const items = mrAllItems(MR.d), left = items.filter(x=>!mrAnswered(MR.ans[x.n])).length;
   if(left && !confirm(`還有 ${left} 題沒作答，確定要交卷嗎？`)) return;
-  MR.done = true; mrSave(); renderReview(MR.m);
+  MR.done = true; mrSave(); mrRecord(MR.m, MR.d, MR.ans); renderReview(MR.m);
   const sc = mrScore(); toast(`自動批改：${sc.right} / ${sc.total} 題`);
   document.querySelector(".mr-score")?.scrollIntoView({behavior:"smooth", block:"center"});
 }
 function mrReset(){ if(!confirm("清除這份複習卷的所有作答，重新開始？")) return; MR.ans = {}; MR.done = false; mrSave(); renderReview(MR.m); window.scrollTo(0,0); }
 
+/* 📝 每月複習卷也算進題型分析（學測大題）：交卷時把每題對錯記在 store.data.rdm[月] = { 題號: "大題key,1/0,日序" }，
+   只記第一次交卷；簡答、翻譯不自動批改，不列入。這個功能上線前就交過卷的（localStorage eci-mr-<月> 已交卷），
+   打開分析頁時會補記。文法題答錯的文法重點（item.pt）不存進紀錄，分析頁需要時再讀複習卷檔案。 */
+const MR_QT = [
+  {key:"listen", icon:"🎧", zh:"聽力測驗", en:"Listening", one:"先看選項猜會聽到什麼；第二部分先讀題目，抓住問的是誰、什麼時候、為什麼。"},
+  {key:"vocab", icon:"🔤", zh:"詞彙題", en:"Vocabulary", one:"先看空格前後的搭配詞和需要的詞性，再用整句的意思刪掉不合的選項。"},
+  {key:"gram", icon:"🧱", zh:"文法選擇", en:"Grammar", one:"先找出主詞和動詞，判斷時態、主被動和子句結構；下面列出的錯題文法點要回頭複習。"},
+  {key:"cloze", icon:"🧩", zh:"綜合測驗", en:"Cloze", one:"每一格都要讀前後句：轉折、因果、代名詞常常是線索，不能只看那一格。"},
+  {key:"bank", icon:"🗂️", zh:"文意選填", en:"Word Bank", one:"先判斷每一格需要的詞性（名詞、動詞、形容詞…），把選項按詞性分組再刪去。"},
+  {key:"struct", icon:"🧭", zh:"篇章結構", en:"Discourse Structure", one:"看空格前後句的連接詞和代名詞，選出能把上下文接起來的那一句。", sk:"signal"},
+  {key:"mixed", icon:"✍️", zh:"混合題", en:"Mixed (fill / multi)", one:"抓題目的關鍵字回文章找段落；填充題的答案通常要照抄文章裡的字。"}
+];
+const MR_QT_KEYS = new Set(MR_QT.map(s=>s.key));
+function mrSecKey(s){ return s.type==="mcq" ? (/文法|grammar/i.test(s.title||"") ? "gram" : "vocab") : s.type; }
+function mrItemKinds(d){   // 題號 → {key, pt}
+  const out = {};
+  d.sections.forEach(s=>{ const key = mrSecKey(s); if(!MR_QT_KEYS.has(key)) return;
+    if(s.type==="mcq") s.items.forEach(it=>{ out[it.n] = {key, pt:it.pt}; });
+    else if(s.type==="listen") s.parts.forEach(pt=>pt.items.forEach(it=>{ out[it.n] = {key}; }));
+    else if(s.type==="cloze") s.passages.forEach(p=>p.items.forEach(it=>{ out[it.n] = {key}; }));
+    else if(s.type==="bank") s.passages.forEach(p=>p.ns.forEach(n=>{ out[n] = {key}; }));
+    else if(s.type==="struct") s.ns.forEach(n=>{ out[n] = {key}; });
+    else if(s.type==="mixed") s.items.forEach(it=>{ if(it.t!=="short") out[it.n] = {key}; });
+  });
+  return out;
+}
+function mrRecord(m, d, ans){
+  const all = store.data.rdm = store.data.rdm || {};
+  if(all[m] && Object.keys(all[m]).length) return false;   // 已經記過第一次交卷
+  const kinds = mrItemKinds(d), t = rdDayNum(), rec = {};
+  mrAllItems(d).forEach(x=>{ const k = kinds[x.n]; if(!k) return; const ok = x.ok((ans||{})[x.n]); if(ok == null) return;
+    rec[x.n] = k.key + "," + (ok ? 1 : 0) + "," + t; });
+  if(!Object.keys(rec).length) return false;
+  all[m] = rec; store.save(); return true;
+}
+const MR_DATA = {};
+function mrFetch(m){
+  const meta = MR_LIST.find(x=>x.m===m); if(!meta) return Promise.reject(new Error("no review " + m));
+  if(MR && MR.m===m && MR.d) return Promise.resolve(MR.d);
+  return MR_DATA[m] || (MR_DATA[m] = fetch(`reviews/${m}.json?v=${meta.v}`)
+    .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d=>{ mrIndex(d); return d; })
+    .catch(e=>{ delete MR_DATA[m]; throw e; }));
+}
+function rdmStats(rdm){
+  const by = {}, months = []; let n = 0, ok = 0;
+  MR_QT.forEach(s=>by[s.key] = {n:0, ok:0, last:[]});
+  const seq = [];
+  if(rdm && typeof rdm === "object") Object.keys(rdm).filter(m=>/^\d{4}-\d{2}$/.test(m)).sort().forEach(m=>{
+    const rec = rdm[m]; if(!rec || typeof rec !== "object") return; let mn = 0, mok = 0;
+    Object.keys(rec).forEach(i=>{ const x = typeof rec[i] === "string" ? rec[i].split(",") : null;
+      if(!x || !MR_QT_KEYS.has(x[0])) return; const good = Number(x[1]) === 1 ? 1 : 0;
+      by[x[0]].n++; by[x[0]].ok += good; mn++; mok += good; seq.push([m, Number(x[2]) || 0, x[0], good]); });
+    if(mn){ months.push({m, n:mn, ok:mok}); n += mn; ok += mok; }
+  });
+  seq.forEach(([,,key,good])=>by[key].last.push(good));
+  MR_QT.forEach(s=>{ const b = by[s.key]; b.pct = b.n ? Math.round(b.ok/b.n*100) : null; b.last = b.last.slice(-5); });
+  const ranked = MR_QT.filter(s=>by[s.key].n >= 3).sort((a,b)=>by[a.key].pct - by[b.key].pct || by[b.key].n - by[a.key].n);
+  return {by, months, n, ok, pct: n ? Math.round(ok/n*100) : null, weak: ranked.filter(s=>by[s.key].pct < 70).slice(0, 2), strong: ranked.length > 1 ? ranked.at(-1) : null};
+}
+/* 分析頁打開時：補記以前交過的卷；讀出文法錯題的文法點。都好了再重畫一次（只重畫一次，不會一直重抓） */
+let MR_GRAM = {};   // 月 → [文法點…]（答錯的）
+const MR_TRIED = new Set();   // 這次開網頁已經讀過（或讀失敗）的月份，不重抓，避免一直重畫
+function mrTypesPrep(){
+  const rdm = store.data.rdm || {}, need = [];
+  MR_LIST.forEach(x=>{ if(MR_TRIED.has(x.m)) return;
+    if(!(rdm[x.m] && Object.keys(rdm[x.m]).length)){ const s = mrLoad(x.m); if(s.done) need.push([x.m, "fill", s.ans]); }
+    else if(!MR_GRAM[x.m] && Object.values(rdm[x.m]).some(v=>typeof v === "string" && v.startsWith("gram,0"))) need.push([x.m, "gram"]);
+  });
+  if(!need.length) return;
+  need.forEach(([m])=>MR_TRIED.add(m));
+  const hash = location.hash;
+  Promise.all(need.map(([m, what, ans])=>mrFetch(m).then(d=>{
+    if(what === "fill") mrRecord(m, d, ans);
+    const rec = (store.data.rdm || {})[m] || {}, kinds = mrItemKinds(d);
+    MR_GRAM[m] = Object.keys(rec).filter(n=>String(rec[n]).startsWith("gram,0") && kinds[n] && kinds[n].pt).map(n=>kinds[n].pt);
+  }).catch(()=>{ MR_GRAM[m] = MR_GRAM[m] || []; })))
+    .then(()=>{ if(location.hash === hash) renderReadingTypes(); });
+}
+function mrTypesHTML(){
+  const st = rdmStats(store.data.rdm), by = st.by;
+  if(!st.n) return `<h2 class="qt-h2">📝 每月複習卷・學測題型</h2>
+    <div class="card qt-empty qt-empty-sm">還沒有交過複習卷。到 <a href="#/reading">每週閱讀</a> 打開「📝 每月複習卷」，交卷後這裡會依大題（聽力、詞彙、文法、綜合測驗…）統計答對率。</div>`;
+  const label = m => (MR_LIST.find(x=>x.m===m) || {label:m}).label, last = st.months.at(-1).m;
+  const monChips = st.months.map(x=>{ const p = Math.round(x.ok/x.n*100);
+    return `<a class="qt-lv ${rdQtCls(p)}" href="#/review/${x.m}">${label(x.m)}複習卷　<b>${p}%</b>（${x.ok} / ${x.n}）</a>`; }).join("");
+  const gram = Object.keys(MR_GRAM).sort().reverse().flatMap(m=>(MR_GRAM[m]||[]).map(pt=>`<span class="qt-gp">${esc(pt)}<small>${label(m)}</small></span>`));
+  const weakBox = st.weak.map((s,i)=>{ const b = by[s.key];
+    return `<div class="qt-weak"><div class="qt-weak-h">${i ? "🔸 其次" : "🔻 複習卷最需要加強"}：<b>${s.icon} ${s.zh}</b>（答對 ${b.pct}%，${b.ok} / ${b.n} 題）</div>
+      <p>${s.one}</p>
+      ${s.key === "gram" && gram.length ? `<div class="qt-gps"><b>答錯的文法點：</b>${gram.join("")}</div>` : ""}
+      <div class="qt-weak-btns"><a class="btn btn-primary" href="#/review/${last}">回 ${label(last)}複習卷看詳解</a>${s.sk ? `<a class="btn btn-ghost" href="#/reading/types/${s.sk}">🎯 用每週閱讀的篇章題特訓</a>` : ""}</div></div>`; }).join("");
+  const rows = MR_QT.slice().sort((a,b)=>(by[a.key].pct ?? 101) - (by[b.key].pct ?? 101)).map(s=>{ const b = by[s.key], c = rdQtCls(b.pct);
+    const tag = st.weak.includes(s) ? `<span class="qt-tag lo">弱點</span>` : b.n >= 3 && b.pct < 70 ? `<span class="qt-tag mid">待加強</span>` : st.strong === s && b.pct >= 70 ? `<span class="qt-tag hi">強項</span>` : b.n && b.n < 3 ? `<span class="qt-tag na">題數少</span>` : "";
+    return `<div class="qt-row ${c}">
+      <span class="qt-ic" aria-hidden="true">${s.icon}</span>
+      <div class="qt-main"><div class="qt-name"><b>${s.zh}</b><small>${s.en}</small>${tag}</div>
+        <div class="qt-bar" role="img" aria-label="答對 ${b.pct ?? 0}%"><i class="${c}" style="width:${b.pct ?? 0}%"></i></div>
+        ${b.last.length ? `<div class="qt-last">最近 ${b.last.length} 題 ${b.last.map(g=>`<span class="${g?"ok":"no"}">${g?"✓":"✗"}</span>`).join("")}</div>` : `<div class="qt-last">還沒做過這個大題</div>`}</div>
+      <div class="qt-num"><b>${b.pct == null ? "—" : b.pct + "%"}</b><small>${b.ok} / ${b.n} 題</small></div>
+      <a class="qt-go" href="#/review/${last}" title="回複習卷看詳解">📝 詳解</a>
+    </div>`; }).join("");
+  return `<h2 class="qt-h2">📝 每月複習卷・學測題型 <small>只算第一次交卷；簡答、翻譯不自動批改，不列入</small></h2>
+    <div class="qt-sum"><div class="qt-big"><b>${st.pct}%</b><small>複習卷答對率<br>共 ${st.n} 題</small></div><div class="qt-lvs">${monChips}</div></div>
+    ${weakBox}
+    <div class="qt-list">${rows}</div>
+    ${gram.length && !st.weak.some(s=>s.key === "gram") ? `<div class="qt-gps qt-gps-solo"><b>🧱 文法題答錯的文法點：</b>${gram.join("")}</div>` : ""}`;
+}
+/* 老師後台：每位學生複習卷各大題答對率 */
+function tcMrBody(students, progById){
+  const rows = students.map(p=>({p, st: rdmStats(((progById[p.id] || {}).data || {}).rdm)})).filter(x=>x.st.n);
+  if(!rows.length) return `<div class="card tc-qt"><h3>📝 複習卷大題答對率</h3><p class="tc-sub">還沒有學生交過每月複習卷。學生交卷後，這裡會顯示聽力、詞彙、文法、綜合測驗、文意選填、篇章結構、混合題的答對率。</p></div>`;
+  const tot = {}; MR_QT.forEach(s=>tot[s.key] = [0,0]);
+  rows.forEach(({st})=>MR_QT.forEach(s=>{ tot[s.key][0] += st.by[s.key].n; tot[s.key][1] += st.by[s.key].ok; }));
+  const cell = (n, ok)=>{ if(!n) return `<td class="qt-c na">—</td>`; const p = Math.round(ok/n*100); return `<td class="qt-c ${rdQtCls(p)}" title="${ok} / ${n} 題">${p}%<small>${n}</small></td>`; };
+  const classWeak = MR_QT.filter(s=>tot[s.key][0] >= 5).sort((a,b)=>tot[a.key][1]/tot[a.key][0] - tot[b.key][1]/tot[b.key][0])[0];
+  return `<div class="card tc-qt"><h3>📝 複習卷大題答對率 <span class="tc-sub">每月複習卷・只算第一次交卷，簡答與翻譯不列入（${rows.length} 位學生有紀錄）</span></h3>
+    ${classWeak ? `<p class="tc-qt-weak">全班最需要加強：<b>${classWeak.icon} ${classWeak.zh}</b>（答對 ${Math.round(tot[classWeak.key][1]/tot[classWeak.key][0]*100)}%）。</p>` : ""}
+    <div class="tc-qt-wrap"><table class="tc-qt-tab"><thead><tr><th>學生</th><th>整體</th><th>交卷</th>${MR_QT.map(s=>`<th title="${s.en}">${s.icon}<br>${s.zh}</th>`).join("")}<th>最弱</th></tr></thead>
+    <tbody><tr class="avg"><td>全班</td>${cell(rows.reduce((a,x)=>a+x.st.n,0), rows.reduce((a,x)=>a+x.st.ok,0))}<td>—</td>${MR_QT.map(s=>cell(tot[s.key][0], tot[s.key][1])).join("")}<td>${classWeak ? classWeak.zh : "—"}</td></tr>
+    ${rows.map(({p, st})=>`<tr><td>${esc(p.name || p.email || "")}</td>${cell(st.n, st.ok)}<td>${st.months.length} 份</td>${MR_QT.map(s=>cell(st.by[s.key].n, st.by[s.key].ok)).join("")}<td>${st.weak.length ? st.weak.map(s=>s.zh).join("、") : "—"}</td></tr>`).join("")}</tbody></table></div></div>`;
+}
 /* 列印版（學生版／教師版），放進每週閱讀的列印預覽 */
 function mrSheetHTML(d){
   /* 學生版只印題目；勾「顯示解答（教師版）」後，每題下方出現詳解（答案＋解析＋中譯）、每篇短文附全文中譯，最後一頁是答案速查表 */
@@ -21436,7 +21565,7 @@ function paintTeacher(){
     body = `<div class="tc-stats">
       ${[["班級人數 Students",n],["近7天活躍 Active",activeN],["平均完成單元 Avg units",avgDone],["平均 XP",avgXp],["作業數 Assignments",TDATA.assignments.length],["總繳交數 Submissions",totalSubs]]
         .map(([l,v])=>`<div class="card tc-stat"><div class="n">${v}</div><div class="l">${l}</div></div>`).join("")}
-    </div>${tcQtBody(students, progById)}`;
+    </div>${tcQtBody(students, progById)}${tcMrBody(students, progById)}`;
   }
 
   else if(TTAB==="methods"){
