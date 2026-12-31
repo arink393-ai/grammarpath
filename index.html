@@ -908,6 +908,38 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rdsv-chip{font-weight:800;padding:2px 10px;border-radius:99px;white-space:nowrap}
 .rdsv-chip.s{background:#D3E3FF;color:#1E3A8A;box-shadow:inset 0 -2px 0 #1D4ED8}
 .rdsv-chip.v{background:#FFD6D6;color:#991B1B;box-shadow:inset 0 -2px 0 #DC2626}
+.rd-cr-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 12px;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);font-size:13px;line-height:1.55}
+.rd-cr-legend small{flex:1 1 100%;color:var(--muted)}
+.rd-cr-legend .cr-score{font-weight:800;color:#9D174D;margin-left:auto}
+.cx{border-radius:4px;padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone;cursor:pointer}
+.cx[data-l]::before{content:attr(data-l);display:inline-block;font:700 9.5px/1.45 var(--sans);color:#fff;border-radius:4px;padding:0 3px;margin-right:2px;vertical-align:2px;letter-spacing:.5px}
+.cx-chip{font:700 12px var(--sans);padding:1px 8px;border-radius:99px;white-space:nowrap;color:#fff}
+.cx-t{background:#FDE7D3;box-shadow:inset 0 -2px 0 #C2410C}.cx-t::before,.cx-chip.cx-t{background:#C2410C!important}
+.cx-c{background:#D9F2E3;box-shadow:inset 0 -2px 0 #15803D}.cx-c::before,.cx-chip.cx-c{background:#15803D!important}
+.cx-a{background:#CFF1EF;box-shadow:inset 0 -2px 0 #0F766E}.cx-a::before,.cx-chip.cx-a{background:#0F766E!important}
+.cx-e{background:#FBF0B8;box-shadow:inset 0 -2px 0 #A16207}.cx-e::before,.cx-chip.cx-e{background:#A16207!important}
+.cx-s{background:#EBE1F8;box-shadow:inset 0 -2px 0 #7E22CE}.cx-s::before,.cx-chip.cx-s{background:#7E22CE!important}
+.cx-f{background:#E2E8F0;box-shadow:inset 0 -2px 0 #475569}.cx-f::before,.cx-chip.cx-f{background:#475569!important}
+.cx-z{background:#F0E4D4;box-shadow:inset 0 -2px 0 #7C4A1E}.cx-z::before,.cx-chip.cx-z{background:#7C4A1E!important}
+.cx-chip.cx-t,.cx-chip.cx-c,.cx-chip.cx-a,.cx-chip.cx-e,.cx-chip.cx-s,.cx-chip.cx-f,.cx-chip.cx-z{box-shadow:none}
+.cr-pr{color:#9D174D;font-weight:700;border-bottom:2px dotted #DB2777;cursor:pointer;border-radius:2px}
+.cr-pr:hover{background:#FCE7F3}
+.cr-pr[data-q]::after{content:"?";font:800 9px var(--sans);color:#DB2777;vertical-align:super;margin-left:1px}
+.cr-pr.ok{color:#166534;border-bottom:2px solid #16A34A}
+.cr-pr.shown{color:#475569;border-bottom:2px solid #94A3B8}
+.cr-pr[data-a]::after{content:attr(data-a);display:inline-block;font:700 10.5px/1.5 var(--sans);color:#166534;background:#DCFCE7;border-radius:6px;padding:0 5px;margin-left:3px;vertical-align:1px;max-width:22em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-pr.shown[data-a]::after{color:#334155;background:#E2E8F0}
+.cr-pr.pick{background:#FCE7F3;outline:2px solid #DB2777;outline-offset:1px}
+.cr-pr.foc{background:#DCFCE7}
+.cr-ant{background:#DCFCE7;box-shadow:inset 0 -2px 0 #16A34A;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.rd-cr-picking .rd-p [data-rg-word]{cursor:pointer;border-radius:3px}
+.rd-cr-picking .rd-p [data-rg-word]:hover{background:#FCE7F3;box-shadow:inset 0 -2px 0 #DB2777}
+.rd-ev-banner .cr-no{flex:1 1 100%;color:#9A3412;font-weight:700}
+#rdCx{position:absolute;z-index:70;width:min(300px,calc(100vw - 24px));background:#fff;border:2px solid var(--line);border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.2);padding:11px 12px 10px;font:500 14px/1.55 var(--sans);color:var(--ink)}
+#rdCx .g-x{float:right;border:0;background:none;font-size:16px;cursor:pointer;color:var(--muted);line-height:1}
+#rdCx .cx-w{font-weight:800;font-size:16px;color:var(--navy);margin-right:6px}
+#rdCx .cx-d{margin-top:6px}#rdCx .cx-tip{margin-top:4px;font-size:12.5px;color:var(--muted)}
+@media print{.rd-cr-legend,#rdCx{display:none}}
 .rd-st-btn{font:700 13px var(--sans);color:var(--navy);background:var(--paper);border:1.5px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
 .rd-st-btn:hover,.rd-st-btn.on{border-color:#E8B46A;background:#FFF4E2}
 .rd-st{border:1.5px solid #F0DDBF;background:#FFFAF1;border-radius:12px;padding:11px 14px;margin:0 0 14px;font-size:14px;line-height:1.7}
@@ -13865,7 +13897,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=8df2eaf8", "2026-08": "readings/2026-08.json?v=6849a261", "2026-09": "readings/2026-09.json?v=22746e63", "2026-10": "readings/2026-10.json?v=de61e56c", "2026-11": "readings/2026-11.json?v=addf8ec2", "2026-12": "readings/2026-12.json?v=83f7b661", "2027-01": "readings/2027-01.json?v=356a2f76"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=2e0d7bde", "2026-08": "readings/2026-08.json?v=b67e09e7", "2026-09": "readings/2026-09.json?v=e7da99bd", "2026-10": "readings/2026-10.json?v=94bed963", "2026-11": "readings/2026-11.json?v=f16f7d44", "2026-12": "readings/2026-12.json?v=ccedad6c", "2027-01": "readings/2027-01.json?v=3d798a87"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -15580,7 +15612,7 @@ function rdReset(){ RD_ANS = {}; RD_SHOW = false; rdEvClear(); renderReading(rdC
 /* 📍 證據句：q.ev = [原文整句…]（tools/gen_ev.py）。RD_EVSEL[題]＝學生標的根據（全文第幾句，data-rg-line）；
    RD_EVPICK＝正在替哪一題標根據；RD_EVQ＝對完答案後正在看哪一題的證據。 */
 let RD_EVSEL = {}, RD_EVPICK = null, RD_EVQ = null;
-function rdEvClear(){ RD_EVSEL = {}; RD_EVPICK = null; RD_EVQ = null; RD_GUESS = {}; rdGuessClose(); RD_PCS = {}; RD_PCPICK = null; }
+function rdEvClear(){ RD_EVSEL = {}; RD_EVPICK = null; RD_EVQ = null; RD_GUESS = {}; rdGuessClose(); RD_PCS = {}; RD_PCPICK = null; RD_CRS = {}; RD_CRPICK = null; RD_CRFOC = null; RD_CRALL = false; rdCxClose(); }
 /* ✔ 每段小檢查（RD_PC 開關，記在 eci-rd-pc，預設開）。RD_PCS[段] = {open, pick 學生點的句子, tries, show 看答案, self "ok"/"stuck", zh, sv}；
    RD_PCPICK＝正在替第幾段找重點句。重點句＝lv.st 的主旨句（m）／主題句（t）／結論句（c）落在這段的那句。 */
 let RD_PC = (()=>{ try{ return localStorage.getItem("eci-rd-pc")!=="off"; }catch(e){ return true; } })();
@@ -15604,7 +15636,7 @@ function rdPcQs(lv, i){   // 證據句全部落在這段的題目（主旨題除
 }
 function rdPcSet(i, patch, scroll){ RD_PCS[i] = Object.assign({}, RD_PCS[i] || {}, patch); renderReading(rdCurId, true); if(scroll) rdEvScroll("#rd-pc-" + i); }
 function rdPcOpen(i){ const s = RD_PCS[i] || {}; rdPcSet(i, {open: !s.open}); }
-function rdPcPick(i){ RD_EVPICK = null; RD_PCPICK = i; renderReading(rdCurId, true); rdEvScroll('.rd-p[data-pi="' + i + '"]', true); }
+function rdPcPick(i){ RD_EVPICK = null; RD_CRPICK = null; RD_PCPICK = i; renderReading(rdCurId, true); rdEvScroll('.rd-p[data-pi="' + i + '"]', true); }
 function rdPcCancel(){ const i = RD_PCPICK; RD_PCPICK = null; renderReading(rdCurId, true); rdEvScroll("#rd-pc-" + i); }
 function rdPcSay(i){ const r = rdById(rdCurId), lv = r && r.levels[RD_LEVEL]; if(lv) speak(lv.text[i]); }
 if(!window.__rdPcClick){ window.__rdPcClick = true; document.addEventListener("click", e=>{
@@ -15710,7 +15742,7 @@ function rdGuessOpen(el){
 }
 if(!window.__rdChalClick){ window.__rdChalClick = true;
   document.addEventListener("click", e=>{
-    if(!RD_CHAL || RD_EVPICK != null || RD_PCPICK != null || !e.target.closest) return;
+    if(!RD_CHAL || RD_EVPICK != null || RD_PCPICK != null || RD_CRPICK != null || !e.target.closest) return;
     if(e.target.closest("#rdGuess")) return;
     const el = e.target.closest(".rd-article:not(.rd-plain) .rd-gw, .rd-article:not(.rd-plain) .rd-phm");
     if(!el){ rdGuessClose(); return; }
@@ -15726,7 +15758,7 @@ function rdEvHits(lv, q){
   return hit;
 }
 function rdEvScroll(sel, center){ const el = app.querySelector(sel); if(el) el.scrollIntoView({block: center ? "center" : "start", behavior:"smooth"}); }
-function rdEvPick(qi){ RD_EVQ = null; RD_PCPICK = null; RD_EVPICK = qi; renderReading(rdCurId, true); rdEvScroll(".rd-article"); }
+function rdEvPick(qi){ RD_EVQ = null; RD_PCPICK = null; RD_CRPICK = null; RD_EVPICK = qi; renderReading(rdCurId, true); rdEvScroll(".rd-article"); }
 function rdEvCancel(){ const qi = RD_EVPICK; RD_EVPICK = null; renderReading(rdCurId, true); rdEvScroll("#rdq-" + qi); }
 function rdEvShow(qi){ RD_EVPICK = null; RD_EVQ = RD_EVQ === qi ? null : qi; renderReading(rdCurId, true);
   if(RD_EVQ != null) rdEvScroll(".rd-ev-hit", true); else rdEvScroll("#rdq-" + qi); }
@@ -15847,6 +15879,146 @@ function rdSvApply(lv){
     });
   });
 }
+/* 🔗 指涉＆連接詞（RD_CR 開關，記在 eci-rd-cr）。資料 lv.cr = {h, c:["起-迄:類別 …"（一段一個）], r:[[段,起,迄,[[段,起,迄]…]]…]}，由 tools/gen_cr.py 產生。
+   連接詞依功能上色，點了看意思和讀法；代名詞（紫紅虛線）點了之後，再去文章裡點它指的字。
+   RD_CRS[第幾個代名詞] = {ok 找對, show 看答案, tries, last 上次點錯的字}；RD_CRPICK＝正在找的那個；RD_CRFOC＝正在看先行詞的那個；RD_CRALL＝全部顯示答案。 */
+let RD_CR = (()=>{ try{ return localStorage.getItem("eci-rd-cr")==="on"; }catch(e){ return false; } })();
+let RD_CRS = {}, RD_CRPICK = null, RD_CRFOC = null, RD_CRALL = false;
+const CX_K = {
+  t:["轉折", "前後意思相反或出乎意料", "讀到這裡要「轉彎」：後面通常才是作者真正想強調的。"],
+  c:["因果", "說明原因、結果或目的", "分清楚哪一邊是原因、哪一邊是結果。"],
+  a:["補充", "再加一個同方向的資訊或說明", "後面和前面同一個方向，多給一點資訊。"],
+  e:["舉例", "後面是例子，用來支持前面的說法", "例子是用來支持前面那句話，不是這段的重點。"],
+  s:["時間順序", "交代事情發生的先後或時間", "照時間先後把事情排好，題目常考順序。"],
+  f:["條件", "在什麼情況下會（或不會）發生", "想一想：條件成立的時候，結果會怎樣？"],
+  z:["總結", "把前面的內容收起來、下結論", "後面常是作者的結論，和全文主旨有關。"]};
+const CX_ZH = {however:"然而；不過", but:"但是", yet:"然而；但是", although:"雖然", though:"雖然；不過", "even though":"即使；雖然", whereas:"然而（兩者對比）", nevertheless:"儘管如此", nonetheless:"儘管如此", instead:"反而；改為", "instead of":"而不是", "rather than":"而不是", despite:"儘管", "in spite of":"儘管", unlike:"不像", still:"仍然；但還是", "on the other hand":"另一方面", "in contrast":"相反地", "on the contrary":"恰恰相反", "even so":"即使如此",
+  because:"因為", "because of":"因為", "due to":"由於", "thanks to":"多虧；由於", so:"所以", therefore:"因此", thus:"因此", hence:"因此", consequently:"結果；因此", "as a result":"結果；因此", "as a consequence":"結果", "so that":"以便；為了", "in order to":"為了", "that is why":"這就是為什麼", "that's why":"這就是為什麼", "this is why":"這就是為什麼", "which is why":"這就是為什麼", "for this reason":"因為這個原因",
+  also:"也", moreover:"此外", furthermore:"此外", besides:"此外", additionally:"此外", plus:"再加上", "in addition":"此外", "in addition to":"除了…之外還", "as well as":"以及", "as well":"也", "what is more":"更重要的是", "what's more":"更重要的是", "on top of that":"除此之外", "not only":"不只", "in fact":"事實上", "in other words":"換句話說", "apart from":"除了…之外",
+  "for example":"例如", "for instance":"例如", "such as":"像是", including:"包括",
+  first:"首先", firstly:"首先", second:"第二", secondly:"第二", third:"第三", then:"然後；接著", next:"接下來", finally:"最後；終於", lastly:"最後", later:"後來", afterwards:"之後", afterward:"之後", eventually:"最後；終於", meanwhile:"同時", when:"當…的時候", after:"在…之後", before:"在…之前", until:"直到", once:"一旦", whenever:"每當", "at first":"起初", "after that":"在那之後", "before that":"在那之前", "as soon as":"一…就", "at the same time":"同時", "in the meantime":"同時", "since then":"從那時起", "by then":"到那時",
+  if:"如果", unless:"除非", "even if":"即使", "as long as":"只要", "only if":"只有在…才", "in case":"以防",
+  overall:"整體來說", "in conclusion":"總之", "in short":"簡言之", "to sum up":"總結來說", "all in all":"總而言之", "in summary":"總結來說", "after all":"畢竟"};
+function rdCxZh(w, k){ w = w.toLowerCase().replace(/’/g, "'");
+  if(w === "while") return k === "s" ? "當…的時候" : "而；然而（對比）";
+  if(w === "since") return k === "s" ? "自從" : "因為；既然";
+  if(w === "in the end") return k === "s" ? "最後" : "到頭來；終究";
+  return CX_ZH[w] || ""; }
+function rdCurLv(){ const r = rdCurId && rdById(rdCurId); return r && r.levels ? r.levels[RD_LEVEL] : null; }
+function rdToggleCr(){ RD_CR = !RD_CR; RD_CRPICK = null; RD_CRFOC = null; rdCxClose(); try{ localStorage.setItem("eci-rd-cr", RD_CR?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
+function rdCrAll(){ RD_CRALL = !RD_CRALL; RD_CRPICK = null; RD_CRFOC = null; renderReading(rdCurId, true); }
+function rdCrPick(ri){ RD_EVPICK = null; RD_PCPICK = null; RD_CRFOC = null; RD_CRPICK = ri; rdCxClose(); renderReading(rdCurId, true); }
+function rdCrCancel(){ RD_CRPICK = null; renderReading(rdCurId, true); }
+function rdCrShow(){ const ri = RD_CRPICK; if(ri == null) return; RD_CRS[ri] = Object.assign({}, RD_CRS[ri] || {}, {show:true}); RD_CRPICK = null; RD_CRFOC = ri; renderReading(rdCurId, true); }
+function rdCrTxt(lv, x){ return lv.text[x[0]].slice(x[1], x[2]); }
+function rdCrHint(w){ w = w.toLowerCase();
+  if(/^(they|them|their|theirs|these|those)$/.test(w)) return "它是複數：找前面提到的一群人或幾樣東西。";
+  if(/^(he|him|his)$/.test(w)) return "找前面提到的一位男性（或人名）。";
+  if(/^(she|her|hers)$/.test(w)) return "找前面提到的一位女性（或人名）。";
+  if(/^(it|its)$/.test(w)) return "找前面提到的一樣東西、一件事或一個想法（單數）。";
+  if(/^(this|that)$/.test(w)) return "this 常指前面剛說的整件事：往前一句找。";
+  if(/^(which|who|whom|whose|where|when)$/.test(w) || w === "that") return "關係代名詞：通常就是它前面緊接的那個名詞。";
+  return "往前一兩句找它代替的名詞。"; }
+/* 把一段裡的 [a,b) 範圍包成元素（範圍彼此不重疊；跨過粗體、片語等標記就分段包）。段落文字對不上就不動。 */
+function rdWrapRanges(pe, text, rs, make){
+  const walker = document.createTreeWalker(pe, NodeFilter.SHOW_TEXT), nodes = [];
+  while(walker.nextNode()){ const n = walker.currentNode; if(!n.parentElement.closest(".rd-pn,.st-tag")) nodes.push(n); }
+  if(nodes.map(n=>n.data).join("") !== text) return false;
+  let off = 0; const seen = new Set();
+  nodes.forEach(n=>{
+    const s = n.data, lo = off, hi = off + s.length; off = hi;
+    const hit = rs.filter(r=>r.a < hi && r.b > lo); if(!hit.length) return;
+    const frag = document.createDocumentFragment(); let at = 0;
+    hit.forEach(r=>{
+      const a = Math.max(r.a, lo) - lo, b = Math.min(r.b, hi) - lo;
+      if(a > at) frag.append(s.slice(at, a));
+      const el = make(r, !seen.has(r)); seen.add(r); el.textContent = s.slice(a, b);
+      frag.append(el); at = b;
+    });
+    if(at < s.length) frag.append(s.slice(at));
+    n.replaceWith(frag);
+  });
+  return true;
+}
+function rdCrOffset(pe, el){   // el（文章裡的一個字）在這段文字中的位置
+  const walker = document.createTreeWalker(pe, NodeFilter.SHOW_TEXT); let off = 0;
+  while(walker.nextNode()){ const n = walker.currentNode; if(n.parentElement.closest(".rd-pn,.st-tag")) continue;
+    if(el.contains(n)) return off; off += n.data.length; }
+  return -1;
+}
+function rdCrApply(lv){
+  if(!RD_CR || !lv.cr || !lv.cr.c) return;
+  const refs = lv.cr.r || [];
+  const foc = RD_CRFOC != null && refs[RD_CRFOC] ? refs[RD_CRFOC] : null;
+  app.querySelectorAll(".rd-article .rd-p").forEach((pe, i)=>{
+    const text = lv.text[i];
+    if(foc){ const ant = foc[3][0]; if(ant && ant[0] === i)
+      rdWrapRanges(pe, text, [{a:ant[1], b:ant[2]}], ()=>{ const e = document.createElement("span"); e.className = "cr-ant"; return e; }); }
+    const cs = (lv.cr.c[i] || "").split(" ").map(x=>/^(\d+)-(\d+):([a-z])$/.exec(x)).filter(Boolean).map(m=>({a:+m[1], b:+m[2], k:m[3]}));
+    if(!rdWrapRanges(pe, text, cs, (r, first)=>{ const e = document.createElement("span"); e.className = "cx cx-" + r.k;
+      e.dataset.k = r.k; e.dataset.w = text.slice(r.a, r.b); if(first) e.dataset.l = CX_K[r.k][0]; return e; })) return;
+    const ps = refs.map((x, ri)=>({a:x[1], b:x[2], ri, x})).filter(o=>o.x[0] === i);
+    rdWrapRanges(pe, text, ps, (r, first)=>{ const e = document.createElement("span"), s = RD_CRS[r.ri] || {};
+      e.className = "cr-pr" + (s.ok ? " ok" : s.show || RD_CRALL ? " shown" : "") + (RD_CRPICK === r.ri ? " pick" : "") + (RD_CRFOC === r.ri ? " foc" : "");
+      e.dataset.ri = r.ri;
+      if(first){ if(s.ok || s.show || RD_CRALL){ let a = rdCrTxt(lv, r.x[3][0]); if(a.length > 34) a = a.slice(0, 32) + "…"; e.dataset.a = "= " + a; } else e.dataset.q = "1"; }
+      return e; });
+  });
+}
+function rdCrLegend(lv){
+  if(!RD_CR || !lv.cr) return "";
+  const n = (lv.cr.r || []).length, ok = Object.values(RD_CRS).filter(s=>s.ok).length;
+  return `<div class="rd-cr-legend"><b>🔗 連接詞</b>${Object.entries(CX_K).map(([k, v])=>`<span class="cx-chip cx-${k}">${v[0]}</span>`).join("")}
+    ${n ? `<span class="cr-score">代名詞找對 ${ok} / ${n}</span><button class="rd-pc-btn" onclick="rdCrAll()">${RD_CRALL?"🙈 隱藏指涉答案":"👀 全部顯示指涉答案"}</button>` : ""}
+    <small>點彩色的連接詞，看它的意思和閱讀時要注意什麼。${n ? `<b style="color:#9D174D">紫紅虛線</b>是代名詞（it、they、this、which…）：點它，再點文章裡它指的字；找對會標出它指的是誰。` : ""}標註由程式自動分析，少數可能不完全正確。</small></div>`;
+}
+function rdCrBanner(lv){
+  if(RD_CRPICK == null || !lv.cr || !lv.cr.r[RD_CRPICK]) return "";
+  const ref = lv.cr.r[RD_CRPICK], w = rdCrTxt(lv, ref), s = RD_CRS[RD_CRPICK] || {};
+  return `<div class="rd-ev-banner"><span>🔗 第 ${ref[0]+1} 段的「<b>${esc(w)}</b>」指的是誰／什麼？<b>點文章裡它指的字</b></span>${s.tries ? `<button class="rd-ev-btn" onclick="rdCrShow()">看答案</button>` : ""}<button class="rd-ev-btn" onclick="rdCrCancel()">取消</button>
+    ${s.tries ? `<span class="cr-no">「${esc(s.last || "")}」不對喔。提示：${rdCrHint(w)}</span>` : ""}</div>`;
+}
+function rdCxClose(){ const g = document.getElementById("rdCx"); if(g) g.remove(); }
+function rdCxOpen(el){
+  rdCxClose();
+  const k = el.dataset.k, w = el.dataset.w || el.textContent, kk = CX_K[k] || ["", "", ""], zh = rdCxZh(w, k);
+  const g = document.createElement("div"); g.id = "rdCx";
+  g.innerHTML = `<button class="g-x" aria-label="關閉">✕</button><span class="cx-w">${esc(w)}</span>${zh ? esc(zh) + " " : ""}<span class="cx-chip cx-${k}">${kk[0]}</span>
+    <div class="cx-d">${kk[0]}：${kk[1]}。</div><div class="cx-tip">📌 ${kk[2]}</div>`;
+  document.body.appendChild(g);
+  const rc = el.getBoundingClientRect(), wd = g.offsetWidth;
+  g.style.left = Math.max(12, Math.min(window.scrollX + rc.left, window.scrollX + document.documentElement.clientWidth - wd - 12)) + "px";
+  const below = rc.bottom + 8 + g.offsetHeight < window.innerHeight;
+  g.style.top = (window.scrollY + (below ? rc.bottom + 8 : rc.top - g.offsetHeight - 8)) + "px";
+}
+if(!window.__rdCrClick){ window.__rdCrClick = true; document.addEventListener("click", e=>{
+  if(!e.target.closest) return;
+  if(e.target.closest("#rdCx")){ if(e.target.closest(".g-x")) rdCxClose(); return; }
+  if(!RD_CR){ rdCxClose(); return; }
+  const lv = rdCurLv(); if(!lv || !lv.cr){ rdCxClose(); return; }
+  if(RD_CRPICK != null){
+    const pe = e.target.closest(".rd-article .rd-p"); if(!pe) return;
+    e.preventDefault(); e.stopPropagation();
+    const pr = e.target.closest(".cr-pr");
+    if(pr && +pr.dataset.ri === RD_CRPICK) return rdCrCancel();
+    const w = e.target.closest("[data-rg-word]"); if(!w) return;
+    const off = rdCrOffset(pe, w), pi = +pe.dataset.pi, ri = RD_CRPICK, s = RD_CRS[ri] || {};
+    if(off < 0) return;
+    const ok = lv.cr.r[ri][3].some(x=>x[0] === pi && off >= x[1] && off < x[2]);
+    if(ok){ RD_CRS[ri] = Object.assign({}, s, {ok:true}); RD_CRPICK = null; RD_CRFOC = ri; }
+    else RD_CRS[ri] = Object.assign({}, s, {tries:(s.tries || 0) + 1, last:w.textContent});
+    renderReading(rdCurId, true); return;
+  }
+  const pr = e.target.closest(".rd-article .cr-pr");
+  if(pr){ e.preventDefault(); e.stopPropagation(); rdCxClose();
+    const ri = +pr.dataset.ri, s = RD_CRS[ri] || {};
+    if(s.ok || s.show || RD_CRALL){ RD_CRFOC = RD_CRFOC === ri ? null : ri; renderReading(rdCurId, true); }
+    else rdCrPick(ri);
+    return; }
+  const cx = e.target.closest(".rd-article .cx");
+  if(cx){ e.preventDefault(); e.stopPropagation(); rdCxOpen(cx); return; }
+  rdCxClose();
+}, true); document.addEventListener("keydown", e=>{ if(e.key === "Escape") rdCxClose(); }); }
 /* 文章裡的單字（粗體＋點我看中文）和片語底線：可以關掉，讓學生讀乾淨的原文 */
 let RD_MARKS = (()=>{ try{ return localStorage.getItem("eci-rd-marks")!=="off"; }catch(e){ return true; } })();
 function rdToggleMarks(){ RD_MARKS = !RD_MARKS; try{ localStorage.setItem("eci-rd-marks", RD_MARKS?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
@@ -17104,14 +17276,16 @@ function renderReading(id, keepScroll){
     <div class="rd-lv-tabs">${tabs}</div>
     ${preSec}
     ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
-    <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_CHAL?" rd-chal":""}${RD_EVPICK!=null?" rd-ev-picking":""}${RD_PCPICK!=null?" rd-pc-picking":""}">
+    <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_CHAL?" rd-chal":""}${RD_EVPICK!=null?" rd-ev-picking":""}${RD_PCPICK!=null?" rd-pc-picking":""}${RD_CRPICK!=null?" rd-cr-picking":""}">
       ${RD_PCPICK!=null ? `<div class="rd-ev-banner">✔ 第 ${RD_PCPICK+1} 段：<b>點這段裡最重要的一句</b>（說出整段大方向的那句）<button class="rd-ev-btn" onclick="rdPcCancel()">取消</button></div>` : ""}
+      ${rdCrBanner(lv)}
       ${RD_EVPICK!=null && lv.q[RD_EVPICK] ? `<div class="rd-ev-banner">📍 第 ${RD_EVPICK+1} 題：<b>點文章裡一句</b>你選這個答案的根據<button class="rd-ev-btn" onclick="rdEvCancel()">取消，回到題目</button></div>` : ""}
       <div class="rd-art-h"><h2>${lv.title}</h2>
         <span class="rd-wc">${lv.cefr}｜${lv.zh}｜${lv.w} words</span></div>
-      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}<button class="rd-st-btn ${RD_PC?"on":""}" onclick="rdTogglePc()" aria-pressed="${RD_PC}">✔ ${RD_PC?"隱藏":"顯示"}每段小檢查</button><button class="rd-st-btn ${RD_CHAL?"on":""}" onclick="rdToggleChal()" aria-pressed="${RD_CHAL}">🎯 ${RD_CHAL?"關閉":"開啟"}挑戰模式</button>${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
+      <div class="rd-st-bar">${(lv.gloss&&lv.gloss.length)||(lv.ph&&lv.ph.length) ? `<button class="rd-st-btn ${RD_MARKS?"on":""}" onclick="rdToggleMarks()" aria-pressed="${RD_MARKS}">📖 ${RD_MARKS?"隱藏":"顯示"}單字・片語講解</button>` : ""}<button class="rd-st-btn ${RD_PC?"on":""}" onclick="rdTogglePc()" aria-pressed="${RD_PC}">✔ ${RD_PC?"隱藏":"顯示"}每段小檢查</button><button class="rd-st-btn ${RD_CHAL?"on":""}" onclick="rdToggleChal()" aria-pressed="${RD_CHAL}">🎯 ${RD_CHAL?"關閉":"開啟"}挑戰模式</button>${lv.cr ? `<button class="rd-st-btn ${RD_CR?"on":""}" onclick="rdToggleCr()" aria-pressed="${RD_CR}">🔗 ${RD_CR?"隱藏":"顯示"}指涉・連接詞</button>` : ""}${lv.sx ? `<button class="rd-st-btn ${RD_SV?"on":""}" onclick="rdToggleSv()" aria-pressed="${RD_SV}">🟦🟥 ${RD_SV?"隱藏":"顯示"}句子結構（主詞・動詞）</button>` : ""}${lv.st ? `<button class="rd-st-btn ${RD_ST?"on":""}" onclick="rdToggleSt()" aria-pressed="${!!RD_ST}">🧭 ${RD_ST?"隱藏":"顯示"}文章結構（主旨句・主題句・支持論述・結論句）</button>` : ""}</div>
       ${RD_CHAL ? `<div class="rd-chal-legend"><b>🎯 挑戰模式</b><span class="rd-chal-score" id="rdChalScore"></span><small>${RD_MARKS ? "點粗體單字或虛線片語，先依上下文猜意思再看答案。" : "單字講解已隱藏：遇到不會的字，先從前後句猜猜看。"}中文翻譯要做完測驗才開放。</small></div>` : ""}
       ${RD_SV && lv.sx ? `<div class="rd-sv-legend"><span class="rdsv-chip s">主詞 S</span><span class="rdsv-chip v">動詞 V</span><small>每個子句都標出主詞和動詞：助動詞算在動詞裡，中間夾 not 或副詞就分開標。There is / are 標的是後面的真主詞；祈使句沒有主詞。標註由程式自動分析，少數句子可能不完全正確。</small></div>` : ""}
+      ${rdCrLegend(lv)}
       ${stOn ? rdStPanel(lv) : ""}
       <div class="rd-tools rd-follow-bar">${speakBtn}
         ${rgFollowToggleHTML()}
@@ -17150,6 +17324,7 @@ function renderReading(id, keepScroll){
   </div>`;
   rdGuessClose();
   rdSvApply(lv);
+  rdCrApply(lv);
   rdPrepareWordHighlights();
   rdChalApply();
   rgPaintPlayback();

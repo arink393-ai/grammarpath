@@ -124,6 +124,16 @@ def load():
                     sx, paras = L['sx'], L.get('text') or []
                     if sx.get('h') != hashlib.sha1('\n'.join(paras).encode('utf-8')).hexdigest()[:8] or len(sx.get('p') or []) != len(paras):
                         errs.append(f'{rid}/{lv}：內文改過，句子結構 sx 過期，請執行 uv run tools/gen_sv.py')
+                if 'cr' in L:   # 指涉＆連接詞：uv run tools/gen_cr.py 產生，內文改過就要重跑
+                    cr, paras = L['cr'], L.get('text') or []
+                    if cr.get('h') != hashlib.sha1('\n'.join(paras).encode('utf-8')).hexdigest()[:8] or len(cr.get('c') or []) != len(paras):
+                        errs.append(f'{rid}/{lv}：內文改過，指涉＆連接詞 cr 過期，請執行 uv run tools/gen_cr.py')
+                    else:
+                        u16 = [p.encode('utf-16-le') for p in paras]
+                        def okspan(x):
+                            return isinstance(x, list) and len(x) >= 3 and 0 <= x[0] < len(paras) and 0 <= x[1] < x[2] <= len(u16[x[0]]) // 2
+                        bad = [x for x in (cr.get('r') or []) if not (okspan(x) and x[3] and all(okspan(y) for y in x[3]))]
+                        if bad: errs.append(f'{rid}/{lv}：指涉 cr.r 位置超出段落 {bad[:2]}，請執行 uv run tools/gen_cr.py --all')
                 for li, x in enumerate(L.get('ls') or []):   # 長難句拆解：p＝[片段, 層級]，0＝主幹、1…＝第幾步加回的修飾語
                     tag = f'{rid}/{lv} 長難句 {li+1}'
                     if not any(x.get('en', '') in p for p in (L.get('text') or [])): errs.append(f'{tag}：en 在文章裡找不到（要逐字照抄原文一整句）')
@@ -179,6 +189,8 @@ def main():
     no_st = [r['id'] for r in all_rs if any('st' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
     no_sx = [r['id'] for r in all_rs if any('sx' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
     if no_sx: print(f'⚠️ 這 {len(no_sx)} 篇還沒有句子結構 sx（請執行 uv run tools/gen_sv.py，否則不會出現「句子結構」按鈕）：', ', '.join(no_sx))
+    no_cr = [r['id'] for r in all_rs if any('cr' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
+    if no_cr: print(f'⚠️ 這 {len(no_cr)} 篇還沒有指涉＆連接詞 cr（請執行 uv run tools/gen_cr.py，否則不會出現「指涉・連接詞」按鈕）：', ', '.join(no_cr))
     if no_st: print(f'⚠️ 這 {len(no_st)} 篇還沒有文章結構 st（不影響上線，但不會出現「文章結構」按鈕）：', ', '.join(no_st))
     print(f'已建置 READINGS：{len(all_rs)} 篇（{", ".join(sorted(files))}）')
 

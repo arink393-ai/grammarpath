@@ -66,6 +66,17 @@
 - 改過 `text` 卻沒重跑，`build_readings.py --check` 會報「句子結構 sx 過期」；沒有 sx 的文章只是不出現按鈕，建置時會列出提醒。
 - 順序：寫好文章 → `uv run tools/gen_sv.py` → `python3 tools/build_readings.py` → `python3 tools/sync_assets.py`。
 
+## 指涉・連接詞（2026-12-31 起）
+
+文章頁有「🔗 顯示指涉・連接詞」按鈕：連接詞（However、because、for example…）依功能分七色（轉折・因果・補充・舉例・時間順序・條件・總結），點了看意思和讀法；代名詞（it、they、this、which…）畫紫紅虛線，學生點它、再點文章裡它指的字。資料是 `levels.<a|b|c>.cr`，**不用手寫**，新增或修改文章後執行：
+
+    uv run tools/gen_cr.py
+
+- 只會補「還沒有 cr」或「內文改過」的程度（`--all` 全部重算；`--show 文章id` 只印出標註、不寫檔，方便檢查）。第一次會自動下載 spaCy 與 LingMess 指涉模型（約 2.5 GB），之後用快取。
+- 連接詞用 spaCy 句法分析排除非連接用法；代名詞用 LingMess 指涉解析找先行詞，關係代名詞看關係子句修飾的名詞；找不到先行詞（虛主詞 It、指後面的）就不標。
+- 改過 `text` 卻沒重跑，`build_readings.py --check` 會報「指涉＆連接詞 cr 過期」；沒有 cr 的文章只是不出現按鈕，建置時會列出提醒。
+- 順序：寫好文章 → `uv run tools/gen_sv.py` → `uv run tools/gen_cr.py` → `python3 tools/build_readings.py` → `python3 tools/sync_assets.py`。
+
 ## 證據句（2026-12-30 起）
 
 閱讀測驗每題可以附 `ev`：支持正確答案的原文句子。學生作答時可以先「📍 標出我的根據」，對完答案後按「📍 看證據句」，文章會把證據句標成綠色，並比對學生有沒有找對。
