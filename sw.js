@@ -1,5 +1,5 @@
 /* English Cat Island — service worker (offline + installable PWA) */
-const CACHE = "eci-v509-reference-connectors";
+const CACHE = "eci-v510-prereading-warmup";
 const SHELL = [
   "./",
   "./index.html",

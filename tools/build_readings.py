@@ -7,7 +7,7 @@
   levels.{a,b,c}{title,cefr,text[],gloss[],q[]} / discuss[] / proper[]…），然後執行：
       python3 tools/build_readings.py
   它會檢查資料，並把「不含內文的目錄」（每篇約 150 字元）寫回 index.html 的 READINGS（/*READINGS_START*/…/*READINGS_END*/），
-  內文（levels / discuss / proper）留在 readings/*.json，學生打開文章時才下載（index.html 不再每天變大）。
+  內文（levels / discuss / proper / bg）留在 readings/*.json，學生打開文章時才下載（index.html 不再每天變大）。
   接著照常：python3 tools/sync_assets.py、改 sw.js 的 CACHE、node tools/gen_audio.mjs（要生音檔時）。
 
 用法：
@@ -20,7 +20,7 @@ import glob, hashlib, json, os, random, re, subprocess, sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(REPO, 'readings')
 HTML = os.path.join(REPO, 'index.html')
-BODY_KEYS = ('levels', 'discuss', 'proper')          # 只在打開文章時才需要的內容
+BODY_KEYS = ('levels', 'discuss', 'proper', 'bg')          # 只在打開文章時才需要的內容
 MARK = re.compile(r'/\*READINGS_START\*/[\s\S]*?/\*READINGS_END\*/')
 month = lambda r: str(r.get('day') or r.get('date') or '')[:7]
 
@@ -98,6 +98,10 @@ def load():
             if month(r) != m: errs.append(f'{rid}：day/date 是 {month(r) or "（空）"}，卻放在 {m}.json')
             for k in ('id', 'topic', 'zh', 'levels'):
                 if not r.get(k): errs.append(f'{rid}：缺少 {k}')
+            for bi, x in enumerate(r.get('bg') or []):   # 背景知識卡：[標題, 說明]，2–3 張，三個難度共用
+                if not (isinstance(x, list) and len(x) == 2 and all(isinstance(y, str) and y.strip() for y in x)):
+                    errs.append(f'{rid}：背景知識卡 bg 第 {bi+1} 張要是 [標題, 說明]')
+            if 'bg' in r and not 2 <= len(r['bg']) <= 3: errs.append(f'{rid}：背景知識卡 bg 要 2–3 張（現在 {len(r["bg"])} 張）')
             for lv in ('a', 'b', 'c'):
                 L = (r.get('levels') or {}).get(lv)
                 if not L: errs.append(f'{rid}：缺少 levels.{lv}'); continue
@@ -141,6 +145,14 @@ def load():
                     if ''.join(str(q[0]) for q in ps) != x.get('en'): errs.append(f'{tag}：p 的片段接起來要等於 en')
                     if {q[1] for q in ps} != set(range(len(st) + 1)): errs.append(f'{tag}：p 的層級要剛好是 0…{len(st)}（s 有 {len(st)} 步）')
                     if any(not y.get('k') for y in st) or not x.get('zh'): errs.append(f'{tag}：每一步要有 k（類型），也要有 zh（整句翻譯）')
+                if 'pg' in L:   # 讀前預測：3 句 [英文敘述, 中文, true/false, 讀後說明]，要依「這個難度」的內文判斷對錯
+                    pg = L['pg']
+                    if len(pg) != 3: errs.append(f'{rid}/{lv}：讀前預測 pg 要 3 句（現在 {len(pg)} 句）')
+                    for pi, x in enumerate(pg):
+                        if not (isinstance(x, list) and len(x) == 4 and isinstance(x[2], bool) and all(isinstance(x[k], str) and x[k].strip() for k in (0, 1, 3))):
+                            errs.append(f'{rid}/{lv}：讀前預測 pg 第 {pi+1} 句要是 [英文, 中文, true/false, 說明]')
+                    if pg and all(isinstance(x, list) and len(x) == 4 and x[2] is pg[0][2] for x in pg):
+                        errs.append(f'{rid}/{lv}：讀前預測 pg 三句不能全對或全錯')
                 if 'tz' in L and len(L['tz']) != len(L.get('text') or []):
                     errs.append(f'{rid}/{lv}：tz（全文翻譯）有 {len(L["tz"])} 段，text 有 {len(L.get("text") or [])} 段，要一段對一段')
                 for qi, q in enumerate(L.get('q') or []):
@@ -191,6 +203,8 @@ def main():
     if no_sx: print(f'⚠️ 這 {len(no_sx)} 篇還沒有句子結構 sx（請執行 uv run tools/gen_sv.py，否則不會出現「句子結構」按鈕）：', ', '.join(no_sx))
     no_cr = [r['id'] for r in all_rs if any('cr' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
     if no_cr: print(f'⚠️ 這 {len(no_cr)} 篇還沒有指涉＆連接詞 cr（請執行 uv run tools/gen_cr.py，否則不會出現「指涉・連接詞」按鈕）：', ', '.join(no_cr))
+    no_pre = [r['id'] for r in all_rs if not r.get('bg') or any('pg' not in (r.get('levels') or {}).get(lv, {}) for lv in 'abc')]
+    if no_pre: print(f'⚠️ 這 {len(no_pre)} 篇還沒有讀前暖身（背景知識卡 bg／三個難度的讀前預測 pg，見 readings/README.md）：', ', '.join(no_pre))
     if no_st: print(f'⚠️ 這 {len(no_st)} 篇還沒有文章結構 st（不影響上線，但不會出現「文章結構」按鈕）：', ', '.join(no_st))
     print(f'已建置 READINGS：{len(all_rs)} 篇（{", ".join(sorted(files))}）')
 

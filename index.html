@@ -973,6 +973,39 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-pre-go small{display:block;font-size:12px;color:var(--muted);margin-top:6px}
 .rd-pre-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 14px;border:1.5px solid var(--good-line);background:var(--good-bg);border-radius:12px;font:600 14px var(--sans);color:var(--good)}
 .rd-locked{margin:0 0 14px;padding:22px 18px;border:2px dashed var(--line);border-radius:16px;text-align:center;color:var(--muted);font:600 14.5px/1.7 var(--sans);background:var(--paper)}
+.rd-warm{margin:0 0 16px;padding:18px 20px;border:2px solid #BFDDD5;border-radius:16px;background:#EEF6F4}
+.rd-step.warm{background:#3F8F80}
+.rd-warm .rd-pre-sub{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rd-bg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:8px}
+.rd-bg-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 13px}
+.rd-bg-card b{display:block;font:700 15px var(--sans);color:var(--navy);margin-bottom:3px}
+.rd-bg-card p{margin:0;font-size:14px;line-height:1.7;color:var(--body)}
+.rd-pg-list{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px;counter-reset:pg}
+.rd-pg-list li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 13px;counter-increment:pg}
+.rd-pg-en{font:600 16px/1.55 var(--sans);color:var(--ink)}
+.rd-pg-en::before{content:counter(pg) ". ";color:var(--muted);font-weight:700}
+.rd-pg-zhl{font-size:13.5px;color:var(--muted);margin-top:2px}
+.rd-pg-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:7px}
+.rd-pg-b{font:700 13.5px var(--sans);border:1.5px solid var(--line);background:var(--paper);color:var(--navy);border-radius:99px;padding:5px 13px;cursor:pointer}
+.rd-pg-b.on.t{background:#E3F3E8;border-color:#7CC29A;color:#1F6B42}
+.rd-pg-b.on.f{background:#FBE4E1;border-color:#E39A90;color:#9B2C1F}
+.rd-pg-b:disabled{cursor:default}
+.rd-pg-mini{font:600 12px var(--sans);border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:99px;padding:2px 9px;cursor:pointer}
+.rd-pg-mini.on{color:#2F6F63;border-color:#9CCABF;background:#E3F1ED}
+.rd-pg-res{font:700 13px var(--sans);border-radius:99px;padding:3px 10px}
+.rd-pg-res.ok{background:#E3F3E8;color:#1F6B42}
+.rd-pg-res.no{background:#FBE4E1;color:#9B2C1F}
+.rd-pg-res.na{background:var(--bg,#F4EFE8);color:var(--muted)}
+.rd-pg-why{font-size:14px;line-height:1.7;color:var(--body);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.rd-pg-why b{color:var(--navy)}
+.rd-warm-foot{display:block;font-size:12.5px;color:var(--muted);margin-top:10px}
+.rd-warm-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 14px;border:1.5px solid #BFDDD5;background:#EEF6F4;border-radius:12px;font:600 14px var(--sans);color:#2F6F63}
+.rd-pgc{margin:18px 0 6px;padding:16px 18px;background:var(--paper);border:2px solid #BFDDD5;border-radius:16px}
+.rd-pgc .rd-pg-list li{background:#FBFEFD}
+.rd-pgc-go{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.rd-pgc-go small{font-size:12.5px;color:var(--muted)}
+.rd-pg-score{font:800 16px var(--sans);color:var(--navy)}
+.rd-pg-score small{display:block;font:500 13px/1.6 var(--sans);color:var(--muted);margin-top:2px}
 .rd-ph{margin:18px 0 6px;padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:var(--paper)}
 .rd-ph-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:10px}
 .rd-ph-head h3{font:700 17px var(--sans);color:var(--navy);margin:0}
@@ -13897,7 +13930,7 @@ const READINGS = [
 {"id": "spacex-ipo", "cat": "business", "topic": "The Biggest Stock Market Debut Ever", "zh": "史上最大規模上市案", "src": "The Economist · The Washington Post · Reuters", "date": "2026-07-16", "week": "7/27–8/2", "tag": "Business 財經", "icon": "rocket"},
 {"id": "eclipse-2026", "cat": "science", "topic": "Europe's First Total Eclipse in 27 Years", "zh": "歐洲 27 年來首見日全食", "src": "Science · Nature · NASA", "date": "2026-07-16", "week": "7/20–7/26", "tag": "Science 科學", "icon": "eclipse"}
 ];
-const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=2e0d7bde", "2026-08": "readings/2026-08.json?v=b67e09e7", "2026-09": "readings/2026-09.json?v=e7da99bd", "2026-10": "readings/2026-10.json?v=94bed963", "2026-11": "readings/2026-11.json?v=f16f7d44", "2026-12": "readings/2026-12.json?v=ccedad6c", "2027-01": "readings/2027-01.json?v=3d798a87"};
+const READINGS_FILES = {"2026-07": "readings/2026-07.json?v=4737250f", "2026-08": "readings/2026-08.json?v=8a18d180", "2026-09": "readings/2026-09.json?v=1e7db6d9", "2026-10": "readings/2026-10.json?v=5ac853a5", "2026-11": "readings/2026-11.json?v=8bbb7b07", "2026-12": "readings/2026-12.json?v=9e6cd2bd", "2027-01": "readings/2027-01.json?v=d5f9c4a1"};
 /*READINGS_END*/
 
 /* 單元題組閱讀 — 貓島情境短文，自然嵌入該單元文法點 */
@@ -14833,7 +14866,7 @@ function rdEnsure(list){
   const months = [...new Set(rs.map(rdMonth))].filter(m => READINGS_FILES[m]);
   return Promise.all(months.map(m => RD_JOBS[m] || (RD_JOBS[m] = fetch(READINGS_FILES[m])
     .then(res => { if(!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
-    .then(arr => arr.forEach(full => { const r = READINGS.find(x=>x.id===full.id); if(r) ["levels","discuss","proper"].forEach(k=>{ if(full[k]!==undefined) r[k] = full[k]; }); }))
+    .then(arr => arr.forEach(full => { const r = READINGS.find(x=>x.id===full.id); if(r) ["levels","discuss","proper","bg"].forEach(k=>{ if(full[k]!==undefined) r[k] = full[k]; }); }))
     .catch(e => { delete RD_JOBS[m]; throw e; }))));
 }
 /* 內文還沒下載：先顯示載入中，下載完（且使用者還在同一頁）再畫一次 */
@@ -16019,6 +16052,62 @@ if(!window.__rdCrClick){ window.__rdCrClick = true; document.addEventListener("c
   if(cx){ e.preventDefault(); e.stopPropagation(); rdCxOpen(cx); return; }
   rdCxClose();
 }, true); document.addEventListener("keydown", e=>{ if(e.key === "Escape") rdCxClose(); }); }
+/* 🔮 讀前暖身：背景知識卡（r.bg，三個難度共用）＋讀前預測（lv.pg，依「這個難度」的內文判斷的 3 句對／錯）。
+   沒開始閱讀時展開在 Step 1 前面；讀完在文章下方「讀後對照預測」揭曉。猜測記在這台裝置（localStorage eci-rd-pg）。
+   局部重畫（不整頁 renderReading），以免打斷 Step 1 的單字遊戲。 */
+const RD_PG = (()=>{ try{ return JSON.parse(localStorage.getItem("eci-rd-pg") || "{}"); }catch(e){ return {}; } })();
+let RD_PG_OPEN = "", RD_PG_ZH = false;
+function rdPgKey(){ return rdCurId + "|" + RD_LEVEL; }
+function rdPgSt(){ return RD_PG[rdPgKey()] || {g:[], s:0}; }
+function rdPgSave(){ const ks = Object.keys(RD_PG); ks.slice(0, Math.max(0, ks.length - 600)).forEach(k=>delete RD_PG[k]);
+  try{ localStorage.setItem("eci-rd-pg", JSON.stringify(RD_PG)); }catch(e){} }
+function rdPgLv(){ const r = rdById(rdCurId); return r && r.levels ? [r, r.levels[RD_LEVEL]] : [r, null]; }
+function rdPgGuess(i, v){ const k = rdPgKey(), st = RD_PG[k] || (RD_PG[k] = {g:[], s:0}); if(st.s) return;
+  st.g[i] = st.g[i] === v ? null : v; rdPgSave(); rdPgPaint(); }
+function rdPgShow(){ const k = rdPgKey(), st = RD_PG[k] || (RD_PG[k] = {g:[], s:0}); st.s = 1; rdPgSave(); rdPgPaint(); }
+function rdPgReset(){ delete RD_PG[rdPgKey()]; rdPgSave(); rdPgPaint(); }
+function rdPgZh(){ RD_PG_ZH = !RD_PG_ZH; rdPgPaint(); }
+function rdPgSay(i){ const [, lv] = rdPgLv(); if(lv && lv.pg && lv.pg[i]) speak(lv.pg[i][0]); }
+function rdWarmToggle(){ const k = rdPgKey(); RD_PG_OPEN = RD_PG_OPEN === k ? "" : k; rdPgPaint(); if(RD_PG_OPEN) rdScrollTo("#rdWarm"); }
+function rdPgPaint(){ const [r, lv] = rdPgLv(); if(!lv) return;
+  const started = !document.querySelector(".rd-locked");
+  const w = document.getElementById("rdWarm"); if(w) w.outerHTML = rdWarmHTML(r, lv, started);
+  const c = document.getElementById("rdPgCheck"); if(c) c.outerHTML = rdPgCheckHTML(lv); }
+const RD_TF = v => v ? "⭕ 對 True" : "❌ 錯 False";
+function rdPgItems(lv, st, reveal){
+  return `<ol class="rd-pg-list">${lv.pg.map((p, i)=>{ const g = st.g[i] == null ? null : st.g[i];
+    const say = tts.ok ? ` <button class="res-audio mini" onclick="rdPgSay(${i})" aria-label="朗讀這一句">🔊</button>` : "";
+    const btn = (v, c) => `<button class="rd-pg-b ${c}${g === v ? " on" : ""}" onclick="rdPgGuess(${i},${v})" aria-pressed="${g === v}"${reveal ? " disabled" : ""}>${RD_TF(v)}</button>`;
+    const res = !reveal ? "" : g == null ? `<span class="rd-pg-res na">沒有猜</span>` : g === p[2] ? `<span class="rd-pg-res ok">✓ 猜對了</span>` : `<span class="rd-pg-res no">✗ 猜錯了</span>`;
+    return `<li><div class="rd-pg-en">${esc(p[0])}${say}</div>${RD_PG_ZH || reveal ? `<div class="rd-pg-zhl">${esc(p[1])}</div>` : ""}
+      <div class="rd-pg-row">${btn(true, "t")}${btn(false, "f")}${res}</div>
+      ${reveal ? `<div class="rd-pg-why"><b>答案：${RD_TF(p[2])}</b>　${esc(p[3])}</div>` : ""}</li>`; }).join("")}</ol>`;
+}
+function rdWarmHTML(r, lv, started){
+  const bg = r.bg || [], pg = lv.pg || []; if(!bg.length && !pg.length) return "";
+  const st = rdPgSt(), n = pg.filter((_, i)=>st.g[i] != null).length, open = !started || RD_PG_OPEN === rdPgKey();
+  if(!open) return `<div class="rd-warm-bar" id="rdWarm"><span>🔮 讀前暖身：背景知識 ${bg.length} 張${pg.length ? `・預測 ${n} / ${pg.length} 句${st.s ? "（已對照）" : ""}` : ""}</span><button class="rd-pre-fold" onclick="rdWarmToggle()">展開 ▼</button></div>`;
+  return `<section class="rd-warm" id="rdWarm">
+    <div class="rd-pre-h"><span class="rd-step warm">暖身</span><h2>讀前暖身 Before you read</h2>${started ? `<button class="rd-pre-fold" onclick="rdWarmToggle()">收起 ▲</button>` : ""}</div>
+    <p class="rd-pre-tip">先看標題「<b>${esc(r.zh)}</b>」，讀一讀背景知識，再猜猜看下面${pg.length ? ` ${pg.length} 句話` : ""}對不對。猜錯沒關係：讀的時候留意文章怎麼說，讀完再回來對照。</p>
+    ${bg.length ? `<div class="rd-pre-sub">🧠 背景知識 Background</div><div class="rd-bg-cards">${bg.map(([t, d])=>`<div class="rd-bg-card"><b>${esc(t)}</b><p>${esc(d)}</p></div>`).join("")}</div>` : ""}
+    ${pg.length ? `<div class="rd-pre-sub">🔮 讀前預測 Predict：文章會這樣說嗎？${st.s ? "" : `<button class="rd-pg-mini${RD_PG_ZH ? " on" : ""}" onclick="rdPgZh()" aria-pressed="${RD_PG_ZH}">中文</button>`}</div>
+      ${rdPgItems(lv, st, !!st.s)}` : ""}
+    <small class="rd-warm-foot">${started ? "讀完文章後，在文章下方「讀後對照預測」看答案。" : "猜好了就往下背單字；開始閱讀後，在文章下方對照答案。"}</small>
+  </section>`;
+}
+function rdPgCheckHTML(lv){
+  const pg = lv.pg || []; if(!pg.length) return "";
+  const st = rdPgSt(), n = pg.filter((_, i)=>st.g[i] != null).length;
+  const ok = pg.filter((p, i)=>st.g[i] === p[2]).length;
+  return `<section class="rd-pgc" id="rdPgCheck">
+    <div class="rd-ls-h"><h3>🔮 讀後對照預測 Check your predictions</h3><span>${st.s ? "看看文章怎麼說，跟你讀前想的一樣嗎？" : n ? `你讀前猜了 ${n} 句：讀完文章了，可以改，也可以直接對照` : "你讀前還沒有預測：讀完文章後判斷看看，每句是對還是錯"}</span></div>
+    ${rdPgItems(lv, st, !!st.s)}
+    <div class="rd-pgc-go">${st.s
+      ? `<div class="rd-pg-score">猜對 ${ok} / ${pg.length} 句<small>${ok === pg.length ? "全對！你的背景知識很夠用。" : "猜錯很正常：讀前預測的重點，是讀的時候發現「文章和我想的不一樣」。回到文章找找說明裡提到的那一句。"}</small></div><button class="btn btn-ghost" onclick="rdPgReset()">重新預測 ↻</button>`
+      : `<button class="btn btn-primary" onclick="rdPgShow()">對照答案 Check →</button><small>${n < pg.length ? `還有 ${pg.length - n} 句沒判斷，也可以先看答案` : "三句都判斷好了"}</small>`}</div>
+  </section>`;
+}
 /* 文章裡的單字（粗體＋點我看中文）和片語底線：可以關掉，讓學生讀乾淨的原文 */
 let RD_MARKS = (()=>{ try{ return localStorage.getItem("eci-rd-marks")!=="off"; }catch(e){ return true; } })();
 function rdToggleMarks(){ RD_MARKS = !RD_MARKS; try{ localStorage.setItem("eci-rd-marks", RD_MARKS?"on":"off"); }catch(e){} renderReading(rdCurId, true); }
@@ -16256,6 +16345,13 @@ function wsPhrases(r, lv, lk){
   return {items, lines, bank, withZh: lk==="a"};
 }
 function rdSheetHTML(r, lv, label){
+  /* 🔮 讀前暖身：背景知識卡＋讀前預測（讀前、讀後各勾一次）；教師版在「讀後」欄顯示答案和說明 */
+  const bgs = r.bg || [], pgs = lv.pg || [];
+  const pgSec = bgs.length || pgs.length ? `<div class="pg-sec"><h2>Warm-up 讀前暖身</h2>
+    <p class="ws-tip">讀文章前，先讀背景知識，再猜猜看每句話對不對，在「讀前猜」勾 T（對）或 F（錯）；讀完文章後，在「讀後」再判斷一次，看看想法有沒有改變。</p>
+    ${bgs.length ? `<div class="bg-list">${bgs.map(([t, d])=>`<div class="bg-c"><b>🧠 ${rdEsc(t)}</b>${rdEsc(d)}</div>`).join("")}</div>` : ""}
+    ${pgs.length ? `<table class="pg-tab"><thead><tr><th>Predict 讀前預測</th><th>讀前猜</th><th>讀後</th></tr></thead><tbody>${pgs.map((x, i)=>`<tr><td><b>${i+1}.</b> ${rdEsc(x[0])}<div class="pg-zh">${rdEsc(x[1])}</div><div class="ak-inline">✓ ${x[2] ? "T 對" : "F 錯"}：${rdEsc(x[3])}</div></td><td class="pg-ck">☐ T　☐ F</td><td class="pg-ck">☐ T　☐ F</td></tr>`).join("")}</tbody></table>` : ""}</div>` : "";
+  const pgAns = pgs.length ? `<div class="ak-sec"><b>Warm-up 讀前預測</b>${pgs.map((x, i)=>`<div class="ak">${i+1}. ${x[2] ? "T 對" : "F 錯"}　${rdEsc(x[3])}</div>`).join("")}</div>` : "";
   /* 🧭 文章結構：學生版看起來是一般文章；勾「顯示解答（教師版）」才上色、加標籤，並在文章下方顯示全文主旨 */
   const paras   = lv.text.map((p,i)=>`<p>${lv.st ? rdStMark(p, i, lv, rdEsc, "wst") : rdEsc(p)}</p>`).join("");
   const stBox   = lv.st ? `<div class="wst-panel"><div class="wst-h">🧭 文章結構（教師版）</div>
@@ -16347,6 +16443,7 @@ function rdSheetHTML(r, lv, label){
   ${label?`<div class="day-tag">${rdEsc(label)}</div>`:""}
   <h1>${rdPlain(lv.title)}</h1>
   <div class="meta"><span class="cefr">${rdEsc(lv.cefr)}</span>${rdEsc(r.topic)} · ${rdEsc(r.zh)} · 改寫自 ${rdEsc(r.src)}</div>
+  ${pgSec}
   ${gloss||phList?`<h2>Step 1　${gloss&&phList?"Words &amp; Phrases 先背單字・片語":phList?"Phrases 先背片語":"Words 先背單字"}</h2><p class="ws-tip">讀文章前，先把這些${gloss&&phList?"單字和片語":phList?"片語":"單字"}唸過、記住意思，等一下在文章裡看到會更容易懂。</p>
   ${gloss?`<div class="pre-sub">📝 單字 Words</div><div class="gloss">${gloss}</div>`:""}
   ${phList?`<div class="pre-sub">🔗 片語 Phrases</div><ul class="ph-list">${phList}</ul>`:""}
@@ -16364,7 +16461,7 @@ function rdSheetHTML(r, lv, label){
   <ol class="disc">${discuss}</ol>
   <div class="dw-check">寫完自我檢查：☐ 大寫開頭　☐ 句尾有句號或問號　☐ 每句都有主詞和動詞　☐ 有說出理由（because / for example）</div></div>`:""}
   <div class="src-note">📰 Source 資料來源：改寫自 ${rdEsc(r.src)} 等媒體之公開報導（${rdEsc(r.date)}）。本文為依據事實重新撰寫的分級英文教學稿，非原文轉載，著作權歸原報導媒體所有。</div>
-  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">Answers 解答與解析</h2>${answers}${stAns}${cwAns}${phAns}${gtAns}${czAns}${trAns}${lsAns}</div>
+  <div class="answers"><div class="lbl">ANSWER KEY 教師解答</div><h2 style="margin-top:6px">Answers 解答與解析</h2>${pgAns}${answers}${stAns}${cwAns}${phAns}${gtAns}${czAns}${trAns}${lsAns}</div>
 </section>`;
 }
 /* Same-page preview avoids blocked popup windows and keeps the reading answers intact. */
@@ -16454,6 +16551,16 @@ function rdOpenWorksheet(sections, docTitle, html){   // html：已組好的學�
 #rd-print-preview .cz-lines{display:flex;flex-wrap:wrap;gap:6px 22px;font:10.5pt system-ui,sans-serif;margin-top:4px}
 #rd-print-preview .gt-sec,#rd-print-preview .cz-sec,#rd-print-preview .tr-sec{break-inside:avoid-page}
 #rd-print-preview .ak-sec{margin-top:10px}
+#rd-print-preview .bg-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font:10pt/1.55 system-ui,sans-serif;background:#EEF7F5;border:1px solid #CFE6E0;border-radius:8px;padding:9px 13px;margin-bottom:10px}
+#rd-print-preview .bg-c b{display:block;color:#245E55;font-size:10.5pt}
+@media(max-width:600px){#rd-print-preview .bg-list{grid-template-columns:1fr}}
+#rd-print-preview table.pg-tab{width:100%;border-collapse:collapse;font:10.5pt/1.5 system-ui,sans-serif}
+#rd-print-preview .pg-tab th{font:700 9.5pt system-ui,sans-serif;color:#555;text-align:left;border-bottom:1.5px solid #ccc;padding:4px 6px}
+#rd-print-preview .pg-tab td{border-bottom:1px solid #e3e3e3;padding:6px;vertical-align:top}
+#rd-print-preview .pg-tab tr{break-inside:avoid;page-break-inside:avoid}
+#rd-print-preview .pg-tab .pg-ck{white-space:nowrap;width:1%;font-size:11pt}
+#rd-print-preview .pg-zh{font-size:9pt;color:#777}
+#rd-print-preview.show-answers .pg-tab .ak-inline{display:block;font-size:9.5pt;margin-top:2px}
 #rd-print-preview .ph-fill{margin:6px 0 0 20px;padding:0;font:11pt/2 Georgia,serif}
 #rd-print-preview .ph-fill li{margin-bottom:2px}
 #rd-print-preview .ph-sec .cz-bank i{font-style:normal;color:#8a6a4a;font-size:9.5pt}
@@ -17168,7 +17275,7 @@ function renderReading(id, keepScroll){
   if(!rdById(id).levels) return rdNeed(rdById(id), ()=>renderReading(id, keepScroll));
   const y = keepScroll ? window.scrollY : 0;
   const r = rdById(id);
-  if(rdCurId !== r.id){ RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; rdEvClear(); }   // 換一篇文章：作答紀錄歸零
+  if(rdCurId !== r.id){ RD_ANS = {}; RD_SHOW = false; RD_TIP = {}; rdEvClear(); RD_PG_OPEN = ""; }   // 換一篇文章：作答紀錄歸零
   rdCurId = r.id;
   const lv = r.levels[RD_LEVEL];
   const evQ = RD_SHOW && RD_EVQ != null && lv.q[RD_EVQ] ? RD_EVQ : null;
@@ -17274,6 +17381,7 @@ function renderReading(id, keepScroll){
         <div class="rd-card-zh">${r.zh}</div>
         <div class="rd-src">改寫自 ${r.src} 等報導的事實 · ${r.date}</div></div></div>
     <div class="rd-lv-tabs">${tabs}</div>
+    ${rdWarmHTML(r, lv, started)}
     ${preSec}
     ${!started ? `<div class="rd-locked">🔒 <b>Step 2 閱讀文章</b>・<b>Step 3 閱讀測驗</b><br>先把上面的單字和片語看熟，按「✓ 背好了，開始閱讀」就會出現</div>` : `
     <div class="rd-article${RD_MARKS?"":" rd-plain"}${RD_CHAL?" rd-chal":""}${RD_EVPICK!=null?" rd-ev-picking":""}${RD_PCPICK!=null?" rd-pc-picking":""}${RD_CRPICK!=null?" rd-cr-picking":""}">
@@ -17303,6 +17411,7 @@ function renderReading(id, keepScroll){
         <span class="lx-hint">英翻中・實戰應用・中翻英，一張 A4</span></div>
       ${RD_GLOSS?`<div class="rd-gloss">${gloss}</div>`:""}
     </div>
+    ${rdPgCheckHTML(lv)}
     ${rdLsHTML(lv)}
     ${preOpen ? "" : rdPhrasesHTML(lv) + rvSec}
     <section class="rv ra">
