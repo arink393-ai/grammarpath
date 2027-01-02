@@ -1124,6 +1124,28 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .ra-savebtn:disabled{opacity:.45;cursor:default}
 .ra-fb .rd-why{margin:0}
 .ra-fb .spk-weak{margin:10px 0 0}
+/* ABC 評價徽章（逐句跟讀） */
+.ra-grade{flex:0 0 auto;font:800 14px var(--sans);min-width:26px;height:26px;padding:0 4px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:2px solid}
+.ra-grade.a{background:#EDF4EA;color:#3C7A4A;border-color:#B7DDBF}
+.ra-grade.b{background:#FCF3DC;color:#9A6B12;border-color:#EAD39A}
+.ra-grade.c{background:#FBEDE8;color:#B5543A;border-color:#F0C9B8}
+.ra-verdict{display:flex;gap:11px;align-items:center;background:#F7FBF7;border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin-bottom:9px}
+.ra-verdict.b{background:#FDFAF0}.ra-verdict.c{background:#FDF4F0}
+.ra-verdict-g{flex:0 0 auto;font:800 22px var(--sans);width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff}
+.ra-verdict.a .ra-verdict-g{background:#4C9A5E}.ra-verdict.b .ra-verdict-g{background:#D6A43A}.ra-verdict.c .ra-verdict-g{background:#D07A5E}
+.ra-verdict-t{font:14px/1.55 var(--sans);color:var(--ink)}
+.ra-verdict-t b{color:var(--ink)}
+/* 主詞／動詞標示 */
+.ra-b.rasv{width:auto;padding:0 10px;font:700 13px var(--sans);color:var(--navy,#3A4A6B);gap:3px}
+.ra-b.rasv.on{background:var(--navy,#3A4A6B);border-color:var(--navy,#3A4A6B);color:#fff}
+.ra-sv{flex-basis:100%;width:100%;margin-top:8px;background:#fff;border:1.5px dashed var(--line);border-radius:11px;padding:11px 13px}
+.sv-legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:9px}
+.sv-k{font:700 12px var(--sans);border-radius:7px;padding:2px 9px;border-bottom-width:0}
+.sv-note{font:12px var(--sans);color:var(--muted)}
+.sv-sent{font:500 17px/2.1 var(--serif);color:var(--ink);text-align:left}
+.sv-subj{background:#E3EEFB;color:#2A4E86;border-bottom:2.5px solid #7FA8DD;border-radius:5px;padding:1px 4px}
+.sv-verb{background:#FBE7E3;color:#A4432B;border-bottom:2.5px solid #E08A70;border-radius:5px;padding:1px 4px}
+.sv-hint{font:12px var(--sans);color:var(--muted);margin-top:9px}
 .ra-take{text-align:center}
 .ra-preview{text-align:left;max-height:150px;overflow:auto;font:400 13.5px/1.7 var(--serif);color:var(--muted);background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:10px 14px;margin-bottom:14px}
 .ra-big{font-size:15.5px;padding:13px 24px}
@@ -18119,7 +18141,9 @@ function raPracticeHTML(R){
     const recNow = R.recIdx===i;
     const chkNow = R.chk && R.chk.i===i && R.chk.state==="listening";
     const pct = R.pass[i];
-    const badge = (pct!==undefined) ? `<span class="ra-score ${pct>=80?'good':pct>=50?'mid':'low'}" title="這句最高辨識吻合率">${pct}%</span>` : "";
+    const g = (pct!==undefined) ? raGrade(pct) : null;
+    const svNow = !!(R.svOpen && R.svOpen[i]);
+    const badge = g ? `<span class="ra-grade ${g.cls}" title="這句最佳成績：辨識吻合率 ${pct}%">${g.letter}</span>` : "";
     return `<li class="ra-row ${recNow?"rec":""} ${chkNow?"chk":""}">
       <span class="ra-n ${pct!==undefined?'done':''}">${pct!==undefined?'✓':i+1}</span>
       <span class="ra-s" lang="en">${esc(s)}</span>
@@ -18128,15 +18152,17 @@ function raPracticeHTML(R){
         <button class="ra-b" title="聽真人示範" onclick="raSay(${i})">🔊</button>
         <button class="ra-b ${recNow?"stop":"mic"}" title="${recNow?"停止錄音":"錄我的聲音（錄起來比對）"}" onclick="raPracticeRec(${i})">${recNow?"⏹":"🎤"}</button>
         <button class="ra-b" title="聽我的錄音" ${R.takes[i]?"":"disabled"} onclick="raPlayTake(${i})">▶️</button>
-        ${sr.ok?`<button class="ra-b rachk ${chkNow?"live":""}" title="朗讀後，查看語音辨識結果" onclick="raCheck(${i})">${chkNow?"🎙️…":"✓ 發音"}</button>`:""}
+        ${sr.ok?`<button class="ra-b rachk ${chkNow?"live":""}" title="朗讀後，查看 ABC 評價與發音辨識" onclick="raCheck(${i})">${chkNow?"🎙️…":"✓ 發音"}</button>`:""}
+        <button class="ra-b rasv ${svNow?"on":""}" title="看這句的主詞／動詞" onclick="raSV(${i})">🔎 句型</button>
       </span>
+      ${raSVHTML(i)}
       ${raCheckFb(i)}</li>`;
   }).join("");
   return `${sr.ok?raSummaryHTML(R):""}<div class="echo-tip-bar">
       <span>💡 推薦搭配<b>「回音法 Echo Method」</b>練習：先聽 🔊 → 心中回放餘音 1–2 秒 → 開口跟讀 🎤</span>
       <button class="echo-tip-btn" type="button" onclick="openEchoModal()">▶️ 看史嘉琳教授示範</button>
     </div>
-    <p class="rv-tip" style="text-align:left;margin:0 0 10px">🔊 聽真人示範 → 🎤 錄起來比對（可選）→ <b>✓ 發音</b>查看瀏覽器辨識到哪些字（點字可聽示範）。吻合率反映辨識文字與原句的對照結果。${sr.ok?"":"<b>（此瀏覽器不支援語音辨識，請用 Chrome／Edge／Safari 才有「✓ 發音」）</b>"}這些練習只存在你的裝置，不會上傳。</p>
+    <p class="rv-tip" style="text-align:left;margin:0 0 10px">🔊 聽真人示範 → 🎤 錄起來比對（可選）→ <b>✓ 發音</b>念完後給 <b>ABC 評價</b>與鼓勵，並標出辨識到的字（點字可聽示範）；<b>🔎 句型</b>可看這句的<b class="sv-subj" style="padding:0 2px">主詞</b>和<b class="sv-verb" style="padding:0 2px">動詞</b>。${sr.ok?"":"<b>（此瀏覽器不支援語音辨識，請用 Chrome／Edge／Safari 才有「✓ 發音」；🔎 句型仍可使用）</b>"}這些練習只存在你的裝置，不會上傳。</p>
     <ol class="ra-list">${rows}</ol>`;
 }
 /* Compare the browser's transcript with the sentence in reading order. */
@@ -18165,6 +18191,132 @@ function raMatchTranscript(words, alternatives){
   }
   return best;
 }
+/* ABC 評價 + 鼓勵語（由辨識吻合率換算；訊息依吻合率決定，重繪時穩定不跳動） */
+const RA_ENC={
+  a:["太棒了！發音清楚又流暢 🌟","優秀！幾乎每個字都對上了 👏","很棒的朗讀，繼續保持！✨","漂亮！這一句念得很道地 🎉"],
+  b:["不錯喔！再多念幾次會更順 💪","很好，注意橘色的字再練一下 🙂","進步中！放慢一點會更清楚 🐾","快成功了，回音法再跟讀一次！🔁"],
+  c:["繼續加油！先一個字一個字慢慢念 🐾","別氣餒，先聽 🔊 示範再跟著念 💡","多練幾次就會更好，老師相信你！🌱","慢慢來，先抓住句子的主詞和動詞 🔎"]
+};
+function raGrade(pct){
+  let cls,letter,label;
+  if(pct>=80){ cls="a"; letter="A"; label="優秀"; }
+  else if(pct>=60){ cls="b"; letter="B"; label="良好"; }
+  else { cls="c"; letter="C"; label="再加油"; }
+  const list=RA_ENC[cls];
+  return {cls, letter, label, enc:list[Math.abs(pct)%list.length]};
+}
+
+/* ===== 主詞／動詞自動標示（主要子句；用 GC_DICT 詞性 + 規則，僅供參考） ===== */
+const SV_PRON=new Set("i you he she it we they this that these those there who which what one everyone someone somebody nobody everybody anybody anyone nothing something anything".split(" "));
+const SV_DET=new Set("the a an my your his her its our their some any many much several each every all both no another other few little most more this that these those".split(" "));
+const SV_AUX=new Set("am is are was were be been being do does did have has had will would shall should can could may might must ought need".split(" "));
+const SV_PREP=new Set("of in on at to for with from by about into onto over under between among through during before after above below since until against within without across around near toward towards upon off out up down per".split(" "));
+const SV_SUB=new Set("when while because although though if unless since after before until whereas whenever wherever whether as".split(" "));
+const SV_COORD=new Set("and but or nor so yet".split(" "));
+const SV_ADV=new Set("really just also often always never sometimes usually still even only soon then now here too very quite rather almost nearly simply finally suddenly however therefore moreover meanwhile indeed actually especially generally recently currently today yesterday tomorrow".split(" "));
+const SV_IRREG=new Set("is are was were am be been being go goes went gone does did done say said says make made take took taken get got gotten see saw seen come came become became know knew known think thought find found give gave given tell told run ran feel felt leave left keep kept put let set read bring brought buy bought teach taught catch caught build built send sent spend spent hold held lose lost meet met pay paid win won sit sat sat stand stood understand understood grow grew grown show showed shown write wrote written speak spoke spoken break broke broken eat ate eaten drink drank drunk drive drove driven ride rode ridden fall fell fallen rise rose risen choose chose chosen wear wore worn begin began begun sing sang sung swim swam swum throw threw thrown fly flew flown draw drew drawn".split(" "));
+const SV_REL=new Set("that which who whom whose where".split(" "));
+const SV_TIMEN=new Set("today yesterday tomorrow tonight".split(" "));   // 可當主詞的時間名詞（同時也是副詞）
+function svAuxType(lc){ if(/^(do|does|did)$/.test(lc)) return "do"; if(/^(am|is|are|was|were|be|been|being)$/.test(lc)) return "be"; if(/^(have|has|had)$/.test(lc)) return "have"; return "modal"; }
+function svWords(s){ return String(s).split(/\s+/).filter(Boolean).map(raw=>({raw, lc:raw.toLowerCase().replace(/[^a-z']/g,"")})); }
+function svBaseVerb(b){ if(!b) return false; if(SV_IRREG.has(b)) return true; const gd=(typeof GC_DICT!=="undefined")&&GC_DICT[b]; return !!(gd && /\bv\./.test(gd[0])); }
+function svBaseNoun(b){ if(!b) return false; const gd=(typeof GC_DICT!=="undefined")&&GC_DICT[b]; return !!(gd && /\bn\./.test(gd[0])); }
+function svDbl(b){ return b.length>2 && b[b.length-1]===b[b.length-2] && svBaseVerb(b.slice(0,-1)); }  // 重複子音：stopped→stop
+function svMorphVerb(lc){
+  if(SV_IRREG.has(lc)) return true;
+  if(lc.length>4 && lc.endsWith("ing")){ const b=lc.slice(0,-3); if(svBaseVerb(b)||svBaseVerb(b+"e")||svDbl(b)) return true; }
+  if(lc.length>3 && lc.endsWith("ied")){ if(svBaseVerb(lc.slice(0,-3)+"y")) return true; }   // studied→study
+  if(lc.length>3 && lc.endsWith("ed")){ const b=lc.slice(0,-2); if(svBaseVerb(b)||svBaseVerb(b+"e")||svBaseVerb(lc.slice(0,-1))||svDbl(b)) return true; }
+  if(lc.length>3 && lc.endsWith("ies")){ if(svBaseVerb(lc.slice(0,-3)+"y")) return true; }   // studies→study
+  if(lc.length>3 && lc.endsWith("s") && !lc.endsWith("ss")){ if(svBaseVerb(lc.slice(0,-1))) return true; if(lc.endsWith("es") && svBaseVerb(lc.slice(0,-2))) return true; }
+  return false;
+}
+function svTag(t, isFirst){
+  const lc=t.lc, raw=t.raw;
+  const comma=/[,;:]$/.test(raw), endPunct=/[.!?]+["”’)]*$/.test(raw);
+  if(!lc) return {lc:"",raw,comma,endPunct,skip:true};
+  const pos=(typeof GC_DICT!=="undefined" && GC_DICT[lc]) ? GC_DICT[lc][0] : "";
+  const aux=SV_AUX.has(lc);
+  const prep=SV_PREP.has(lc) && !aux;
+  const det=SV_DET.has(lc);
+  const coord=SV_COORD.has(lc);
+  const sub=SV_SUB.has(lc) && !prep;
+  const pron=SV_PRON.has(lc) || /\bpron\./.test(pos);
+  const verb=aux || /\bv\./.test(pos) || svMorphVerb(lc);
+  const adj=/\badj\./.test(pos);
+  const adv=/\badv\./.test(pos) || SV_ADV.has(lc);
+  let noun=pron || SV_TIMEN.has(lc) || /\bn\./.test(pos) || (!isFirst && /^[A-Z]/.test(raw));
+  if(!noun && lc.length>3 && lc.endsWith("s") && !lc.endsWith("ss")){   // 複數名詞（字典只收單數）
+    if(svBaseNoun(lc.slice(0,-1))) noun=true;
+    else if(lc.endsWith("es") && svBaseNoun(lc.slice(0,-2))) noun=true;
+    else if(lc.endsWith("ies") && svBaseNoun(lc.slice(0,-3)+"y")) noun=true;
+  }
+  if(!noun && isFirst && /^[A-Z]/.test(raw) && !verb && !det && !aux && !prep && !coord && !sub && !adv) noun=true;  // 句首專有名詞／未知名詞
+  return {lc,raw,comma,endPunct,aux,prep,det,coord,sub,pron,verb,noun,adj,adv,skip:false};
+}
+function svParse(s){
+  const W=svWords(s); if(!W.length) return null;
+  const T=W.map((t,i)=>svTag(t,i===0)); const n=T.length;
+  let start=0, commaAt=-1;
+  for(let i=0;i<n-1;i++){ if(T[i].comma){ commaAt=i; break; } }
+  if(commaAt>=1 && commaAt<n-2){   // 跳過句首的副詞片語／從屬子句（到第一個逗號）
+    let preVerb=false; for(let k=0;k<commaAt;k++){ if(!T[k].skip && T[k].verb){ preVerb=true; break; } }
+    if(T[0].sub||T[0].adv||T[0].prep || (commaAt<=3 && !preVerb)) start=commaAt+1;
+  }
+  while(start<n && (T[start].coord || T[start].sub || (T[start].adv && !T[start].noun && !T[start].verb))) start++;
+  let subjHead=-1, verbIdx=[], note="", inPP=false, leadAux=[];
+  let i=start;
+  for(; i<n; i++){ const x=T[i]; if(x.skip) continue; if(x.aux && !x.noun){ leadAux.push(i); continue; } break; }  // 疑問句倒裝：句首助動詞
+  for(; i<n; i++){
+    const x=T[i]; if(x.skip) continue;
+    if(x.prep){ inPP=true; continue; }
+    if(x.coord||x.sub){ inPP=false; continue; }
+    if(x.noun){ if(inPP){ inPP=false; continue; } subjHead=i; break; }   // 找到主詞核心
+    if(x.det||x.adj||x.adv){ continue; }
+    if(x.verb){ verbIdx=leadAux.concat(i); if(!leadAux.length) note="祈使句（主詞 you 省略）"; break; }  // 祈使句（無主詞）
+  }
+  let subjIdx=[];
+  if(subjHead>=0){
+    let a=subjHead, b=subjHead;
+    while(a-1>=start){ const y=T[a-1]; if(y.det||y.adj||(y.noun && !y.prep)) a--; else break; }
+    while(b+1<n){ const y=T[b+1], z=T[b+2];
+      if(SV_REL.has(y.lc)) break;
+      if(y.noun && !y.prep && !y.coord && !y.aux && (!y.verb || (z && !z.skip && z.verb))) b++;  // 複合名詞（含名詞/動詞兩義且後接動詞者）
+      else break;
+    }
+    for(let z=a;z<=b;z++) if(!T[z].skip) subjIdx.push(z);
+    // 主要動詞：略過關係子句（that/which/who… 的第一個動詞）
+    let v=-1, skipRelVerb=false;
+    for(let k=b+1;k<n;k++){ const y=T[k]; if(y.skip) continue; if(SV_REL.has(y.lc)){ skipRelVerb=true; continue; } if(y.verb){ if(skipRelVerb){ skipRelVerb=false; continue; } v=k; break; } if(y.endPunct) break; }
+    if(v>=0){
+      verbIdx=leadAux.concat(v);
+      let j=v+1, prevAux=T[v].aux, prevType=T[v].aux?svAuxType(T[v].lc):null;
+      while(j<n){ const y=T[j]; if(y.skip){j++;continue;} if(y.adv||y.lc==="not"){j++;continue;}
+        const isPart=/(?:ing|ed|en)$/.test(y.lc)||SV_IRREG.has(y.lc);
+        if(y.aux){ verbIdx.push(j); prevType=svAuxType(y.lc); prevAux=true; j++; continue; }
+        if(y.verb && prevAux && (isPart || prevType==="do" || prevType==="modal")){ verbIdx.push(j); prevAux=false; j++; continue; }  // do/情態後接原形；be/have 只接分詞，避開述語形容詞
+        break;
+      }
+    } else if(leadAux.length){ verbIdx=leadAux.slice(); }
+  }
+  if(!subjIdx.length && !verbIdx.length) return null;
+  const role=new Array(n).fill("");
+  subjIdx.forEach(z=>role[z]="subj"); verbIdx.forEach(z=>role[z]="verb");
+  if(!note && subjIdx.length && !verbIdx.length) note="這句較複雜，先找出主詞";
+  return {words:W.map(w=>w.raw), role, note};
+}
+function raSVHTML(i){
+  const R=raState(); if(!R.svOpen||!R.svOpen[i]) return "";
+  const p=svParse(R.sents[i]);
+  if(!p) return `<div class="ra-sv"><div class="sv-hint">這一句自動標示暫時抓不到主詞／動詞，先聽 🔊 示範喔 🐾</div></div>`;
+  const html=p.words.map((w,k)=> p.role[k]==="subj"?`<span class="sv-subj">${esc(w)}</span>`:p.role[k]==="verb"?`<span class="sv-verb">${esc(w)}</span>`:esc(w)).join(" ");
+  return `<div class="ra-sv">
+    <div class="sv-legend"><span class="sv-k sv-subj">主詞 Subject</span><span class="sv-k sv-verb">動詞 Verb</span>${p.note?`<span class="sv-note">· ${p.note}</span>`:""}</div>
+    <div class="sv-sent" lang="en">${html}</div>
+    <div class="sv-hint">自動標示主要子句的主詞與動詞，僅供參考；以老師課堂講解為準 🐾</div></div>`;
+}
+function raSV(i){ const R=raState(); if(R.rec) return; R.svOpen=R.svOpen||{}; R.svOpen[i]=!R.svOpen[i]; raRender(); }
+
 function raCheckFb(i){
   const R=raState(), c=R.chk;
   if(!c || c.i!==i) return "";
@@ -18180,7 +18332,10 @@ function raCheckFb(i){
   const words=srNorm(R.sents[i]).split(" ").map((w,k)=>
     `<button class="spk-w ${c.hits[k]?"hit":"miss"}" onclick="spkSayWord(this.textContent)" title="點一下聽示範">${esc(w)}</button>`
   ).join(" ");
-  return `<div class="ra-fb"><div class="rd-why ${c.hitRate>=80?"ok":"no"}">辨識吻合率 ${c.hitRate}%：綠色是辨識到的字，橘色是這次未對上的字（點字可聽示範）
+  const g=raGrade(c.hitRate);
+  return `<div class="ra-fb">
+    <div class="ra-verdict ${g.cls}"><span class="ra-verdict-g">${g.letter}</span><span class="ra-verdict-t"><b>${g.label}</b>　辨識吻合率 ${c.hitRate}%<br>${g.enc}</span></div>
+    <div class="rd-why ${c.hitRate>=80?"ok":"no"}">綠色是辨識到的字，橘色是這次未對上的字（點字可聽示範）
     <div class="spk-words" style="justify-content:flex-start">${words}</div>
     <div class="spk-heard">辨識結果：「${esc(c.heard)}」</div></div></div>`;
 }
@@ -18242,7 +18397,7 @@ function raSummaryHTML(R){
   const barPct=n?Math.round(practiced/n*100):0;
   return `<div class="ra-summary">
     <div class="ra-sum-top"><b>📊 本篇發音檢查</b>${bestLine}</div>
-    <div class="ra-sum-stat">這次已練 <b>${practiced}/${n}</b> 句${practiced?`　平均辨識吻合率 <b>${avg}%</b>`:"　（按每句的「✓ 發音」開始）"}</div>
+    <div class="ra-sum-stat">這次已練 <b>${practiced}/${n}</b> 句${practiced?`　平均 <span class="ra-grade ${raGrade(avg).cls}" style="display:inline-flex;vertical-align:middle">${raGrade(avg).letter}</span> 辨識吻合率 <b>${avg}%</b>`:"　（按每句的「✓ 發音」開始）"}</div>
     <div class="ra-sum-bar"><i style="width:${barPct}%"></i></div>
     ${hist}
     <div class="ra-sum-act"><button class="btn btn-ghost ra-savebtn" ${practiced?"":"disabled"} onclick="raSaveAttempt()">📌 記錄這次成績</button>${practiced?`<button class="btn btn-ghost" onclick="raResetPass()">清空重練 ↻</button>`:""}</div>
