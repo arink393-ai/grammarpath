@@ -210,6 +210,29 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
   .isl-beam{animation:none;transform:rotate(0deg);opacity:.6}
   .isl-zzz{animation:none;opacity:.9}
 }
+/* 豐富小島：火山煙、熔岩、瀑布、椰子樹、海鷗、鯨魚 */
+.isl-smoke{transform-box:fill-box;transform-origin:center bottom;animation:smokeRise 7.5s ease-in-out infinite}
+@keyframes smokeRise{0%{opacity:0;transform:translateY(8px) scale(.6)}25%{opacity:.75}100%{opacity:0;transform:translateY(-30px) scale(1.7)}}
+.isl-lava{transform-box:fill-box;transform-origin:center;animation:lavaPulse 3.2s ease-in-out infinite}
+@keyframes lavaPulse{0%,100%{opacity:.7;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+.isl-fall{stroke-dasharray:5 6;animation:fallDrop .8s linear infinite}
+@keyframes fallDrop{from{stroke-dashoffset:0}to{stroke-dashoffset:-11}}
+.isl-palm{transform-box:fill-box;transform-origin:bottom center;animation:palmSway 5.5s ease-in-out infinite}
+@keyframes palmSway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.2deg)}}
+.isl-gull{animation:gullFly 19s linear infinite}
+@keyframes gullFly{0%{transform:translate(-40px,14px);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(300px,-10px);opacity:0}}
+.isl-gull .gw{transform-box:fill-box;transform-origin:center;animation:gullFlap 1.1s ease-in-out infinite}
+@keyframes gullFlap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.5)}}
+.isl-whale{transform-box:fill-box;transform-origin:center bottom;animation:whaleBob 7s ease-in-out infinite}
+@keyframes whaleBob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-1.6deg)}}
+.isl-spout{transform-box:fill-box;transform-origin:center bottom;animation:spoutUp 7s ease-in-out infinite}
+@keyframes spoutUp{0%,42%{opacity:0;transform:scaleY(.25)}56%{opacity:1;transform:scaleY(1)}82%{opacity:.5}100%{opacity:0;transform:scaleY(1.1)}}
+@media (prefers-reduced-motion: reduce){
+  .isl-smoke{animation:none;opacity:.5}
+  .isl-lava,.isl-palm,.isl-gull,.isl-gull .gw,.isl-whale{animation:none}
+  .isl-fall{animation:none}
+  .isl-spout{animation:none;opacity:.8}
+}
 /* ---- My Cat Island ---- */
 
 /* Detailed illustrated island residents, scoped to the island page. */
@@ -3228,19 +3251,88 @@ function _islLerp(a,b,u){
   return "#"+pa.map((v,i)=>Math.round(v+(pb[i]-v)*u).toString(16).padStart(2,"0")).join("");
 }
 /* 白天進站：太陽隨時間在天空移動，天色涵蓋 清晨(粉橘)→白天(明亮)→夕陽(橘紫) */
+/* 豐富小島調色盤：白天 / 夜晚 */
+const ISL_PAL_DAY = {night:false,
+  sand:"#EAD6AF", sandHi:"#F7E9C9", grass:"#C3D89D", grassDk:"#A6C182",
+  rock:"#9C8270", rockDk:"#7E6657", crater:"#6E4E3E", lava:"#E8843F", lavaGlow:"#F7A24E", smoke:"#D8D1C6",
+  water:"#E2F0F4", waterDk:"#BEE0E6", wall:"#F3E6CE", wall2:"#E8C9A4", roof:"#C87050", roof2:"#7FA38A", win:"#F2B27E",
+  cave:"#3E2F2A", caveEye:"#E7B44E", trunk:"#9E6B44", frond:"#6FA45A", frondDk:"#568A46", coco:"#6B4A2C",
+  bush:"#9BBE79", bush2:"#B6CF96", gull:"#6B7585",
+  whale:"#6E8BAD", whaleBelly:"#A9C2D8", whaleEye:"#2C3A4E", spout:"#E6F3F8", whaleWake:"#BEE0E6"};
+const ISL_PAL_NIGHT = {night:true,
+  sand:"#36405E", sandHi:"#47526F", grass:"#2C4656", grassDk:"#223642",
+  rock:"#39415C", rockDk:"#2A3047", crater:"#22283C", lava:"#F06A33", lavaGlow:"#FF8A44", smoke:"#525A7C",
+  water:"#AEC4E0", waterDk:"#7E98C0", wall:"#3A4364", wall2:"#2E3655", roof:"#533B4E", roof2:"#39506A", win:"#FFE08A",
+  cave:"#131829", caveEye:"#FFD86A", trunk:"#4A3A46", frond:"#2F5550", frondDk:"#244440", coco:"#2A2236",
+  bush:"#223049", bush2:"#2A3A54", gull:"#CAD5E9",
+  whale:"#3B4C6B", whaleBelly:"#52658A", whaleEye:"#0E1626", spout:"#CFE0F2", whaleWake:"#34486A"};
+/* 一棵椰子樹（會隨風輕搖） */
+function islandPalm(x,baseY,s,P){
+  const fr=(a,c)=>`<path transform="rotate(${a})" d="M0 0 Q20 -4 38 7 Q19 4 0 7 Z" fill="${c}"/>`;
+  return `<g transform="translate(${x} ${baseY}) scale(${s})"><g class="isl-palm">`
+    +`<path d="M-3 0 Q-6 -24 1 -42 Q3 -48 -1 -54 L4 -54 Q8 -48 5 -42 Q1 -24 3 0 Z" fill="${P.trunk}"/>`
+    +`<g transform="translate(1 -53)">${fr(-158,P.frondDk)}${fr(-118,P.frond)}${fr(-78,P.frondDk)}${fr(-38,P.frond)}${fr(8,P.frondDk)}${fr(46,P.frond)}`
+    +`<circle cx="-4" cy="3" r="2.8" fill="${P.coco}"/><circle cx="4" cy="3" r="2.8" fill="${P.coco}"/><circle cx="0" cy="6" r="2.8" fill="${P.coco}"/></g></g></g>`;
+}
+/* 小島地景：火山(冒煙/熔岩)、綠山、瀑布、貓咪山洞、小鎮、沙灘、灌木、椰子樹 */
+function islandLandscape(P){
+  const house=(x,y,w,h,wall,roof,win)=>`<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1" fill="${wall}"/><path d="M${x-2} ${y} L${x+w/2} ${(y-h*0.62).toFixed(1)} L${x+w+2} ${y} Z" fill="${roof}"/><rect x="${(x+w/2-2).toFixed(1)}" y="${y+3}" width="4" height="5" rx="1" fill="${win}"/></g>`;
+  const bush=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".8"><path d="M14 30 q16 -6 15 -20 l-6 2 q2 10 -9 14z" fill="${c}"/><ellipse cx="9" cy="26" rx="10" ry="8" fill="${c}"/><circle cx="9" cy="13" r="8" fill="${c}"/><path d="M3 8 L1 0 L9 5z" fill="${c}"/><path d="M15 8 L17 0 L9 5z" fill="${c}"/></g>`;
+  const smoke=`<g class="isl-smoke"><ellipse cx="755" cy="78" rx="8" ry="6" fill="${P.smoke}"/></g><g class="isl-smoke" style="animation-delay:2.4s"><ellipse cx="762" cy="72" rx="10" ry="7" fill="${P.smoke}"/></g><g class="isl-smoke" style="animation-delay:4.9s"><ellipse cx="750" cy="70" rx="9" ry="7" fill="${P.smoke}"/></g>`;
+  const lavaNight = P.night
+    ? `<circle class="isl-lava" cx="755" cy="90" r="17" fill="${P.lavaGlow}" opacity=".32"/><path class="isl-lava" d="M752 94 Q746 126 755 156" fill="none" stroke="${P.lava}" stroke-width="3" stroke-linecap="round" opacity=".8"/>`
+    : "";
+  return `
+  <path d="M462 210 Q560 190 660 187 Q770 184 862 192 Q906 196 920 208 L920 340 L462 340 Z" fill="${P.sand}"/>
+  <path d="M462 212 Q660 190 920 206 L920 212 Q660 198 462 218 Z" fill="${P.sandHi}" opacity=".55"/>
+  <path d="M690 202 L742 92 Q755 80 768 92 L820 202 Z" fill="${P.rock}"/>
+  <path d="M755 80 L768 92 L820 202 L772 202 Z" fill="${P.rockDk}"/>
+  <ellipse cx="755" cy="90" rx="20" ry="5" fill="${P.crater}"/>
+  ${lavaNight}
+  <ellipse class="isl-lava" cx="755" cy="89" rx="12" ry="3.4" fill="${P.lava}"/>
+  ${smoke}
+  <path d="M500 202 Q534 152 568 126 Q582 114 598 128 Q634 158 660 202 Z" fill="${P.grass}"/>
+  <path d="M598 128 Q634 158 660 202 L628 202 Q602 150 590 122 Z" fill="${P.grassDk}"/>
+  <rect x="548" y="146" width="18" height="6" rx="2" fill="${P.waterDk}"/>
+  <path d="M550 150 Q548 180 546 208 L568 208 Q566 180 564 150 Z" fill="${P.water}"/>
+  <path class="isl-fall" d="M553 151 L551 207" stroke="#ffffff" stroke-width="1.4" opacity=".55"/>
+  <path class="isl-fall" d="M561 151 L559 207" stroke="#ffffff" stroke-width="1.2" opacity=".4" style="animation-delay:.4s"/>
+  <ellipse cx="557" cy="206" rx="13" ry="3" fill="${P.water}" opacity=".85"/>
+  <path d="M596 163 Q596 139 610 139 Q624 139 624 163 Z" fill="${P.cave}"/>
+  <path d="M596 163 Q596 141 605 140 Q601 151 602 163 Z" fill="${P.rockDk}" opacity=".5"/>
+  <circle cx="608" cy="155" r="1.8" fill="${P.caveEye}"${P.night?' class="isl-lamp"':''}/>
+  <circle cx="617" cy="155" r="1.8" fill="${P.caveEye}"${P.night?' class="isl-lamp"':''}/>
+  ${house(634,184,16,15,P.wall,P.roof,P.win)}${house(656,179,18,20,P.wall2,P.roof2,P.win)}${house(680,186,14,13,P.wall,P.roof,P.win)}
+  ${bush(712,190,.7,P.bush)}${bush(664,196,.58,P.bush2)}${bush(806,192,.72,P.bush2)}
+  ${islandPalm(474,210,1,P)}${islandPalm(506,212,.84,P)}${islandPalm(884,206,.78,P)}`;
+}
+/* 天上的海鷗（偶爾出現，緩緩飛過） */
+function islandGulls(P){
+  const g=(x,y,s,d)=>`<g class="isl-gull" style="animation-delay:${d}s"><g transform="translate(${x} ${y}) scale(${s})"><path class="gw" d="M-8 0 Q-4 -5 0 -1 Q4 -5 8 0" fill="none" stroke="${P.gull}" stroke-width="2" stroke-linecap="round"/></g></g>`;
+  return g(168,88,1,0)+g(206,74,1.15,-3.4)+g(240,98,.85,-6.3);
+}
+/* 海上的鯨魚（偶爾出現，浮出水面噴水） */
+function islandWhale(P){
+  return `<g class="isl-whale"><ellipse cx="300" cy="266" rx="70" ry="5" fill="${P.whaleWake}" opacity=".3"/>
+  <path d="M236 256 Q252 238 300 240 Q348 242 362 256 Q342 266 300 266 Q258 266 236 256 Z" fill="${P.whale}"/>
+  <path d="M236 256 Q258 266 300 266 Q342 266 362 256 Q342 261 300 261 Q258 261 236 256 Z" fill="${P.whaleBelly}" opacity=".55"/>
+  <path d="M358 252 Q378 238 388 244 Q379 250 379 256 Q388 260 388 268 Q377 270 358 260 Z" fill="${P.whale}"/>
+  <circle cx="264" cy="252" r="2.2" fill="${P.whaleEye}"/>
+  <g class="isl-spout"><path d="M300 240 Q296 220 303 202 Q310 220 306 240 Z" fill="${P.spout}" opacity=".7"/><circle cx="304" cy="200" r="2.6" fill="${P.spout}" opacity=".7"/><circle cx="310" cy="208" r="1.8" fill="${P.spout}" opacity=".5"/></g></g>`;
+}
 function islandSceneDay(t){
   const wave = "M-240 12 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V80 H-240 Z";
-  const mini = (x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".55"><path d="M14 30 q16 -6 15 -20 l-6 2 q2 10 -9 14z" fill="${c}"/><ellipse cx="9" cy="26" rx="10" ry="8" fill="${c}"/><circle cx="9" cy="13" r="8" fill="${c}"/><path d="M3 8 L1 0 L9 5z" fill="${c}"/><path d="M15 8 L17 0 L9 5z" fill="${c}"/></g>`;
+  const P = ISL_PAL_DAY;
+  const showGulls = Math.random()<0.7, showWhale = Math.random()<0.55;
   // 太陽：清晨(5.5)自左側地平線升起 → 正午最高 → 夕陽(18.5)落向右側地平線
-  const p = (t - 5.5)/13;                              // 0..1 白晝進度
-  const arc = Math.sin(p*Math.PI);                     // 0 貼地平線 .. 1 正午最高
-  const horizon = 1 - arc;                             // 1 清晨/夕陽 .. 0 正午（越貼地越偏橘）
+  const p = (t - 5.5)/13;
+  const arc = Math.sin(p*Math.PI);
+  const horizon = 1 - arc;
   const sunX = (96 + p*728).toFixed(1);
   const sunY = (172 - arc*126).toFixed(1);
   const sunCol = _islLerp("#F7CD8F","#F2914F",horizon);
   const sunGlowR = (46 + horizon*26).toFixed(1);
   const sunGlowOp = (0.22 + horizon*0.20).toFixed(2);
-  // 天色三段漸變
   let sTop,sMid,sBot;
   if(t < 8){ const u=(t-5.5)/2.5;
     sTop=_islLerp("#30406E","#DCEBF5",u); sMid=_islLerp("#C57E91","#FBF4E9",u); sBot=_islLerp("#F4B382","#FBE6D4",u);
@@ -3249,10 +3341,10 @@ function islandSceneDay(t){
     sTop=_islLerp("#DCEBF5","#3B3568",u); sMid=_islLerp("#FBF4E9","#DE7257",u); sBot=_islLerp("#FBE6D4","#F6B45F",u);
   }
   const cloudCol = _islLerp("#ffffff","#F6C7A6",horizon*0.85);
-  const lampOn = Math.max(0,Math.min(1,(t-17)/1.5)).toFixed(2);   // 黃昏時燈塔燈漸亮
-  const seaRefOp = (horizon*0.30).toFixed(2);                     // 太陽低時海面金光倒影
+  const lampOn = Math.max(0,Math.min(1,(t-17)/1.5)).toFixed(2);
+  const seaRefOp = (horizon*0.30).toFixed(2);
   const phaseLabel = t<7 ? "Dawn breaking over" : t>16.5 ? "Sunset glowing over" : "A bright day on";
-  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${phaseLabel} the island of cats">
+  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${phaseLabel} the island of cats — a volcano, waterfall, little town and palm-fringed beach">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sTop}"/><stop offset=".55" stop-color="${sMid}"/><stop offset="1" stop-color="${sBot}"/></linearGradient>
     <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDE4DA"/><stop offset="1" stop-color="#B9D6C9"/></linearGradient>
@@ -3263,14 +3355,13 @@ function islandSceneDay(t){
   <circle class="isl-sun" cx="${sunX}" cy="${sunY}" r="34" fill="${sunCol}"/>
   <g class="isl-cloud c1"><ellipse cx="300" cy="66" rx="46" ry="16" fill="${cloudCol}" opacity=".9"/><ellipse cx="336" cy="58" rx="30" ry="13" fill="${cloudCol}" opacity=".9"/></g>
   <g class="isl-cloud c2"><ellipse cx="620" cy="46" rx="40" ry="14" fill="${cloudCol}" opacity=".8"/><ellipse cx="652" cy="40" rx="26" ry="11" fill="${cloudCol}" opacity=".8"/></g>
-  <path d="M540 232 Q560 168 640 158 Q740 146 830 156 Q900 164 920 200 L920 340 L540 340 Z" fill="#EFDCB6"/>
-  <path d="M560 210 Q600 168 668 162 Q760 154 826 162 Q878 168 900 196 Q800 178 700 182 Q620 186 560 210 Z" fill="#C8DCA4"/>
+  ${showGulls?islandGulls(P):""}
+  ${islandLandscape(P)}
   <g transform="translate(838 108)"><path d="M6 84 L10 24 H30 L34 84 Z" fill="#FFF6E8" stroke="#E8D6BE" stroke-width="1.5"/><rect x="9" y="38" width="23" height="9" fill="#E08862"/><rect x="7" y="58" width="27" height="9" fill="#E08862"/><rect x="12" y="10" width="17" height="14" rx="2" fill="#F2B27E"/><path d="M9 10 L20.5 0 L32 10 Z" fill="#8A6A55"/></g>
   <circle cx="858" cy="123" r="30" fill="url(#lampGlowD)" opacity="${lampOn}"/>
-  ${mini(600,176,.9,"#8A6A55")}${mini(760,168,.75,"#8A6A55")}${mini(820,186,.8,"#A3937F")}${mini(700,158,.65,"#A3937F")}
-  <g transform="translate(596 140) scale(.5)"><g class="isl-cat" style="animation-delay:.2s">${catParts("black")}</g></g>
-  <g transform="translate(662 150) scale(.5)"><g class="isl-cat" style="animation-delay:.9s">${catParts("cow")}</g></g>
-  <g transform="translate(728 140) scale(.5)"><g class="isl-cat" style="animation-delay:1.6s">${catParts("orange")}</g></g>
+  <g transform="translate(540 168) scale(.5)"><g class="isl-cat" style="animation-delay:.2s">${catParts("black")}</g></g>
+  <g transform="translate(600 176) scale(.5)"><g class="isl-cat" style="animation-delay:.9s">${catParts("cow")}</g></g>
+  <g transform="translate(694 170) scale(.5)"><g class="isl-cat" style="animation-delay:1.6s">${catParts("orange")}</g></g>
   <rect y="208" width="920" height="132" fill="url(#sea)"/>
   <ellipse cx="${sunX}" cy="224" rx="42" ry="6" fill="${sunCol}" opacity="${seaRefOp}"/>
   <g class="isl-boat"><g class="isl-rock">
@@ -3283,37 +3374,38 @@ function islandSceneDay(t){
   </g></g>
   <path class="isl-wave w1" d="${wave}" transform="translate(0 216)" fill="#AFCFC0" opacity=".8"/>
   <path class="isl-wave w2" d="${wave}" transform="translate(0 236)" fill="#9EC4B3" opacity=".7"/>
-  <g class="isl-meow"><rect x="560" y="86" width="118" height="34" rx="17" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><path d="M596 118 l8 12 l4 -12z" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><rect x="597" y="115" width="12" height="4" fill="#fff"/><text x="619" y="108" text-anchor="middle" font-size="15" font-weight="600" fill="#7A5B49" font-family="'IBM Plex Sans',sans-serif">Meow~ 喵！</text></g>
+  ${showWhale?islandWhale(P):""}
+  <g class="isl-meow"><rect x="470" y="74" width="118" height="34" rx="17" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><path d="M516 106 l8 12 l4 -12z" fill="#fff" stroke="#F3E3C8" stroke-width="1.5"/><rect x="517" y="103" width="12" height="4" fill="#fff"/><text x="529" y="96" text-anchor="middle" font-size="15" font-weight="600" fill="#7A5B49" font-family="'IBM Plex Sans',sans-serif">Meow~ 喵！</text></g>
 </svg>`;
 }
 /* 夜晚進站：月亮隨時間移動（真實月相），涵蓋 夜晚→午夜，明亮燈塔與睡著的貓咪們 */
 function islandSceneNight(t){
   const wave = "M-240 12 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V80 H-240 Z";
-  const bush = (x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" opacity=".7"><path d="M14 30 q16 -6 15 -20 l-6 2 q2 10 -9 14z" fill="${c}"/><ellipse cx="9" cy="26" rx="10" ry="8" fill="${c}"/><circle cx="9" cy="13" r="8" fill="${c}"/><path d="M3 8 L1 0 L9 5z" fill="${c}"/><path d="M15 8 L17 0 L9 5z" fill="${c}"/></g>`;
+  const P = ISL_PAL_NIGHT;
+  const showGulls = Math.random()<0.5, showWhale = Math.random()<0.55;
   const starPos = [[230,40,1.4],[300,80,1],[360,38,2],[420,96,1.2],[480,52,1.6],[540,102,1],[600,40,1.8],[660,88,1.2],[720,48,1.5],[780,96,1],[844,44,1.7],[270,132,1],[330,152,1.3],[452,142,1.1],[560,150,1.6],[642,132,1],[760,146,1.2],[500,24,2.1],[386,116,1],[704,118,1.4],[150,70,1.2],[200,110,1],[404,62,1.5],[584,72,1.1],[690,64,1.3],[812,108,1]];
   const stars = starPos.map((p,i)=>`<circle class="isl-star" style="animation-delay:${(i*0.37).toFixed(2)}s" cx="${p[0]}" cy="${p[1]}" r="${p[2]}" fill="#FDFCF2"/>`).join("");
   const sleepCat = (x,y,kind,d)=>`<g transform="translate(${x} ${y}) scale(.5)"><g class="isl-sleep" style="animation-delay:${d}s">${catParts(kind, true)}</g></g>`;
   // 月亮：黃昏(18.5)自左側升起 → 午夜(00:00)天頂最高 → 清晨(5.5)落向右側
-  const pn = ((((t-18.5)%24)+24)%24) / 11;             // 0..1 夜晚進度
-  const deep = Math.sin(Math.min(1,pn)*Math.PI);       // 0 夜初/將明 .. 1 午夜最深
-  const starVis = (0.30 + 0.65*deep).toFixed(2);       // 午夜星空最亮、最密
+  const pn = ((((t-18.5)%24)+24)%24) / 11;
+  const deep = Math.sin(Math.min(1,pn)*Math.PI);
+  const starVis = (0.30 + 0.65*deep).toFixed(2);
   // 真實月相（盈虧）：依現在日期計算，與日曆一致。基準為 2000-01-06 新月、朔望月 29.530589 天。
   const MCX=+(110 + pn*700).toFixed(1), MCY=+(168 - deep*128).toFixed(1), MR=30;
   const SYN=29.530588853, REFNEW=Date.UTC(2000,0,6,18,14);
-  const moonPh = ((((Date.now()-REFNEW)/86400000)%SYN)+SYN)%SYN / SYN;   // 0新月 .25上弦 .5滿月 .75下弦
-  const moonLitFrac = (1 - Math.cos(2*Math.PI*moonPh))/2;                 // 照亮比例 0..1（北半球盈時右亮）
-  const termRx = (Math.abs(Math.cos(moonPh*2*Math.PI))*MR).toFixed(2);    // 明暗界線半橢圓的水平半徑
+  const moonPh = ((((Date.now()-REFNEW)/86400000)%SYN)+SYN)%SYN / SYN;
+  const moonLitFrac = (1 - Math.cos(2*Math.PI*moonPh))/2;
+  const termRx = (Math.abs(Math.cos(moonPh*2*Math.PI))*MR).toFixed(2);
   let mS0, mS1;
-  if(moonPh<0.25){ mS0=1; mS1=0; }       // 眉月 waxing crescent（右側細弧）
-  else if(moonPh<0.5){ mS0=1; mS1=1; }   // 盈凸 waxing gibbous
-  else if(moonPh<0.75){ mS0=0; mS1=0; }  // 虧凸 waning gibbous
-  else { mS0=0; mS1=1; }                  // 殘月 waning crescent（左側細弧）
+  if(moonPh<0.25){ mS0=1; mS1=0; }
+  else if(moonPh<0.5){ mS0=1; mS1=1; }
+  else if(moonPh<0.75){ mS0=0; mS1=0; }
+  else { mS0=0; mS1=1; }
   const moonLit = `M ${MCX} ${MCY-MR} A ${MR} ${MR} 0 0 ${mS0} ${MCX} ${MCY+MR} A ${termRx} ${MR} 0 0 ${mS1} ${MCX} ${MCY-MR} Z`;
-  const moonGlowOp = (0.28 + 0.72*moonLitFrac).toFixed(2);               // 殘月時光暈較弱、滿月時最亮
-  // 天色：夜初帶一點紫色餘暉 → 午夜最深最暗
+  const moonGlowOp = (0.28 + 0.72*moonLitFrac).toFixed(2);
   const skyTop=_islLerp("#1B2745","#0B1330",deep), skyMid=_islLerp("#2B3659","#121C3A",deep), skyBot=_islLerp("#4A4668","#1F2C4A",deep);
   const isMidnight = deep>0.72;
-  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${isMidnight?"Deep midnight":"A quiet night"} on the island — the moon, a bright lighthouse, and sleeping cats">
+  return `<svg class="isl" viewBox="0 0 920 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${isMidnight?"Deep midnight":"A quiet night"} on the island — the moon, a bright lighthouse, a glowing volcano and sleeping cats">
   <defs>
     <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${skyTop}"/><stop offset=".55" stop-color="${skyMid}"/><stop offset="1" stop-color="${skyBot}"/></linearGradient>
     <linearGradient id="seaN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28395B"/><stop offset="1" stop-color="#1B2844"/></linearGradient>
@@ -3334,14 +3426,13 @@ function islandSceneNight(t){
   </g>
   <g class="isl-cloud c1"><ellipse cx="300" cy="66" rx="46" ry="15" fill="#43527A" opacity=".55"/><ellipse cx="336" cy="58" rx="30" ry="12" fill="#43527A" opacity=".5"/></g>
   <g class="isl-cloud c2"><ellipse cx="620" cy="46" rx="40" ry="13" fill="#3C4A70" opacity=".5"/><ellipse cx="652" cy="40" rx="26" ry="10" fill="#3C4A70" opacity=".45"/></g>
-  <path d="M540 232 Q560 168 640 158 Q740 146 830 156 Q900 164 920 200 L920 340 L540 340 Z" fill="#2C3A58"/>
-  <path d="M560 210 Q600 168 668 162 Q760 154 826 162 Q878 168 900 196 Q800 178 700 182 Q620 186 560 210 Z" fill="#35506B"/>
+  ${showGulls?islandGulls(P):""}
+  ${islandLandscape(P)}
   <path class="isl-beam" d="M858 122 L548 18 L672 6 Z" fill="url(#beamN)"/>
   <circle class="isl-lamp" cx="858" cy="123" r="44" fill="url(#lampGlowN)"/>
   <g transform="translate(838 108)"><path d="M6 84 L10 24 H30 L34 84 Z" fill="#E9E2D2" stroke="#BCB49F" stroke-width="1.5"/><rect x="9" y="38" width="23" height="9" fill="#C76C4E"/><rect x="7" y="58" width="27" height="9" fill="#C76C4E"/><rect x="12" y="10" width="17" height="14" rx="2" fill="#FFF4B8"/><path d="M9 10 L20.5 0 L32 10 Z" fill="#5E4A3B"/></g>
-  ${bush(600,176,.9,"#223049")}${bush(760,168,.75,"#223049")}${bush(820,186,.8,"#2A3A54")}${bush(700,158,.65,"#2A3A54")}
-  ${sleepCat(596,140,"black",.2)}${sleepCat(662,150,"cow",.9)}${sleepCat(728,140,"orange",1.6)}
-  <g class="isl-zzz"><text x="758" y="118" font-size="13" font-weight="700" fill="#DDE6F4" font-family="'IBM Plex Sans',sans-serif" opacity=".55">z</text><text x="770" y="104" font-size="17" font-weight="700" fill="#E6EDF8" font-family="'IBM Plex Sans',sans-serif" opacity=".75">Z</text><text x="786" y="88" font-size="22" font-weight="700" fill="#F1F5FC" font-family="'IBM Plex Sans',sans-serif">Z</text></g>
+  ${sleepCat(540,168,"black",.2)}${sleepCat(600,176,"cow",.9)}${sleepCat(694,170,"orange",1.6)}
+  <g class="isl-zzz"><text x="570" y="150" font-size="13" font-weight="700" fill="#DDE6F4" font-family="'IBM Plex Sans',sans-serif" opacity=".55">z</text><text x="582" y="136" font-size="17" font-weight="700" fill="#E6EDF8" font-family="'IBM Plex Sans',sans-serif" opacity=".75">Z</text><text x="598" y="120" font-size="22" font-weight="700" fill="#F1F5FC" font-family="'IBM Plex Sans',sans-serif">Z</text></g>
   <rect y="208" width="920" height="132" fill="url(#seaN)"/>
   <ellipse cx="${MCX}" cy="236" rx="40" ry="5" fill="#EDEAD7" opacity=".12"/>
   <ellipse cx="${MCX}" cy="248" rx="30" ry="3.5" fill="#EDEAD7" opacity=".09"/>
@@ -3356,6 +3447,7 @@ function islandSceneNight(t){
   </g></g>
   <path class="isl-wave w1" d="${wave}" transform="translate(0 216)" fill="#3A4E72" opacity=".75"/>
   <path class="isl-wave w2" d="${wave}" transform="translate(0 236)" fill="#2F4162" opacity=".7"/>
+  ${showWhale?islandWhale(P):""}
 </svg>`;
 }
 
