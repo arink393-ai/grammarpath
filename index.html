@@ -1200,6 +1200,23 @@ h2.section{font:600 22px var(--serif);color:var(--navy);margin:0 0 14px}
 .rd-skills-head h2{font:700 18px var(--sans);color:var(--navy);margin:0}
 .rd-skills-head a{font:600 13px var(--sans)}
 .rd-skills-links{display:flex;gap:14px;flex-wrap:wrap}
+/* 🖨 列印預覽工具列：手機上收起長說明（ⓘ 展開），列印叫不出來時的說明框 */
+.gp-info{display:none!important}
+@media(max-width:700px){
+ #rd-print-preview .bar,#pv-print-preview .pv-bar{padding:8px 10px;gap:6px}
+ #rd-print-preview .bar .hint,#pv-print-preview .pv-bar .hint{display:none;flex-basis:100%;font-size:12px;line-height:1.55}
+ #rd-print-preview .bar.hint-open .hint,#pv-print-preview .pv-bar.hint-open .hint{display:block}
+ .gp-info{display:inline-block!important}
+ #rd-print-preview .bar > span:first-child,#pv-print-preview .pv-bar > span:first-child{flex-basis:100%;font-size:12px;opacity:.85}
+ #rd-print-preview .bar button,#pv-print-preview .pv-bar button,#rd-print-preview .bar label.sec,#pv-print-preview .pv-bar label.sec,#rd-print-preview .bar select,#pv-print-preview .pv-bar select{min-height:40px}
+}
+.gp-print-help{flex-basis:100%;position:relative;background:#FFF6E5;color:#4A3520;border-radius:8px;padding:10px 36px 10px 12px;font:500 13.5px/1.65 system-ui,-apple-system,sans-serif}
+.gp-print-help b{color:#8A3F12}
+.gp-url{display:flex;gap:6px;margin-top:6px}
+.gp-url input{flex:1;min-width:0;font:12px system-ui,sans-serif;padding:6px 8px;border:1px solid #D9C3A5;border-radius:6px;background:#fff;color:#333}
+.gp-print-help .gp-copy{background:#7A5B49!important;color:#fff;min-height:0!important}
+.gp-print-help .gp-x{position:absolute;top:6px;right:6px;background:transparent!important;color:#7A5B49!important;padding:4px 8px!important;font-size:15px!important;min-height:0!important}
+@media print{.gp-print-help{display:none!important}}
 /* 📊 題型分析 #/reading/types */
 .qt-empty{padding:22px;text-align:center;line-height:1.8;max-width:560px;margin:18px auto}
 .qt-sum{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:16px 0}
@@ -11165,6 +11182,7 @@ function printPreview({title, hint = "", body, css = "", page = "16mm", size = "
     ${answers ? `<label class="sec"><input type="checkbox" id="pv-ak">顯示解答（教師版）</label>` : ""}
     <label for="pv-color">列印色彩</label><select id="pv-color"><option value="color">彩色</option><option value="mono">黑白省墨</option></select>
     <button type="button" class="sec" id="pv-close">關閉預覽</button>
+    <button type="button" class="sec gp-info" onclick="gpHintToggle(this)" aria-expanded="false">ⓘ 說明</button>
     <span class="hint">${esc(tip)}</span>
   </div>`;
   pv.append(doc);
@@ -11187,12 +11205,52 @@ function printPreview({title, hint = "", body, css = "", page = "16mm", size = "
     if(e.target.checked) toast("✓ 已顯示解答：解答頁會接在學習單後面一起列印"); };
   pv.querySelector("#pv-color").onchange = e=>pv.classList.toggle("ink-saving", e.target.value === "mono");
   pv.querySelector("#pv-close").onclick = pvClose;
-  pv.querySelector("#pv-print-submit").onclick = ()=>window.print();
+  pv.querySelector("#pv-print-submit").onclick = ()=>gpPrint(pv.querySelector(".pv-bar"));
   document.addEventListener("keydown", state.onKey);
   pv.querySelector("#pv-print-submit").focus();
 }
 /* a print document (full HTML page) → the preview: its own 🖨 bar is dropped (the hint moves into ours; a bar with
    real controls stays), its CSS is scoped and its teal turned brown, and its page margin is kept */
+/* 🖨 手機列印：LINE／Facebook／IG 等 App 的內建瀏覽器、從主畫面圖示開的 App 模式，window.print() 常常完全沒反應。
+   gpPrint(bar)：先試著叫出列印；1.5 秒內沒有 beforeprint（也沒失焦、沒切走），就在工具列下方說明手機怎麼列印。
+   App 內建瀏覽器一定印不了，直接顯示說明。兩個列印預覽（#rd-print-preview、#pv-print-preview）都用這個。 */
+function gpInApp(){ return /\bLine\/|FBAN|FBAV|FB_IAB|Instagram|MicroMessenger|; wv\)/i.test(navigator.userAgent || ""); }
+function gpStandalone(){ try{ return matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; }catch(e){ return false; } }
+function gpIOS(){ return /iPhone|iPad|iPod/.test(navigator.userAgent || "") || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); }
+function gpPrint(bar){
+  gpPrintHelp(bar, null);
+  const inApp = gpInApp();
+  if(inApp) gpPrintHelp(bar, "inapp");
+  let fired = false; const on = ()=>{ fired = true; };
+  window.addEventListener("beforeprint", on); window.addEventListener("blur", on);
+  try{ window.print(); }catch(e){ fired = false; }
+  setTimeout(()=>{ window.removeEventListener("beforeprint", on); window.removeEventListener("blur", on);
+    if(!fired && !inApp && !document.hidden) gpPrintHelp(bar, gpStandalone() ? "app" : "other"); }, 1500);
+}
+function gpPrintHelp(bar, kind){
+  if(!bar) return;
+  bar.querySelector(".gp-print-help")?.remove();
+  if(!kind) return;
+  const url = location.href, ios = gpIOS();
+  const msg = kind === "inapp"
+    ? `📵 你是在 <b>LINE、Facebook 等 App 裡面</b>開這個網站，App 內建的瀏覽器不能列印。請點右上角「⋯」或分享鍵，選<b>「用瀏覽器開啟」</b>（${ios ? "Safari" : "Chrome"}），登入後再按列印。`
+    : kind === "app"
+    ? `📱 從<b>主畫面圖示</b>打開的 App 模式叫不出列印視窗。請改用 <b>${ios ? "Safari" : "Chrome"}</b> 開啟這個網站，登入後再按列印。`
+    : ios
+    ? `沒有跳出列印畫面嗎？按 Safari 的<b>分享鍵（⬆︎）→「列印」</b>；要存成 PDF，可以在列印預覽上用兩指放開放大，再按分享存到「檔案」。也可以改用電腦打開同一頁列印。`
+    : `沒有跳出列印畫面嗎？在 Chrome 按右上角 <b>⋮ →「分享」→「列印」</b>，印表機選「另存為 PDF」就能存檔。也可以改用電腦打開同一頁列印。`;
+  const box = document.createElement("div");
+  box.className = "gp-print-help"; box.setAttribute("role", "status");
+  box.innerHTML = `<div>${msg}</div>${kind === "other" ? "" : `<div class="gp-url"><input readonly value="${esc(url)}" aria-label="這一頁的網址"><button type="button" class="gp-copy">📋 複製網址</button></div>`}<button type="button" class="gp-x" aria-label="關閉說明">✕</button>`;
+  box.querySelector(".gp-x").onclick = ()=>box.remove();
+  const copy = box.querySelector(".gp-copy");
+  if(copy) copy.onclick = ()=>{ const inp = box.querySelector("input");
+    const done = ()=>{ copy.textContent = "✓ 已複製"; };
+    inp.select(); inp.setSelectionRange(0, 9999);
+    (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(url) : Promise.reject()).then(done, ()=>{ try{ if(document.execCommand("copy")) done(); }catch(e){} }); };
+  bar.append(box);
+}
+function gpHintToggle(btn){ const bar = btn.closest(".bar,.pv-bar"); if(!bar) return; const on = bar.classList.toggle("hint-open"); btn.setAttribute("aria-expanded", on); }
 function safeOpenPrintDoc(docHtml, title){
   const style = (docHtml.match(/<style[^>]*>([\s\S]*?)<\/style>/i) || [])[1] || "";
   const bodyHtml = (docHtml.match(/<body[^>]*>([\s\S]*?)<\/body>/i) || [])[1] || docHtml;
@@ -16870,6 +16928,7 @@ function rdOpenWorksheet(sections, docTitle, html){   // html：已組好的學�
   <label class="sec"><input type="checkbox" id="ak-toggle">顯示解答（教師版）</label>
   <label for="rd-print-color">列印色彩</label><select id="rd-print-color"><option value="color">彩色</option><option value="mono">黑白省墨</option></select>
   <button type="button" class="sec" id="rd-print-close">關閉預覽</button>
+  <button type="button" class="sec gp-info" onclick="gpHintToggle(this)" aria-expanded="false">ⓘ 說明</button>
   <span class="hint">共 ${html ? 1 : sections.length} 份練習卷，實際頁數依內容長度而定。預設學生版不含解答；教師版會在文章標出文章結構（主旨句・主題句・支持論述・結論句），解答另起一頁。彩色版保留單字底色與標籤；列印視窗請選「彩色」並開啟「背景圖形」。可按列印按鈕或 Ctrl / ⌘ + P。若內建瀏覽器未開啟列印視窗，請改用 Chrome、Edge 或 Safari 開啟。</span>
 </div>
 ${html || sections.map(s=>rdSheetHTML(s.r, s.lv, s.label)).join("")}`;
@@ -16892,7 +16951,7 @@ ${html || sections.map(s=>rdSheetHTML(s.r, s.lv, s.label)).join("")}`;
     if(e.target.checked) toast("✓ 已顯示解答：文章標出主旨句／主題句／支持論述／結論句，正確選項標綠色、填字填好答案；解析在每份學習單最後"); };
   preview.querySelector("#rd-print-color").onchange = e=>preview.classList.toggle("ink-saving", e.target.value === "mono");
   preview.querySelector("#rd-print-close").onclick = rdCloseWorksheet;
-  preview.querySelector("#rd-print-submit").onclick = ()=>window.print();
+  preview.querySelector("#rd-print-submit").onclick = ()=>gpPrint(preview.querySelector(".bar"));
   document.addEventListener("keydown", state.onKey);
   preview.querySelector("#rd-print-submit").focus();
 }
